@@ -94,6 +94,8 @@ def run_with_tools(
     temperature: float = 0.4,
     approvals: set[str] | list[str] | tuple[str, ...] | None = None,
     env: dict[str, str] | None = None,
+    stage_id: str = "",
+    task_id: str = "",
 ) -> tuple[BrainResult, list[dict[str, Any]]]:
     """Plan one tool (if useful), execute it, then run the agent's main call."""
     brain = brain or TextBrain.for_agent(agent_id, env)
@@ -113,7 +115,8 @@ def run_with_tools(
         call = None
 
     if call and call.get("tool"):
-        outcome = run_tool(agent_id, call["tool"], call.get("args") or {}, approvals=approvals, env=env)
+        outcome = run_tool(agent_id, call["tool"], call.get("args") or {}, approvals=approvals, env=env,
+                           stage_id=stage_id, task_id=task_id)
         trace.append(
             {
                 "step": 1,

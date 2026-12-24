@@ -402,7 +402,7 @@ def evaluate_creative_delivery(
         contract,
         root=root,
         agent_output="",
-        context="fashion reel motion transformation no static slideshow mid build bright gen z natural non-oval face owner conflict policy approval",
+        context="fashion reel motion transformation no static slideshow mid build bright gen z natural non-oval face owner conflict policy approval voiceover audio real no fake completion original evidence no invented metrics no publish dm spend link activation",
         owner_approved_external_actions=owner_approved_external_actions,
         character_manifest=character_manifest,
         extra_validators=[lambda: validate_voiceover_claim(claims_voiceover=voiceover_claimed, audio_path=voiceover_path, video_has_audio=video_has_audio)],

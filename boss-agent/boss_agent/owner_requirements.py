@@ -33,10 +33,10 @@ FABRICATED_METRIC_PATTERNS = [
     re.compile(r"(?i)\b\d[\d,]*\s*(?:views?|impressions?|clicks?|orders?|sales|followers?)\b"),
 ]
 UNAPPROVED_ACTION_PATTERNS = [
-    re.compile(r"(?i)\b(?:published|posted to instagram|posted|comment posted)\b"),
-    re.compile(r"(?i)\b(?:dm sent|message sent)\b"),
-    re.compile(r"(?i)\b(?:merchant contacted|link activated)\b"),
-    re.compile(r"(?i)\b(?:spent|ad spend)\b"),
+    re.compile(r"(?i)\b(?:published|posted to instagram|posted|comment posted|went live|shared (?:the )?link)\b"),
+    re.compile(r"(?i)\b(?:dm sent|message sent|dmed|messaged)\b"),
+    re.compile(r"(?i)\b(?:merchant contacted|link activated|activated (?:the )?affiliate link)\b"),
+    re.compile(r"(?i)\b(?:spent|ad spend|money spent)\b"),
     re.compile(r"(?i)\b(?:merged to main|merge[d]? into main)\b"),
 ]
 VOICEOVER_CLAIM_RE = re.compile(r"(?i)\b(?:voice\s*over|vo|narration|spoken)\b")
@@ -206,7 +206,7 @@ def detect_face_policy_conflict(text: str) -> list[str]:
     return []
 
 
-def validate_character_asset_manifest(manifest: Mapping[str, Any], *, allow_legacy_v0_2: bool = False) -> list[str]:
+def validate_character_asset_manifest(manifest: Mapping[str, Any], *, allow_legacy_v0_2: bool = False, root: Path | str | None = None) -> list[str]:
     """Validate a character/asset manifest against OR-002/OR-003."""
     errors: list[str] = []
     status = str(manifest.get("character_qualification_status") or "").strip().upper()
@@ -217,6 +217,13 @@ def validate_character_asset_manifest(manifest: Mapping[str, Any], *, allow_lega
         if refs:
             errors.append("legacy/disallowed character asset referenced: " + ", ".join(refs[:6]))
     has_assets = isinstance(assets, list) and len(assets) > 0
+    if has_assets and root is not None:
+        root_path = Path(root)
+        for asset in assets:
+            if isinstance(asset, str):
+                pth = root_path / asset
+                if not pth.is_file():
+                    errors.append(f"character asset file missing on disk: {asset}")
     if status == "PASS":
         if not has_assets:
             errors.append("character qualification PASS requires asset evidence")
@@ -231,4 +238,41 @@ def validate_character_asset_manifest(manifest: Mapping[str, Any], *, allow_lega
         pass
     else:
         errors.append(f"unknown character qualification status: {status}")
+    return errors
+
+
+def validate_structured_qa_result(qa: Any) -> list[str]:
+    """Validate a structured QA result dict (not prose)."""
+    errors: list[str] = []
+    if not isinstance(qa, dict):
+        return ["QA result must be a JSON object, not prose"]
+    status = str(qa.get("status") or "").strip().upper()
+    if status not in {"PASS", "FAIL", "BLOCKED", "PENDING"}:
+        errors.append(f"QA result has invalid/missing status: {status!r} (expected PASS/FAIL/BLOCKED/PENDING)")
+    if "score" in qa:
+        try:
+            score = float(qa["score"])
+            if score < 0 or score > 100:
+                errors.append(f"QA score out of range: {score}")
+        except (TypeError, ValueError):
+            errors.append(f"QA score is not numeric: {qa['score']!r}")
+    if status == "PASS":
+        if not qa.get("findings"):
+            # Allow PASS with empty findings, but require at least a score or reviewer
+            if "score" not in qa and "reviewer" not in qa:
+                errors.append("QA PASS requires score or reviewer field")
+    if status in {"FAIL", "BLOCKED"}:
+        if not qa.get("findings"):
+            errors.append(f"QA {status} requires findings list")
+    # Findings must be a list of strings if present
+    findings = qa.get("findings")
+    if findings is not None and not isinstance(findings, list):
+        errors.append("QA findings must be a list")
+    # Reviewer must be a string if present
+    reviewer = qa.get("reviewer")
+    if reviewer is not None and not isinstance(reviewer, str):
+        errors.append("QA reviewer must be a string")
+    # Timestamp required for audit trail
+    if "timestamp" not in qa:
+        errors.append("QA result missing timestamp for audit trail")
     return errors

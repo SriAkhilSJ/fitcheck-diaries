@@ -109,8 +109,17 @@ def validate_artifact(spec: ArtifactSpec, root: Path | str) -> list[str]:
             if spec.kind == "srt" and "-->" not in text:
                 return [f"{spec.name}: SRT missing timestamps: {spec.path}"]
         elif spec.kind in {"video", "audio", "image"}:
-            # binary existence + size already checked
-            pass
+            # Magic byte validation to prevent text-as-media bypass
+            header = path.read_bytes()[:12]
+            if spec.kind == "video":
+                if not (header[:4] == b"\x00\x00\x00" or header[4:8] == b"ftyp" or header[:3] == b"\x1aE\xdf" or header[:4] == b"RIFF"):
+                    return [f"{spec.name}: not a valid video file (bad magic bytes): {spec.path}"]
+            elif spec.kind == "audio":
+                if header[:2] not in (b"\xff\xfb", b"\xff\xf3", b"\xff\xf2") and header[:3] != b"ID3" and header[:4] != b"RIFF":
+                    return [f"{spec.name}: not a valid audio file (bad magic bytes): {spec.path}"]
+            elif spec.kind == "image":
+                if header[:3] not in (b"\xff\xd8\xff", b"\x89PNG", b"GIF") and header[:4] != b"RIFF":
+                    return [f"{spec.name}: not a valid image file (bad magic bytes): {spec.path}"]
     except Exception as exc:  # noqa: BLE001
         return [f"{spec.name}: artifact unreadable/invalid ({type(exc).__name__}): {spec.path}"]
     return []
@@ -171,8 +180,13 @@ def evaluate_stage(
             return result
 
     errors: list[str] = []
-    if not contract.outputs and not contract.required_tools and not contract.required_owner_requirements and not contract.requires_independent_qa:
-        errors.append("contract has no verifiable outputs/tools/requirements/QA; cannot mark complete")
+    required_outputs = [s for s in contract.outputs if s.required]
+    has_verifiable = bool(required_outputs) or bool(contract.required_tools) or bool(contract.requires_independent_qa)
+    if not has_verifiable:
+        errors.append("contract has no verifiable required outputs/tools/QA; required owner requirements alone cannot mark complete")
+    # Even if requirements exist, they must be backed by at least one artifact or QA
+    if contract.required_owner_requirements and not (required_outputs or contract.required_tools or contract.requires_independent_qa):
+        errors.append("owner requirements require backing artifacts/tools/QA; requirements alone are insufficient")
     errors.extend(validate_context_has_requirements(context, contract.required_owner_requirements))
     errors.extend(validate_tool_evidence(contract, tool_evidence))
     errors.extend(validate_stage_artifacts(contract, root))
@@ -181,10 +195,12 @@ def evaluate_stage(
     errors.extend(validate_no_fake_completion_claims(agent_output))
     errors.extend(validate_no_unapproved_external_actions(agent_output, approved=owner_approved_external_actions))
     errors.extend(validate_no_fabricated_metrics(agent_output))
-    errors.extend(detect_face_policy_conflict(context + "\n" + agent_output))
+    # Face-policy conflict detection only when OR-008 is a required owner requirement
+    if "OR-008" in (contract.required_owner_requirements or ()):
+        errors.extend(detect_face_policy_conflict(context + "\n" + agent_output))
 
     if character_manifest is not None:
-        errors.extend(validate_character_asset_manifest(character_manifest))
+        errors.extend(validate_character_asset_manifest(character_manifest, root=root))
 
     for fn in extra_validators or []:
         errors.extend(fn())

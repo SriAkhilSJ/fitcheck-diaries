@@ -418,30 +418,94 @@ def run_tool(
     *,
     approvals: set[str] | list[str] | tuple[str, ...] | None = None,
     env: dict[str, str] | None = None,
+    stage_id: str = "",
+    task_id: str = "",
+    retry_number: int = 0,
 ) -> dict[str, Any]:
-    """Execute one allowlisted tool for an agent. Returns {"ok": bool, ...}."""
+    """Execute one allowlisted tool for an agent. Returns {"ok": bool, ...}.
+
+    Every invocation is recorded in the structured tool-evidence ledger when a
+    ledger path is configured (FITCHECK_TOOL_LEDGER or FITCHECK_RUN_DIR). The
+    ledger is written by this execution layer, not by the agent, so tool
+    success cannot be fabricated from agent text.
+    """
+    from .tool_evidence import record_execution
+
     name = (name or "").strip()
+    started_at = None
+    try:
+        from datetime import datetime, timezone
+        started_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    except Exception:  # noqa: BLE001
+        started_at = None
     allowed = TOOL_ALLOWLIST.get(agent_id, [])
     if name not in allowed:
         err = f"tool '{name}' is not allowed for {agent_id}"
         _log_tool_failure(agent_id, name, err, env)
+        record_execution(
+            stage_id=stage_id, task_id=task_id, agent_id=agent_id, tool_name=name,
+            provider="local", started_at=started_at, status="blocked", success=False,
+            error=err, retry_number=retry_number, provenance={"reason": "not_allowlisted"}, env=env,
+        )
         return {"ok": False, "tool": name, "error": err, "allowed": allowed}
     func = _TOOL_FUNCS.get(name)
     if func is None:
         err = f"unknown tool '{name}'"
         _log_tool_failure(agent_id, name, err, env)
+        record_execution(
+            stage_id=stage_id, task_id=task_id, agent_id=agent_id, tool_name=name,
+            provider="local", started_at=started_at, status="failure", success=False,
+            error=err, retry_number=retry_number, provenance={"reason": "unknown_tool"}, env=env,
+        )
         return {"ok": False, "tool": name, "error": err}
     gate = TOOL_GATES.get(name)
     if gate and gate not in set(approvals or []):
         err = f"tool '{name}' requires owner approval gate '{gate}'"
         _log_tool_failure(agent_id, name, err, env)
+        record_execution(
+            stage_id=stage_id, task_id=task_id, agent_id=agent_id, tool_name=name,
+            provider="local", started_at=started_at, status="blocked", success=False,
+            error=err, retry_number=retry_number, provenance={"reason": "missing_approval", "gate": gate}, env=env,
+        )
         return {"ok": False, "tool": name, "error": err}
     try:
         result = func(dict(args or {}), env or {})
     except Exception as exc:  # noqa: BLE001 - report tool errors back to the agent
         err = f"{type(exc).__name__}: {str(exc)[:300]}"
         _log_tool_failure(agent_id, name, err, env)
+        record_execution(
+            stage_id=stage_id, task_id=task_id, agent_id=agent_id, tool_name=name,
+            provider="local", started_at=started_at, status="failure", success=False,
+            error=err, retry_number=retry_number, provenance={"args_keys": sorted((args or {}).keys())}, env=env,
+        )
         return {"ok": False, "tool": name, "error": err}
+    # infer output path if the tool result contains one
+    output_path = ""
+    artifact_type = ""
+    if isinstance(result, dict):
+        for key in ("path", "output_path", "file", "saved", "screenshot_path"):
+            if result.get(key):
+                output_path = str(result.get(key))
+                break
+        if not artifact_type:
+            low = name.lower()
+            if "image" in low:
+                artifact_type = "image"
+            elif "video" in low or "reel" in low:
+                artifact_type = "video"
+            elif "audio" in low or "voice" in low:
+                artifact_type = "audio"
+            elif "screenshot" in low:
+                artifact_type = "image"
+            else:
+                artifact_type = "data"
+    record_execution(
+        stage_id=stage_id, task_id=task_id, agent_id=agent_id, tool_name=name,
+        provider="local", started_at=started_at, status="success", success=True,
+        error="", output_path=output_path, artifact_type=artifact_type,
+        validation_result="ok" if output_path else "unverified",
+        retry_number=retry_number, provenance={"args_keys": sorted((args or {}).keys())}, env=env,
+    )
     return {"ok": True, "tool": name, "result": result}
 
 
