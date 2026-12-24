@@ -1,0 +1,90 @@
+{
+  "total_duration": 30.0,
+  "shots": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "asset": "assets/look-05-hero.jpg"
+    },
+    {
+      "start": 2.8,
+      "end": 5.2,
+      "asset": "assets/look-01-hero.jpg"
+    },
+    {
+      "start": 5.2,
+      "end": 7.0,
+      "asset": "assets/look-01-detail.jpg"
+    },
+    {
+      "start": 7.0,
+      "end": 9.4,
+      "asset": "assets/look-02-hero.jpg"
+    },
+    {
+      "start": 9.4,
+      "end": 11.2,
+      "asset": "assets/look-02-detail.jpg"
+    },
+    {
+      "start": 11.2,
+      "end": 13.6,
+      "asset": "assets/look-03-hero.jpg"
+    },
+    {
+      "start": 13.6,
+      "end": 15.4,
+      "asset": "assets/look-03-detail.jpg"
+    },
+    {
+      "start": 15.4,
+      "end": 17.8,
+      "asset": "assets/look-04-hero.jpg"
+    },
+    {
+      "start": 17.8,
+      "end": 19.6,
+      "asset": "assets/look-04-detail.jpg"
+    },
+    {
+      "start": 19.6,
+      "end": 22.0,
+      "asset": "assets/look-05-hero.jpg"
+    },
+    {
+      "start": 22.0,
+      "end": 23.8,
+      "asset": "assets/look-05-detail.jpg"
+    },
+    {
+      "start": 23.8,
+      "end": 24.04,
+      "asset": "assets/look-01-hero.jpg"
+    },
+    {
+      "start": 24.04,
+      "end": 24.28,
+      "asset": "assets/look-02-hero.jpg"
+    },
+    {
+      "start": 24.28,
+      "end": 24.52,
+      "asset": "assets/look-03-hero.jpg"
+    },
+    {
+      "start": 24.52,
+      "end": 24.76,
+      "asset": "assets/look-04-hero.jpg"
+    },
+    {
+      "start": 24.76,
+      "end": 25.0,
+      "asset": "assets/look-05-hero.jpg"
+    },
+    {
+      "start": 25.0,
+      "end": 30.0,
+      "asset": "assets/flatlay.jpg"
+    }
+  ]
+}

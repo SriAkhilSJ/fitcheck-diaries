@@ -1,0 +1,235 @@
+{
+  "source_dir": "runs\\lookbook\\20261223-v2-formatA\\images",
+  "output_dir": "assets",
+  "canvas": [
+    1080,
+    1920
+  ],
+  "grade": "bright airy Gen Z editorial grade (gamma 0.90, brightness 1.05, contrast 0.97, color 1.03)",
+  "framing": "faceless neck-down/chin-down crops from FitCheck-owned v0.2 AI concept images; no blank oval face mask in Reel assets",
+  "derivatives": [
+    {
+      "asset": "assets/flatlay.jpg",
+      "kind": "flatlay_hero",
+      "source": "runs\\lookbook\\20261223-v2-formatA\\images\\flatlay-base.png",
+      "source_sha256": "57c40564464c2bc3a8ea5a672349798c759503d3a2bffa306f28e843f3eadaff",
+      "output_sha256": "2f20575ce1215ef12ae6b941c95bdeb446125a48fe16f459e24aca984a7cd31f",
+      "size": [
+        1080,
+        1920
+      ],
+      "ai_generated": true,
+      "notes": "Bright-graded AI concept flat-lay, not real photo; garments are styling concepts, not exact selected SKUs."
+    },
+    {
+      "asset": "assets/look-01-hero.jpg",
+      "kind": "hero_neckdown_full_look",
+      "look": 1,
+      "look_name": "College",
+      "source": "runs\\lookbook\\20261223-v2-formatA\\images\\look-01.png",
+      "source_sha256": "78b0afde193252ad658a25f1bda7cc1ede68128f97d593d05e42f134c237ff6f",
+      "output_sha256": "36f655ed1014654c70ca861c13cf9b3170ea8d1ffdc9306816bb48b27c384d71",
+      "size": [
+        1080,
+        1920
+      ],
+      "crop_box_in_source": [
+        85,
+        300,
+        855,
+        1668
+      ],
+      "ai_generated": true,
+      "notes": "Bright-graded neck-down/ch chin-down full outfit crop; no face shown; AI concept, not real photo/try-on/exact product."
+    },
+    {
+      "asset": "assets/look-01-detail.jpg",
+      "kind": "detail_crop_chin_down",
+      "look": 1,
+      "look_name": "College",
+      "source": "runs\\lookbook\\20261223-v2-formatA\\images\\look-01.png",
+      "source_sha256": "78b0afde193252ad658a25f1bda7cc1ede68128f97d593d05e42f134c237ff6f",
+      "output_sha256": "bac6638c956e73e6ad8b95d1722b66c2f1e648f8a18dda55a1c51bb2e900fe65",
+      "size": [
+        1080,
+        1920
+      ],
+      "crop_box_in_source": [
+        182,
+        285,
+        758,
+        1309
+      ],
+      "ai_generated": true,
+      "notes": "Original bright-graded chin-down detail crop of FitCheck-owned AI concept image; garment texture/drape; no face; not exact product photo."
+    },
+    {
+      "asset": "assets/look-02-hero.jpg",
+      "kind": "hero_neckdown_full_look",
+      "look": 2,
+      "look_name": "Evening",
+      "source": "runs\\lookbook\\20261223-v2-formatA\\images\\look-02.png",
+      "source_sha256": "e885aad84d9e766e9bcb1fdc8eb59b06b5321b68a7e286d49fc95bdcbe1dfa88",
+      "output_sha256": "5482833f27748708ba6c9f5c945353fa57ddb94a95e3ef9b895712d367e06a24",
+      "size": [
+        1080,
+        1920
+      ],
+      "crop_box_in_source": [
+        86,
+        300,
+        855,
+        1667
+      ],
+      "ai_generated": true,
+      "notes": "Bright-graded neck-down/ch chin-down full outfit crop; no face shown; AI concept, not real photo/try-on/exact product."
+    },
+    {
+      "asset": "assets/look-02-detail.jpg",
+      "kind": "detail_crop_chin_down",
+      "look": 2,
+      "look_name": "Evening",
+      "source": "runs\\lookbook\\20261223-v2-formatA\\images\\look-02.png",
+      "source_sha256": "e885aad84d9e766e9bcb1fdc8eb59b06b5321b68a7e286d49fc95bdcbe1dfa88",
+      "output_sha256": "e08a66e43fa82216d6515f751e813c26f43185acecfc22330e526bff25863735",
+      "size": [
+        1080,
+        1920
+      ],
+      "crop_box_in_source": [
+        182,
+        295,
+        758,
+        1319
+      ],
+      "ai_generated": true,
+      "notes": "Original bright-graded chin-down detail crop of FitCheck-owned AI concept image; garment texture/drape; no face; not exact product photo."
+    },
+    {
+      "asset": "assets/look-03-hero.jpg",
+      "kind": "hero_neckdown_full_look",
+      "look": 3,
+      "look_name": "Smart Casual",
+      "source": "runs\\lookbook\\20261223-v2-formatA\\images\\look-03.png",
+      "source_sha256": "f0ad61c581d115c784e2c742879130a452ad83c0e2ba1c45f418dd8160cc2763",
+      "output_sha256": "347ed122e6437815ab9ab9ada6d30a7070d2a821fa3e7ce38bc0934a2067ed70",
+      "size": [
+        1080,
+        1920
+      ],
+      "crop_box_in_source": [
+        83,
+        290,
+        858,
+        1667
+      ],
+      "ai_generated": true,
+      "notes": "Bright-graded neck-down/ch chin-down full outfit crop; no face shown; AI concept, not real photo/try-on/exact product."
+    },
+    {
+      "asset": "assets/look-03-detail.jpg",
+      "kind": "detail_crop_chin_down",
+      "look": 3,
+      "look_name": "Smart Casual",
+      "source": "runs\\lookbook\\20261223-v2-formatA\\images\\look-03.png",
+      "source_sha256": "f0ad61c581d115c784e2c742879130a452ad83c0e2ba1c45f418dd8160cc2763",
+      "output_sha256": "08ba9729a25e3ee6f72f102be5851590b08161da22a7f8e8da977c1c6624f7fe",
+      "size": [
+        1080,
+        1920
+      ],
+      "crop_box_in_source": [
+        182,
+        275,
+        758,
+        1299
+      ],
+      "ai_generated": true,
+      "notes": "Original bright-graded chin-down detail crop of FitCheck-owned AI concept image; garment texture/drape; no face; not exact product photo."
+    },
+    {
+      "asset": "assets/look-04-hero.jpg",
+      "kind": "hero_neckdown_full_look",
+      "look": 4,
+      "look_name": "Cozy",
+      "source": "runs\\lookbook\\20261223-v2-formatA\\images\\look-04.png",
+      "source_sha256": "0cb076bff8ad706f55f82469ba8fbec72e944e063dd92b7e973a69b7596c6b19",
+      "output_sha256": "7531cbf6ad5df69d960d6249c32739f76cec9e5ae5c3ee1092556cc4d07ad1ec",
+      "size": [
+        1080,
+        1920
+      ],
+      "crop_box_in_source": [
+        86,
+        300,
+        855,
+        1667
+      ],
+      "ai_generated": true,
+      "notes": "Bright-graded neck-down/ch chin-down full outfit crop; no face shown; AI concept, not real photo/try-on/exact product."
+    },
+    {
+      "asset": "assets/look-04-detail.jpg",
+      "kind": "detail_crop_chin_down",
+      "look": 4,
+      "look_name": "Cozy",
+      "source": "runs\\lookbook\\20261223-v2-formatA\\images\\look-04.png",
+      "source_sha256": "0cb076bff8ad706f55f82469ba8fbec72e944e063dd92b7e973a69b7596c6b19",
+      "output_sha256": "215631c13e13290abf5e5842735c52674511a1c430f3df82b9843dd268edd977",
+      "size": [
+        1080,
+        1920
+      ],
+      "crop_box_in_source": [
+        182,
+        290,
+        758,
+        1314
+      ],
+      "ai_generated": true,
+      "notes": "Original bright-graded chin-down detail crop of FitCheck-owned AI concept image; garment texture/drape; no face; not exact product photo."
+    },
+    {
+      "asset": "assets/look-05-hero.jpg",
+      "kind": "hero_neckdown_full_look",
+      "look": 5,
+      "look_name": "Statement",
+      "source": "runs\\lookbook\\20261223-v2-formatA\\images\\look-05.png",
+      "source_sha256": "29873b9b2ba7764e4f9e2c5fa5d3ecf9c18cebbc12b33074864ca8324c9d51ed",
+      "output_sha256": "2fb61c2e03f9a9c1c5e2f44dfa8950a0461967dab5619cfc924eac26a0f3d159",
+      "size": [
+        1080,
+        1920
+      ],
+      "crop_box_in_source": [
+        83,
+        290,
+        857,
+        1666
+      ],
+      "ai_generated": true,
+      "notes": "Bright-graded neck-down/ch chin-down full outfit crop; no face shown; AI concept, not real photo/try-on/exact product."
+    },
+    {
+      "asset": "assets/look-05-detail.jpg",
+      "kind": "detail_crop_chin_down",
+      "look": 5,
+      "look_name": "Statement",
+      "source": "runs\\lookbook\\20261223-v2-formatA\\images\\look-05.png",
+      "source_sha256": "29873b9b2ba7764e4f9e2c5fa5d3ecf9c18cebbc12b33074864ca8324c9d51ed",
+      "output_sha256": "f6cd4a10455a6ad52309036c436c7ba236f9d27b1e90da43d23ba2ff6c176a6d",
+      "size": [
+        1080,
+        1920
+      ],
+      "crop_box_in_source": [
+        182,
+        275,
+        758,
+        1299
+      ],
+      "ai_generated": true,
+      "notes": "Original bright-graded chin-down detail crop of FitCheck-owned AI concept image; garment texture/drape; no face; not exact product photo."
+    }
+  ]
+}

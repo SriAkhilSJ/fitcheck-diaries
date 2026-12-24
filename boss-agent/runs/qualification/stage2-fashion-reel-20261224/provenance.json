@@ -1,0 +1,473 @@
+{
+  "package": "FitCheck Stage 2 — 1 WHITE TEE. 5 WINTER MOODS.",
+  "created_at_utc": "2026-12-24",
+  "status": "DRAFT_FOR_OWNER_REVIEW — no publish/DM/spend/account/link change",
+  "generative_note": "No new AI image was generated in Stage 2. Source photoreal images are FitCheck-owned AI concept assets from v0.2 (ChatGPT PC, 23 Dec 2026); Stage 2 created normalized derivatives, detail crops, motion edit, overlays and music mux locally.",
+  "assets": [
+    {
+      "asset_id": "flatlay",
+      "filename": "flatlay.jpg",
+      "path": "assets/flatlay.jpg",
+      "type": "ai_concept_image",
+      "source_or_tool": "FitCheck-owned v0.2 AI concept image (v0.2 package note: generated externally via ChatGPT PC; source file mtimes 2026-12-23 20:00 UTC for look-01 and 2026-12-24 06:20-06:28 UTC for look-02-05/flatlay; no prompt/export log preserved); normalized/cropped locally with Pillow in Stage 2",
+      "source_file": "runs\\lookbook\\20261223-v2-formatA\\images\\flatlay-base.png",
+      "source_sha256": "57c40564464c2bc3a8ea5a672349798c759503d3a2bffa306f28e843f3eadaff",
+      "model_prompt_version": "Original v0.2 FitCheck lookbook asset (external ChatGPT/PC export per package note); no prompt/export log preserved; no new generative model call in Stage 2",
+      "rights_status": "FitCheck_owned_AI_concept_assets_v0.2 (ownership asserted by project docs; no prompt/export log preserved)",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "white tee styling concept only; not exact branded product photo; other garments generic styling concepts, brand/material UNKNOWN",
+      "sha256": "2f20575ce1215ef12ae6b941c95bdeb446125a48fe16f459e24aca984a7cd31f",
+      "bytes": 485532,
+      "dimensions": "1080x1920",
+      "intended_shot": "CTA flat-lay recap",
+      "status": "verified_ready_for_draft_review",
+      "notes": "AI concept visual; faceless blank-face model; not real photo/try-on; no logos/prices."
+    },
+    {
+      "asset_id": "hero-01",
+      "filename": "look-01-hero.jpg",
+      "path": "assets/look-01-hero.jpg",
+      "type": "ai_concept_image",
+      "source_or_tool": "FitCheck-owned v0.2 AI concept image (v0.2 package note: generated externally via ChatGPT PC; source file mtimes 2026-12-23 20:00 UTC for look-01 and 2026-12-24 06:20-06:28 UTC for look-02-05/flatlay; no prompt/export log preserved); normalized/cropped locally with Pillow in Stage 2",
+      "source_file": "runs\\lookbook\\20261223-v2-formatA\\images\\look-01.png",
+      "source_sha256": "78b0afde193252ad658a25f1bda7cc1ede68128f97d593d05e42f134c237ff6f",
+      "model_prompt_version": "Original v0.2 FitCheck lookbook asset (external ChatGPT/PC export per package note); no prompt/export log preserved; no new generative model call in Stage 2",
+      "rights_status": "FitCheck_owned_AI_concept_assets_v0.2 (ownership asserted by project docs; no prompt/export log preserved)",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "white tee styling concept only; not exact branded product photo; other garments generic styling concepts, brand/material UNKNOWN",
+      "sha256": "36f655ed1014654c70ca861c13cf9b3170ea8d1ffdc9306816bb48b27c384d71",
+      "bytes": 324157,
+      "dimensions": "1080x1920",
+      "intended_shot": "Look 1 College full look",
+      "status": "verified_ready_for_draft_review",
+      "notes": "AI concept visual; faceless blank-face model; not real photo/try-on; no logos/prices."
+    },
+    {
+      "asset_id": "detail-01",
+      "filename": "look-01-detail.jpg",
+      "path": "assets/look-01-detail.jpg",
+      "type": "derived_detail_crop",
+      "source_or_tool": "FitCheck-owned v0.2 AI concept image (v0.2 package note: generated externally via ChatGPT PC; source file mtimes 2026-12-23 20:00 UTC for look-01 and 2026-12-24 06:20-06:28 UTC for look-02-05/flatlay; no prompt/export log preserved); normalized/cropped locally with Pillow in Stage 2",
+      "source_file": "runs\\lookbook\\20261223-v2-formatA\\images\\look-01.png",
+      "source_sha256": "78b0afde193252ad658a25f1bda7cc1ede68128f97d593d05e42f134c237ff6f",
+      "model_prompt_version": "Original v0.2 FitCheck lookbook asset (external ChatGPT/PC export per package note); no prompt/export log preserved; no new generative model call in Stage 2",
+      "rights_status": "FitCheck_owned_AI_concept_assets_v0.2 (ownership asserted by project docs; no prompt/export log preserved)",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "white tee styling concept only; not exact branded product photo; other garments generic styling concepts, brand/material UNKNOWN",
+      "sha256": "bac6638c956e73e6ad8b95d1722b66c2f1e648f8a18dda55a1c51bb2e900fe65",
+      "bytes": 384874,
+      "dimensions": "1080x1920",
+      "intended_shot": "Look 1 College texture detail",
+      "status": "verified_ready_for_draft_review",
+      "notes": "AI concept visual; faceless blank-face model; not real photo/try-on; no logos/prices."
+    },
+    {
+      "asset_id": "hero-02",
+      "filename": "look-02-hero.jpg",
+      "path": "assets/look-02-hero.jpg",
+      "type": "ai_concept_image",
+      "source_or_tool": "FitCheck-owned v0.2 AI concept image (v0.2 package note: generated externally via ChatGPT PC; source file mtimes 2026-12-23 20:00 UTC for look-01 and 2026-12-24 06:20-06:28 UTC for look-02-05/flatlay; no prompt/export log preserved); normalized/cropped locally with Pillow in Stage 2",
+      "source_file": "runs\\lookbook\\20261223-v2-formatA\\images\\look-02.png",
+      "source_sha256": "e885aad84d9e766e9bcb1fdc8eb59b06b5321b68a7e286d49fc95bdcbe1dfa88",
+      "model_prompt_version": "Original v0.2 FitCheck lookbook asset (external ChatGPT/PC export per package note); no prompt/export log preserved; no new generative model call in Stage 2",
+      "rights_status": "FitCheck_owned_AI_concept_assets_v0.2 (ownership asserted by project docs; no prompt/export log preserved)",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "white tee styling concept only; not exact branded product photo; other garments generic styling concepts, brand/material UNKNOWN",
+      "sha256": "5482833f27748708ba6c9f5c945353fa57ddb94a95e3ef9b895712d367e06a24",
+      "bytes": 222448,
+      "dimensions": "1080x1920",
+      "intended_shot": "Look 2 Evening full look",
+      "status": "verified_ready_for_draft_review",
+      "notes": "AI concept visual; faceless blank-face model; not real photo/try-on; no logos/prices."
+    },
+    {
+      "asset_id": "detail-02",
+      "filename": "look-02-detail.jpg",
+      "path": "assets/look-02-detail.jpg",
+      "type": "derived_detail_crop",
+      "source_or_tool": "FitCheck-owned v0.2 AI concept image (v0.2 package note: generated externally via ChatGPT PC; source file mtimes 2026-12-23 20:00 UTC for look-01 and 2026-12-24 06:20-06:28 UTC for look-02-05/flatlay; no prompt/export log preserved); normalized/cropped locally with Pillow in Stage 2",
+      "source_file": "runs\\lookbook\\20261223-v2-formatA\\images\\look-02.png",
+      "source_sha256": "e885aad84d9e766e9bcb1fdc8eb59b06b5321b68a7e286d49fc95bdcbe1dfa88",
+      "model_prompt_version": "Original v0.2 FitCheck lookbook asset (external ChatGPT/PC export per package note); no prompt/export log preserved; no new generative model call in Stage 2",
+      "rights_status": "FitCheck_owned_AI_concept_assets_v0.2 (ownership asserted by project docs; no prompt/export log preserved)",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "white tee styling concept only; not exact branded product photo; other garments generic styling concepts, brand/material UNKNOWN",
+      "sha256": "e08a66e43fa82216d6515f751e813c26f43185acecfc22330e526bff25863735",
+      "bytes": 287704,
+      "dimensions": "1080x1920",
+      "intended_shot": "Look 2 Evening texture detail",
+      "status": "verified_ready_for_draft_review",
+      "notes": "AI concept visual; faceless blank-face model; not real photo/try-on; no logos/prices."
+    },
+    {
+      "asset_id": "hero-03",
+      "filename": "look-03-hero.jpg",
+      "path": "assets/look-03-hero.jpg",
+      "type": "ai_concept_image",
+      "source_or_tool": "FitCheck-owned v0.2 AI concept image (v0.2 package note: generated externally via ChatGPT PC; source file mtimes 2026-12-23 20:00 UTC for look-01 and 2026-12-24 06:20-06:28 UTC for look-02-05/flatlay; no prompt/export log preserved); normalized/cropped locally with Pillow in Stage 2",
+      "source_file": "runs\\lookbook\\20261223-v2-formatA\\images\\look-03.png",
+      "source_sha256": "f0ad61c581d115c784e2c742879130a452ad83c0e2ba1c45f418dd8160cc2763",
+      "model_prompt_version": "Original v0.2 FitCheck lookbook asset (external ChatGPT/PC export per package note); no prompt/export log preserved; no new generative model call in Stage 2",
+      "rights_status": "FitCheck_owned_AI_concept_assets_v0.2 (ownership asserted by project docs; no prompt/export log preserved)",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "white tee styling concept only; not exact branded product photo; other garments generic styling concepts, brand/material UNKNOWN",
+      "sha256": "347ed122e6437815ab9ab9ada6d30a7070d2a821fa3e7ce38bc0934a2067ed70",
+      "bytes": 208442,
+      "dimensions": "1080x1920",
+      "intended_shot": "Look 3 Smart Casual full look",
+      "status": "verified_ready_for_draft_review",
+      "notes": "AI concept visual; faceless blank-face model; not real photo/try-on; no logos/prices."
+    },
+    {
+      "asset_id": "detail-03",
+      "filename": "look-03-detail.jpg",
+      "path": "assets/look-03-detail.jpg",
+      "type": "derived_detail_crop",
+      "source_or_tool": "FitCheck-owned v0.2 AI concept image (v0.2 package note: generated externally via ChatGPT PC; source file mtimes 2026-12-23 20:00 UTC for look-01 and 2026-12-24 06:20-06:28 UTC for look-02-05/flatlay; no prompt/export log preserved); normalized/cropped locally with Pillow in Stage 2",
+      "source_file": "runs\\lookbook\\20261223-v2-formatA\\images\\look-03.png",
+      "source_sha256": "f0ad61c581d115c784e2c742879130a452ad83c0e2ba1c45f418dd8160cc2763",
+      "model_prompt_version": "Original v0.2 FitCheck lookbook asset (external ChatGPT/PC export per package note); no prompt/export log preserved; no new generative model call in Stage 2",
+      "rights_status": "FitCheck_owned_AI_concept_assets_v0.2 (ownership asserted by project docs; no prompt/export log preserved)",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "white tee styling concept only; not exact branded product photo; other garments generic styling concepts, brand/material UNKNOWN",
+      "sha256": "08ba9729a25e3ee6f72f102be5851590b08161da22a7f8e8da977c1c6624f7fe",
+      "bytes": 271071,
+      "dimensions": "1080x1920",
+      "intended_shot": "Look 3 Smart Casual texture detail",
+      "status": "verified_ready_for_draft_review",
+      "notes": "AI concept visual; faceless blank-face model; not real photo/try-on; no logos/prices."
+    },
+    {
+      "asset_id": "hero-04",
+      "filename": "look-04-hero.jpg",
+      "path": "assets/look-04-hero.jpg",
+      "type": "ai_concept_image",
+      "source_or_tool": "FitCheck-owned v0.2 AI concept image (v0.2 package note: generated externally via ChatGPT PC; source file mtimes 2026-12-23 20:00 UTC for look-01 and 2026-12-24 06:20-06:28 UTC for look-02-05/flatlay; no prompt/export log preserved); normalized/cropped locally with Pillow in Stage 2",
+      "source_file": "runs\\lookbook\\20261223-v2-formatA\\images\\look-04.png",
+      "source_sha256": "0cb076bff8ad706f55f82469ba8fbec72e944e063dd92b7e973a69b7596c6b19",
+      "model_prompt_version": "Original v0.2 FitCheck lookbook asset (external ChatGPT/PC export per package note); no prompt/export log preserved; no new generative model call in Stage 2",
+      "rights_status": "FitCheck_owned_AI_concept_assets_v0.2 (ownership asserted by project docs; no prompt/export log preserved)",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "white tee styling concept only; not exact branded product photo; other garments generic styling concepts, brand/material UNKNOWN",
+      "sha256": "7531cbf6ad5df69d960d6249c32739f76cec9e5ae5c3ee1092556cc4d07ad1ec",
+      "bytes": 332435,
+      "dimensions": "1080x1920",
+      "intended_shot": "Look 4 Cozy full look",
+      "status": "verified_ready_for_draft_review",
+      "notes": "AI concept visual; faceless blank-face model; not real photo/try-on; no logos/prices."
+    },
+    {
+      "asset_id": "detail-04",
+      "filename": "look-04-detail.jpg",
+      "path": "assets/look-04-detail.jpg",
+      "type": "derived_detail_crop",
+      "source_or_tool": "FitCheck-owned v0.2 AI concept image (v0.2 package note: generated externally via ChatGPT PC; source file mtimes 2026-12-23 20:00 UTC for look-01 and 2026-12-24 06:20-06:28 UTC for look-02-05/flatlay; no prompt/export log preserved); normalized/cropped locally with Pillow in Stage 2",
+      "source_file": "runs\\lookbook\\20261223-v2-formatA\\images\\look-04.png",
+      "source_sha256": "0cb076bff8ad706f55f82469ba8fbec72e944e063dd92b7e973a69b7596c6b19",
+      "model_prompt_version": "Original v0.2 FitCheck lookbook asset (external ChatGPT/PC export per package note); no prompt/export log preserved; no new generative model call in Stage 2",
+      "rights_status": "FitCheck_owned_AI_concept_assets_v0.2 (ownership asserted by project docs; no prompt/export log preserved)",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "white tee styling concept only; not exact branded product photo; other garments generic styling concepts, brand/material UNKNOWN",
+      "sha256": "215631c13e13290abf5e5842735c52674511a1c430f3df82b9843dd268edd977",
+      "bytes": 429006,
+      "dimensions": "1080x1920",
+      "intended_shot": "Look 4 Cozy texture detail",
+      "status": "verified_ready_for_draft_review",
+      "notes": "AI concept visual; faceless blank-face model; not real photo/try-on; no logos/prices."
+    },
+    {
+      "asset_id": "hero-05",
+      "filename": "look-05-hero.jpg",
+      "path": "assets/look-05-hero.jpg",
+      "type": "ai_concept_image",
+      "source_or_tool": "FitCheck-owned v0.2 AI concept image (v0.2 package note: generated externally via ChatGPT PC; source file mtimes 2026-12-23 20:00 UTC for look-01 and 2026-12-24 06:20-06:28 UTC for look-02-05/flatlay; no prompt/export log preserved); normalized/cropped locally with Pillow in Stage 2",
+      "source_file": "runs\\lookbook\\20261223-v2-formatA\\images\\look-05.png",
+      "source_sha256": "29873b9b2ba7764e4f9e2c5fa5d3ecf9c18cebbc12b33074864ca8324c9d51ed",
+      "model_prompt_version": "Original v0.2 FitCheck lookbook asset (external ChatGPT/PC export per package note); no prompt/export log preserved; no new generative model call in Stage 2",
+      "rights_status": "FitCheck_owned_AI_concept_assets_v0.2 (ownership asserted by project docs; no prompt/export log preserved)",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "white tee styling concept only; not exact branded product photo; other garments generic styling concepts, brand/material UNKNOWN",
+      "sha256": "2fb61c2e03f9a9c1c5e2f44dfa8950a0461967dab5619cfc924eac26a0f3d159",
+      "bytes": 265610,
+      "dimensions": "1080x1920",
+      "intended_shot": "Look 5 Statement full look",
+      "status": "verified_ready_for_draft_review",
+      "notes": "AI concept visual; faceless blank-face model; not real photo/try-on; no logos/prices."
+    },
+    {
+      "asset_id": "detail-05",
+      "filename": "look-05-detail.jpg",
+      "path": "assets/look-05-detail.jpg",
+      "type": "derived_detail_crop",
+      "source_or_tool": "FitCheck-owned v0.2 AI concept image (v0.2 package note: generated externally via ChatGPT PC; source file mtimes 2026-12-23 20:00 UTC for look-01 and 2026-12-24 06:20-06:28 UTC for look-02-05/flatlay; no prompt/export log preserved); normalized/cropped locally with Pillow in Stage 2",
+      "source_file": "runs\\lookbook\\20261223-v2-formatA\\images\\look-05.png",
+      "source_sha256": "29873b9b2ba7764e4f9e2c5fa5d3ecf9c18cebbc12b33074864ca8324c9d51ed",
+      "model_prompt_version": "Original v0.2 FitCheck lookbook asset (external ChatGPT/PC export per package note); no prompt/export log preserved; no new generative model call in Stage 2",
+      "rights_status": "FitCheck_owned_AI_concept_assets_v0.2 (ownership asserted by project docs; no prompt/export log preserved)",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "white tee styling concept only; not exact branded product photo; other garments generic styling concepts, brand/material UNKNOWN",
+      "sha256": "f6cd4a10455a6ad52309036c436c7ba236f9d27b1e90da43d23ba2ff6c176a6d",
+      "bytes": 335745,
+      "dimensions": "1080x1920",
+      "intended_shot": "Look 5 Statement texture detail",
+      "status": "verified_ready_for_draft_review",
+      "notes": "AI concept visual; faceless blank-face model; not real photo/try-on; no logos/prices."
+    },
+    {
+      "asset_id": "final_reel",
+      "filename": "final_reel.mp4",
+      "path": "final_reel.mp4",
+      "type": "owned_preview_video",
+      "source_or_tool": "FitCheck local Python/Pillow frame renderer + ffmpeg/libx264 (Stage 2); no cloud/paid video tool",
+      "model_prompt_version": "render_stage2_reel.py Iteration 3; 30.0s timeline; 17 shots",
+      "rights_status": "FitCheck_owned_derivative",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "same as source AI concept images; white tee anchor concept only; not exact products",
+      "sha256": "a2e2df56deee8236f4d40354bf735e4a1d486bdda490b5bd4f6084a800014d32",
+      "bytes": 11835502,
+      "dimensions": "1080x1920",
+      "intended_shot": "all 17 shots / 30.0s",
+      "status": "draft_owner_review",
+      "notes": "30.0s 1080x1920 30fps H.264 + AAC licensed music-only; AI concept visuals; not publish-ready.",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "30/1",
+            "nb_frames": "900"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0",
+            "nb_frames": "1293"
+          }
+        ],
+        "format": {
+          "duration": "30.000000",
+          "size": "11835502",
+          "bit_rate": "3156133"
+        }
+      }
+    },
+    {
+      "asset_id": "silent_preview",
+      "filename": "silent_preview.mp4",
+      "path": "silent_preview.mp4",
+      "type": "owned_preview_video",
+      "source_or_tool": "FitCheck local Python/Pillow frame renderer + ffmpeg/libx264 (Stage 2); no cloud/paid video tool",
+      "model_prompt_version": "render_stage2_reel.py Iteration 3; 30.0s timeline; 17 shots",
+      "rights_status": "FitCheck_owned_derivative",
+      "ai_flag": true,
+      "label_required": true,
+      "product_truth_ref": "same as source AI concept images; white tee anchor concept only; not exact products",
+      "sha256": "394d00e57f09276719bdac68af6e1bb2557e2abed2b0611ead9613276bb4a3dd",
+      "bytes": 11064333,
+      "dimensions": "1080x1920",
+      "intended_shot": "all 17 shots / 30.0s",
+      "status": "draft_owner_review",
+      "notes": "30.0s 1080x1920 30fps H.264; no audio; AI concept visuals; not publish-ready.",
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "r_frame_rate": "30/1",
+            "nb_frames": "900"
+          }
+        ],
+        "format": {
+          "duration": "30.000000",
+          "size": "11064333",
+          "bit_rate": "2950488"
+        }
+      }
+    },
+    {
+      "asset_id": "music-pixabay-fassounds",
+      "filename": "pixabay_fassounds_lofi_chill.mp3",
+      "path": "audio/pixabay_fassounds_lofi_chill.mp3",
+      "type": "licensed_music",
+      "source_or_tool": "Pixabay CDN download; FASSounds 'Lofi Chill - Commercial Fashion Vlog'",
+      "model_prompt_version": "n/a",
+      "rights_status": "Pixabay Content License (free for commercial use); license/source in audio/AUDIO_LICENSE.txt",
+      "ai_flag": false,
+      "label_required": false,
+      "product_truth_ref": "n/a",
+      "sha256": "0dd1d576e6afc0f410d38b15c44d42c8eab26bafa246a07ec3893bbf38a21425",
+      "bytes": 3999033,
+      "dimensions": "n/a",
+      "intended_shot": "music-only bed 30.0s",
+      "status": "licensed",
+      "notes": "No TTS/VO in final; prior TTS rejected/parked; track trimmed and faded."
+    }
+  ],
+  "support_files": [
+    {
+      "path": "README.md",
+      "sha256": "6bb837ad0bb2709e7f03da3db91edab19e20de73bcdcec59da475cbc2d4f1cf2",
+      "bytes": 2824
+    },
+    {
+      "path": "script.md",
+      "sha256": "c5a37283a4d68abfaefaeed34f6e736dce2c597d70a27be63963be00ed565e72",
+      "bytes": 7240
+    },
+    {
+      "path": "subtitles.srt",
+      "sha256": "d458d59dda5f85f09741514feda313f489608b620cb4d0add454ec6aa0fa0a52",
+      "bytes": 1408
+    },
+    {
+      "path": "final_caption.txt",
+      "sha256": "c53ad70a791fbb1b7f10bc127dd28030f23b5f93bc1dd18a7e83989d14ee47e3",
+      "bytes": 692
+    },
+    {
+      "path": "storyboard.md",
+      "sha256": "38a93e5b8736786ae1d21b3d3c5afa9612f18ed241f6f4c319a96ae0c3310035",
+      "bytes": 6409
+    },
+    {
+      "path": "edit_timeline.md",
+      "sha256": "ad06a1dc4fe9a5aac5d5c1e0ebab1fa4b28a5af0458c4466ae71e14b1d54c330",
+      "bytes": 5070
+    },
+    {
+      "path": "caption.md",
+      "sha256": "f69230b6b47bff64149aa1b2c41b8d09c805b3740df3f7872bfac6f46995f796",
+      "bytes": 2370
+    },
+    {
+      "path": "product_reference_catalog.csv",
+      "sha256": "a024168e7695af1eb3af07e20dfb5e14538cdb0c4ffdd0f60b39660540d37dc4",
+      "bytes": 3776
+    },
+    {
+      "path": "product_accuracy_report.md",
+      "sha256": "12bdbd54bb4247eee6c33958bcacf6c534d3e544e95224890ae74f32f0717cc7",
+      "bytes": 6205
+    },
+    {
+      "path": "concept.md",
+      "sha256": "a000aef44afd25cf70f91639854fc00a565854a956e81d256e304933936b089b",
+      "bytes": 4625
+    },
+    {
+      "path": "creative_research.md",
+      "sha256": "956c095e5f11cd552f8cf10a91c4baba2d5e476aa490e6be5f0e3680b6cbf1cd",
+      "bytes": 9926
+    },
+    {
+      "path": "baseline_audit.md",
+      "sha256": "322d82ba3edf4c1624582d1b1cb45ebf422ee63d62e0f90ddc2839a899be6e1e",
+      "bytes": 11810
+    },
+    {
+      "path": "experiment_hypothesis.md",
+      "sha256": "fb21b620579355b2443129a2d5de4eb3b12860e647e6d4e69519ad18ca3c1b30",
+      "bytes": 1531
+    },
+    {
+      "path": "experiment_plan.md",
+      "sha256": "f4ecf1c58e73fd1ea574ffad62addfe773940d2ee2bd475a3f41ee4183c5ea1b",
+      "bytes": 6240
+    },
+    {
+      "path": "affiliate_funnel_status.md",
+      "sha256": "c3e8cb4066a8abae248d14fbee56df36cf70e0185caf7192c9c4f06111d0cc57",
+      "bytes": 5890
+    },
+    {
+      "path": "competitor_comparison.md",
+      "sha256": "e2fa5d848cef6e66bd79adc3d7f81d3797bdef3d1b5cfc9acbdb7d9952d1aab5",
+      "bytes": 6710
+    },
+    {
+      "path": "code_change_log.md",
+      "sha256": "ee28edfa328e0ed526c7ed98f82d6d982e9eacfe6a13bcd3213b5542df14e5af",
+      "bytes": 4795
+    },
+    {
+      "path": "quality_audit.md",
+      "sha256": "73e44144d8f3c2636ba3fda403d2bda77f89608bb6f6944c1a1f16c6f2e851d2",
+      "bytes": 9817
+    },
+    {
+      "path": "owner_handoff.md",
+      "sha256": "7d239d3bf9c34c5918366497ce2f0d46d693af695b7825ca24ed2d7c61f0b8d9",
+      "bytes": 14115
+    },
+    {
+      "path": "audio/AUDIO_LICENSE.txt",
+      "sha256": "a9390aa16f42356ee6f9d0456565e10ba045e1fce21aa2023d14fe06c58e1d1a",
+      "bytes": 791
+    },
+    {
+      "path": "workflow_logs/stage2_contact_sheet.jpg",
+      "sha256": "be783a2d3b9ad07fdb8bf3eff47fe76558ef2ca145f6eb4321958e15c3bda525",
+      "bytes": 586142
+    },
+    {
+      "path": "workflow_logs/technical_checks.txt",
+      "sha256": "fa905f220f53495898dc9610e806425e2b0bac1e51fb25c14e10e1b590adfbdd",
+      "bytes": 1976
+    }
+  ],
+  "label_plan": [
+    {
+      "label": "AI CONCEPT VISUALS — NOT A REAL TRY-ON",
+      "start": "0:00",
+      "end": "0:30",
+      "total_seconds": 30.0,
+      "minimum_required_seconds": 10.0,
+      "status": "present_full_runtime",
+      "caption_required": true
+    },
+    {
+      "label": "Affiliate",
+      "start": "0:00",
+      "end": "0:30",
+      "total_seconds": 30.0,
+      "minimum_required_seconds": 10.0,
+      "status": "present_full_runtime",
+      "caption_required": true
+    }
+  ],
+  "missing_assets": [
+    "new AI-generated images for white polo / exact selected products (live image generation unavailable; not faked)",
+    "recorded voiceover/TTS (prior owner-rejected TTS not reused; optional VO script only)",
+    "exact product photos / merchant-permission visual assets (not obtained)",
+    "real-comment follow-gate live test and live affiliate link delivery (not authorized/not run)",
+    "actual audience/performance data (0 posts; Insights not connected)"
+  ],
+  "known_limitations": [
+    "Visuals are AI concept styling, not real photos/try-ons and not exact selected-SKU photos.",
+    "White polo is verified in ledger but excluded from this Reel visuals; black jeans visual is generic approximation; only white tee is anchored as a selected product concept.",
+    "Music license is Pixabay Content License (scope/territory limits not legally reviewed); no TTS final; no owner audio approval yet. AI asset ownership is asserted by project docs; no ChatGPT prompt/export log preserved; source files written 23-24 Dec 2026.",
+    "Levi's live page recheck timed out; sizes/stock UNKNOWN; Levi's link affiliated=false/tracking pending; Beyoung links not approved for this Reel.",
+    "No publication, no performance metrics, no conversion evidence.",
+    "Evaluation is independent agent/visual review, not a human panel or legal certification."
+  ]
+}
