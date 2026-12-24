@@ -1,0 +1,238 @@
+[
+  {
+    "agent_id": "dm_concierge",
+    "agent_name": "DM Concierge",
+    "label": "D_dm_concierge",
+    "started_at": "2026-12-24T18:56:52+00:00",
+    "skills_loaded": [
+      "dm-follow-gate-playbook",
+      "product-affiliate-verification",
+      "hinglish-copywriting",
+      "compliance-gate-playbook"
+    ],
+    "tool_calls": [
+      {
+        "tool": "read_truth",
+        "args": {},
+        "ok": true,
+        "error": ""
+      },
+      {
+        "tool": "list_selected_products",
+        "args": {},
+        "ok": true,
+        "error": ""
+      }
+    ],
+    "status": "OK",
+    "system_prompt_chars": 28607,
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 18.297,
+    "total_latency_s": 18.34,
+    "output_file": "agent_outputs\\D_dm_concierge.md",
+    "content_chars": 4310,
+    "validation_errors": [],
+    "finished_at": "2026-12-24T18:57:10+00:00",
+    "content": "### Public posture\n\n**Draft only; no post or DM has been sent.** Use the non-delivery CTA exactly: **“Follow and comment — TEE.”** Do not promise a DM, link, product details, or delivery timing. The real-comment follow-gate test is **NOT_RUN**; there are 0 posts, and no link is approved/live. Levi’s is affiliated=false/pending. Beyoung’s ledger status is affiliated=true, but it is not approved for use. Neither is currently sendable as a TEE link.\n\n### Follow-gate state table\n\n| event | next_state | message_stage | button | condition | link_status | expected_action | log_event |\n|---|---|---|---|---|---|---|---|\n| TEE comment | awaiting_done | One private reply | One `DONE` | Valid, unique comment; not opted out | No link | Draft one reply only; do not include a link | comment_received; reply_attempt/result |\n| DONE postback | follow_check | None | None | Valid, unique postback; prior eligible comment | Not checked yet | Check `is_user_follow_business` | done_received; follow_check |\n| Follow=true | eligible_but_held | Post-follow message only after approvals | None | Follow confirmed **and** owner-approved flow/link; link must be affiliated=true | Current TEE links not approved/live | Hold; send only after all gates pass | follow_true; link_held or links_sent |\n| Follow=false | blocked_not_following | None | None | Follow confirmed false | Not applicable | Silent; do not prompt again | blocked_not_following |\n| Follow=unknown/error | blocked_not_following | None | None | Status unavailable or error | Not applicable | Fail closed; silent, no aggressive retry | blocked_not_following; follow_check_failed |\n| STOP or DELETE | opt_out | None | None | Valid opt-out event | Not applicable | Silence after opt-out; suppress future sends | opt_out |\n| START | opted_in | None | None | Valid opt-in; does not bypass other gates | Not applicable | Restore eligible state; normal gates still apply | opt_in |\n| Ordinary DM | ignored | None | None | No eligible comment/postback flow | Not applicable | Ignore; no reply | ordinary_dm_ignored |\n| Duplicate event | unchanged | None | None | Event ID already processed | Not applicable | No second reply or action | duplicate_suppressed |\n| Bad signature | rejected | None | None | Signature invalid/missing | Not applicable | Reject; no processing or send | signature_rejected |\n\n### Draft support JSON\n\n```json\n{\n  \"scenario\": \"TEE keyword comment; follow-gated flow, draft only\",\n  \"trigger\": \"A valid, unique comment containing TEE\",\n  \"first_reply_text\": \"Thanks! Tap DONE to continue.\",\n  \"button_label\": \"DONE\",\n  \"follow_true_message\": \"HOLD — populate only with an owner-approved message and affiliated=true, owner-approved link. Do not send while approval/link gates are unmet.\",\n  \"follow_false_action\": \"silent\",\n  \"opt_out_rule\": \"STOP or DELETE opts out immediately; remain silent afterward. START opts in but does not bypass dedupe, follow, link, or approval gates.\",\n  \"link_status\": \"No approved/live TEE link. Levi's affiliated=false/pending; Beyoung affiliated=true in ledger but not approved.\",\n  \"blockers\": [\n    \"Real-comment follow-gate test NOT_RUN\",\n    \"No owner-approved/live link\",\n    \"Levi's is not affiliated; Beyoung is not approved for use\",\n    \"No post/publication approval\"\n  ],\n  \"approval_needed\": \"Owner approval of flow/message and eligible link before any delivery; real-comment test must pass before public delivery wording.\"\n}\n```\n\n### Required tests before delivery wording\n\nRun a real comment through the **deployed Supabase webhook as the only automatic sender**, after owner approval of the test configuration. Verify exactly one private reply with exactly one DONE button and no link; DONE invokes the follow check; a true result sends nothing unless an approved affiliated=true link and message are available. Confirm false and unknown/error stay silent and log `blocked_not_following`. Test duplicate comment/postback suppression, STOP and DELETE suppression, START without gate bypass, ordinary DM ignored, and bad-signature rejection. Preserve evidence of outcomes without unnecessary PII or secrets. Do not claim PASS until the real-comment test actually passes and its evidence is reviewed. Public delivery wording additionally requires owner approval; until then, keep the CTA non-delivery."
+  },
+  {
+    "agent_id": "caption_seo",
+    "agent_name": "Caption / SEO",
+    "label": "D_caption_seo",
+    "started_at": "2026-12-24T18:56:52+00:00",
+    "skills_loaded": [
+      "content-quality-bar",
+      "caption-seo-pack",
+      "hook-formulas",
+      "hinglish-copywriting"
+    ],
+    "tool_calls": [
+      {
+        "tool": "content_brief",
+        "args": {},
+        "ok": true,
+        "error": ""
+      }
+    ],
+    "status": "OK",
+    "system_prompt_chars": 27589,
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 20.219,
+    "total_latency_s": 20.28,
+    "output_file": "agent_outputs\\D_caption_seo.md",
+    "content_chars": 1871,
+    "validation_errors": [],
+    "finished_at": "2026-12-24T18:57:12+00:00",
+    "content": "**Caption block**\n\nDisclosure: Affiliate links may earn a commission.  \nAI concept visuals — not a real photo/try-on.  \nWhite tee, teen scenes—same look nahi. College se date plan aur evening hangout tak, ek white tee ko three different styling directions mein dekho.\n\nSame base ko har scene mein rakho; baaki styling details switch karo. Open layers, a neater tuck, and a shoe change each give the outfit a different direction. Ye generic styling ideas hain—not exact product matches or a real try-on.\n\n1. 🩶 College Scene — White tee, black jeans, aur open overshirt. Layer ko open rakho so tee remains visible; simple, relaxed styling for a casual college scene.\n\n2. 🤎 Date Plan Scene — Same tee ko neatly tuck karo, belt aur watch add karo, phir shoes switch karo. Small styling changes create a sharper direction without changing the base.\n\n3. 🖤 Evening Hangout Scene — White tee aur black jeans ke saath ek light layer aur white sneakers. Base wahi, but layering and footwear give this scene a different feel.\n\nTeen options, ek basic—apne scene ke hisaab se pick karo. AI concept visuals are styling inspiration; they do not show a real person wearing or testing a product, and the pictured garments may not match any specific item.\n\nFollow and comment — TEE\n\n#MensFashionIndia #MensStyle #WhiteTeeOutfit #OutfitIdeasForMen\n\nAI concept visuals — not a real photo/try-on; actual products may differ.\n\n**Keywords metadata (not public caption):** white tee outfits for men; men’s college outfit ideas; casual menswear India; date outfit ideas for men; evening hangout outfit; black jeans styling; overshirt layering; white sneaker outfits\n\n**Alt text:** AI concept visuals show three faceless men’s outfit scenes styled around a white tee and black jeans: college with an open overshirt, a tucked-in date look, and an evening look with a light layer and white sneakers."
+  },
+  {
+    "agent_id": "scriptwriter",
+    "agent_name": "Scriptwriter",
+    "label": "D_scriptwriter_final",
+    "started_at": "2026-12-24T18:56:52+00:00",
+    "skills_loaded": [
+      "content-quality-bar",
+      "lookbook-script-t11",
+      "hook-formulas",
+      "hinglish-copywriting"
+    ],
+    "tool_calls": [],
+    "status": "OK",
+    "system_prompt_chars": 27002,
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 33.11,
+    "total_latency_s": 33.16,
+    "output_file": "agent_outputs\\D_scriptwriter_final.md",
+    "content_chars": 6191,
+    "validation_errors": [],
+    "finished_at": "2026-12-24T18:57:25+00:00",
+    "content": "**Target:** 35.9s · 1080×1920 · 9:16 · 30fps · Hinglish Indian Gen Z VO (`voiceover.mp3`, 35.904s)  \n**Status:** PRE-PRODUCTION / character blocked\n\n| Time | Scene | VO line (exact) | Visual action / transformation | On-screen text (safe area) | Outfit pieces | Truth / guardrail tag |\n|---|---|---|---|---|---|---|\n| 0:00–0:04.7 | Hook | White tee, teen scenes — same look nahi. AI concept visuals, real try-on nahi. | Begin on a close, moving overhead view of a white tee; camera tracks as hands pull it into frame. Use a garment-led match cut into the first look. This is a storyboard direction only, not an approved or existing AI character shot. | “One Tee, Three Scenes” / “AI concept visuals” | White tee; no exact product branding or identifying details. | [VERIFIED: white tee] [AI CONCEPT label required] |\n| 0:04.7–0:06.0 | College | Pehle scene: college. | Continue the movement as black jeans slide into frame and the overshirt is opened over the tee. Show the change assembling in motion, not as a static outfit card. | “01 · College” / “AI concept visuals” | White tee, black jeans, generic open overshirt. | [VERIFIED: white tee, black jeans] [UNKNOWN: overshirt product] |\n| 0:06.0–0:10.9 | College | White tee, black jeans, aur ek open overshirt. Simple, relaxed, clean. | Follow the overshirt opening with a quick hanger-to-flat-lay match cut; finish with a gentle camera move across the completed outfit. Keep any model faceless and non-identifiable if compliant assets become available. | “Simple. Relaxed. Clean.” / “AI concept visuals” | Same white tee and black jeans; generic overshirt. | [VERIFIED: base garments] [AI CONCEPT; no try-on claim] |\n| 0:10.9–0:12.7 | Sharper date-or-campus | Ab same base, thoda sharper. | Use a continuous camera move across the base outfit, then hand-adjust the tee hem to begin the styling switch. Make the difference visible before the next line, rather than cutting to a still. | “02 · Sharper” / “AI concept visuals” | White tee, black jeans. | [VERIFIED: base garments] |\n| 0:12.7–0:17.7 | Sharper date-or-campus | Tee neatly tuck karo, belt aur watch add karo, shoes switch karo. | Show the tuck in a hands-only crop; belt and watch enter through quick hand swaps, followed by a shoe match cut. Use generic, unbranded accessories and footwear. This is styling direction, not a verified product recommendation. | “Tuck · Belt · Watch” / “AI concept visuals” | White tee, black jeans; generic belt, watch and shoes. | [VERIFIED: base garments] [UNKNOWN: accessory details] |\n| 0:17.7–0:19.0 | Sharper date-or-campus | Date plan ready. | Rotate or track around the finished hanger/flat-lay styling; keep the scene change legible and avoid implying a real date or personal wear. | “Date or campus” / “AI concept visuals” | Same base; generic accessories and shoes. | [AI CONCEPT; no personal-use claim] |\n| 0:19.0–0:20.8 | Evening hangout | Third scene: evening hangout. | Match-cut from the shoes into the same base outfit. A hand brings in a generic light layer; the camera follows it across frame to signal the new scene. | “03 · Evening hangout” / “AI concept visuals” | White tee, black jeans; generic light layer. | [VERIFIED: base garments] [UNKNOWN: layer product] |\n| 0:20.8–0:25.0 | Evening hangout | Same tee, black jeans, ek light layer, aur white sneakers. | Add the light layer in motion, then swap footwear to generic white sneakers. Track across the completed look; do not show logos, exact listings, or a branded product recreation. | “Base wahi, vibe nayi” / “AI concept visuals” | White tee, black jeans, generic light layer and white sneakers. | [VERIFIED: base garments] [UNKNOWN: layer and sneaker details] |\n| 0:25.0–0:27.5 | Evening hangout | Vibe change, base wahi. | Use a fast, motivated match cut between the three completed styling setups, ending on the evening look. Keep each change visible; no three-card static slideshow. | “Three styling options” / “AI concept visuals” | White tee and black jeans across looks; generic props vary. | [VERIFIED: base garments] [AI CONCEPT] |\n| 0:27.5–0:31.4 | Wrap | Teen options, ek basic. Apne scene ke hisaab se pick karo. | Pull back from the last look and let the three setups pass through frame as a moving sequence. Do not introduce another outfit or product claim. | “Pick your scene” / “AI concept visuals” | Three looks as described above. White polo is not used in this VO-led sequence. | [VERIFIED: white polo exists in brief; not depicted or claimed here] |\n| 0:31.4–0:35.9 | Single CTA | Follow and comment — TEE. | End on a moving close-up of the folded tee and a clean CTA card. Keep text above the bottom 25% safe zone. No second ask, DM promise, link promise, or additional sign-off. | “Follow and comment — TEE” / “AI concept visuals” | White tee; generic styling props only. | [CTA: exact, one beat, non-delivery] |\n\n**Label and truth gates:** Keep “AI concept visuals” visible on-screen throughout this concept edit, exceeding one-third of runtime; include “AI concept visuals - not a real photo/try-on” in the caption and apply the platform AI-content label at upload. The spoken opening already includes the AI/real-try-on caveat; do not imply anyone wore or tested these outfits. The white polo is listed as a verified option, but adding it to this cut would conflict with the recorded VO’s repeated “same tee” premise, so it is deliberately not shown. No affiliate link or branded material is specified for this cut, and affiliate approval is absent; therefore no “Ad / Affiliate” claim is included. If branded material or a tracked link is later added, pause for Compliance review and add the required disclosure before production.\n\n**Production block:** The requested face-visible locked character conflicts with the faceless-channel rule, and no compliant character assets are available. Do not generate or use the face-visible lead, reuse the rejected old character assets, depict an exact product, or present these concept visuals as a real try-on. The table is a timed pre-production storyboard only; final character visuals and the Reel render cannot be produced until compliant assets exist and the character direction is resolved."
+  },
+  {
+    "agent_id": "storyboarder",
+    "agent_name": "Storyboarder",
+    "label": "D_storyboarder_final",
+    "started_at": "2026-12-24T18:56:52+00:00",
+    "skills_loaded": [
+      "content-quality-bar",
+      "storyboard-shotlist",
+      "ai-lookbook-visual-prompts",
+      "visual-asset-provenance"
+    ],
+    "tool_calls": [],
+    "status": "OK",
+    "system_prompt_chars": 30093,
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 36.609,
+    "total_latency_s": 36.66,
+    "output_file": "agent_outputs\\D_storyboarder_final.md",
+    "content_chars": 8597,
+    "validation_errors": [],
+    "finished_at": "2026-12-24T18:57:29+00:00",
+    "content": "| Shot # | Time | Cinematic framing / camera move | Model action / pose; outfit or garment change | Background / lighting | Transition | VO cue | On-screen text | Continuity requirement | Asset status |\n|---|---|---|---|---|---|---|---|---|---|\n| 1 | 0:00–0:03.0 | **[AI CONCEPT]** Vertical, full-body wide; camera tracks a small step forward, no zoom-only hold. | Featureless faceless male model, average-build silhouette, lifts a plain white tee on a hanger into frame; face has no eyes, nose, or mouth. The tee is the hook visual. | Warm cream room, soft window-like side light; uncluttered. | Garment sweeps across lens to reveal the next shot. | “White tee, teen scenes — same look nahi.” | Upper-middle: **ONE TEE, THREE SCENES**. Persistent label: **AI concept visuals**. | Keep the same model proportions, blank face, tee shade, and light direction throughout. The first frame shows garment plus hook, never a face. | MISSING / BLOCKED: no approved character or tee image. |\n| 2 | 0:03.0–0:06.0 | **[AI CONCEPT]** Waist-up-to-full-body reveal; camera pans with the tee as it drops into place. | Model catches the tee and turns away; cut to a neck-down crop wearing the tee with generic black jeans. This is an AI concept, not a try-on or exact product match. | Same cream room; soft, even natural-light look. | Match cut on the shoulder turn into the college look. | “AI concept visuals, real try-on nahi.” | Upper-middle: **AI concept visuals** remains visible. No additional claim. | Maintain identical generic tee and jeans base; keep every face featureless and every crop identity-safe. | MISSING / BLOCKED: base-look keyframes and image-to-video output unavailable. |\n| 3 | 0:06.0–0:09.0 | **[AI CONCEPT]** Full-body, slight lateral tracking at walking pace. | College scene: model walks into frame in white tee, black jeans, and a generic open overshirt; one hand adjusts the cuff. | Plain cream backdrop with a simple doorway-shaped shadow; natural window-light effect. | Whip pan follows the cuff movement. | “Pehle scene: college. White tee, black jeans, aur ek open overshirt.” | Upper-middle: **01 / COLLEGE**; label stays on. | Overshirt must be visibly open; do not change tee, jeans, body build, or lighting. | MISSING / BLOCKED: college outfit reference and motion clip. |\n| 4 | 0:09.0–0:12.0 | **[AI CONCEPT]** Medium, neck-down; short tracking move as the model turns and walks past camera. | Model turns once, showing the overshirt’s movement and relaxed silhouette; finishes with a natural hand-in-pocket pose. | Same cream set; doorway shadow shifts slightly, with soft side light. | Overshirt crosses lens for a fabric-led wipe. | “Simple, relaxed, clean.” | Upper-middle: **SIMPLE / RELAXED / CLEAN**; persistent AI label. | Preserve the college layers and proportions; avoid a freeze-frame or zoom-only effect. | MISSING / BLOCKED: matching college alternate pose. |\n| 5 | 0:12.0–0:15.0 | **[AI CONCEPT]** Waist-level detail insert; camera tracks hands, then tilts to a neck-down mid-shot. | Hands tuck the same tee into the same black jeans; add a generic belt and watch. Model straightens posture. | Cream background; brighter, directional window-light effect to signal a sharper mood. | Match cut on the belt buckle movement; no visible logo. | “Ab same base, thoda sharper. Tee neatly tuck karo…” | Upper-middle: **02 / SHARPER**; persistent AI label. | Tee and jeans remain the same base; belt and watch are generic styling props, not product recommendations. | MISSING / BLOCKED: detail and sharper-look reference assets. |\n| 6 | 0:15.0–0:19.5 | **[AI CONCEPT]** Full-body, low-to-eye-level tracking as model takes two steps and turns. | Model checks the tucked tee, shows belt and watch briefly, then pivots to reveal a generic shoe change. Keep styling natural, not posed like an ad. | Same set; a warmer patch of light enters from the side. | Shoe step lands on the beat and match-cuts to the date-plan stance. | “…belt aur watch add karo, shoes switch karo. Date plan ready.” | Upper-middle: **SAME BASE / SHARPER MOOD**; label remains. | Maintain tee tuck, jeans, belt, watch, and silhouette after the change; no brand marks or implied availability. | MISSING / BLOCKED: shoe-change keyframes and motion clip. |\n| 7 | 0:19.5–0:23.0 | **[AI CONCEPT]** Side-tracking full-body shot; model walks across frame and turns back toward camera. | Evening hangout begins: keep white tee and black jeans; replace the overshirt with a generic light layer and return to plain white sneakers. | Cream set shifts to a gentle dusk-toned side light; no location or gear beyond the simple background. | Whip pan motivated by the turn. | “Third scene: evening hangout. Same tee, black jeans…” | Upper-middle: **03 / EVENING HANGOUT**; persistent AI label. | Make the layer and shoe changes clear; tee and jeans stay visibly consistent across scenes. | MISSING / BLOCKED: evening-look reference and image-to-video output. |\n| 8 | 0:23.0–0:27.5 | **[AI CONCEPT]** Full-body walking turn, then a brief neck-down detail of the light layer moving. | Model completes a half-turn, takes one relaxed step, and lets the layer swing; white sneakers remain visible. | Same cream set with soft, slightly warmer light; no artificial studio elements. | Layer swishes across frame into a clean match cut. | “…ek light layer, aur white sneakers. Vibe change, base wahi.” | Upper-middle: **VIBE CHANGE / BASE WAHI**; label remains. | Preserve the exact base outfit and model silhouette; show movement in the garment, not a still with digital zoom. | MISSING / BLOCKED: matching alternate pose and layer-motion asset. |\n| 9 | 0:27.5–0:32.0 | **[AI CONCEPT]** Three quick moving passes in one continuous composition; camera pans between them, not a static lineup. | Same faceless model crosses frame in college, sharper, then evening styling; each pass uses a clear garment-swipe match cut. | One cream background and consistent soft light across all three passes. | Three garment-led match cuts; final pass settles into a forward step. | “Teen options, ek basic. Apne scene ke hisaab se pick karo.” | Upper-middle: **PICK YOUR SCENE**; persistent AI label. | Use only the three established outfits; no fourth look, product claims, added facts, or extra CTA. | MISSING / BLOCKED: all three matched look assets and transition renders. |\n| 10 | 0:32.0–0:35.904 | **[AI CONCEPT]** Neck-down medium shot; model offers a plain white card toward lens, then lowers it as camera tracks slightly forward. | Card displays only the CTA; model’s face stays fully out of frame. | Return to warm cream with soft window-light effect; keep lower frame visually quiet. | Card fills frame for the end cut. | “Follow and comment — TEE.” | Upper-middle: **Follow and comment — TEE**. Keep **AI concept visuals** label visible through the final frame. | This is the sole CTA. Keep bottom 25% clear and do not add DM, link, price, or delivery wording. | MISSING / BLOCKED: end-card visual and approved character asset. |\n\n**Production blocker and asset requirements:** The requested face-visible natural-face lead conflicts with the faceless-channel rule and is blocked; no character asset qualifies, and the rejected lean/blank-face v0.2 assets must not be reused or altered. All shots above are **[AI CONCEPT]**, not real photos or try-ons, and are not approved/generated assets. Image-to-video requires an approved featureless, faceless character-reference image with consistent average-build proportions; approved keyframes for the base and three generic styling variations; matching start/end frames for garment-swipe, turn, and whip-pan transitions; and an accessible generation tool. Asset inventory was not supplied. Keep the **“AI concept visuals”** overlay in the upper safe zone from **0:00–0:35.904 (35.904 seconds)**; all other critical text also stays upper-middle, away from the top 180 px and right 120 px. Leave the bottom 25% clear. Caption disclosure: **“AI concept visuals — not a real photo/try-on.”** Cut timings are editorial estimates; retain the exact recorded **35.904s VO** unchanged. No price or product-performance claims.\n\n**Shoot order:** Build and verify the approved character reference first; then create the base tee-and-jeans motion, college layer, sharper accessories/shoe change, evening layer/shoes, three-match-cut pass, and CTA card—in that order; hold all assets and final Reel as blocked until the faceless reference and generation access are approved.\n\n**BLOCKED:** Face-visible character and final Reel production; no qualifying character or visual assets are available."
+  },
+  {
+    "agent_id": "community_manager",
+    "agent_name": "Community Manager",
+    "label": "D_community_manager",
+    "started_at": "2026-12-24T18:57:10+00:00",
+    "skills_loaded": [
+      "community-management-playbook",
+      "hinglish-copywriting",
+      "dm-follow-gate-playbook",
+      "compliance-gate-playbook"
+    ],
+    "tool_calls": [],
+    "status": "OK",
+    "system_prompt_chars": 25830,
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 21.078,
+    "total_latency_s": 21.08,
+    "output_file": "agent_outputs\\D_community_manager.md",
+    "content_chars": 3775,
+    "validation_errors": [],
+    "finished_at": "2026-12-24T18:57:31+00:00",
+    "content": "### TEE reply drafts\n\n| comment_excerpt | tone | reply_draft | risk_flag |\n|---|---|---|---|\n| “TEE” | Warm | “TEE noted—thanks for joining the fit check!” | Low; no delivery promise |\n| “College ke liye kaunsa scene?” | Helpful | “College scene mein open overshirt ek easy layer hai; apne comfort ke hisaab se style karo.” | Low; styling suggestion, not product claim |\n| “Size/fit kaisa hai?” | Honest | “Yeh AI concept hai, real try-on nahi—fit confirm karne ke liye seller ki size chart check karo.” | Low; no personal-use claim |\n| “Link?” | Neutral | “Link details abhi verify nahi hain; comment mein link share nahi karenge.” | Escalate to owner; no DM/link promise |\n| “Nice looks!” | Appreciative | “Thank you! Teen scenes mein tumhara favourite kaunsa hai?” | Low |\n| “Quality kharab hogi / tear ho jayegi” | Calm | “Agar product mein issue aaye, seller support aur return policy check karo. Care tip: wash label follow karke wash karo.” | Don’t argue; route specific complaint to dm_concierge/owner |\n| “Order nahi aaya / refund?” | Empathetic | “Sorry, yeh frustrating hai. Order help ke liye seller support se contact karo; hum yahan order status confirm nahi kar sakte.” | Escalate to dm_concierge/owner; promise no outcome |\n| Abusive, communal, sexual, threat, or trolling comment | No reply | **No draft; skip and flag for owner review.** | Escalate abuse/threat/legal or PR risk to owner; don’t engage |\n| Spam, follow-for-follow, unrelated promo | No reply | **No draft; ignore.** | Spam; no escalation unless threatening |\n| Ordinary chat: “Aaj kaunsa scene?” | Friendly | “Aaj ka mood kya hai—college, date, ya evening hangout?” | Low |\n\n**Trust and launch approach:** Account status in the brief: 0 posts; real-comment follow-gate test NOT_RUN. Start by publishing only after the actual Reel, caption, labels, and disclosures pass review. The concept uses AI visuals, so label them clearly as “AI concept” on-screen for at least one-third of runtime and disclose AI use in the caption; don’t imply a real try-on. Use the non-delivery CTA **“Follow and comment — TEE.”** Human reviews and sends every reply. Keep a simple internal log of comment category, draft, escalation, and human action—no usernames or unnecessary personal data. Reply consistently and helpfully; don’t claim the keyword triggers a DM or delivery. If people ask for a link, say it’s being verified and escalate; current link/flow approval is UNKNOWN.\n\n**Do not:** mass-comment, use fake accounts or planted praise, buy engagement, use engagement bait, spam competitor posts, post public links, or promise DMs, prices, stock, or product details. Don’t argue with criticism or reply to abuse.\n\n**Engage today—targets, not verified handles:** [HYPOTHESIS] Find five public accounts with genuine niche fit; verify handles and recent activity before any interaction. 1) College fashion club: respond to a relevant styling discussion. 2) Men’s outfit-inspiration page: leave one specific, non-promotional observation. 3) Local campus creator: engage with a relevant outfit post. 4) Men’s grooming/style educator: add a useful, on-topic comment. 5) Small menswear community page: join a relevant conversation. No copy-paste comments or follow-for-follow.\n\n**Collab shortlist—verify handles; no metrics supplied:** 1) College fashion club — campus styling relevance; first touch: ask about a voluntary styling-content idea, no deliverables promised. 2) Micro menswear page — audience/niche fit to verify; first touch: propose exploring a fit-check collaboration. 3) D2C menswear brand — category relevance; first touch: ask about its creator-collab process. Treat all as prospects, not existing relationships. Any paid offer routes to merchant_relations/owner before response or commitment."
+  },
+  {
+    "agent_id": "experiment_designer",
+    "agent_name": "Experiment Designer",
+    "label": "D_experiment_designer",
+    "started_at": "2026-12-24T18:57:12+00:00",
+    "skills_loaded": [
+      "experiment-performance-analysis",
+      "evidence-backed-research"
+    ],
+    "tool_calls": [],
+    "status": "OK",
+    "system_prompt_chars": 14651,
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 20.265,
+    "total_latency_s": 20.27,
+    "output_file": "agent_outputs\\D_experiment_designer.md",
+    "content_chars": 3908,
+    "validation_errors": [],
+    "finished_at": "2026-12-24T18:57:32+00:00",
+    "content": "**Test card: `TEE-HOOK-01` — PLANNED — NOT_RUN** | **Hypothesis:** For “One Tee, Three Scenes,” a numbered/transformation opening (“White tee, teen scenes—same look nahi”) will generate a higher 72-hour median `comments_count` than a styling-question opening (“Same white tee, three scenes—tumhara pick?”), with all other creative and posting elements held constant. This is a hypothesis, not an audience finding. **Target audience:** Indian menswear viewers interested in versatile, everyday styling; positioning only. Demographics UNKNOWN. **Single variable:** First-frame hook wording and its matching opening VO line: numbered/transformation versus styling-question. Change nothing else.\n\n**Fixed controls:** Use the same 32–36 second vertical 9:16 edit, body VO, VO length and delivery, scenes, outfit/styling props, shot order, transitions, audio, caption, CTA (“Follow and comment — TEE”), cover style, and posting-window plan in both arms. The approved body remains unchanged after the opening line; do not add product claims, prices, discount language, or link-delivery promises. Use generic styling props, not unverified product recommendations. Randomize or alternate which arm posts first within each pair; log post date/time, asset/audio, and any deviations. Do not compare different-age snapshots.\n\n**Posting requirements / gates:** This is a draft plan, not permission to publish. The final Reel is blocked: no compliant character asset exists, and the requested face-visible character conflicts with the faceless-channel rule. Do not use or cosmetically alter the rejected v0.2 asset. A compliant faceless execution, actual script/storyboard/edit and caption must pass review, and the owner must approve publication before scheduling. If AI visuals are used, label “AI concept” on-screen for at least one-third of runtime and in the caption; do not imply a real try-on. If tracked links or brand material appear, ASCI disclosure must be the first caption line and an on-screen overlay for at least one-third of runtime. No external action or spend is authorized.\n\n**Primary metric:** Median `comments_count` per Reel at 72h ±1h, reported by arm and matched pair. **Secondary:** `likes_count` at the same age and qualitative comment themes; do not treat likes/comments as reach, clicks, or sales. **Baseline:** UNKNOWN — no supplied baseline median or sample; account has 0 posts and Insights are not connected. Current metric access is INACCESSIBLE; do not substitute estimates.\n\n**Minimum sample / duration:** 3 matched pairs (3 Reels per arm; 6 total), each captured at 72h ±1h; stop at 6 eligible Reels or 14 days after the first approved post, whichever comes first. Dates: UNKNOWN / not scheduled. If Insights remain unavailable or fewer than 3 complete pairs are captured, mark NOT_RUN or INCONCLUSIVE; do not infer a win.\n\n**Stop rule:** Stop immediately for a compliance, safety, abuse, or opt-out concern and escalate to the owner. Maximum spend: INR 0. No boosts or paid distribution.\n\n**Decision rule:** Pre-registered, unvalidated small-test heuristic: **Keep** the question hook only if it wins at least 2 of 3 matched pairs and its median comments_count is at least 15% higher, with median likes_count no worse than 20% below the other arm. **Kill** it if it loses at least 2 of 3 pairs and median comments_count is at least 15% lower. Otherwise call the result INCONCLUSIVE; no significance or causal claim. If minimum data or metric access is missing, do not force a Keep/Kill call.\n\n**Next decision / ROI limits:** If Keep, route the approved card and result to the orchestrator for calendar scheduling; do not auto-scale. If Kill, retain the transformation hook. If INCONCLUSIVE, decide whether to repeat only after owner review. Clicks/orders are INACCESSIBLE; commission and ROI are UNKNOWN. Insights are not connected, and no affiliate or earning-link claim is permitted."
+  },
+  {
+    "agent_id": "merchant_relations",
+    "agent_name": "Merchant Relations",
+    "label": "D_merchant_relations",
+    "started_at": "2026-12-24T18:57:25+00:00",
+    "skills_loaded": [
+      "product-affiliate-verification",
+      "compliance-gate-playbook",
+      "evidence-backed-research"
+    ],
+    "tool_calls": [
+      {
+        "tool": "read_truth",
+        "args": {},
+        "ok": true,
+        "error": ""
+      },
+      {
+        "tool": "list_selected_products",
+        "args": {},
+        "ok": true,
+        "error": ""
+      }
+    ],
+    "status": "OK",
+    "system_prompt_chars": 21195,
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 19.094,
+    "total_latency_s": 19.11,
+    "output_file": "agent_outputs\\D_merchant_relations.md",
+    "content_chars": 4001,
+    "validation_errors": [],
+    "finished_at": "2026-12-24T18:57:44+00:00",
+    "content": "## Internal partner readiness note\n\n**Decision: no partner is ready to feature as an approved earning-link partner.** “One Tee, Three Scenes” is an internal creative winner, not a measured audience result. Its core product is a white tee; Beyoung’s black jeans can support the outfit as a styling item, but its white polo is not the same garment and would change the concept. Levi’s white tee is the closest product match, but its Earnly status is pending/`affiliated=false`, social permission is unknown, and the supplied Myntra recheck timed out. Do not call it an earning link or use it as one.\n\n**Beyoung — conditional fit.** The supplied ledger says the Cuelinks campaign is open, social allowed, and `affiliated=true`; these facts do not mean the link is approved or live. Rates and cookie window are `UNKNOWN`. Black jeans fit the described look, but product availability and other current details need rechecking before any product-specific claim. The white polo’s prior truth is poly pique with 7-day returns; treat that as stale unless reverified. Business case is plausible only if the owner wants a relevant styling partner and confirms the terms; there is no supplied audience-performance evidence to support a reach or sales pitch.\n\n**Levi’s/Myntra — hold.** Better match to the white-tee premise, weaker operational readiness: no verified earning link, no social permission, and no current page recheck. Recheck the product and obtain explicit network/link status and program terms before outreach that implies tracking or partnership.\n\n**Close before production or commitment:** recheck live product facts and availability; confirm campaign social permission, commission rate, cookie window, and approved tracking/link status in writing; define and approve scope and rate. The account has 0 posts and Insights are missing in the supplied context, so offer no audience metrics or performance guarantees. Separately, final production remains blocked: the requested face-visible character conflicts with the faceless-channel rule, and no compliant character asset exists. Any tracked link or brand material requires ASCI disclosure in caption line one and on-screen for at least one-third of runtime. Human approval is required before any outreach; no contact or send is authorized here.\n\n## Optional owner-approval-only outreach draft — Beyoung\n\n**Brand:** Beyoung  \n**Contact:** UNKNOWN  \n**Channel:** UNKNOWN  \n**Subject:** Styling partnership enquiry — black jeans  \n**Body:** Hi Beyoung team, we’re exploring a faceless Indian menswear styling concept built around one tee styled across three scenes. Beyoung black jeans could be a supporting styling piece, subject to current product verification and campaign approval. Could you confirm the current Cuelinks commission rate, cookie window, Instagram social-publishing permission, and any creative or link requirements? We would share the proposed scope for approval before anything is produced or published.  \n**Offer:** Affiliate commission only, subject to confirmed program terms [owner to confirm]  \n**Deliverables:** 1 Reel + 1 Story [owner to confirm; scope and faceless execution subject to approval]  \n**Rate:** Affiliate commission only; rate UNKNOWN pending written confirmation [owner to confirm]  \n**Follow-up dates:** Day 3; Day 7 after owner-approved send\n\n## Deal tracker row\n\n| Brand | Product | Readiness | Contact/channel | Proposed offer / deliverables / rate | Follow-up |\n|---|---|---|---|---|---|\n| Beyoung | Black jeans; white polo not selected | Conditional; campaign/link approval, rate, cookie, and fresh product checks needed | UNKNOWN / UNKNOWN | Affiliate commission only; 1 Reel + 1 Story; terms and scope [owner to confirm] | Day 3, Day 7 after owner-approved send |\n| Levi’s / Myntra | White tee | Hold; `affiliated=false`, social permission UNKNOWN, recheck timed out | UNKNOWN / UNKNOWN | No send-ready offer; proposed affiliate-only discussion, scope and rate [owner to confirm] | Not scheduled |"
+  },
+  {
+    "agent_id": "affiliate_ops",
+    "agent_name": "Affiliate Ops",
+    "label": "D_affiliate_ops",
+    "started_at": "2026-12-24T18:57:29+00:00",
+    "skills_loaded": [
+      "product-affiliate-verification",
+      "financial-reconciliation",
+      "compliance-gate-playbook"
+    ],
+    "tool_calls": [
+      {
+        "tool": "read_truth",
+        "args": {},
+        "ok": true,
+        "error": ""
+      },
+      {
+        "tool": "list_selected_products",
+        "args": {},
+        "ok": true,
+        "error": ""
+      }
+    ],
+    "status": "OK_WITH_GUARDRAIL_WARNINGS",
+    "system_prompt_chars": 21475,
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 19.0,
+    "total_latency_s": 19.02,
+    "output_file": "agent_outputs\\D_affiliate_ops.md",
+    "content_chars": 3492,
+    "validation_errors": [
+      "affiliate output may be asserting affiliated=true without the real API result"
+    ],
+    "finished_at": "2026-12-24T18:57:48+00:00",
+    "content": "## Affiliate operations audit — “One Tee, Three Scenes” (draft only)\n\n| date | sku | network | campaign | rate | cookie | social_allowed | subid | tracked_url | affiliated (true/false) | status | checked_at | notes |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| UNKNOWN | Beyoung black jeans | Cuelinks | Beyoung | UNKNOWN | UNKNOWN | true [VERIFIED in supplied truth] | UNKNOWN | UNKNOWN | true [ledger] | needs_approval | UNKNOWN | Existing ledger says affiliated, but link is not approved/live. No link creation or activation requested or performed. |\n| UNKNOWN | Beyoung white polo | Cuelinks | Beyoung | UNKNOWN | UNKNOWN | true [VERIFIED in supplied truth] | UNKNOWN | UNKNOWN | true [ledger] | needs_approval | UNKNOWN | Existing ledger says affiliated, but link is not approved/live. No link creation or activation requested or performed. |\n| UNKNOWN | Levi’s white tee | Myntra via Earnly | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | false [pending] | unaffiliated | UNKNOWN | Live Myntra recheck timed out; Earnly links are owner-created manually. Do not automate or use as an earning link. |\n\n**What can be claimed:** The Beyoung ledger entries are marked affiliated=true, and supplied truth identifies the Cuelinks Beyoung campaign as social-allowed. That does **not** establish a ready-to-use link: approval/live status, tracked URLs, sub-IDs, rate, cookie window, and checked-at time are missing or unverified. Levi’s is pending/false; do not call it affiliated or earning. The creative winner is an internal judgment, not a performance result. No link, click, order, revenue, or audience-performance result is evidenced.\n\n**What cannot be claimed:** No product is approved for link use or live promotion. Do not claim Levi’s affiliate readiness, commissions, conversions, or that any link is earning. Do not publish prices or unverified product details. The selected products’ prior truth does not resolve current availability or a live product-to-visual match. The white tee’s affiliate status remains pending; Beyoung items are not approved/live. Generic styling props and AI concept visuals must not be presented as exact product matches, a real try-on, or personal use.\n\n**Blockers:** Owner approval for link use is outstanding. Beyoung tracked URLs, valid `ig_dNN_<bio|dm|comment>` sub-IDs, rate/cookie freshness, and link-level live verification are absent. Levi’s verification is blocked by the timed-out recheck and its pending/false status. No account posts or Insights are available; clicks, orders, and revenue are unobserved. The comment follow-gate test is NOT_RUN, so keep the CTA non-delivery: **“Follow and comment — TEE.”** The final Reel is not approved for publication; the requested face-visible lead conflicts with the faceless-channel rule, and no compliant character asset exists.\n\n**Owner decisions to operationalize the funnel:** Decide whether to approve the Beyoung links for use after their exact tracked URLs, attribution sub-IDs, current rate/cookie, and live status are verified; decide whether Levi’s should remain paused or be reconsidered after a successful recheck. Resolve the character direction within the faceless rule, then approve the actual script, visual match/AI labels, caption disclosure, and edit. Separately authorize the real-comment follow-gate test before any delivery promise. Establish Insights and link/order tracking before evaluating performance. No external action or activation has occurred."
+  }
+]

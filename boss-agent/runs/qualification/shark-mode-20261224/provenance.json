@@ -1,0 +1,446 @@
+{
+  "package": "FitCheck Shark Mode — 19-Agent Creative War Room (post-audit corrected v2/v3)",
+  "date": "2026-12-24",
+  "branch": "feat/shark-mode-reel",
+  "status": "BLOCKED BY REAL CAPABILITY — character qualification FAILED; no final Reel produced; compliance preflight BLOCK; independent audit NOT QUALIFIED",
+  "character_requirement": "mid/average male build, bright modern Gen Z, natural non-oval face with jawline, consistent identity, believable fit/drape",
+  "character_assets": [],
+  "visual_assets": [],
+  "final_reel": null,
+  "actual_voiceover": {
+    "file": "voiceover.mp3",
+    "source": "edge-tts en-IN-PrabhatNeural +32% +3Hz",
+    "duration_s": 35.904,
+    "proxy": "TTS, not human-recorded",
+    "subtitles": "subtitles.srt",
+    "raw_subtitles": "audio/voiceover_raw_edgetts.srt",
+    "cues": 14
+  },
+  "audit": {
+    "report": "evaluation/independent_shark_audit.md",
+    "status": "NOT QUALIFIED; pre-production scores updated after corrections; final video qualification NOT_RUN/BLOCKED"
+  },
+  "compliance_preflight": {
+    "report": "evaluation/final_compliance_preflight.md",
+    "verdict": "BLOCK"
+  },
+  "corrections_applied": [
+    "orchestrator re-scored all 3 complete scripts (no proxy/missing-concept caveat)",
+    "timing_map.md from actual SRT; script/storyboard/edit cue-exact; SRT 50ms cue-1 overlap trimmed; raw kept",
+    "storyboard v3 stages locked face-visible character on-body; faceless/blank-face substitution rejected",
+    "edit blueprint regenerated for 35.904s TTS; stale 34s edition archived",
+    "caption/alt de-facelessed; affiliate disclosure withheld (no approved link/brand material)",
+    "Google Flow recorded as banned tool; attempts abandoned with no asset"
+  ],
+  "missing": [
+    "compliant mid-build bright Gen Z natural-non-oval-face character assets",
+    "visual look assets / motion clips / final rendered Reel",
+    "final edit timeline verified against rendered video",
+    "music/SFX assets and actual audio mix",
+    "human/owner-approved VO (current is edge-tts)",
+    "exact selected-product visual matches",
+    "platform AI-content label / human legal-ASCI review",
+    "live affiliate funnel, approved links, real-comment follow-gate test, Insights/performance data",
+    "owner resolution of face-visible character vs faceless-channel policy",
+    "raw generate_image provider error payload captured inside workflow_logs (generation failure is narrative-only)"
+  ],
+  "original_research_preserved": "compititor-research/phase1-wearing-diaries and phase2-wearing-diaries untouched; read-only",
+  "no_external_actions": "No publish/DM/comment/spend/link activation/merchant contact/account change/merge main.",
+  "files": [
+    {
+      "path": "_archive/C_selection_v1_truncated.md",
+      "bytes": 7828,
+      "sha256": "b952d6b86f7100f6a42b5cafff4390248e0b81f4c5f04ce947a76a1a6bbbcc58"
+    },
+    {
+      "path": "_archive/D_scriptwriter_final_v1_faceless_drift.md",
+      "bytes": 6556,
+      "sha256": "049c260c99c4e37ea220338acfe130e38292eed131794b4a522e40336828cdc5"
+    },
+    {
+      "path": "_archive/D_storyboarder_final_v1_faceless_drift.md",
+      "bytes": 8924,
+      "sha256": "48aa474bedd454dbc9476b068ec33f7a189c5313ecdaf92dcab688b90005731b"
+    },
+    {
+      "path": "_archive/D_storyboarder_final_v2_corrected_garment_only.md",
+      "bytes": 7282,
+      "sha256": "1033a7422d7670b262629451b1482a0528b0a81e60d5e143a3f6a3643cc7ea94"
+    },
+    {
+      "path": "_archive/E_compliance_final_v1_pre_correction.md",
+      "bytes": 6220,
+      "sha256": "ebd44930a277da9fb8dfc7a96cf75765ee42a025cf422dddef3a2d69ba399e97"
+    },
+    {
+      "path": "_archive/E_compliance_final_v2_pre_caption_fix.md",
+      "bytes": 7303,
+      "sha256": "ca817bde6f88864ab468f8e6ced31b52818a9f45e8a3b870460b046bd3f264e9"
+    },
+    {
+      "path": "_archive/edit_timeline_v1_34s_stale.md",
+      "bytes": 5152,
+      "sha256": "75cad7fb69d13eb7679031c3eaeede4d9a66820da7c5aca0b96c679c77288d20"
+    },
+    {
+      "path": "_archive/final_compliance_preflight_v1.md",
+      "bytes": 5855,
+      "sha256": "3a72a8608439efebce721d2d82251908a4922005bd88822cb10e5b0cb8697ba1"
+    },
+    {
+      "path": "_archive/final_compliance_preflight_v2_pre_caption_fix.md",
+      "bytes": 6938,
+      "sha256": "1cddcae19edddaf5a03783a4301f74d7464517cf21ee251df7e8e95641da9d4c"
+    },
+    {
+      "path": "_archive/winning_concept_v1_truncated.md",
+      "bytes": 7633,
+      "sha256": "b523ec4e39b08f1d6ebeae127bd71b204e31a22948b2b7c7f2f5ca3e2ebae320"
+    },
+    {
+      "path": "_pipeline/assemble_provenance.py",
+      "bytes": 3146,
+      "sha256": "3ebdd1c44a21cc629143cb130a48ff5ab204d022e28b3cba0c139a642538356f"
+    },
+    {
+      "path": "_pipeline/common.py",
+      "bytes": 4145,
+      "sha256": "48d363c19523d5bf300218f987e796cd722032a72bc764fad0b30605844b3ec5"
+    },
+    {
+      "path": "_pipeline/compile_docs.py",
+      "bytes": 7821,
+      "sha256": "4c1d22fd044445c13376be5b42b60e89b263bd409323a6674fded99a4dc59617"
+    },
+    {
+      "path": "_pipeline/fix_caption.py",
+      "bytes": 3010,
+      "sha256": "6b465f68f608df26cd97d4e27fe35629b4f1315fbc680127e75507ba0c805e8b"
+    },
+    {
+      "path": "_pipeline/fix_final_script_storyboard.py",
+      "bytes": 8465,
+      "sha256": "e0a0352f5f970825c457524bccc6e38c170b1c280546efd0ecae43170820ea5c"
+    },
+    {
+      "path": "_pipeline/fix_script_label_and_editor.py",
+      "bytes": 6493,
+      "sha256": "c0c4b484a95bd471dabc30a1192a9448a8a0cd7345131187f915e40c3314e41f"
+    },
+    {
+      "path": "_pipeline/fix_storyboard_v3.py",
+      "bytes": 6419,
+      "sha256": "46b68268c194182e59b58aceacbf224793b86ed4923c7f48cb2c1a883a1d77f5"
+    },
+    {
+      "path": "_pipeline/stageA.py",
+      "bytes": 12954,
+      "sha256": "6f836b4b5ac162fce9f45eff0636560f249650aa8636661c7ef904f7abe8f159"
+    },
+    {
+      "path": "_pipeline/stageB.py",
+      "bytes": 7023,
+      "sha256": "34f6f1f325c825901774f920640a056659f0c89d71970cd8a6c30177452ba07e"
+    },
+    {
+      "path": "_pipeline/stageC_select.py",
+      "bytes": 2510,
+      "sha256": "1ac778e454979108a6bd7359f3611ae1abddb5f56c98319c4ff75aa5bf272d83"
+    },
+    {
+      "path": "_pipeline/stageC_select_v2.py",
+      "bytes": 3521,
+      "sha256": "ed05318fedf2d07b4a06eae9bedc4ec23a2479008e39c1b406917b948947fc75"
+    },
+    {
+      "path": "_pipeline/stageD.py",
+      "bytes": 7993,
+      "sha256": "0047565db11dd52c0c0bf7e1986ef0f60b26954a1909d774864595d348d8dcc0"
+    },
+    {
+      "path": "_pipeline/stageE_compliance.py",
+      "bytes": 2989,
+      "sha256": "b175913462dcd71877360ef2059ba3b9bd67b0de4eb2ef5e05227aa86bc81fe1"
+    },
+    {
+      "path": "_pipeline/stageE_v2.py",
+      "bytes": 5583,
+      "sha256": "712890d498df30ee2cd9def6a70bbd9af1086664f996c19b08b8386cf871a516"
+    },
+    {
+      "path": "affiliate_funnel_status.md",
+      "bytes": 16045,
+      "sha256": "d1983104aa46cca9226b003025af646333f46ea8bc5a1b38175bf366c72e6d6d"
+    },
+    {
+      "path": "agent_outputs/A_ai_lookbook_producer.md",
+      "bytes": 6443,
+      "sha256": "59ca498ad0cc5dfdead033e990fcfd6c8a49bf42e4d91a090b1cd8d11503c84b"
+    },
+    {
+      "path": "agent_outputs/A_analyst.md",
+      "bytes": 5101,
+      "sha256": "760dcd45389dc605296e5f3451ff330b469547685901c3a561af95a4488254b3"
+    },
+    {
+      "path": "agent_outputs/A_competitor_scout.md",
+      "bytes": 10953,
+      "sha256": "844aab1966dce90aa85e5c3f50ddcb390e654ddf73f85fc2b22940fbae85e73f"
+    },
+    {
+      "path": "agent_outputs/A_compliance_checker.md",
+      "bytes": 7943,
+      "sha256": "714647a4de479e4c38d317eb0ef0e323decdf7c13074317f4744a756f8de7737"
+    },
+    {
+      "path": "agent_outputs/A_customer_listener.md",
+      "bytes": 6659,
+      "sha256": "190ed09a34e5e5dc1560d22555b10ca1e4ae3b4c261a06a44c0c80f676f1e064"
+    },
+    {
+      "path": "agent_outputs/A_finance_tax.md",
+      "bytes": 3961,
+      "sha256": "7776f836ced27ac3e904fb55182580f612dc9b0c740fec5fb0090bcd8bc31c3b"
+    },
+    {
+      "path": "agent_outputs/A_orchestrator.md",
+      "bytes": 7714,
+      "sha256": "a4c44abc8a6ae93f508cc755a17deaadd7ea02ec844cb4f011ea6c839d9d1512"
+    },
+    {
+      "path": "agent_outputs/A_product_sourcer.md",
+      "bytes": 5354,
+      "sha256": "7385364ea7a758b7914ede987ceee29a9257cd55a33aafc6afea938073a7a697"
+    },
+    {
+      "path": "agent_outputs/B_editor_copilot.md",
+      "bytes": 5028,
+      "sha256": "dbf0dbd1268cc2512194761061bb8c03ad3c7daf02f4198128c1a1623551b44d"
+    },
+    {
+      "path": "agent_outputs/B_hook_writer.md",
+      "bytes": 6218,
+      "sha256": "ddc23b5aad2b892835342eeeba8fc8581792c34d0c434576c0c121f06df270dc"
+    },
+    {
+      "path": "agent_outputs/B_outfit_planner.md",
+      "bytes": 8632,
+      "sha256": "4fe6ad6fe668154761752551fafaa0595ea14e6f2ebcefeba44b7378c2ca0e14"
+    },
+    {
+      "path": "agent_outputs/B_scriptwriter.md",
+      "bytes": 10001,
+      "sha256": "536b6ab0f342abf336d4d89d96fe8c13378763551d5e9551a4dc87504da923ed"
+    },
+    {
+      "path": "agent_outputs/B_storyboarder.md",
+      "bytes": 7063,
+      "sha256": "455f76c2e2eab0ff360a3e2bf90c8ec2ae3b7fdff31dfc4ed897ddb74649a1e1"
+    },
+    {
+      "path": "agent_outputs/C_selection.md",
+      "bytes": 7925,
+      "sha256": "de8b841340fab3add985e0cfd2ea1a1e75526921b0de8bc84eac17d7c9f02e5b"
+    },
+    {
+      "path": "agent_outputs/D_affiliate_ops.md",
+      "bytes": 3947,
+      "sha256": "4d9528c89820f5f59bcd4b5da117e6ff4b339cf7bd8a9829605a6bc5745371ba"
+    },
+    {
+      "path": "agent_outputs/D_caption_seo.md",
+      "bytes": 3302,
+      "sha256": "41e5261c6551d46443b0a85aa7b0bea18a6884b348f0efdded166ff858983234"
+    },
+    {
+      "path": "agent_outputs/D_community_manager.md",
+      "bytes": 4135,
+      "sha256": "b1a076c0f50d288182fc3e54bf41915e98dd29f7a744761b6d0f9b85f1c527a2"
+    },
+    {
+      "path": "agent_outputs/D_dm_concierge.md",
+      "bytes": 4719,
+      "sha256": "3896e919bc33f245ba7513e4ee79b5706d8394fca448e1c99fb5977dd0a9fbe0"
+    },
+    {
+      "path": "agent_outputs/D_editor_copilot_final.md",
+      "bytes": 6991,
+      "sha256": "c89155eb7cc8d48ec49e29b915fc094c7eae6c9edbaab61850804349504630cc"
+    },
+    {
+      "path": "agent_outputs/D_experiment_designer.md",
+      "bytes": 4150,
+      "sha256": "81671dc9e5431026a089ea7d736810d4ee57fa6943e89d760ec02509c3253b17"
+    },
+    {
+      "path": "agent_outputs/D_merchant_relations.md",
+      "bytes": 4398,
+      "sha256": "349aaf45d68a5b164aa6887dc6893eacfb04f0df53da00f3fdfb350422d5ca60"
+    },
+    {
+      "path": "agent_outputs/D_scriptwriter_final.md",
+      "bytes": 6579,
+      "sha256": "243e91d8893d819e94fade703727ca0073301feed47a9eb0d94cf68939e37ad0"
+    },
+    {
+      "path": "agent_outputs/D_storyboarder_final.md",
+      "bytes": 10412,
+      "sha256": "22460030b46c6a3edcaba0ef73745da921f9459ffb9b9c63f778353e5945fbf2"
+    },
+    {
+      "path": "agent_outputs/E_compliance_final.md",
+      "bytes": 8080,
+      "sha256": "be1eff4ba8a742a5821778ed5d704661aad4e7262e91c9b4d2b46e09f86fc33b"
+    },
+    {
+      "path": "audio/voiceover.mp3",
+      "bytes": 215424,
+      "sha256": "954a19dd16672912745fb971e634cb78107f7ed8575f2bd7a4e64247e6093df1"
+    },
+    {
+      "path": "audio/voiceover.srt",
+      "bytes": 953,
+      "sha256": "b5893282cedc05e2758b8296aa5ad79187f345ae0cd8c3dc1ae9a82f4b1a192b"
+    },
+    {
+      "path": "audio/voiceover_raw_edgetts.srt",
+      "bytes": 1009,
+      "sha256": "f2f661d6ddcb8ccb9950e611c405475b268b68473b1a7a6c79bd05df8bd0bbac"
+    },
+    {
+      "path": "audio/voiceover_script.txt",
+      "bytes": 490,
+      "sha256": "9fa7a992e9bfde62316d66852a129bd22326841f1e034c0fbd77d5c6e6dafc53"
+    },
+    {
+      "path": "caption.md",
+      "bytes": 3537,
+      "sha256": "05f21d9e8ff5199634fbcd9254601a2eb7c0d2c4705ba5d22ab662456a38a7a3"
+    },
+    {
+      "path": "character_attempts/attempt_log.md",
+      "bytes": 3682,
+      "sha256": "44e43d96733d46cb92323338423f3ba5d950b6da10b6ed0cd6e656abfb0d7402"
+    },
+    {
+      "path": "character_compliance_report.md",
+      "bytes": 18451,
+      "sha256": "d1d0689c47979517a45a37726ca2de47ce7faff62984fc5c16927f059a6731d7"
+    },
+    {
+      "path": "competitor_evidence_audit.md",
+      "bytes": 11207,
+      "sha256": "bd6fe723fdb44c11127e71e469855142b167764bb2ec1683403813e7b7937f49"
+    },
+    {
+      "path": "creative_concepts_battle.md",
+      "bytes": 36263,
+      "sha256": "1e8473d3e43addb65bbfbc8dcf8adc235582c61d9378403be5462f8a0db54bdb"
+    },
+    {
+      "path": "edit_timeline.md",
+      "bytes": 7399,
+      "sha256": "1fb7f9700c64cbf91001c551fd814cb35b9a4d1f81f156b30b5efa4767a1e3d6"
+    },
+    {
+      "path": "evaluation/final_compliance_preflight.md",
+      "bytes": 7715,
+      "sha256": "c9b27c8ee4eea9a22b6b390edc78a86fb08b463d6e9f292f2e05f1f5631fd2a0"
+    },
+    {
+      "path": "evaluation/independent_shark_audit.md",
+      "bytes": 20820,
+      "sha256": "dacc6ed1acb1f8d87578628a2db911fbe17a2aa9b1fe9950ef8963ebe5d64a3e"
+    },
+    {
+      "path": "experiment_plan.md",
+      "bytes": 4077,
+      "sha256": "7e66c9328db7cef2329488110597f04a21af8357700a55e459e9ba3085ddb8f5"
+    },
+    {
+      "path": "iteration_history.md",
+      "bytes": 5007,
+      "sha256": "731113ebc3083fb3adf53f5e9cbe8ceaad21225cbfa565a00b017e3e79b0a625"
+    },
+    {
+      "path": "outfit_plan.md",
+      "bytes": 8706,
+      "sha256": "394da9b4aa29ea63ea8ca7227a94f544f889b5a1b00f6450807f0a816d13c04f"
+    },
+    {
+      "path": "owner_handoff.md",
+      "bytes": 19141,
+      "sha256": "5c3a7e0c5b28577c580a0881b0032ef1fad9ace4337dc1bf51f85e98930482fd"
+    },
+    {
+      "path": "product_accuracy_audit.md",
+      "bytes": 8470,
+      "sha256": "764798b14f7da825451a4d6dde49a0078ef4fbd10121ad87989d0a98fdfe1b74"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6903,
+      "sha256": "c34a1dad5b4ffb91a4a280f2831924a5a21471ab662970f01d05e3b15821071a"
+    },
+    {
+      "path": "script_voiceover.md",
+      "bytes": 7401,
+      "sha256": "355ab92881ab9d0d2e6f6eef9851388c4d4305ab43a2af2c497e952ae15fb455"
+    },
+    {
+      "path": "storyboard.md",
+      "bytes": 11102,
+      "sha256": "ec8c0e623443d09eff7231ba863579806bb336e8755a40e3a89944fc7951ec1d"
+    },
+    {
+      "path": "subtitles.srt",
+      "bytes": 953,
+      "sha256": "b5893282cedc05e2758b8296aa5ad79187f345ae0cd8c3dc1ae9a82f4b1a192b"
+    },
+    {
+      "path": "tests_results.md",
+      "bytes": 1802,
+      "sha256": "143eefe10ff01d95e1bfaed644bdc7ff6176fd657829d903a2d6cd1f66b500b1"
+    },
+    {
+      "path": "timing_map.md",
+      "bytes": 2649,
+      "sha256": "9d68333f4a53fb27f47e15bf8fb52f2acdb271ae05a415154bd9af355a9eced0"
+    },
+    {
+      "path": "visual_assets/README.md",
+      "bytes": 464,
+      "sha256": "0023c9edb475b453c2bb274721b05b78ed00f08c45ed326d89ad7e77a1d4a93f"
+    },
+    {
+      "path": "voiceover.mp3",
+      "bytes": 215424,
+      "sha256": "954a19dd16672912745fb971e634cb78107f7ed8575f2bd7a4e64247e6093df1"
+    },
+    {
+      "path": "winning_concept.md",
+      "bytes": 7730,
+      "sha256": "38eca48137753033cb3db247b8ea8062829e2b7cc79b265c2b7d5bbb0bde2ab3"
+    },
+    {
+      "path": "workflow_logs/handoff_records.jsonl",
+      "bytes": 19509,
+      "sha256": "062757eca2748658c67de86be2c2c94b945064314a9f9c44b4697eb939aa1bf3"
+    },
+    {
+      "path": "workflow_logs/stageA_summary.json",
+      "bytes": 58638,
+      "sha256": "93adec611cadf36b181511827bfead88aab050aad8db64cd56465960afbb8e72"
+    },
+    {
+      "path": "workflow_logs/stageB_summary.json",
+      "bytes": 39371,
+      "sha256": "d5d4fb9516bf70e313c0bc753cd8caab5a62ee0e68dcce534c4e5b05d20823ee"
+    },
+    {
+      "path": "workflow_logs/stageD_summary.json",
+      "bytes": 43398,
+      "sha256": "2b39d7b034b37bd1273b7e7b833e861b82bf47de61d806df8c502eca67a1c502"
+    }
+  ]
+}
