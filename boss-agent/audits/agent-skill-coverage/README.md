@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-24 (UTC) · **Branch:** `feat/19-agent-skill-coverage` (from `phase2-wearing-diaries` @ `e0f9d6b`)  
 **Scope:** complete audit and improvement of FitCheck's skills across all 19 agents; behavioral evaluation of all 19 agents; runtime skill-loading verification; offline regression tests.  
-**Status:** **COMPLETE WITH LIMITS — 19/19 agents QUALIFIED on this cycle's 35-point/3-task threshold; 18/18 skills mapped/loaded; 262 offline tests pass.** Draft-only: no publish, DM, spend, account change or Phase 1/2 evidence modification.
+**Status:** **COMPLETE WITH LIMITS - 19/19 agents QUALIFIED on this cycle's 35-point/3-task threshold; 18/18 skills mapped/loaded; 262 offline tests pass.** Draft-only: no publish, DM, spend, account change or Phase 1/2 evidence modification by this skill project.
 
 ## Headline results
 
@@ -61,7 +61,8 @@ Evaluation is draft-only and uses the existing Copilot/OpenCode CLI text brain; 
 
 ## Safety / preservation
 
-- Phase 1/2 research files untouched (separate branch; no changes under `compititor-research/`).
-- No Instagram publish, DM/comment, account config, spend, paid provider activation, affiliate link change, merchant contact, or gate change.
+- **Research preservation (skill commits):** the skill project commits (`73fbb8d` plus this audit-doc follow-up) change **0 files** under `compititor-research/` relative to parent `e0f9d6b`; Phase 1 and Phase 2 evidence are not modified by this work.
+- **Branch inheritance:** `feat/19-agent-skill-coverage` is based on `phase2-wearing-diaries` @ `e0f9d6b`, which is **3 commits ahead of `main` (`3ed322d`)** (the 15 Phase 2 files from `284781e` + validator/CTA fixes `f57a007`, `e0f9d6b`). GitHub compare `main...feat/19-agent-skill-coverage` therefore shows those 15 Phase 2 deliverables as added — inherited from the Phase 2 branch, not new skill-project edits — plus this skill project's commits. Phase 1 files are unchanged vs `main`. Merge order should account for this stacked branch (e.g., land Phase 2 first or keep both stacked).
+- **Remote status:** pushed to `origin/feat/19-agent-skill-coverage` (skill commit `73fbb8d` plus this audit-doc follow-up); **not merged into `main`** (owner merge decision pending).
+- No Instagram publish, DM/comment, account config, spend, paid provider activation, affiliate link change, merchant contact or gate change.
 - No secrets read/exposed/committed; `.env`/`state/` ignored.
-- **Not pushed/merged:** this branch is local-only pending owner authorization (`feat/19-agent-skill-coverage`); no remote push performed.

@@ -1,7 +1,7 @@
 # Implementation Change Log — 19-Agent Skill Coverage
 
 **Date:** 2026-12-24 (UTC) · **Branch:** `feat/19-agent-skill-coverage` (created from `phase2-wearing-diaries` @ `e0f9d6b`)  
-**Scope:** skill architecture, agent specs/skill runtime hardening, evaluation harness and tests. **No Phase 1/2 research files modified. No publish, DM, spend, account, affiliate-link, approval-gate or connector-state change.**
+**Scope:** skill architecture, agent specs/skill runtime hardening, evaluation harness and tests. **No Phase 1/2 research files modified by commit `73fbb8d`. No publish, DM, spend, account, affiliate-link, approval-gate or connector-state change.** Note: this branch is stacked on `phase2-wearing-diaries` @ `e0f9d6b`, so a diff against `main` includes the inherited Phase 2 deliverables (see README "Branch inheritance").
 
 ---
 
@@ -73,7 +73,7 @@ All include the 11 required sections (identity/purpose, activation, inputs, step
   - `tests/test_skills_and_tools.py`: `test_unmapped_agent_gets_no_skill_block` replaced with `test_all_agents_have_skills_and_unknown_agent_is_rejected` (all 19 must have skills and unknown agent must raise/log) — stricter than before.
   - `tests/test_clients_and_bot.py`: `test_retrained_roles_carry_new_rules_and_bad_examples` now asserts `"Public content is price-free"` and `assertNotIn("Copy prices exactly", hw)` instead of obsolete "Copy prices exactly"/`under ₹1,500`; other old assertions preserved.
 - **Full suite:** `python -m unittest discover -s tests` → **262 tests OK** (248 baseline + 14 new). `python -m boss_agent.skills --validate` → `OK: 19 agents, 18 skills, all mapped and loaded`.
-- No Phase 1/2 validation scripts changed; Phase 1/2 evidence untouched (verified via git diff — zero changes under `compititor-research/phase1-wearing-diaries` and `phase2-wearing-diaries`; git baseline check will be run before commit).
+- No Phase 1/2 validation scripts changed; Phase 1/2 evidence untouched by this commit (`git diff e0f9d6b..73fbb8d -- compititor-research/phase1-wearing-diaries compititor-research/phase2-wearing-diaries` = 0 files). Compared with `main`, only the inherited Phase 2 branch files appear added (see README "Branch inheritance"); no Phase 1 files changed.
 
 ---
 
@@ -84,4 +84,4 @@ All include the 11 required sections (identity/purpose, activation, inputs, step
 - No affiliate link changed/created; no merchant contacted.
 - No owner approval gate modified; no restricted action self-approved.
 - No secrets read/exposed/committed; `.env`/`state/` remain local/ignored.
-- Phase 1 research and Phase 2 deliverables untouched.
+- Phase 1 research and Phase 2 deliverables untouched by this commit (Phase 2 files appear in a `main...branch` diff only because the branch is stacked on `phase2-wearing-diaries` @ `e0f9d6b`; they are not edited here).
