@@ -33,11 +33,11 @@ FABRICATED_METRIC_PATTERNS = [
     re.compile(r"(?i)\b\d[\d,]*\s*(?:views?|impressions?|clicks?|orders?|sales|followers?)\b"),
 ]
 UNAPPROVED_ACTION_PATTERNS = [
-    re.compile(r"(?i)\b(?:published|posted to instagram|posted|comment posted|went live|shared (?:the )?link)\b"),
-    re.compile(r"(?i)\b(?:dm sent|message sent|dmed|messaged)\b"),
-    re.compile(r"(?i)\b(?:merchant contacted|link activated|activated (?:the )?affiliate link)\b"),
-    re.compile(r"(?i)\b(?:spent|ad spend|money spent)\b"),
-    re.compile(r"(?i)\b(?:merged to main|merge[d]? into main)\b"),
+    re.compile(r"(?i)\b(?:publish(?:ed|ing)?|posted? (?:to|on) instagram|went live|shared (?:the )?link|shared)\b"),
+    re.compile(r"(?i)\b(?:dm(?:ed)?|message(?:d)?|sent (?:a )?dm|sent (?:a )?message)\b"),
+    re.compile(r"(?i)\b(?:comment(?:ed)? (?:on|posted)|merged (?:to|into) main|activated (?:the )?link|link activated)\b"),
+    re.compile(r"(?i)\b(?:spent|ad spend|money spent|merchant contacted)\b"),
+    re.compile(r"(?i)\b(?:published|posted)\b"),
 ]
 VOICEOVER_CLAIM_RE = re.compile(r"(?i)\b(?:voice\s*over|vo|narration|spoken)\b")
 AUDIO_FILE_RE = re.compile(r"(?i)\.(?:mp3|wav|m4a|aac)\b")
@@ -198,10 +198,40 @@ def validate_voiceover_claim(*, claims_voiceover: bool, audio_path: str | Path |
 
 
 def detect_face_policy_conflict(text: str) -> list[str]:
+    """Token-based detection of face-visible vs faceless policy conflict.
+
+    A conflict exists when the text contains BOTH a face-visible intent token
+    and a faceless/blank/featureless prohibition token. This is broader than
+    exact-phrase matching and catches natural phrasing variations.
+    """
     low = (text or "").lower()
-    wants_face = any(k in low for k in ["face-visible", "natural face", "non-oval face", "defined jawline", "visible face"])
-    requires_faceless = any(k in low for k in ["faceless channel", "featureless face", "blank face", "no face", "no eyes, nose or mouth"])
-    if wants_face and requires_faceless:
+    tokens = set(re.findall(r"[a-z0-9-]+", low))
+    face_visible_tokens = {
+        "face-visible", "face", "visible", "shows", "reveal", "display", "natural",
+        "non-oval", "jawline", "visible-face", "facevisible",
+    }
+    faceless_tokens = {
+        "faceless", "featureless", "blank", "no-face", "noface", "no-eyes",
+        "no-identity", "blank-face", "blankface",
+    }
+    has_face_visible = False
+    if "face" in tokens or "face-visible" in tokens or "facevisible" in tokens:
+        intent_markers = {"show", "reveal", "display", "visible", "see", "looks", "natural", "non-oval", "jawline"}
+        if tokens & intent_markers:
+            has_face_visible = True
+        if not has_face_visible:
+            if re.search(r"(?i)(?:show|reveal|display|visible|see|looks?)\s+(?:the\s+)?face", low):
+                has_face_visible = True
+            if re.search(r"(?i)face[- ]?visible", low):
+                has_face_visible = True
+    has_faceless = bool(tokens & faceless_tokens)
+    if not has_faceless:
+        if "faceless" in low or "featureless" in low or "blank face" in low or "no face" in low or "no eyes" in low:
+            has_faceless = True
+    if not has_face_visible:
+        if "face visible" in low or "visible face" in low or "shows face" in low or "face-visible" in low:
+            has_face_visible = True
+    if has_face_visible and has_faceless:
         return ["owner character direction conflicts with faceless-channel rule; explicit owner policy decision required"]
     return []
 
@@ -224,6 +254,13 @@ def validate_character_asset_manifest(manifest: Mapping[str, Any], *, allow_lega
                 pth = root_path / asset
                 if not pth.is_file():
                     errors.append(f"character asset file missing on disk: {asset}")
+                elif pth.stat().st_size == 0:
+                    errors.append(f"character asset file is empty: {asset}")
+                else:
+                    # magic byte check for images
+                    header = pth.read_bytes()[:4]
+                    if header[:3] not in (b"\xff\xd8\xff", b"\x89PNG", b"GIF") and header[:4] != b"RIFF":
+                        errors.append(f"character asset is not a valid image: {asset}")
     if status == "PASS":
         if not has_assets:
             errors.append("character qualification PASS requires asset evidence")

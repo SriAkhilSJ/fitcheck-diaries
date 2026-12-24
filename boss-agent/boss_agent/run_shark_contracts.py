@@ -63,27 +63,17 @@ def _build_stage_results(root: Path, stages: list[str]) -> dict:
     results = {}
     ledger = _load_tool_ledger(root)
 
-    # Build context from canonical owner requirements + actual artifact evidence
-    req_path = ROOT / "requirements" / "owner_requirements.json"
-    real_context = ""
-    if req_path.is_file():
-        try:
-            req_data = json.loads(req_path.read_text(encoding="utf-8"))
-            parts = []
-            for r in req_data.get("requirements", []):
-                parts.append(f"{r['id']} {r['title']} {r['owner_requirement']} {r['required_behavior']}")
-            real_context = " ".join(parts)
-        except Exception:
-            real_context = ""
+    # Build context from actual artifact evidence ONLY (not from requirements file)
+    # This prevents the context check from being vacuously satisfied by the
+    # requirements themselves.
     artifact_texts = []
     for md in ["winning_concept.md", "competitor_evidence_audit.md", "character_compliance_report.md",
                "script_voiceover.md", "storyboard.md", "edit_timeline.md", "caption.md",
-               "owner_handoff.md", "README.md", "timing_map.md"]:
-        txt = _read_artifact_text(root, md, 300)
+               "owner_handoff.md", "README.md", "timing_map.md", "evaluation/independent_shark_audit.md"]:
+        txt = _read_artifact_text(root, md, 500)
         if txt:
             artifact_texts.append(txt)
-    if artifact_texts:
-        real_context = (real_context + " " + " ".join(artifact_texts))[:8000]
+    real_context = " ".join(artifact_texts)[:8000]
     if len(real_context) < 40:
         real_context = "insufficient artifact evidence for owner requirements"
 
@@ -249,4 +239,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     raise SystemExit(main())
-PYEOF
+

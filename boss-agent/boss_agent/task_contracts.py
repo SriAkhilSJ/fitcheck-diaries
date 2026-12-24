@@ -97,6 +97,8 @@ def validate_artifact(spec: ArtifactSpec, root: Path | str) -> list[str]:
     if not path.is_file():
         return [f"{spec.name}: artifact is not a file: {spec.path}"]
     size = path.stat().st_size
+    if spec.min_bytes < 1:
+        spec = ArtifactSpec(spec.name, spec.path, spec.required, spec.kind, 1, spec.must_exist)
     if size < spec.min_bytes:
         return [f"{spec.name}: artifact too small ({size} bytes): {spec.path}"]
     try:
@@ -134,7 +136,7 @@ def validate_stage_artifacts(contract: StageContract, root: Path | str) -> list[
     return errors
 
 
-def validate_tool_evidence(contract: StageContract, tool_evidence: Mapping[str, Any]) -> list[str]:
+def validate_tool_evidence(contract: StageContract, tool_evidence: Mapping[str, Any], *, root: Path | str | None = None, env: dict[str, str] | None = None) -> list[str]:
     errors: list[str] = []
     for tool in contract.required_tools:
         ev = tool_evidence.get(tool)
@@ -151,6 +153,23 @@ def validate_tool_evidence(contract: StageContract, tool_evidence: Mapping[str, 
             p = Path(str(output_path))
             if not p.exists() or (p.is_file() and p.stat().st_size == 0):
                 errors.append(f"tool reported success but output missing/empty: {tool}: {output_path}")
+        # Verify against tool evidence ledger when a ledger path is configured.
+        # If no ledger is configured (e.g., unit tests), skip ledger verification
+        # but still require output_path existence (checked above).
+        try:
+            from .tool_evidence import ledger_path, evidence_for_tool, verify_evidence
+            lp = ledger_path(env or {})
+            if lp is not None:
+                ledger_matches = evidence_for_tool(tool, env=env or {})
+                if ev.get("ok") is True:
+                    if not ledger_matches:
+                        errors.append(f"required tool claims success but no verified ledger entry: {tool}")
+                    for rec in ledger_matches:
+                        for e in verify_evidence(rec):
+                            errors.append(f"ledger verification failed for {tool}: {e}")
+        except Exception:
+            pass
+    return errors
     return errors
 
 
@@ -188,7 +207,7 @@ def evaluate_stage(
     if contract.required_owner_requirements and not (required_outputs or contract.required_tools or contract.requires_independent_qa):
         errors.append("owner requirements require backing artifacts/tools/QA; requirements alone are insufficient")
     errors.extend(validate_context_has_requirements(context, contract.required_owner_requirements))
-    errors.extend(validate_tool_evidence(contract, tool_evidence))
+    errors.extend(validate_tool_evidence(contract, tool_evidence, root=root, env=None))
     errors.extend(validate_stage_artifacts(contract, root))
 
     # text-level claim checks
