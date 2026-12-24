@@ -122,3 +122,11 @@ python evals/run_hiring_eval.py --ids hook-01,script-05 --workers 4
 - ASCI disclosure in first caption line + on-screen ≥ 1/3 runtime whenever a tracked link or brand material appears. AI visuals labelled; no fake try-on.
 - CapCut and Google Flow excluded for India.
 - One variable per test. Owner approves every publish (`/approve external_publish` → `/publish`); DM links are sent only by the gated auto-DM webhook (comment → DONE → follow-gate → links).
+
+## Audio & competitor research tooling (added 24 Dec 2026)
+
+- **Competitor Scout** now has the exact tool allowlist implemented in `boss_agent/research_tools.py`: `reel_discovery`, `research_evidence`, `video_extract`, `inspect_frames`, `audio_transcribe`, `save_research_report`, `web_search_fetch` (`agent_tools.TOOL_ALLOWLIST` + `TOOL_DESCRIPTIONS` + `agent_specs` agree; 19 cards regenerated). Failed tool calls are logged to `state/tool_failures.log` (no secrets/args), and the agent must not claim a tool succeeded unless `ok=true`.
+- **Audio transcription providers** in `boss_agent/audio_providers.py`: `local` (default, free — WatchReel/faster-whisper), `elevenlabs` (optional REST `POST /v1/speech-to-text`, requires `ELEVENLABS_STT_ENABLED=true` + `ELEVENLABS_API_KEY`), `compare`, `auto` (local first; cloud only when explicitly enabled + local failed; never silent paid fallback, no auto-retry/upgrade). Config template: `.env.example`.
+- **Audio evidence + unified timelines** in `boss_agent/reel_timeline.py`; derived outputs for the 18 Phase 1 Reels are under `compititor-research/phase1-wearing-diaries/derived/timelines/`. Beat timing/song identity are explicitly NOT claimed.
+- **Evidence traceability** in `boss_agent/evidence.py` + `compititor-research/phase1-wearing-diaries/evidence_claims.json`; **Phase 1 validation/reproducibility** in `boss_agent/phase1_validation.py`, `phase1_pipeline.py` and `compititor-research/phase1-wearing-diaries/scripts/{validate_phase1.py,run_phase1.py}`. See `compititor-research/phase1-wearing-diaries/audit/` for the audit, architecture, ElevenLabs setup, reproducibility and security docs.
+- Optional hosted ElevenLabs MCP (`https://api.elevenlabs.io/v1/mcp`, OAuth) example config: repository-root `opencode.elevenlabs.example.json` — **not enabled by default**; live OAuth/tool list not verified without credentials.

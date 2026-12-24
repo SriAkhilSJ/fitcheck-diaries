@@ -1,0 +1,146 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "Dgznha8R9YS",
+    "url": "https://www.instagram.com/reel/Dgznha8R9YS/",
+    "duration_s": 19.9
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.8,
+      "range_lu": 2.5,
+      "true_peak_dbfs": 2.5
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": false,
+      "speech_segment_count": 6,
+      "speech_total_duration_s": 19.3,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 19.3
+    },
+    "pauses_summary": {
+      "count": 2,
+      "total": 1.05,
+      "longest": {
+        "start": 14.66,
+        "end": 15.26
+      },
+      "by_length": {
+        "0.3-0.7": 2,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": []
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 4.54,
+      "event": "speech",
+      "detail": "اگر تمہیں نہ زیادہ باگی اور نہ زیادہ سکینی جینز اور پینڈہ پہندہ پسند ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.616
+    },
+    {
+      "start": 4.54,
+      "end": 7.02,
+      "event": "speech",
+      "detail": "تمہیں نے تمہاری لیے کلیکشن بنالیا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.616
+    },
+    {
+      "start": 7.02,
+      "end": 10.5,
+      "event": "speech",
+      "detail": "جس میں straight or relaxed fit jeans, trousers or pants",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.616
+    },
+    {
+      "start": 10.5,
+      "end": 14.66,
+      "event": "speech",
+      "detail": "جن سے تم classy premium or stylish outfits بنہا سکتے ہو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.616
+    },
+    {
+      "start": 14.66,
+      "end": 17.1,
+      "event": "speech",
+      "detail": "اور تمہیں اس کلیکشن کا لنک میں جائے گا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.616
+    },
+    {
+      "start": 17.1,
+      "end": 19.3,
+      "event": "speech",
+      "detail": "just comment کر دو پینڈز",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.616
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

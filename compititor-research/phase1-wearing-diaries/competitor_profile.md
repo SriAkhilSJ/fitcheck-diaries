@@ -81,7 +81,7 @@ Evidence files: `visual_evidence/account/profile_page.png`, `visual_evidence/acc
 
 ## 5. Posting cadence & publishing patterns [OBSERVED]
 
-- **149 posts** on profile; only newest **24 items** visible logged-out. Remaining ~125 older posts not observable without login → posting history before 2026-12-09 cannot be measured from this session.
+- **149 posts** on profile; only newest **24 grid items** visible logged-out (23 own posts + 1 sister-account reel). Remaining **126 older own posts** (149 − 23 visible own posts) are not observable without login → posting history before 2026-12-09 cannot be measured from this session.
 - In the visible window **2026-12-09 → 2026-12-24** (~16 days): **17 reels + 6 carousels = 23 own posts**, ~**1.4 own posts/day** and ~**1.1 reels/day**; several days carry 2 reels or a reel + carousel (e.g., 12 Dec, 19 Dec, 20 Dec, 22 Dec, 23 Dec). Posting is near-daily.
 - Reels tend to be **short-to-medium**: 19.9 s to 76.7 s (median 55.0 s, mean 53.5 s). Seasonal/"5 looks" and rule explainers run 50–77 s; short product-fit promos run ~20–32 s.
 - All 18 reels were **voiceover-led** (WatchReel classified speech at 91.5–100% of audio; no speech-free reel in this set). Named music attribution appeared on 11/18 reel pages, "Original audio" on 3/18, and not captured/unknown on 4/18 (the 4 hygiene reels).

@@ -1,0 +1,696 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "DhKzBhMxjKv",
+    "url": "https://www.instagram.com/reel/DhKzBhMxjKv/",
+    "duration_s": 57.609
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 0.931,
+      "music": 0.069,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -15.1,
+      "range_lu": 2.8,
+      "true_peak_dbfs": 3.3
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": false,
+      "speech_segment_count": 31,
+      "speech_total_duration_s": 55.86,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 57.32
+    },
+    "pauses_summary": {
+      "count": 25,
+      "total": 11.04,
+      "longest": {
+        "start": 44.48,
+        "end": 45.15
+      },
+      "by_length": {
+        "0.3-0.7": 25,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": true,
+      "classifier_share": 0.069,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 0.0,
+        "end": 2.68,
+        "text": "kis pant ke saat kond se shoes pehenne chahiye",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 2.68,
+        "end": 4.24,
+        "text": "aur kond se bilkul nahi",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 4.24,
+        "end": 6.3,
+        "text": "ye saat kombinations yadra ko",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 6.3,
+        "end": 7.82,
+        "text": "ek jeans",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 7.82,
+        "end": 10.16,
+        "text": "white sneakers ya lofers pehenne",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 10.16,
+        "end": 12.68,
+        "text": "baat shiny formal shoes avoid kare",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 12.68,
+        "end": 14.66,
+        "text": "do kargo pants",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 14.66,
+        "end": 17.1,
+        "text": "chunky sneakers ya combat boots pehenne",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 17.1,
+        "end": 18.46,
+        "text": "traditional formal shoes",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 18.48,
+        "end": 19.48,
+        "text": "TOOS BELCHOLINE",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 19.48,
+        "end": 20.26,
+        "text": "TEAM",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 20.26,
+        "end": 21.56,
+        "text": "FORMAL TROWSERS",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 21.56,
+        "end": 22.42,
+        "text": "OXFORD",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 22.42,
+        "end": 22.98,
+        "text": "YA DURBISH",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 32.25,
+        "end": 33.17,
+        "text": "پائچ",
+        "reason": "watchreel_suspect"
+      },
+      {
+        "start": 39.09,
+        "end": 44.33,
+        "text": "Chit, joggers, running shoes, yet trainers pending, formal Oxford shoes, no,",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 44.97,
+        "end": 46.41,
+        "text": "SAT, linen pants.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 46.88,
+        "end": 49.52,
+        "text": "Loafers & Espodreels سب سے اچھے لکتے ہیں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 49.52,
+        "end": 50.48,
+        "text": "یاد رکھو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 50.48,
+        "end": 53.96,
+        "text": "سہی شوز آپ کے پورے اٹفٹ کا لگ بطل سکتے ہیں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 53.96,
+        "end": 55.68,
+        "text": "ایسی اور فیشنٹپس کے لئے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 55.68,
+        "end": 57.32,
+        "text": "ویرنگ دائریس کو فالو کرو",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 2.68,
+      "event": "speech",
+      "detail": "kis pant ke saat kond se shoes pehenne chahiye",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.52
+    },
+    {
+      "start": 2.68,
+      "end": 4.24,
+      "event": "speech",
+      "detail": "aur kond se bilkul nahi",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.52
+    },
+    {
+      "start": 4.24,
+      "end": 6.3,
+      "event": "speech",
+      "detail": "ye saat kombinations yadra ko",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.52
+    },
+    {
+      "start": 6.3,
+      "end": 7.82,
+      "event": "speech",
+      "detail": "ek jeans",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.52
+    },
+    {
+      "start": 7.82,
+      "end": 10.16,
+      "event": "speech",
+      "detail": "white sneakers ya lofers pehenne",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.52
+    },
+    {
+      "start": 10.16,
+      "end": 12.68,
+      "event": "speech",
+      "detail": "baat shiny formal shoes avoid kare",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.52
+    },
+    {
+      "start": 12.68,
+      "end": 14.66,
+      "event": "speech",
+      "detail": "do kargo pants",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.52
+    },
+    {
+      "start": 13.0,
+      "end": 13.0,
+      "event": "audio_transition",
+      "detail": "speech → music",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "boundary_of_audio_regions"
+    },
+    {
+      "start": 13.0,
+      "end": 14.0,
+      "event": "music_region",
+      "detail": "WatchReel classified music (region confidence 0.692)",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium"
+    },
+    {
+      "start": 14.0,
+      "end": 14.0,
+      "event": "audio_transition",
+      "detail": "music → speech",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "boundary_of_audio_regions"
+    },
+    {
+      "start": 14.66,
+      "end": 17.1,
+      "event": "speech",
+      "detail": "chunky sneakers ya combat boots pehenne",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.52
+    },
+    {
+      "start": 17.1,
+      "end": 18.46,
+      "event": "speech",
+      "detail": "traditional formal shoes",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.52
+    },
+    {
+      "start": 18.48,
+      "end": 19.48,
+      "event": "speech",
+      "detail": "TOOS BELCHOLINE",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.454
+    },
+    {
+      "start": 19.48,
+      "end": 20.26,
+      "event": "speech",
+      "detail": "TEAM",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.454
+    },
+    {
+      "start": 20.26,
+      "end": 21.56,
+      "event": "speech",
+      "detail": "FORMAL TROWSERS",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.454
+    },
+    {
+      "start": 21.56,
+      "end": 22.42,
+      "event": "speech",
+      "detail": "OXFORD",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.454
+    },
+    {
+      "start": 22.42,
+      "end": 22.98,
+      "event": "speech",
+      "detail": "YA DURBISH",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.454
+    },
+    {
+      "start": 23.01,
+      "end": 24.07,
+      "event": "speech",
+      "detail": "چھوز سپ سے اچھے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.629
+    },
+    {
+      "start": 24.07,
+      "end": 25.97,
+      "event": "speech",
+      "detail": "بلکی رہنگ شوز اویٹ کریں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.629
+    },
+    {
+      "start": 25.97,
+      "end": 26.75,
+      "event": "speech",
+      "detail": "چار",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.629
+    },
+    {
+      "start": 26.75,
+      "end": 27.71,
+      "event": "speech",
+      "detail": "چینوز",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.629
+    },
+    {
+      "start": 27.71,
+      "end": 29.91,
+      "event": "speech",
+      "detail": "Lofers & Minimal Sneakers پہنے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.629
+    },
+    {
+      "start": 29.91,
+      "end": 32.25,
+      "event": "speech",
+      "detail": "بہت بڑے باسکٹ بول شوز سے بچیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.629
+    },
+    {
+      "start": 32.25,
+      "end": 33.17,
+      "event": "speech",
+      "detail": "پائچ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": true,
+      "text_confidence": 0.629
+    },
+    {
+      "start": 32.5,
+      "end": 32.5,
+      "event": "audio_transition",
+      "detail": "speech → music",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "boundary_of_audio_regions"
+    },
+    {
+      "start": 32.5,
+      "end": 33.5,
+      "event": "music_region",
+      "detail": "WatchReel classified music (region confidence 0.622)",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium"
+    },
+    {
+      "start": 33.17,
+      "end": 34.39,
+      "event": "speech",
+      "detail": "داگی پانٹس",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.629
+    },
+    {
+      "start": 33.5,
+      "end": 33.5,
+      "event": "audio_transition",
+      "detail": "music → speech",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "boundary_of_audio_regions"
+    },
+    {
+      "start": 34.39,
+      "end": 36.41,
+      "event": "speech",
+      "detail": "چنکی یا Retros Sneakers پہنے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.629
+    },
+    {
+      "start": 36.41,
+      "end": 38.79,
+      "event": "speech",
+      "detail": "بہت بطلے درس شوز اویٹ کریں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.629
+    },
+    {
+      "start": 38.79,
+      "end": 39.09,
+      "event": "speech_pause",
+      "detail": "0.30s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 39.0,
+      "end": 39.0,
+      "event": "audio_transition",
+      "detail": "speech → music",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "boundary_of_audio_regions"
+    },
+    {
+      "start": 39.0,
+      "end": 41.0,
+      "event": "music_region",
+      "detail": "WatchReel classified music (region confidence 0.509)",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium"
+    },
+    {
+      "start": 39.09,
+      "end": 44.33,
+      "event": "speech",
+      "detail": "Chit, joggers, running shoes, yet trainers pending, formal Oxford shoes, no,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.504
+    },
+    {
+      "start": 41.0,
+      "end": 41.0,
+      "event": "audio_transition",
+      "detail": "music → speech",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "boundary_of_audio_regions"
+    },
+    {
+      "start": 44.33,
+      "end": 44.97,
+      "event": "speech_pause",
+      "detail": "0.64s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 44.97,
+      "end": 46.41,
+      "event": "speech",
+      "detail": "SAT, linen pants.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.504
+    },
+    {
+      "start": 46.41,
+      "end": 46.88,
+      "event": "speech_pause",
+      "detail": "0.47s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 46.88,
+      "end": 49.52,
+      "event": "speech",
+      "detail": "Loafers & Espodreels سب سے اچھے لکتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.556
+    },
+    {
+      "start": 49.52,
+      "end": 50.48,
+      "event": "speech",
+      "detail": "یاد رکھو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.556
+    },
+    {
+      "start": 50.48,
+      "end": 53.96,
+      "event": "speech",
+      "detail": "سہی شوز آپ کے پورے اٹفٹ کا لگ بطل سکتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.556
+    },
+    {
+      "start": 53.96,
+      "end": 55.68,
+      "event": "speech",
+      "detail": "ایسی اور فیشنٹپس کے لئے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.556
+    },
+    {
+      "start": 55.68,
+      "end": 57.32,
+      "event": "speech",
+      "detail": "ویرنگ دائریس کو فالو کرو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.556
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

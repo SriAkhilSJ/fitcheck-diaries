@@ -1,0 +1,565 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "DhAdvzwxxL3",
+    "url": "https://www.instagram.com/reel/DhAdvzwxxL3/",
+    "duration_s": 63.6
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.9,
+      "range_lu": 2.7,
+      "true_peak_dbfs": 2.8
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": false,
+      "speech_segment_count": 29,
+      "speech_total_duration_s": 59.52,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 63.0
+    },
+    "pauses_summary": {
+      "count": 18,
+      "total": 7.72,
+      "longest": {
+        "start": 56.93,
+        "end": 57.5
+      },
+      "by_length": {
+        "0.3-0.7": 18,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 24.14,
+        "end": 27.66,
+        "text": "Pants, Bhai, Hyde is less and then you are wearing baggy jeans",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 28.28,
+        "end": 29.54,
+        "text": "So this is very difficult",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 29.54,
+        "end": 31.86,
+        "text": "Only straight fit pants and jeans",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 32.14,
+        "end": 33.68,
+        "text": "And it should be at the top",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 34.62,
+        "end": 36.22,
+        "text": "The clothes should not be winter",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 36.88,
+        "end": 39.22,
+        "text": "Third, the most simple and easy",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 39.22,
+        "end": 40.84,
+        "text": "With vertical stripe shirt",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 41.82,
+        "end": 43.94,
+        "text": "This instantly gives a tall look",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 43.94,
+        "end": 45.14,
+        "text": "And remember",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 45.14,
+        "end": 46.92,
+        "text": "Vertical stripe shirt",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 46.92,
+        "end": 48.88,
+        "text": "Not horizontal stripe shirt",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 48.88,
+        "end": 49.66,
+        "text": "And last",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 49.66,
+        "end": 53.04,
+        "text": "In shoes, avoid the height of the white shoes",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 53.04,
+        "end": 56.54,
+        "text": "کو اویٹ کرو and loafers, canvass or flats neakers",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 56.54,
+        "end": 59.4,
+        "text": "پہنو and as he tips only wearing diaries",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 59.4,
+        "end": 61.96,
+        "text": "پر ہی ملیں گے تو اب آپ کی مرزی follow",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 61.96,
+        "end": 63.0,
+        "text": "کرو yes cruel",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 3.44,
+      "event": "speech",
+      "detail": "اپنی کم ہیٹ کو لما دکھھنے کا سب سے آسان طریقہ ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.641
+    },
+    {
+      "start": 3.44,
+      "end": 4.5,
+      "event": "speech",
+      "detail": "فیشن میں سدھار",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.641
+    },
+    {
+      "start": 4.5,
+      "end": 6.04,
+      "event": "speech",
+      "detail": "کیوں کہ تم اکلے نہیں ہو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.641
+    },
+    {
+      "start": 6.04,
+      "end": 9.48,
+      "event": "speech",
+      "detail": "کافی بڑے سلبریٹیز جیسے سلمان اور توم ہولن بھی ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.641
+    },
+    {
+      "start": 9.48,
+      "end": 11.62,
+      "event": "speech",
+      "detail": "لیکن یہ ایتنے چھوٹے لکتے نہیں ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.641
+    },
+    {
+      "start": 11.62,
+      "end": 13.44,
+      "event": "speech",
+      "detail": "راستھ پہ ہے فیشن میں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.641
+    },
+    {
+      "start": 13.44,
+      "end": 14.16,
+      "event": "speech",
+      "detail": "تو بس",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.641
+    },
+    {
+      "start": 14.16,
+      "end": 16.24,
+      "event": "speech",
+      "detail": "βیڈیوں کو اینٹ تک دھان سے دیکھنا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.641
+    },
+    {
+      "start": 16.24,
+      "end": 17.2,
+      "event": "speech",
+      "detail": "فیسٹ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.641
+    },
+    {
+      "start": 17.2,
+      "end": 20.4,
+      "event": "speech",
+      "detail": "اپنی شرٹ یا بلیزر کو پروپر آنکل پر رکھنا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.641
+    },
+    {
+      "start": 20.4,
+      "end": 23.18,
+      "event": "speech",
+      "detail": "آنکل سے ایچھے پہنہ تو تم شرٹ ہی لوگوں گے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.641
+    },
+    {
+      "start": 23.18,
+      "end": 24.14,
+      "event": "speech",
+      "detail": "سیکنٹ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.641
+    },
+    {
+      "start": 24.14,
+      "end": 27.66,
+      "event": "speech",
+      "detail": "Pants, Bhai, Hyde is less and then you are wearing baggy jeans",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 27.66,
+      "end": 28.28,
+      "event": "speech_pause",
+      "detail": "0.62s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 28.28,
+      "end": 29.54,
+      "event": "speech",
+      "detail": "So this is very difficult",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 29.54,
+      "end": 31.86,
+      "event": "speech",
+      "detail": "Only straight fit pants and jeans",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 32.14,
+      "end": 33.68,
+      "event": "speech",
+      "detail": "And it should be at the top",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 33.68,
+      "end": 34.62,
+      "event": "speech_pause",
+      "detail": "0.94s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 34.62,
+      "end": 36.22,
+      "event": "speech",
+      "detail": "The clothes should not be winter",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 36.22,
+      "end": 36.88,
+      "event": "speech_pause",
+      "detail": "0.66s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 36.88,
+      "end": 39.22,
+      "event": "speech",
+      "detail": "Third, the most simple and easy",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 39.22,
+      "end": 40.84,
+      "event": "speech",
+      "detail": "With vertical stripe shirt",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 40.84,
+      "end": 41.82,
+      "event": "speech_pause",
+      "detail": "0.98s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 41.82,
+      "end": 43.94,
+      "event": "speech",
+      "detail": "This instantly gives a tall look",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 43.94,
+      "end": 45.14,
+      "event": "speech",
+      "detail": "And remember",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 45.14,
+      "end": 46.92,
+      "event": "speech",
+      "detail": "Vertical stripe shirt",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 46.92,
+      "end": 48.88,
+      "event": "speech",
+      "detail": "Not horizontal stripe shirt",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 48.88,
+      "end": 49.66,
+      "event": "speech",
+      "detail": "And last",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 49.66,
+      "end": 53.04,
+      "event": "speech",
+      "detail": "In shoes, avoid the height of the white shoes",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.489
+    },
+    {
+      "start": 53.04,
+      "end": 56.54,
+      "event": "speech",
+      "detail": "کو اویٹ کرو and loafers, canvass or flats neakers",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.5
+    },
+    {
+      "start": 56.54,
+      "end": 59.4,
+      "event": "speech",
+      "detail": "پہنو and as he tips only wearing diaries",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.5
+    },
+    {
+      "start": 59.4,
+      "end": 61.96,
+      "event": "speech",
+      "detail": "پر ہی ملیں گے تو اب آپ کی مرزی follow",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.5
+    },
+    {
+      "start": 61.96,
+      "end": 63.0,
+      "event": "speech",
+      "detail": "کرو yes cruel",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.5
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

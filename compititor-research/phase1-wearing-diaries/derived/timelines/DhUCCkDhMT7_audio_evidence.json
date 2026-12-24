@@ -1,0 +1,427 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "DhUCCkDhMT7",
+    "url": "https://www.instagram.com/reel/DhUCCkDhMT7/",
+    "duration_s": 59.733
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.1,
+      "range_lu": 2.9,
+      "true_peak_dbfs": -1.2
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": false,
+      "speech_segment_count": 26,
+      "speech_total_duration_s": 49.74,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 59.36
+    },
+    "pauses_summary": {
+      "count": 1,
+      "total": 0.96,
+      "longest": {
+        "start": 8.61,
+        "end": 9.57
+      },
+      "by_length": {
+        "0.3-0.7": 0,
+        "0.7-1.5": 1,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 28.72,
+        "end": 37.98,
+        "text": "vlang,ی internation,eting age etc.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 37.98,
+        "end": 44.48,
+        "text": "þFarthur湾 harassment",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 54.58,
+        "end": 58.32,
+        "text": "þFarthur-Lark",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 57.84,
+        "end": 58.66,
+        "text": "þFarthur-Lark",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 58.66,
+        "end": 59.36,
+        "text": "Don't follow Karo",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 2.96,
+      "event": "speech",
+      "detail": "کال شادی ہے اور آج نہ کے پاسک پیمپل",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.636
+    },
+    {
+      "start": 2.96,
+      "end": 4.58,
+      "event": "speech",
+      "detail": "بس یہی باکی تھا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.636
+    },
+    {
+      "start": 4.58,
+      "end": 7.24,
+      "event": "speech",
+      "detail": "دوںگلیا تھوڑا سہ دباظ اور پٹ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.636
+    },
+    {
+      "start": 7.24,
+      "end": 9.3,
+      "event": "speech",
+      "detail": "آہ سکون رکھو پیچھا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.636
+    },
+    {
+      "start": 9.3,
+      "end": 11.04,
+      "event": "speech",
+      "detail": "اندر جو ہوا تو آپ نے دیکھای نہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.636
+    },
+    {
+      "start": 11.04,
+      "end": 12.82,
+      "event": "speech",
+      "detail": "پیمپل اسل میں ایک بند تھاہلی ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.636
+    },
+    {
+      "start": 12.82,
+      "end": 15.1,
+      "event": "speech",
+      "detail": "جس میں ٹیل دیٹسکن اور بیکٹیریہ پھسیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.636
+    },
+    {
+      "start": 15.1,
+      "end": 17.36,
+      "event": "speech",
+      "detail": "آپ نے دبایا تو تھوڑا مال اوپر سے نکلہ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.636
+    },
+    {
+      "start": 17.36,
+      "end": 18.66,
+      "event": "speech",
+      "detail": "پر تھاہلی نیچہ سے بھی پڑھڑ گئے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.636
+    },
+    {
+      "start": 18.66,
+      "end": 19.58,
+      "event": "speech",
+      "detail": "اور باکی گندگی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.636
+    },
+    {
+      "start": 19.58,
+      "end": 21.04,
+      "event": "speech",
+      "detail": "سکن کے اور اندر پھیل گے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.636
+    },
+    {
+      "start": 21.04,
+      "end": 22.6,
+      "event": "speech",
+      "detail": "اب بڑھڑی اپنی فوج بھیشتی ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.753
+    },
+    {
+      "start": 22.6,
+      "end": 23.16,
+      "event": "speech",
+      "detail": "لڑائی شروع",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.753
+    },
+    {
+      "start": 23.16,
+      "end": 23.76,
+      "event": "speech",
+      "detail": "سوجن",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.753
+    },
+    {
+      "start": 23.76,
+      "end": 24.28,
+      "event": "speech",
+      "detail": "لالی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.753
+    },
+    {
+      "start": 24.28,
+      "end": 24.84,
+      "event": "speech",
+      "detail": "درد",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.753
+    },
+    {
+      "start": 24.84,
+      "end": 25.46,
+      "event": "speech",
+      "detail": "سبہ اٹھے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.753
+    },
+    {
+      "start": 25.46,
+      "end": 26.1,
+      "event": "speech",
+      "detail": "تو پیمپول",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.753
+    },
+    {
+      "start": 26.1,
+      "end": 26.44,
+      "event": "speech",
+      "detail": "دبل",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.753
+    },
+    {
+      "start": 26.44,
+      "end": 27.52,
+      "event": "speech",
+      "detail": "اور ہفتو بات بھی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.753
+    },
+    {
+      "start": 27.52,
+      "end": 28.72,
+      "event": "speech",
+      "detail": "وہی یہ کالا داغ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.753
+    },
+    {
+      "start": 28.72,
+      "end": 37.98,
+      "event": "speech",
+      "detail": "vlang,ی internation,eting age etc.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.031
+    },
+    {
+      "start": 37.98,
+      "end": 44.48,
+      "event": "speech",
+      "detail": "þFarthur湾 harassment",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.031
+    },
+    {
+      "start": 44.48,
+      "end": 54.58,
+      "event": "speech_pause",
+      "detail": "10.10s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 54.58,
+      "end": 58.32,
+      "event": "speech",
+      "detail": "þFarthur-Lark",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.031
+    },
+    {
+      "start": 57.84,
+      "end": 58.66,
+      "event": "speech",
+      "detail": "þFarthur-Lark",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.031
+    },
+    {
+      "start": 58.66,
+      "end": 59.36,
+      "event": "speech",
+      "detail": "Don't follow Karo",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.397
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

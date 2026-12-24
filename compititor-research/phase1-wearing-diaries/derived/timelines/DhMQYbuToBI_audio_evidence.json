@@ -1,0 +1,738 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "DhMQYbuToBI",
+    "url": "https://www.instagram.com/reel/DhMQYbuToBI/",
+    "duration_s": 55.317
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.1,
+      "range_lu": 2.3,
+      "true_peak_dbfs": -1.3
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": false,
+      "speech_segment_count": 48,
+      "speech_total_duration_s": 54.76,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 54.76
+    },
+    "pauses_summary": {
+      "count": 0,
+      "total": 0,
+      "longest": null,
+      "by_length": {
+        "0.3-0.7": 0,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 38.74,
+        "end": 39.9,
+        "text": "speaker or earphone",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 39.9,
+        "end": 40.78,
+        "text": "or toilet may phone",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 40.78,
+        "end": 41.44,
+        "text": "BUS",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 41.44,
+        "end": 42.34,
+        "text": "AACH SE BUN",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 42.34,
+        "end": 42.98,
+        "text": "BUS SITNA",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 42.98,
+        "end": 43.78,
+        "text": "OR GAL VALE",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 43.78,
+        "end": 44.38,
+        "text": "وہ BAR BAR",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 44.38,
+        "end": 45.7,
+        "text": "ke dhane bhi kham ho sakti hai",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 45.7,
+        "end": 46.36,
+        "text": "Abh sach bata",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 46.36,
+        "end": 48.38,
+        "text": "Aap ne phone aakhri baar kab saaf kyi aadha",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 48.38,
+        "end": 48.96,
+        "text": "comment karo",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 48.96,
+        "end": 50.3,
+        "text": "aur usdost ko tag karo",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 50.3,
+        "end": 52.42,
+        "text": "jo toilet mein ghanta bhar reals dhek tha hai",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 52.42,
+        "end": 53.34,
+        "text": "ASI TIPS ke liye",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 53.34,
+        "end": 54.76,
+        "text": "look well diaries ko follow karo",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 1.1,
+      "event": "speech",
+      "detail": "سبہ اٹھے ہی phone",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 1.1,
+      "end": 1.98,
+      "event": "speech",
+      "detail": "رویلٹ میں بھی phone",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 1.98,
+      "end": 3.18,
+      "event": "speech",
+      "detail": "کھانا کھتے ہوئے بھی phone",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 3.18,
+      "end": 4.0,
+      "event": "speech",
+      "detail": "اور پھر call پے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 4.0,
+      "end": 4.7,
+      "event": "speech",
+      "detail": "وہی phone",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 4.7,
+      "end": 5.62,
+      "event": "speech",
+      "detail": "سیدھا گال پے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 5.62,
+      "end": 6.8,
+      "event": "speech",
+      "detail": "ایک study کے حساب سے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 6.8,
+      "end": 7.5,
+      "event": "speech",
+      "detail": "آپ کے phone",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 7.5,
+      "end": 8.38,
+      "event": "speech",
+      "detail": "پھے toilet seat",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 8.38,
+      "end": 10.0,
+      "event": "speech",
+      "detail": "سے 10 کنہ زیادہ بیٹیریہ میں لے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 10.0,
+      "end": 10.68,
+      "event": "speech",
+      "detail": "اور گال پے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 10.68,
+      "end": 11.74,
+      "event": "speech",
+      "detail": "جہا phone لتا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 11.74,
+      "end": 12.74,
+      "event": "speech",
+      "detail": "وہی بار بار دانی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 12.74,
+      "end": 13.98,
+      "event": "speech",
+      "detail": "و جہا پتای نہیں چلتے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 13.98,
+      "end": 14.96,
+      "event": "speech",
+      "detail": "اب زرہ zoom کرو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 14.96,
+      "end": 16.1,
+      "event": "speech",
+      "detail": "SCREEN پے اُنگلیوں کا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 16.1,
+      "end": 16.5,
+      "event": "speech",
+      "detail": "ٹیل",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 16.5,
+      "end": 17.06,
+      "event": "speech",
+      "detail": "بسینہ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 17.06,
+      "end": 18.12,
+      "event": "speech",
+      "detail": "لڑکیوں کا make up",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 18.12,
+      "end": 18.92,
+      "event": "speech",
+      "detail": "کھانے کے کن",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 18.92,
+      "end": 20.66,
+      "event": "speech",
+      "detail": "اور ہر جگہ سے آئے jumps",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.61
+    },
+    {
+      "start": 20.66,
+      "end": 22.62,
+      "event": "speech",
+      "detail": "سب مل کے ایک چپ چپی پرات",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.672
+    },
+    {
+      "start": 22.62,
+      "end": 24.62,
+      "event": "speech",
+      "detail": "اور لمبی کال پے گرم فون",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.672
+    },
+    {
+      "start": 24.62,
+      "end": 27.8,
+      "event": "speech",
+      "detail": "وہی پرات رگڑ رگڑ کے آپ کے پورز میں بھر دیتا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.672
+    },
+    {
+      "start": 27.8,
+      "end": 28.68,
+      "event": "speech",
+      "detail": "but twist یہ ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.672
+    },
+    {
+      "start": 28.68,
+      "end": 30.58,
+      "event": "speech",
+      "detail": "سارے بیکٹیریہ خطرناک نہیں ہوتے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.672
+    },
+    {
+      "start": 30.58,
+      "end": 31.4,
+      "event": "speech",
+      "detail": "اصلی دوشمن ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.672
+    },
+    {
+      "start": 31.4,
+      "end": 33.2,
+      "event": "speech",
+      "detail": "ٹیل اور گندگی کی وہ پرات",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.672
+    },
+    {
+      "start": 33.2,
+      "end": 34.68,
+      "event": "speech",
+      "detail": "جو پورز بند کر دی دی ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.672
+    },
+    {
+      "start": 34.68,
+      "end": 35.5,
+      "event": "speech",
+      "detail": "تو ہل سمپل ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.672
+    },
+    {
+      "start": 35.5,
+      "end": 36.3,
+      "event": "speech",
+      "detail": "روز ایک بار",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.672
+    },
+    {
+      "start": 36.3,
+      "end": 37.96,
+      "event": "speech",
+      "detail": "فون کو آلکال بائیپ سے پوچھوں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.672
+    },
+    {
+      "start": 37.96,
+      "end": 38.74,
+      "event": "speech",
+      "detail": "لمبی کال پے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.672
+    },
+    {
+      "start": 38.74,
+      "end": 39.9,
+      "event": "speech",
+      "detail": "speaker or earphone",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 39.9,
+      "end": 40.78,
+      "event": "speech",
+      "detail": "or toilet may phone",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 40.78,
+      "end": 41.44,
+      "event": "speech",
+      "detail": "BUS",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 41.44,
+      "end": 42.34,
+      "event": "speech",
+      "detail": "AACH SE BUN",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 42.34,
+      "end": 42.98,
+      "event": "speech",
+      "detail": "BUS SITNA",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 42.98,
+      "end": 43.78,
+      "event": "speech",
+      "detail": "OR GAL VALE",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 43.78,
+      "end": 44.38,
+      "event": "speech",
+      "detail": "وہ BAR BAR",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 44.38,
+      "end": 45.7,
+      "event": "speech",
+      "detail": "ke dhane bhi kham ho sakti hai",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 45.7,
+      "end": 46.36,
+      "event": "speech",
+      "detail": "Abh sach bata",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 46.36,
+      "end": 48.38,
+      "event": "speech",
+      "detail": "Aap ne phone aakhri baar kab saaf kyi aadha",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 48.38,
+      "end": 48.96,
+      "event": "speech",
+      "detail": "comment karo",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 48.96,
+      "end": 50.3,
+      "event": "speech",
+      "detail": "aur usdost ko tag karo",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 50.3,
+      "end": 52.42,
+      "event": "speech",
+      "detail": "jo toilet mein ghanta bhar reals dhek tha hai",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 52.42,
+      "end": 53.34,
+      "event": "speech",
+      "detail": "ASI TIPS ke liye",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    },
+    {
+      "start": 53.34,
+      "end": 54.76,
+      "event": "speech",
+      "detail": "look well diaries ko follow karo",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.443
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

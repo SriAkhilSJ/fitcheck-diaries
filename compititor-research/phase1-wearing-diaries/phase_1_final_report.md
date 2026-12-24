@@ -11,7 +11,7 @@
 
 | Metric | Result |
 |---|---|
-| **Account successfully researched** | **YES — within public logged-out scope** (profile, bio, links, 24 visible grid items, 18 reels; older 125 posts inaccessible without login; see coverage) |
+| **Account successfully researched** | **YES — within public logged-out scope** (profile, bio, links, 24 visible grid items = 23 own + 1 sister, 18 reels; 126 older own posts inaccessible without login; see coverage) |
 | **Total Reels discovered** | **18** (17 reel posts visible in logged-out grid + 1 older publicly accessible reel `DfojQYwxdpJ` from a prior share) |
 | **Total Reels collected** | **18 / 18** (metadata via yt-dlp + public video downloaded for analysis; video media deleted after frame extraction; reports/frames/transcripts retained) |
 | **Total Reels visually analyzed** | **18 / 18** — WatchReel 0.8.1 extracted **40 keyframes per reel = 720 frames**; OCR on all; analyst reviewed **18 contact sheets** (16 of 40 frames each; 90 keyframes copied to `visual_evidence/key_frames/`). *Sampled frames, not continuous frame-by-frame viewing.* |
@@ -20,8 +20,8 @@
 | **Total individual Reel reports completed** | **18** — `reel_analysis/<reel_id>/REPORT.md` with identification, hook, timestamped timeline, fashion analysis, structure, caption/CTA, audience evidence, editing/audio measurements, evidence & limitations |
 | **Content categories discovered** | **11 primary/overlap categories + 4 additional** — see list below |
 | **Observable recurring patterns** | **7 visual/production, 6 format/structure, 5 caption/packaging, 6 audio/editing, 7 funnel/engagement, 6 content-mix patterns** — see `observed_patterns.md` (associations only; no causal claims) |
-| **Missing or unavailable data** | Views/reach/saves/shares (not public); 125 older posts (login wall); pinned posts; full comments (only 175 sampled of 8,452); DM delivery/click/sales/commission; music attribution for 4 reels; AI label not observed on 5 reels; audience demographics; transcript accuracy varies (some reels have garbled stretches) |
-| **Research coverage percentage** | **100% of reels visible in logged-out recent window (17/17)** and **100% of 18 discovered reels analysed**; visible own posts 23/149 = **15.4%** of all account posts; older 125 posts (84.6%) not observable logged-out → **account-total reel coverage is UNKNOWN/not claimed** |
+| **Missing or unavailable data** | Views/reach/saves/shares (not public); 126 older own posts (login wall); pinned posts; full comments (only 175 sampled of 8,452); DM delivery/click/sales/commission; music attribution for 4 reels; AI label not observed on 5 reels; audience demographics; transcript accuracy varies (some reels have garbled stretches) |
+| **Research coverage percentage** | **100% of reels visible in logged-out recent window (17/17)** and **100% of 18 discovered reels analysed**; visible own posts 23/149 = **15.4%** of all account posts; 126 older own posts (84.6%) not observable logged-out → **account-total reel coverage is UNKNOWN/not claimed** |
 | **Tool failures & limitations** | WatchReel installed & ran on Windows 11 (unsupported officially, worked CPU-only): RapidOCR model download SSL failure fixed by SHA-256-verified manual model fetch; parallel-worker MemoryError on one reel fixed by sequential rerun; `tiny` ASR transcript discarded and replaced with `base`; scene-change cut detector missed outfit swaps on 2 reels; OCR/ASR are drafts; sampled keyframes not continuous; no views data. Full detail in `failed_or_unavailable_reels.md` and `research_coverage_report.md`. |
 
 ---
@@ -102,7 +102,7 @@
 ## 6. Missing / unavailable data (explicit)
 
 - Views, reach, impressions, watch time, saves, shares, profile visits, follows-from-post: **not public**.
-- 125 older posts: behind login wall (not accessed).
+- 126 older own posts (149 − 23 visible own posts; the 24th visible grid item is the sister-account reel): behind login wall (not accessed).
 - Pinned posts: not observable.
 - Full comment lists: only 175 sampled comments (2.1% of 8,452); not representative; usernames deliberately excluded from deliverables.
 - DM automation, delivery/click/conversion, affiliate program, commission, sales: **UNKNOWN**.

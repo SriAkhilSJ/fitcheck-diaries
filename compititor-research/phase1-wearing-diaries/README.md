@@ -1,7 +1,7 @@
 # Phase 1 — @wearing.diaries Instagram Competitor Intelligence Workspace
 
 **Completed:** 2026-12-24 (UTC) · **Platform:** public logged-out Instagram + local video analysis (WatchReel 0.8.1)
-**Scope:** 18 publicly accessible Reels of `@wearing.diaries` (17 visible in the logged-out profile grid, Dec 9–24 2026 + 1 older public reel from Nov 12 2026). Older ~125 posts are behind Instagram's login wall and were not accessed.
+**Scope:** 18 publicly accessible Reels of `@wearing.diaries` (17 visible in the logged-out profile grid, Dec 9–24 2026 + 1 older public reel from Nov 12 2026). **126 older own posts** (149 total − 23 own posts visible; the 24th grid item is a sister-account reel) are behind Instagram's login wall and were not accessed.
 
 ## Start here (for downstream AI agents / Phase 2)
 
@@ -18,6 +18,16 @@
 ```
 phase1-wearing-diaries/
 ├── README.md                          this file
+├── audit/                             24 Dec priority-fix audit + guides
+│   ├── initial_state.md               baseline snapshot before fixes
+│   ├── phase1_priority_fixes.md       what changed + verification
+│   ├── audio_intelligence_architecture.md
+│   ├── elevenlabs_setup.md
+│   ├── reproducibility_guide.md
+│   ├── security_review.md
+│   ├── test_results.md
+│   └── final_audit_report.md
+├── evidence_claims.json               16 machine-validated traceable claims
 ├── competitor_profile.md               deliverable 1 — account intelligence
 ├── reel_inventory.csv                  deliverable 2 — 18-reel inventory
 ├── reel_analysis/
@@ -48,9 +58,25 @@ phase1-wearing-diaries/
 │   ├── profile_grid_items.json         24 logged-out grid items (23 own + 1 LookWell)
 │   ├── queue_status.jsonl              WatchReel run log (exit codes, timings)
 │   └── ytdlp/<id>.json                 sanitised yt-dlp metadata (no comments/thumbnails)
+├── derived/                            additive, regenerated from preserved evidence
+│   ├── timelines/<id>_{audio_evidence.json,timeline.json,timeline.md}  (18 × 3)
+│   └── audio_test/Dgznha8R9YS_local.{json,srt}  real local-media transcription test (media deleted)
 └── scripts/
-    └── build_phase1_reports.py         regenerates REPORT.md, inventories, transcript packs, key-frame copies
+    ├── build_phase1_reports.py         regenerates REPORT.md, inventories, transcript packs, key-frame copies
+    ├── validate_phase1.py              read-only validation (inventory/evidence/arithmetic/claims)
+    └── run_phase1.py                   single entry point (--timelines, --contact-sheets, --input … --audio-provider local)
 ```
+
+## Validation & reproduction (24 Dec 2026)
+
+```powershell
+cd compititor-research\phase1-wearing-diaries
+python scripts\validate_phase1.py                     # read-only; current: PASS (18 reels, 18 reports, 720 frames, 18 sheets, 18 SRT, 16 claims)
+python scripts\run_phase1.py --timelines              # regenerate derived/timelines from preserved WatchReel evidence
+python scripts\run_phase1.py --contact-sheets         # create any missing sheets (existing preserved unless --force-contact-sheets)
+python scripts\run_phase1.py --input reels.csv --audio-provider local   # analyze missing reels with local/free audio provider
+```
+Detailed guide: `audit/reproducibility_guide.md`. Audio provider CLI: `python -m boss_agent.audio_providers --status` (run from `boss-agent/`). Default provider is local/free; ElevenLabs requires `ELEVENLABS_STT_ENABLED=true` + `ELEVENLABS_API_KEY` and never runs silently. **Secrets (`boss-agent/.env`, `boss-agent/state/`) remain local/ignored.**
 
 ## Evidence grounding cheat-sheet (all 18 reels)
 
@@ -73,7 +99,7 @@ Raw WatchReel outputs can be recreated from each URL with WatchReel 0.8.1 (`watc
 
 ## Important limits (do not overclaim)
 
-- Not a full-account archive: 24/149 posts visible logged-out; 125 older posts unreachable without login (not bypassed).
+- Not a full-account archive: 24 grid items visible logged-out (23 own posts + 1 sister-account reel); **126 older own posts** (149 − 23) unreachable without login (not bypassed).
 - No performance analytics: views/reach/retention/saves/shares/clicks/sales are unknown.
 - Monetization is observed at CTA level only; DM automation, affiliate programs, commission and revenue are UNKNOWN.
 - Comment evidence comes from small top-comment samples (175 comments across 16 reels; 2.1% of total comments); no usernames stored in deliverables.

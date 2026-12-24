@@ -1,0 +1,557 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "Dg9o1BGRqKN",
+    "url": "https://www.instagram.com/reel/Dg9o1BGRqKN/",
+    "duration_s": 69.846
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.9,
+      "range_lu": 3.7,
+      "true_peak_dbfs": 2.3
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": false,
+      "speech_segment_count": 33,
+      "speech_total_duration_s": 67.92,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 69.08
+    },
+    "pauses_summary": {
+      "count": 6,
+      "total": 2.21,
+      "longest": {
+        "start": 38.53,
+        "end": 38.98
+      },
+      "by_length": {
+        "0.3-0.7": 6,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 22.22,
+        "end": 24.34,
+        "text": "کیونکہ اس سے face or boxی دکتا ہے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 24.34,
+        "end": 25.86,
+        "text": "یہ ہے Copperhead Beared",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 25.86,
+        "end": 29.42,
+        "text": "Square, oval, or heart face ڈ پر یہ classy ڈ پیچھے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 29.42,
+        "end": 30.88,
+        "text": "Long face ڈ پیچھے اسے avoid ڈ",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 30.88,
+        "end": 33.36,
+        "text": "کیونکہ اس سے face or lamba ڈ ڈ پیچھے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 33.36,
+        "end": 35.56,
+        "text": "اس veered کو Italian veered ڈ پیچھے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 35.56,
+        "end": 37.96,
+        "text": "یہ oval, heart, or diamond face ڈ پیچھے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 37.96,
+        "end": 40.4,
+        "text": "ROYAL ڈ پیچھے اسے نہ رکھیں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 40.4,
+        "end": 42.58,
+        "text": "کیونکہ اس سے face ڈ پیچھے بھاری ڈ پیچھے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 42.58,
+        "end": 43.96,
+        "text": "اسے goate ڈ پیچھے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 43.96,
+        "end": 46.32,
+        "text": "ROUND OR Square Face ڈ پیچھے بڑیہ لکتی ہے",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 3.04,
+      "event": "speech",
+      "detail": "گلت بیرڈ آپ کا پورا لکھہ رہا کر سکتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 3.04,
+      "end": 5.76,
+      "event": "speech",
+      "detail": "دیکھو کون سی بیرڈ آپ کے فیس پر سوڑ کرے گی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 5.76,
+      "end": 8.04,
+      "event": "speech",
+      "detail": "اس بیرڈ کو لائٹسٹبل کہتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 8.04,
+      "end": 11.3,
+      "event": "speech",
+      "detail": "یہ اول, سکوہر اور دیمانٹ فیس پر بڑھیا لکتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 11.3,
+      "end": 13.08,
+      "event": "speech",
+      "detail": "رہانٹ فیس پہلے اسے اووائٹ کریں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 13.08,
+      "end": 15.3,
+      "event": "speech",
+      "detail": "کیوں کہ اسے فیس اور گول لکتا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 15.3,
+      "end": 17.42,
+      "event": "speech",
+      "detail": "اسے شوٹ باکسٹ بیرڈ کہتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 17.42,
+      "end": 20.38,
+      "event": "speech",
+      "detail": "یہ رہانٹ, اول اور ہات فیس پر پورفیکٹ ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 20.38,
+      "end": 22.22,
+      "event": "speech",
+      "detail": "سکوہر فیس پہلے اسے نہ رکھیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 22.22,
+      "end": 24.34,
+      "event": "speech",
+      "detail": "کیونکہ اس سے face or boxی دکتا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.532
+    },
+    {
+      "start": 24.34,
+      "end": 25.86,
+      "event": "speech",
+      "detail": "یہ ہے Copperhead Beared",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.532
+    },
+    {
+      "start": 25.86,
+      "end": 29.42,
+      "event": "speech",
+      "detail": "Square, oval, or heart face ڈ پر یہ classy ڈ پیچھے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.532
+    },
+    {
+      "start": 29.42,
+      "end": 30.88,
+      "event": "speech",
+      "detail": "Long face ڈ پیچھے اسے avoid ڈ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.532
+    },
+    {
+      "start": 30.88,
+      "end": 33.36,
+      "event": "speech",
+      "detail": "کیونکہ اس سے face or lamba ڈ ڈ پیچھے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.532
+    },
+    {
+      "start": 33.36,
+      "end": 35.56,
+      "event": "speech",
+      "detail": "اس veered کو Italian veered ڈ پیچھے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.532
+    },
+    {
+      "start": 35.56,
+      "end": 37.96,
+      "event": "speech",
+      "detail": "یہ oval, heart, or diamond face ڈ پیچھے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.532
+    },
+    {
+      "start": 37.96,
+      "end": 40.4,
+      "event": "speech",
+      "detail": "ROYAL ڈ پیچھے اسے نہ رکھیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.532
+    },
+    {
+      "start": 40.4,
+      "end": 42.58,
+      "event": "speech",
+      "detail": "کیونکہ اس سے face ڈ پیچھے بھاری ڈ پیچھے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.532
+    },
+    {
+      "start": 42.58,
+      "end": 43.96,
+      "event": "speech",
+      "detail": "اسے goate ڈ پیچھے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.532
+    },
+    {
+      "start": 43.96,
+      "end": 46.32,
+      "event": "speech",
+      "detail": "ROUND OR Square Face ڈ پیچھے بڑیہ لکتی ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.532
+    },
+    {
+      "start": 46.32,
+      "end": 47.84,
+      "event": "speech",
+      "detail": "Long face Waale Isay avoid",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    },
+    {
+      "start": 47.84,
+      "end": 49.68,
+      "event": "speech",
+      "detail": "This is Van Dyke",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    },
+    {
+      "start": 49.68,
+      "end": 51.7,
+      "event": "speech",
+      "detail": "Round, oval and square face",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    },
+    {
+      "start": 51.7,
+      "end": 52.62,
+      "event": "speech",
+      "detail": "This is a bold look",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    },
+    {
+      "start": 52.62,
+      "end": 53.32,
+      "event": "speech_pause",
+      "detail": "0.70s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 53.32,
+      "end": 54.86,
+      "event": "speech",
+      "detail": "Hardly a diamond face Waale Isay",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    },
+    {
+      "start": 54.86,
+      "end": 57.02,
+      "event": "speech",
+      "detail": "Because it is chin and pointed",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    },
+    {
+      "start": 57.02,
+      "end": 58.94,
+      "event": "speech",
+      "detail": "This beard is called Balbo",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    },
+    {
+      "start": 58.94,
+      "end": 61.54,
+      "event": "speech",
+      "detail": "Round, oval and square face",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    },
+    {
+      "start": 61.54,
+      "end": 62.74,
+      "event": "speech",
+      "detail": "This is a stylish look",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    },
+    {
+      "start": 62.74,
+      "end": 64.26,
+      "event": "speech",
+      "detail": "Long face Waale Isay avoid",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    },
+    {
+      "start": 64.26,
+      "end": 66.2,
+      "event": "speech",
+      "detail": "Which of your face shape is this?",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    },
+    {
+      "start": 66.2,
+      "end": 66.58,
+      "event": "speech",
+      "detail": "Comment",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    },
+    {
+      "start": 66.58,
+      "end": 67.04,
+      "event": "speech_pause",
+      "detail": "0.46s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 67.04,
+      "end": 69.08,
+      "event": "speech",
+      "detail": "I will tell you this best beard",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.619
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

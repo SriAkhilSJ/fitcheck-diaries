@@ -168,3 +168,10 @@ Prices are seen by the buyer only on the merchant page after clicking the DM lin
 | Tool loop + connector allowlist (all 19 agents) | ✅ built + live-tested (planner → `skills_list` → final) |
 | Wave 2/3 skills (Research, Growth, Commerce, Governance) | 🟡 pending (Product Sourcer / Affiliate Ops tools are wired; skill packs not yet) |
 | Memory of best outputs → prompt examples | ❌ pending |
+
+## Phase 1 research tooling (24 Dec 2026 additions)
+
+- **Competitor Scout tools:** `reel_discovery`, `research_evidence`, `video_extract`, `inspect_frames`, `audio_transcribe`, `save_research_report`, `web_search_fetch` — explicit allowlist implemented in `boss_agent/research_tools.py`; failures logged (`state/tool_failures.log`), no fake success.
+- **Audio providers:** `local` (default/free) / `elevenlabs` (explicit opt-in + key) / `compare` / `auto` — `boss_agent/audio_providers.py`; default never spends money; no silent paid fallback; quota errors no auto-retry.
+- **Derived outputs:** `compititor-research/phase1-wearing-diaries/derived/timelines/` (18 audio evidence + 18 unified timelines JSON + 18 Markdown); validation/repro scripts at `compititor-research/phase1-wearing-diaries/scripts/`.
+- **Optional ElevenLabs hosted MCP:** `opencode.elevenlabs.example.json` (OAuth, not enabled by default; probe 401/OAuth metadata verified; live tool list unverified).

@@ -1,0 +1,229 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "DhP7zZNRBG_",
+    "url": "https://www.instagram.com/reel/DhP7zZNRBG_/",
+    "duration_s": 32.299
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.1,
+      "range_lu": 2.8,
+      "true_peak_dbfs": -1.1
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "small",
+      "language": "hi",
+      "mixed_language": true,
+      "speech_segment_count": 9,
+      "speech_total_duration_s": 30.34,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 31.1
+    },
+    "pauses_summary": {
+      "count": 15,
+      "total": 5.6,
+      "longest": {
+        "start": 22.94,
+        "end": 23.42
+      },
+      "by_length": {
+        "0.3-0.7": 15,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 21.9,
+        "end": 22.74,
+        "text": "अदी और पाटी",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 22.74,
+        "end": 27.02,
+        "text": "सारी जाहिट्टस के लिंक मैने कंफ़ा्ँचाना नहीं दहुट लिंक जाहीट",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 27.02,
+        "end": 28.1,
+        "text": "लिंक चाहीए तो अच्वव।",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 28.1,
+        "end": 28.82,
+        "text": "चाकट",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 28.82,
+        "end": 29.82,
+        "text": "फल ओग करो",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 29.82,
+        "end": 31.1,
+        "text": "वेरिंग डाएरीप",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 9.2,
+      "event": "speech",
+      "detail": "जाकिट के दस टाई, और कुंसी कब पहनो, देनिम, कुलेज के लिए, बोंबर, दोस्तों के साब, ट्रैक जाकिट, ट्रावल के लिए, वासिटी.",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.661
+    },
+    {
+      "start": 9.47,
+      "end": 16.99,
+      "event": "speech",
+      "detail": "college fest, overshirt, casual office, puffer, kadak sardhi, suede, date night, leather,",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.699
+    },
+    {
+      "start": 16.99,
+      "end": 17.45,
+      "event": "speech_pause",
+      "detail": "0.46s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 17.45,
+      "end": 21.87,
+      "event": "speech",
+      "detail": "night out, blazer, interview or office, overcoat, shi...",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.699
+    },
+    {
+      "start": 21.9,
+      "end": 22.74,
+      "event": "speech",
+      "detail": "अदी और पाटी",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.299
+    },
+    {
+      "start": 22.74,
+      "end": 27.02,
+      "event": "speech",
+      "detail": "सारी जाहिट्टस के लिंक मैने कंफ़ा्ँचाना नहीं दहुट लिंक जाहीट",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.299
+    },
+    {
+      "start": 27.02,
+      "end": 28.1,
+      "event": "speech",
+      "detail": "लिंक चाहीए तो अच्वव।",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.299
+    },
+    {
+      "start": 28.1,
+      "end": 28.82,
+      "event": "speech",
+      "detail": "चाकट",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.299
+    },
+    {
+      "start": 28.82,
+      "end": 29.82,
+      "event": "speech",
+      "detail": "फल ओग करो",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.299
+    },
+    {
+      "start": 29.82,
+      "end": 31.1,
+      "event": "speech",
+      "detail": "वेरिंग डाएरीप",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.299
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

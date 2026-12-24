@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "_comment": "OPTIONAL example — copy the mcp.servers.elevenlabs block into your project/global opencode config only if you want the hosted ElevenLabs MCP. Requires OAuth login via `opencode mcp auth elevenlabs` or /mcps; no API key is stored here. The FitCheck audio pipeline does NOT require this MCP (REST provider works independently).",
+  "mcp": {
+    "servers": {
+      "elevenlabs": {
+        "type": "remote",
+        "url": "https://api.elevenlabs.io/v1/mcp"
+      }
+    }
+  }
+}

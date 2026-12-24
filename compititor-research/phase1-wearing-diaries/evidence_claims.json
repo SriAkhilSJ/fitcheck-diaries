@@ -1,0 +1,166 @@
+{
+  "schema": "fitcheck_evidence_claims_v1",
+  "research_date": "2026-12-24",
+  "note": "Structured ledger for key Phase 1 claims. Prose reports remain the full narrative; this ledger demonstrates traceability conventions and is machine-validated by scripts/validate_phase1.py. Unknowns and hypotheses are recorded as such and never promoted to facts.",
+  "claims": [
+    {
+      "id": "C01-account-snapshot",
+      "text": "@wearing.diaries profile showed 98,801 followers, 0 following, 149 posts, bio 'A visual archive of modern dressing...' and 3 external links (YouTube, Facebook, WhatsApp) on 2026-12-24.",
+      "status": "VERIFIED_OBSERVATION", "kind": "observation", "confidence": "high",
+      "source_type": "account_profile", "scope": "account", "reel_id": null, "reel_url": null,
+      "timestamp": "2026-12-24T08:41:00Z", "evidence_file": "visual_evidence/account/profile_page_extract.json",
+      "transcript_ref": null, "frame_ref": null,
+      "notes": "Meta description says 98K followers / 149 posts; header DOM showed 98,801 / 0 following. Snapshot only; counts change."
+    },
+    {
+      "id": "C02-reel-inventory",
+      "text": "18 publicly accessible @wearing.diaries Reels were collected and analysed: 17 visible in the logged-out grid (posts Dec 9-24, 2026) plus DfojQYwxdpJ (Nov 12, 2026).",
+      "status": "VERIFIED_OBSERVATION", "kind": "observation", "confidence": "high",
+      "source_type": "local_inventory", "scope": "account", "reel_id": null, "reel_url": null,
+      "timestamp": "2026-12-24T09:35:00Z", "evidence_file": "reel_inventory.csv",
+      "transcript_ref": null, "frame_ref": null,
+      "notes": "18 unique reel IDs and URLs; 18 REPORT.md + 18 raw WatchReel reports + 18 contact sheets + 18 SRT files exist."
+    },
+    {
+      "id": "C03-coverage-arithmetic",
+      "text": "The 24 logged-out grid items = 23 own posts + 1 sister-account reel; therefore 126 older own posts (149 total - 23 own visible) are not observable without login. Target-account post visibility is 23/149 = 15.4%.",
+      "status": "VERIFIED_OBSERVATION", "kind": "observation", "confidence": "high",
+      "source_type": "local_inventory", "scope": "account", "reel_id": null, "reel_url": null,
+      "timestamp": "2026-12-24T09:35:00Z", "evidence_file": "research_coverage_report.md",
+      "transcript_ref": null, "frame_ref": "visual_evidence/account/profile_page.png",
+      "notes": "Sister reel: https://www.instagram.com/lookwell.diaries/reel/DhFi3uBS3Us/ visible in grid but excluded from @wearing.diaries reel analysis."
+    },
+    {
+      "id": "C04-dfoj-likes-comments",
+      "text": "DfojQYwxdpJ (Winter 5-look lookbook) had 141,041 likes and 1,128 comments at capture; it is the highest-liked reel in the 18-reel dataset.",
+      "status": "VERIFIED_OBSERVATION", "kind": "observation", "confidence": "high",
+      "source_type": "watchreel_report", "scope": "reel", "reel_id": "DfojQYwxdpJ",
+      "reel_url": "https://www.instagram.com/reel/DfojQYwxdpJ/", "timestamp": "2026-12-24T09:55:00Z",
+      "evidence_file": "reel_analysis/DfojQYwxdpJ/REPORT.md",
+      "transcript_ref": "audio_transcripts/DfojQYwxdpJ.srt",
+      "frame_ref": "visual_evidence/key_frames/DfojQYwxdpJ/frame_001_00000.100s.jpg",
+      "notes": "Counts captured 2026-12-24; dynamic public counts. Older than the Dec 9-24 visible window."
+    },
+    {
+      "id": "C05-dfoj-cuts-measurement",
+      "text": "For DfojQYwxdpJ, WatchReel detected 30 cuts (5.59 per 10 s), 180.8 WPM, OCR text on 10% of keyframes, loudness -15.0 LUFS integrated.",
+      "status": "TOOL_DERIVED_ESTIMATE", "kind": "estimate", "confidence": "medium",
+      "source_type": "watchreel_report", "scope": "reel", "reel_id": "DfojQYwxdpJ",
+      "reel_url": "https://www.instagram.com/reel/DfojQYwxdpJ/", "timestamp": "0.0",
+      "evidence_file": "reel_analysis/DfojQYwxdpJ/watchreel/report.json",
+      "transcript_ref": "audio_transcripts/DfojQYwxdpJ_transcript.md",
+      "frame_ref": "visual_evidence/key_frames/DfojQYwxdpJ/frame_001_00000.100s.jpg",
+      "notes": "Machine measurements over 53.662 s; cut count is scene-score based estimate; OCR/ASR are drafts."
+    },
+    {
+      "id": "C06-dhp7z-jacket-cta",
+      "text": "DhP7zZNRBG_ end card shows 'COMMENT \"JACKET\"' (OCR read it around 26.6-31.2 s) and the caption says 'Link chahiye? Comment karo \"JACKET\"'.",
+      "status": "VERIFIED_OBSERVATION", "kind": "observation", "confidence": "high",
+      "source_type": "watchreel_frames", "scope": "reel", "reel_id": "DhP7zZNRBG_",
+      "reel_url": "https://www.instagram.com/reel/DhP7zZNRBG_/", "timestamp": "26.6",
+      "evidence_file": "reel_analysis/DhP7zZNRBG_/REPORT.md",
+      "transcript_ref": "audio_transcripts/DhP7zZNRBG_.srt",
+      "frame_ref": "visual_evidence/contact_sheets/DhP7zZNRBG__contact_sheet.jpg",
+      "notes": "Analyst keyframe review + OCR spans; frame review confirms end-card text. Timestamp is start of OCR span (~26.6-31.2 s)."
+    },
+    {
+      "id": "C07-dhp7z-cut-limitation",
+      "text": "WatchReel's scene-change detector found only 1 cut (at 23.25 s) on DhP7zZNRBG_ while keyframes show roughly ten jacket changes about every 2 s.",
+      "status": "TOOL_DERIVED_ESTIMATE", "kind": "estimate", "confidence": "high",
+      "source_type": "analyst_frame_review", "scope": "reel", "reel_id": "DhP7zZNRBG_",
+      "reel_url": "https://www.instagram.com/reel/DhP7zZNRBG_/", "timestamp": "23.25",
+      "evidence_file": "reel_analysis/DhP7zZNRBG_/REPORT.md",
+      "transcript_ref": null,
+      "frame_ref": "visual_evidence/contact_sheets/DhP7zZNRBG__contact_sheet.jpg",
+      "notes": "Cross-checked raw report reel.cuts and 40 extracted frames; proves cut counts undercount same-background outfit swaps."
+    },
+    {
+      "id": "C08-dhp7z-comment-sample",
+      "text": "In the yt-dlp comment sample for DhP7zZNRBG_, 10 of 12 sampled comments contain 'Jacket'.",
+      "status": "VERIFIED_OBSERVATION", "kind": "observation", "confidence": "medium",
+      "source_type": "instagram_comment_sample", "scope": "reel", "reel_id": "DhP7zZNRBG_",
+      "reel_url": "https://www.instagram.com/reel/DhP7zZNRBG_/", "timestamp": "2026-12-24T09:10:00Z",
+      "evidence_file": "data/reel_metadata.json", "transcript_ref": null, "frame_ref": null,
+      "notes": "Sample of 12 of 1,118 total comments; not representative of all commenters; usernames excluded."
+    },
+    {
+      "id": "C09-dgzn-keyword-ratio",
+      "text": "Dgznha8R9YS had 17,802 likes and 5,046 comments (comment/like ratio about 28.3%) with a 'Comment PANTS for links' CTA and a quoted '\"pants\"' end card.",
+      "status": "TOOL_DERIVED_ESTIMATE", "kind": "estimate", "confidence": "high",
+      "source_type": "watchreel_report", "scope": "reel", "reel_id": "Dgznha8R9YS",
+      "reel_url": "https://www.instagram.com/reel/Dgznha8R9YS/", "timestamp": "19.2",
+      "evidence_file": "reel_analysis/Dgznha8R9YS/REPORT.md",
+      "transcript_ref": "audio_transcripts/Dgznha8R9YS.srt",
+      "frame_ref": "visual_evidence/contact_sheets/Dgznha8R9YS_contact_sheet.jpg",
+      "notes": "Ratio computed from public counts at capture; association only, not proof of causation or sales."
+    },
+    {
+      "id": "C10-dg7-cut-limitation",
+      "text": "Dg7P0xqTlDx detected 1 scene cut (0.43/10 s) despite keyframes showing eight-plus jeans fit swaps on the same model and background.",
+      "status": "TOOL_DERIVED_ESTIMATE", "kind": "estimate", "confidence": "high",
+      "source_type": "analyst_frame_review", "scope": "reel", "reel_id": "Dg7P0xqTlDx",
+      "reel_url": "https://www.instagram.com/reel/Dg7P0xqTlDx/", "timestamp": "0.0",
+      "evidence_file": "reel_analysis/Dg7P0xqTlDx/REPORT.md",
+      "transcript_ref": null,
+      "frame_ref": "visual_evidence/contact_sheets/Dg7P0xqTlDx_contact_sheet.jpg",
+      "notes": "Same-pose swaps are visual observations from keyframes; the cut count is a tool estimate limitation."
+    },
+    {
+      "id": "C11-dhily-asr-quality",
+      "text": "DhILyMnxm7e base ASR transcript contains long garbled stretches; one segment is marked suspect, so claims about its spoken lines must rely on caption/OCR/frames instead.",
+      "status": "TOOL_DERIVED_ESTIMATE", "kind": "estimate", "confidence": "high",
+      "source_type": "watchreel_transcript", "scope": "reel", "reel_id": "DhILyMnxm7e",
+      "reel_url": "https://www.instagram.com/reel/DhILyMnxm7e/", "timestamp": "0.0",
+      "evidence_file": "reel_analysis/DhILyMnxm7e/watchreel/report.json",
+      "transcript_ref": "audio_transcripts/DhILyMnxm7e_transcript.md", "frame_ref": null,
+      "notes": "Quality caveat recorded in REPORT.md and failed_or_unavailable_reels.md; not a factual content claim."
+    },
+    {
+      "id": "C12-dhucc-keyword-sample",
+      "text": "DhUCCkDhMT7 caption/end card asks to comment 'PATCH'; all 9 sampled comments contain 'Patch'.",
+      "status": "VERIFIED_OBSERVATION", "kind": "observation", "confidence": "medium",
+      "source_type": "instagram_comment_sample", "scope": "reel", "reel_id": "DhUCCkDhMT7",
+      "reel_url": "https://www.instagram.com/reel/DhUCCkDhMT7/", "timestamp": "55.0",
+      "evidence_file": "data/reel_metadata.json",
+      "transcript_ref": "audio_transcripts/DhUCCkDhMT7.srt",
+      "frame_ref": "visual_evidence/key_frames/DhUCCkDhMT7/frame_001_00000.100s.jpg",
+      "notes": "Sample of 9 of 18 comments; footage has ASR gibberish 28.7-44.5 s so OCR/frames used there; sample not representative."
+    },
+    {
+      "id": "C13-keyword-association",
+      "text": "Keyword-CTA reels showed higher comment/like ratios (e.g., Dgznha8R9YS 28.3%, DhRdPAnT896 23.9%, DhP7zZNRBG_ 14.8%) than most non-keyword fashion reels (mostly <=~2%) in the 18-reel sample.",
+      "status": "TOOL_DERIVED_ESTIMATE", "kind": "estimate", "confidence": "medium",
+      "source_type": "local_inventory", "scope": "account", "reel_id": null, "reel_url": null,
+      "timestamp": "2026-12-24T09:35:00Z", "evidence_file": "observed_patterns.md",
+      "transcript_ref": null, "frame_ref": null,
+      "notes": "Association in a small non-random sample; confounded by topic/date/length; no causal claim."
+    },
+    {
+      "id": "C14-keyword-hypothesis",
+      "text": "Repeating a single comment keyword in caption, speech and end card may increase comment volume for similar reels — hypothesis to test, not a proven rule.",
+      "status": "HYPOTHESIS", "kind": "hypothesis", "confidence": "low",
+      "source_type": "manual_audit", "scope": "account", "reel_id": null, "reel_url": null,
+      "timestamp": "2026-12-24T09:35:00Z", "evidence_file": "observed_patterns.md",
+      "transcript_ref": null, "frame_ref": null,
+      "notes": "Requires controlled experiment; Phase 2 owns why-it-works analysis."
+    },
+    {
+      "id": "C15-audience-interpretation",
+      "text": "The target audience appears to be Hinglish-speaking young Indian men interested in accessible styling and occasion outfits.",
+      "status": "AI_INTERPRETATION", "kind": "interpretation", "confidence": "low",
+      "source_type": "manual_audit", "scope": "account", "reel_id": null, "reel_url": null,
+      "timestamp": "2026-12-24T09:35:00Z", "evidence_file": "competitor_profile.md",
+      "transcript_ref": null, "frame_ref": null,
+      "notes": "Inferred from captions/themes/tiny comment sample; no audience analytics available."
+    },
+    {
+      "id": "C16-views-unknown",
+      "text": "View counts, reach, impressions, saves and shares are not publicly visible for the 18 Reels — status UNKNOWN.",
+      "status": "UNKNOWN", "kind": "unknown", "confidence": "high",
+      "source_type": "instagram_public_page", "scope": "account", "reel_id": null, "reel_url": null,
+      "timestamp": "2026-12-24T09:35:00Z", "evidence_file": "reel_inventory.csv",
+      "transcript_ref": null, "frame_ref": null,
+      "notes": "yt-dlp returned view_count null; captured counts are likes/comments only."
+    }
+  ]
+}

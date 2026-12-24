@@ -1,0 +1,478 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "DhJneY2TFzr",
+    "url": "https://www.instagram.com/reel/DhJneY2TFzr/",
+    "duration_s": 54.133
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 0.972,
+      "music": 0.028,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.1,
+      "range_lu": 2.5,
+      "true_peak_dbfs": -0.9
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": false,
+      "speech_segment_count": 27,
+      "speech_total_duration_s": 43.66,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 53.66
+    },
+    "pauses_summary": {
+      "count": 1,
+      "total": 1.24,
+      "longest": {
+        "start": 23.78,
+        "end": 25.02
+      },
+      "by_length": {
+        "0.3-0.7": 0,
+        "0.7-1.5": 1,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": true,
+      "classifier_share": 0.028,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 24.36,
+        "end": 25.14,
+        "text": "تست مائیٹس",
+        "reason": "watchreel_suspect"
+      },
+      {
+        "start": 44.88,
+        "end": 48.06,
+        "text": "بدلدو اندر بھی یہی سب جما ہوتا ہے اب ست سچ کومنٹ کرو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 48.06,
+        "end": 49.42,
+        "text": "آپ کتنے دن میں کور بدلتے ہیں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 49.42,
+        "end": 51.08,
+        "text": "تین ساتھ یا یادی نہیں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 51.08,
+        "end": 53.66,
+        "text": "ایسی ٹپس کے لئے لکوال دائریس کو فالو کرو",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 3.68,
+      "event": "speech",
+      "detail": "چہرہ روز دھوتے ہو, پر جس تکیے پے روز 8 گھنٹے چہرہ رکھتے ہو,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 3.82,
+      "end": 5.48,
+      "event": "speech",
+      "detail": "اس کا کور آخری بار کبھ بڑھا تھا,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 5.58,
+      "end": 7.12,
+      "event": "speech",
+      "detail": "سچ بطانا, کتھنے دن ہو گئے,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 7.26,
+      "end": 8.54,
+      "event": "speech",
+      "detail": "اب زرہ زوم کر کے دیکھو,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 8.64,
+      "end": 10.52,
+      "event": "speech",
+      "detail": "رادھ بھر میں تکیے پے کیا جما ہوتا ہے,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 10.6,
+      "end": 13.68,
+      "event": "speech",
+      "detail": "پسینہ, چہرے کا ٹیل اور ہر رادھ جھڑھنے والی دیٹس کے,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 13.68,
+      "end": 14.0,
+      "event": "speech_pause",
+      "detail": "0.32s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 14.0,
+      "end": 15.54,
+      "event": "speech",
+      "detail": "اور ہاں, رادھ کی لارھ بھی,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 15.72,
+      "end": 17.9,
+      "event": "speech",
+      "detail": "اوپر سے لڑکوں کے بالوں اور داری کا ٹیل",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.649
+    },
+    {
+      "start": 17.9,
+      "end": 19.48,
+      "event": "speech",
+      "detail": "اور لڑکیوں کا بچہ ہوا میکہ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 19.48,
+      "end": 21.1,
+      "event": "speech",
+      "detail": "گنام اور نمیوالی اس جگھا پے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 21.1,
+      "end": 22.74,
+      "event": "speech",
+      "detail": "بیکٹیریہ آرام سے بڑھتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 22.74,
+      "end": 24.36,
+      "event": "speech",
+      "detail": "اور اس دیٹسکیم کو کھانے آتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 23.5,
+      "end": 23.5,
+      "event": "audio_transition",
+      "detail": "speech → music",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "boundary_of_audio_regions"
+    },
+    {
+      "start": 23.5,
+      "end": 25.0,
+      "event": "music_region",
+      "detail": "WatchReel classified music (region confidence 0.755)",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium"
+    },
+    {
+      "start": 24.36,
+      "end": 25.14,
+      "event": "speech",
+      "detail": "تست مائیٹس",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": true,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 25.0,
+      "end": 25.0,
+      "event": "audio_transition",
+      "detail": "music → speech",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "boundary_of_audio_regions"
+    },
+    {
+      "start": 25.14,
+      "end": 27.2,
+      "event": "speech",
+      "detail": "جو آلوجی اور چین کی وجہ بن سکتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 27.2,
+      "end": 28.02,
+      "event": "speech",
+      "detail": "اور پھر بہی سب",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 28.02,
+      "end": 28.8,
+      "event": "speech",
+      "detail": "روز رات",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 28.8,
+      "end": 30.0,
+      "event": "speech",
+      "detail": "واپس آپ کے چہرے پے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 30.0,
+      "end": 31.88,
+      "event": "speech",
+      "detail": "ٹیل اور دیٹسکین پوز میں پھسکتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 31.88,
+      "end": 33.12,
+      "event": "speech",
+      "detail": "اور پیمپلز بڑ سکتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 33.12,
+      "end": 33.9,
+      "event": "speech",
+      "detail": "تو روز سیمپل ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 33.9,
+      "end": 34.5,
+      "event": "speech",
+      "detail": "نومل سکین",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 34.5,
+      "end": 35.46,
+      "event": "speech",
+      "detail": "ہفتے میں ایک بہت",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 35.46,
+      "end": 44.4,
+      "event": "speech_pause",
+      "detail": "8.94s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 44.4,
+      "end": 44.88,
+      "event": "speech",
+      "detail": "اویلسکین",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.66
+    },
+    {
+      "start": 44.88,
+      "end": 48.06,
+      "event": "speech",
+      "detail": "بدلدو اندر بھی یہی سب جما ہوتا ہے اب ست سچ کومنٹ کرو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.534
+    },
+    {
+      "start": 48.06,
+      "end": 49.42,
+      "event": "speech",
+      "detail": "آپ کتنے دن میں کور بدلتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.534
+    },
+    {
+      "start": 49.42,
+      "end": 51.08,
+      "event": "speech",
+      "detail": "تین ساتھ یا یادی نہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.534
+    },
+    {
+      "start": 51.08,
+      "end": 53.66,
+      "event": "speech",
+      "detail": "ایسی ٹپس کے لئے لکوال دائریس کو فالو کرو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.534
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}
