@@ -1,0 +1,1720 @@
+{
+  "schema": "fitcheck.phase2.reel_reverse_engineering.v1",
+  "generated_date_utc": "2026-12-24",
+  "scope": "18 publicly accessible @wearing.diaries Reels from Phase 1; no new external data collection",
+  "epistemic_labels": {
+    "VERIFIED": "Direct public snapshot, caption/frame observation in the preserved Phase 1 pack, or exact sampled measurement from preserved evidence. Still bounded by sampler and snapshot limits.",
+    "TOOL ESTIMATE": "Machine-derived estimate from WatchReel/ASR/OCR/scene detection; draft quality, not verbatim truth.",
+    "INTERPRETATION": "Analyst inference about mechanism or positioning; not proven.",
+    "HYPOTHESIS": "Falsifiable statement to test; not a finding.",
+    "UNKNOWN": "Not observable from the preserved public evidence."
+  },
+  "reels": [
+    {
+      "reel_id": "DfojQYwxdpJ",
+      "url": "https://www.instagram.com/reel/DfojQYwxdpJ/",
+      "publication_date_utc": "2026-11-12",
+      "duration_s": 53.662,
+      "snapshot_2026_12_24": {
+        "likes": 141041,
+        "comments": 1128,
+        "comment_like_ratio_pct": 0.8,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Outfit inspiration / winter 5-look lookbook",
+      "format_family": "5-look seasonal lookbook",
+      "hook": {
+        "type": "Question + numbered promise about winter outfits",
+        "visual": "Cropped AI presenter on warm cream with open-palm gesture; black tee and blue jeans flat-lay pieces begin to appear.",
+        "evidence_refs": [
+          "DfojQYwxdpJ @ 0.00–3.80s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Hook / presenter + first flat-lay pieces",
+          "evidence_ref": "DfojQYwxdpJ @ 0.00–3.80s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "First flat-lay-to-model reveal starts (same build-reveal pattern repeats for Looks 1-5)",
+          "evidence_ref": "DfojQYwxdpJ @ 5.80–9.00s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Presenter bridge with tablet/channel page",
+          "evidence_ref": "DfojQYwxdpJ @ 44.00–48.50s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "End-screen recording showing link/chat screen",
+          "evidence_ref": "DfojQYwxdpJ @ 49.20–53.70s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Winter occasion uncertainty plus wanting multiple outfit combinations from a limited wardrobe.",
+      "funnel": {
+        "cta_observed": "No comment-keyword CTA in the sampled beats; caption carries the numbered outfit breakdown; presenter bridge and end-screen recording point to a channel/link surface.",
+        "cta_channels": [
+          "caption",
+          "end-screen recording"
+        ],
+        "target_keyword": null,
+        "comment_sample": "8 of 11 sampled comments are link requests; 175-comment corpus is non-representative.",
+        "delivery_status": "UNKNOWN",
+        "link_evidence": "Flipkart short-link previews are visible in the end-screen recording (49.20–53.70s); the affiliate program, destination, tracking and delivery mechanics are UNKNOWN."
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "Serial flat-lay build then model reveal gives a simple repeated payoff rhythm across five looks."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "The extreme like count is confounded by age: this is the only November reel and had about six weeks longer to accumulate likes than the December window."
+        },
+        {
+          "label": "HYPOTHESIS",
+          "text": "A recurring build-then-reveal template may support completion or saves; views, watch time and saves are unavailable, so this is untested."
+        }
+      ],
+      "cannot_claim": [
+        "No cause for the 141,041 likes",
+        "No view, save, click, sale or commission data",
+        "No proof that the end-screen links converted"
+      ],
+      "what_not_to_copy": [
+        "Do not treat 141,041 likes as a like-for-like benchmark",
+        "Do not copy the exact captions, looks or visuals",
+        "Do not treat screen-recorded third-party links as proof of earnings"
+      ],
+      "fitcheck_adaptation": {
+        "format": "A price-free 3-to-5-look 'one base piece, several budgets-neutral occasions' lookbook with a visible takeaway in the first second.",
+        "hook": "State the occasion and count in Hinglish; avoid promising a body transformation.",
+        "cta": "Use one clear CTA per Reel; if it is a link-intent keyword, rely only on the approved follow-gated DM flow.",
+        "guardrails": [
+          "AI concept visuals labelled on-screen and in caption",
+          "No prices or currency amounts in public content/visuals",
+          "No fake try-on or real-face impersonation",
+          "Disclosure when affiliate/brand material appears"
+        ]
+      },
+      "confidence": "Medium-low for mechanism; high for snapshot counts. Older outlier and sampled frames limit inference.",
+      "limitations": [
+        "Older Nov reel; accumulated likes",
+        "No views/reach/saves/shares",
+        "ASR/OCR are machine drafts",
+        "40 sampled frames, not continuous playback"
+      ]
+    },
+    {
+      "reel_id": "DgueIiyzJXj",
+      "url": "https://www.instagram.com/reel/DgueIiyzJXj/",
+      "publication_date_utc": "2026-12-09",
+      "duration_s": 40.403,
+      "snapshot_2026_12_24": {
+        "likes": 1236,
+        "comments": 23,
+        "comment_like_ratio_pct": 1.86,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Accessory styling guide (watches by outfit/occasion)",
+      "format_family": "Numbered accessory / matching guide",
+      "hook": {
+        "type": "List promise: pair the right watch with each outfit",
+        "visual": "Blurred watch strap motion resolves into watch groups paired with outfit/occasion cards.",
+        "evidence_refs": [
+          "DgueIiyzJXj @ 0.10–5.40s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Watch-type hook with cards",
+          "evidence_ref": "DgueIiyzJXj @ 0.10–5.40s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "First watch-type group paired with occasion/outfit cards (later groups repeat)",
+          "evidence_ref": "DgueIiyzJXj @ 5.40–10.10s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Smartwatch screen ending",
+          "evidence_ref": "DgueIiyzJXj @ 37.60–40.40s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Uncertainty about which watch type matches a given outfit or occasion, plus demand for product links.",
+      "funnel": {
+        "cta_observed": "Caption lists watch types; no comment keyword or keyword end card observed in the sampled beats, yet sampled comments ask for links and watch types.",
+        "cta_channels": [
+          "caption"
+        ],
+        "target_keyword": null,
+        "comment_sample": "7 of 11 sampled comments are link requests; also a watch-type question and a question about how the AI voiceover is made.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "Dense watch-type and outfit cards form a saveable reference sheet, but accessories are adjacent to the account's core outfit content."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "Link requests appeared even without a visible comment keyword, suggesting audience expectations formed elsewhere on the account."
+        }
+      ],
+      "cannot_claim": [
+        "No causal explanation for the lower like count among fashion reels",
+        "No proof link requests led to deliveries or clicks"
+      ],
+      "what_not_to_copy": [
+        "Do not assume a generic accessory catalogue will match outfit-led demand",
+        "Do not reproduce dense unreadable text cards"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Only use an accessory as a supporting detail inside an outfit or product story, not as a standalone volume pillar yet.",
+        "hook": "Lead with the outfit problem before naming the accessory.",
+        "cta": "Use an explicit, single CTA so link demand is routed through the approved DM path.",
+        "guardrails": [
+          "No prices",
+          "AI concept visuals labelled",
+          "No fake product claims",
+          "No medical or earnings promises"
+        ]
+      },
+      "confidence": "Low-medium; single reel and no views. Commentary about AI voiceover is a content-demand signal, not a production instruction.",
+      "limitations": [
+        "Single reel",
+        "Mixed-language ASR errors",
+        "Small comment sample",
+        "No view/save/click data"
+      ]
+    },
+    {
+      "reel_id": "DgxC4Onx5cY",
+      "url": "https://www.instagram.com/reel/DgxC4Onx5cY/",
+      "publication_date_utc": "2026-12-10",
+      "duration_s": 70.635,
+      "snapshot_2026_12_24": {
+        "likes": 1589,
+        "comments": 30,
+        "comment_like_ratio_pct": 1.89,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Seasonal New Year party 5-look edit (alternate cut)",
+      "format_family": "5-look seasonal lookbook",
+      "hook": {
+        "type": "Countdown/photo tension with negative example",
+        "visual": "Plaid-shirt AI model on a purple-orange party background with '31 DECEMBER' and '11:59 PM' text; then five looks with garment callouts.",
+        "evidence_refs": [
+          "DgxC4Onx5cY @ 0.10–4.50s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Countdown hook",
+          "evidence_ref": "DgxC4Onx5cY @ 0.10–4.50s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "5-look setup",
+          "evidence_ref": "DgxC4Onx5cY @ 9.20–14.20s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Look 2 negative-example tip",
+          "evidence_ref": "DgxC4Onx5cY @ 24.30–30.00s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Tip card + comment/share/follow CTA",
+          "evidence_ref": "DgxC4Onx5cY @ 59.20–70.60s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "What to wear for New Year party photos and the fear of picking the wrong party outfit.",
+      "funnel": {
+        "cta_observed": "End-card asks viewers to comment which look, send the reel to a friend, and check back; no link keyword.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card",
+          "spoken/overlay"
+        ],
+        "target_keyword": null,
+        "comment_sample": "7 of 12 sampled comments are link requests, plus age/representation/occasion reactions.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "Deadline framing (31 December, 11:59 PM) gives an immediate occasion reason to watch and save."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "At 70.6 s with 90% OCR-text keyframes, the edit carries heavy graphic load; the second New Year cut was shorter and drew more likes/comments, but date, order, topic and edit differ."
+        }
+      ],
+      "cannot_claim": [
+        "A shorter edit caused the other variant's higher engagement",
+        "No view or share data"
+      ],
+      "what_not_to_copy": [
+        "Do not conclude that 70 s or dense graphics are bad from one pair",
+        "Do not copy the exact party looks or copyrighted audio"
+      ],
+      "fitcheck_adaptation": {
+        "format": "If used near an occasion, test a tighter 35-50 s occasion edit against a longer lookbook in a later experiment.",
+        "hook": "Use one occasion question and one clear promise; avoid shaming a garment choice.",
+        "cta": "Single CTA, not comment + share + follow all at once unless testing CTA clutter later.",
+        "guardrails": [
+          "No prices",
+          "AI concept labelled",
+          "Licensed/approved audio only",
+          "Disclosure where required"
+        ]
+      },
+      "confidence": "Low-medium; a single alternate seasonal edit confounded with date and order.",
+      "limitations": [
+        "No causal comparison",
+        "ASR garbled in places",
+        "Small comment sample",
+        "Seasonal timing not tested"
+      ]
+    },
+    {
+      "reel_id": "Dgznha8R9YS",
+      "url": "https://www.instagram.com/reel/Dgznha8R9YS/",
+      "publication_date_utc": "2026-12-11",
+      "duration_s": 19.9,
+      "snapshot_2026_12_24": {
+        "likes": 17802,
+        "comments": 5046,
+        "comment_like_ratio_pct": 28.35,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Pants fit spotlight + keyword CTA",
+      "format_family": "Short single-topic fit spotlight",
+      "hook": {
+        "type": "Problem/solution promise plus flash visual",
+        "visual": "Black pant leg swings across cream; cut to AI model in black shirt and baggy grey jeans; presenter appears with pants racks.",
+        "evidence_refs": [
+          "Dgznha8R9YS @ 0.00–1.50s",
+          "Dgznha8R9YS @ 1.50–4.80s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Flash visual hook",
+          "evidence_ref": "Dgznha8R9YS @ 0.00–1.50s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Too-baggy vs too-skinny problem framing",
+          "evidence_ref": "Dgznha8R9YS @ 1.50–4.80s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Presenter beat with pants racks",
+          "evidence_ref": "Dgznha8R9YS @ 4.80–6.40s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Straight/relaxed jeans and trouser examples",
+          "evidence_ref": "Dgznha8R9YS @ 8.00–11.00s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "'Comment pants' CTA and quoted keyword end card",
+          "evidence_ref": "Dgznha8R9YS @ 17.10–19.30s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Finding pants that are neither too baggy nor too skinny, and getting links to the shown fits.",
+      "funnel": {
+        "cta_observed": "Caption, spoken CTA and end card ask viewers to comment PANTS for links.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card",
+          "spoken"
+        ],
+        "target_keyword": "PANTS",
+        "comment_sample": "10 of 12 sampled comments contain Pants; sample is 12 of 5,046 total comments.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "The shortest reel in the set (19.9 s) pairs a narrow wardrobe problem with a low-effort keyword action."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "Keyword repetition across caption, voice and end card, plus concrete fit categories, may reduce the effort needed to comment; causal effect is untested."
+        },
+        {
+          "label": "HYPOTHESIS",
+          "text": "A single-problem, ~20-25 s fit reel with one keyword CTA will produce more comments than a save-only CTA on the same body."
+        }
+      ],
+      "cannot_claim": [
+        "Comments are purchase intent, deliveries, clicks or sales",
+        "Keyword CTA caused the like count",
+        "No proof links were sent"
+      ],
+      "what_not_to_copy": [
+        "Do not copy 'PANTS' wording or visuals",
+        "Do not repeat generic 'link DM mein' promises unless the approved follow-gate flow is live",
+        "Do not treat keyword volume as a business result"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Short single-problem fit spotlight (20-25 s) built from selected product categories.",
+        "hook": "Name a specific fit frustration in one line over a garment motion.",
+        "cta": "Test one garment-specific keyword; the only automatic response is the approved one-reply DONE follow-gate flow.",
+        "guardrails": [
+          "No prices in public content",
+          "AI concept visuals labelled",
+          "No fake try-on",
+          "Affiliate disclosure in caption and on-screen for required duration",
+          "One private reply with a single DONE button; links only after follow check; STOP/DELETE opt-out; ordinary DMs ignored"
+        ]
+      },
+      "confidence": "Medium for observed association; low for causation. Comment sample is 0.24% of comments.",
+      "limitations": [
+        "Tiny comment sample",
+        "No DM/click/sales data",
+        "Short-form confounded with topic and CTA",
+        "One snapshot"
+      ]
+    },
+    {
+      "reel_id": "Dg2JeeORkXk",
+      "url": "https://www.instagram.com/reel/Dg2JeeORkXk/",
+      "publication_date_utc": "2026-12-12",
+      "duration_s": 52.64,
+      "snapshot_2026_12_24": {
+        "likes": 2784,
+        "comments": 109,
+        "comment_like_ratio_pct": 3.92,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Seasonal New Year party 5-look edit (men's)",
+      "format_family": "5-look seasonal lookbook",
+      "hook": {
+        "type": "Negative hook + numbered promise",
+        "visual": "Five-model party poster inside a HAPPY NEW YEAR frame; bold 'YE MAT PEHENNA' overlay, then '5 OUTFITS'.",
+        "evidence_refs": [
+          "Dg2JeeORkXk @ 0.00–2.40s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Negative poster hook and 5-outfit title",
+          "evidence_ref": "Dg2JeeORkXk @ 0.00–2.40s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Five occasion looks with garment callout cards",
+          "evidence_ref": "Dg2JeeORkXk @ 3.70–8.50s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Comment/share/follow end collage",
+          "evidence_ref": "Dg2JeeORkXk @ 44.10–52.60s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "What to wear to different New Year occasions (house party, dinner date, rooftop, family dinner, club) without choosing a wrong outfit.",
+      "funnel": {
+        "cta_observed": "Comment which outfit, share with a friend, follow; no link keyword in the observed CTA.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card",
+          "spoken"
+        ],
+        "target_keyword": null,
+        "comment_sample": "10 of 12 sampled comments are link requests even though the caption did not clearly prescribe a link keyword.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "One poster shows five distinct occasion outfits immediately; bright per-look backgrounds separate each idea."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "This cut is 52.6 s versus the 70.6 s alternate, with higher likes and comments; order on the grid, posting date, look set and graphics differ, so no single cause is identifiable."
+        },
+        {
+          "label": "HYPOTHESIS",
+          "text": "Link requests can appear without an explicit keyword CTA; adding one clear CTA may route that intent through a single controlled path."
+        }
+      ],
+      "cannot_claim": [
+        "No proof the negative hook caused higher engagement",
+        "No proof link requests were fulfilled"
+      ],
+      "what_not_to_copy": [
+        "Do not copy mock 'don't wear' ridicule",
+        "Do not treat the alternate edit as a controlled A/B",
+        "Do not use unlicensed music or exact visuals"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Occasion-based five-look lookbook with one base outfit repeated across occasions; use selected product categories.",
+        "hook": "Question plus count, with a respectful contrast instead of a negative poster.",
+        "cta": "One CTA; if link-intent, use a specific keyword and approved follow-gate DM.",
+        "guardrails": [
+          "Zero prices in public content",
+          "AI concept visuals labelled",
+          "No fake try-on",
+          "Disclosure when required",
+          "Owner approval before publish"
+        ]
+      },
+      "confidence": "Medium for observed content; low for causality.",
+      "limitations": [
+        "Confounded with date and alternate edit",
+        "No views",
+        "Small comment sample",
+        "Seasonal timing is a single observation"
+      ]
+    },
+    {
+      "reel_id": "Dg36Xx4TAgY",
+      "url": "https://www.instagram.com/reel/Dg36Xx4TAgY/",
+      "publication_date_utc": "2026-12-13",
+      "duration_s": 70.805,
+      "snapshot_2026_12_24": {
+        "likes": 456,
+        "comments": 3,
+        "comment_like_ratio_pct": 0.66,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Seasonal New Year 5-look edit (women's experiment)",
+      "format_family": "5-look seasonal lookbook (women's experiment)",
+      "hook": {
+        "type": "Relatable wardrobe problem with a countdown",
+        "visual": "Illustrated open wardrobe packed with women's clothes; 'ALMARI FULL' text; later five women's occasion looks.",
+        "evidence_refs": [
+          "Dg36Xx4TAgY @ 0.10–4.30s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Wardrobe-full hook",
+          "evidence_ref": "Dg36Xx4TAgY @ 0.10–4.30s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "5-look setup",
+          "evidence_ref": "Dg36Xx4TAgY @ 6.80–13.00s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Looks 1-5 with callouts and tip",
+          "evidence_ref": "Dg36Xx4TAgY @ 16.40–21.00s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Comment/share/follow end card",
+          "evidence_ref": "Dg36Xx4TAgY @ 63.00–70.80s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Women's New Year occasion dressing; served to an audience that had been shown men's fashion around it.",
+      "funnel": {
+        "cta_observed": "Comment which look, share to a brother/friend, follow; no link keyword.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card"
+        ],
+        "target_keyword": null,
+        "comment_sample": "Only 1 comment captured in the metadata sample; no reliable pattern.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "This is the only women's reel among 18 on a men's-focused account and had the lowest likes among fashion reels in this snapshot."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "One observation cannot establish audience rejection or a causal position on women's content; it is off the men's positioning tested elsewhere."
+        }
+      ],
+      "cannot_claim": [
+        "Women's content caused low engagement",
+        "No audience-gender analytics exist"
+      ],
+      "what_not_to_copy": [
+        "Do not add a women's content lane based on this single off-position test",
+        "Do not infer audience demographics from one reel"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Keep FitCheck's core men's 18-35 positioning; any women's-adjacent styling is out of scope for this cycle.",
+        "hook": "Not a priority template.",
+        "cta": "Not a priority CTA test.",
+        "guardrails": [
+          "No audience assumptions beyond evidence",
+          "Zero prices",
+          "AI concept labelled if ever used"
+        ]
+      },
+      "confidence": "Low; single off-position reel, tiny comment sample.",
+      "limitations": [
+        "Single observation",
+        "No demographics",
+        "Severe confound with account positioning and topic"
+      ]
+    },
+    {
+      "reel_id": "Dg7P0xqTlDx",
+      "url": "https://www.instagram.com/reel/Dg7P0xqTlDx/",
+      "publication_date_utc": "2026-12-14",
+      "duration_s": 23.034,
+      "snapshot_2026_12_24": {
+        "likes": 8822,
+        "comments": 174,
+        "comment_like_ratio_pct": 1.97,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Trend-based styling verdict list (jeans fits IN/OUT)",
+      "format_family": "Verdict listicle / rapid-swap",
+      "hook": {
+        "type": "Trend verdict question",
+        "visual": "Single AI model in white tee and jeans beneath bold 'JEANS FITS'; fit names and red/green verdict backgrounds swap quickly.",
+        "evidence_refs": [
+          "Dg7P0xqTlDx @ 0.00–3.50s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Jeans-fit verdict hook (OUT examples)",
+          "evidence_ref": "Dg7P0xqTlDx @ 0.00–3.50s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "First IN-fit rapid swaps",
+          "evidence_ref": "Dg7P0xqTlDx @ 6.20–9.60s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Favourite-fit comment prompt and follow end card",
+          "evidence_ref": "Dg7P0xqTlDx @ 18.20–23.00s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Confusion about which jeans fits are currently considered in or out, and wanting a quick visual reference.",
+      "funnel": {
+        "cta_observed": "End card asks for the viewer's favourite and follow; no specific link keyword in caption/end card.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card",
+          "spoken"
+        ],
+        "target_keyword": null,
+        "comment_sample": "Sampled comments name fit preferences (cargo, relaxed, bootcut, wide leg) and a few ask for links.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "One static base outfit plus jeans swaps and an always-on-screen fit label makes the verdict easy to follow with sound off."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "The 23 s length and 100% OCR-keyframe share concentrate the payload; likes are high but comment/like ratio is much lower than keyword-CTA reels."
+        },
+        {
+          "label": "TOOL ESTIMATE",
+          "text": "WatchReel detected 1 scene cut while sampled keyframes show 8+ jeans swaps; the cut metric undercounts same-pose swaps."
+        }
+      ],
+      "cannot_claim": [
+        "That the verdict format caused likes",
+        "That all these fits are objectively in/out",
+        "No views or reach data"
+      ],
+      "what_not_to_copy": [
+        "Do not present subjective trend verdicts as universal rules",
+        "Do not use body-shaming language about fits",
+        "Do not rely on scene-cut counts to measure swap pace"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Rapid-swap verdict/guide with one base outfit; frame rules as styling opinions that work for specific proportions, not insults.",
+        "hook": "One question plus a count; keep text on-screen for sound-off viewing.",
+        "cta": "Either a favourite prompt or one keyword CTA; do not stack multiple asks.",
+        "guardrails": [
+          "No prices",
+          "AI concept visuals labelled",
+          "No fake real-person try-on",
+          "Music/audio must be approved"
+        ]
+      },
+      "confidence": "Medium for visual pattern; low for mechanism. Confounded with topic/trend and short length.",
+      "limitations": [
+        "Cut detector undercount",
+        "No views",
+        "Subjective trend framing",
+        "Small comment sample"
+      ]
+    },
+    {
+      "reel_id": "Dg9o1BGRqKN",
+      "url": "https://www.instagram.com/reel/Dg9o1BGRqKN/",
+      "publication_date_utc": "2026-12-15",
+      "duration_s": 69.846,
+      "snapshot_2026_12_24": {
+        "likes": 1469,
+        "comments": 59,
+        "comment_like_ratio_pct": 4.02,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Grooming / styling guide (beard styles by face shape)",
+      "format_family": "Numbered grooming guide",
+      "hook": {
+        "type": "Benefit promise with a negative visual",
+        "visual": "Cropped torso with 'Doesn't Look Good' badge; portrait cards for beard styles arranged by face shape.",
+        "evidence_refs": [
+          "Dg9o1BGRqKN @ 0.10–6.00s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Negative/benefit hook",
+          "evidence_ref": "Dg9o1BGRqKN @ 0.10–6.00s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Beard-by-face-shape cards",
+          "evidence_ref": "Dg9o1BGRqKN @ 9.80–15.50s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Presenter close and comment prompt",
+          "evidence_ref": "Dg9o1BGRqKN @ 57.90–69.80s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Which beard style suits the viewer's face shape; viewers self-identify in comments.",
+      "funnel": {
+        "cta_observed": "Caption and spoken prompt ask viewers to comment their face shape; no keyword end card observed.",
+        "cta_channels": [
+          "caption",
+          "spoken"
+        ],
+        "target_keyword": null,
+        "comment_sample": "Sampled comments are face-shape replies (oval, round, diamond, oblong, etc.) and emojis, matching the prompt.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "A self-identification prompt gives viewers an easy, personal reason to comment; it had the highest comment/like ratio among non-keyword reels in this set."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "69.8 s with dense dark-card portraits is a long, high-effort format; it sits adjacent to style but outside core outfit content."
+        }
+      ],
+      "cannot_claim": [
+        "That face-shape card advice is expert-validated",
+        "That interactive prompts cause more comments",
+        "No view data"
+      ],
+      "what_not_to_copy": [
+        "Do not give unverified grooming/medical claims",
+        "Do not treat subjective face-shape advice as fact",
+        "Do not make it a primary pillar without a dedicated test"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Borrow only the self-identification comment prompt for styling/body-proportion content, not the grooming vertical.",
+        "hook": "Use a respectful, personal question tied to styling.",
+        "cta": "A comment prompt can be the single CTA without offering links.",
+        "guardrails": [
+          "No medical claims",
+          "No prices",
+          "AI concept labelled",
+          "No body-shaming"
+        ]
+      },
+      "confidence": "Low-medium; single grooming reel; comment sample small.",
+      "limitations": [
+        "Single reel off core outfit lane",
+        "OCR/ASR drafts",
+        "No views",
+        "No commenter demographics"
+      ]
+    },
+    {
+      "reel_id": "DhAdvzwxxL3",
+      "url": "https://www.instagram.com/reel/DhAdvzwxxL3/",
+      "publication_date_utc": "2026-12-16",
+      "duration_s": 63.6,
+      "snapshot_2026_12_24": {
+        "likes": 29267,
+        "comments": 62,
+        "comment_like_ratio_pct": 0.21,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Styling tips / fashion mistakes (how to look taller)",
+      "format_family": "Rule / mistake explainer",
+      "hook": {
+        "type": "Problem question about short height and styling",
+        "visual": "Small AI model in white tee/black trousers on cream; then side-by-side comparisons with red X over baggy jeans and green check over straight jeans.",
+        "evidence_refs": [
+          "DhAdvzwxxL3 @ 0.00–3.80s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Problem hook with comparison models",
+          "evidence_ref": "DhAdvzwxxL3 @ 0.00–3.80s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Rule demos with red circles/X and green checks",
+          "evidence_ref": "DhAdvzwxxL3 @ 6.20–15.60s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Footwear rule and recap",
+          "evidence_ref": "DhAdvzwxxL3 @ 40.20–46.00s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Follow/share end screen",
+          "evidence_ref": "DhAdvzwxxL3 @ 48.00–63.60s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Feeling short or wanting a taller-looking silhouette without knowing which fit, stripes and shoes help or hurt.",
+      "funnel": {
+        "cta_observed": "Follow/share CTA at the end; no comment keyword. Caption lists rules; sampled comments also include critical remarks and link requests.",
+        "cta_channels": [
+          "caption",
+          "spoken end CTA"
+        ],
+        "target_keyword": null,
+        "comment_sample": "62 total comments; 6 of 12 sampled are link requests, with some critical/negative remarks on the advice.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "A concrete, insecure problem plus visual X/check rules is easy to understand and save, consistent with high likes and low comments."
+        },
+        {
+          "label": "HYPOTHESIS",
+          "text": "Rule/mistake explainers with X/check visual pairs may earn more likes per comment than keyword-CTA product reels, but no reach metric is available to separate distribution from reaction."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "The reel includes a creator dashboard recording with an on-screen 'views' claim; that claim is not independently verified and must not be reused as proof."
+        }
+      ],
+      "cannot_claim": [
+        "29,267 likes mean high reach or retention",
+        "Advice is universally correct",
+        "Dashboard view claim is verified",
+        "No proof X/check visuals caused likes"
+      ],
+      "what_not_to_copy": [
+        "Do not copy 'short height' shaming or absolute body claims",
+        "Do not show unverified dashboard screenshots as social proof",
+        "Do not use end-screen recordings with private account data"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Rule/mistake explainer with 3 points, X/check comparisons and a respectful 'styling for proportion' frame.",
+        "hook": "Problem question in the first second plus a count.",
+        "cta": "Save or follow single CTA; if keyword CTA is needed, use approved DM flow.",
+        "guardrails": [
+          "No prices",
+          "AI concept visuals labelled",
+          "No fake real-person try-on",
+          "No unverified screenshots",
+          "Owner approval"
+        ]
+      },
+      "confidence": "Medium for observed association (high likes, low comments); low for cause or reach.",
+      "limitations": [
+        "No view/reach data",
+        "Only 62 comments; 12 sampled",
+        "Confounded with topic, length and CTA",
+        "ASR gaps"
+      ]
+    },
+    {
+      "reel_id": "DhC6yqxBxLo",
+      "url": "https://www.instagram.com/reel/DhC6yqxBxLo/",
+      "publication_date_utc": "2026-12-17",
+      "duration_s": 56.843,
+      "snapshot_2026_12_24": {
+        "likes": 4552,
+        "comments": 211,
+        "comment_like_ratio_pct": 4.64,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "3 jeans every man should own + 'Comment link' CTA",
+      "format_family": "Numbered product listicle",
+      "hook": {
+        "type": "Relatable shirt-jeans problem with a visual question mark",
+        "visual": "Motion-blurred green-shirt AI model then model holding blue jeans and plaid shirt beside a red hand-drawn question mark.",
+        "evidence_refs": [
+          "DhC6yqxBxLo @ 0.00–3.90s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Relatable question-mark hook",
+          "evidence_ref": "DhC6yqxBxLo @ 0.00–3.90s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Washed-black, light-blue and beige jeans entries",
+          "evidence_ref": "DhC6yqxBxLo @ 17.50–21.40s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Presenter holds 'Comment link' card",
+          "evidence_ref": "DhC6yqxBxLo @ 46.80–56.80s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Which colour jeans to pair with a shirt and where to get the shown jeans.",
+      "funnel": {
+        "cta_observed": "End-card and caption ask viewers to comment 'link'; no specific garment keyword.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card"
+        ],
+        "target_keyword": "link",
+        "comment_sample": "10 of 12 sampled comments contain 'Link'; the metadata sample is tiny relative to 211 total.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "Three concrete wash options reduce choice overload, and the generic 'Comment link' card is a low-friction action."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "It had fewer likes than the PANTS/JACKET keyword reels but 211 comments, consistent with keyword CTA volume without proving cause."
+        }
+      ],
+      "cannot_claim": [
+        "No proof links were delivered",
+        "No clicks, sales or commission",
+        "Tail of ASR is garbled and not used as evidence"
+      ],
+      "what_not_to_copy": [
+        "Do not copy generic 'link' CTA if a specific keyword gives cleaner intent measurement",
+        "Do not imply all viewers should own the same three jeans"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Three-option product listicle built on one verified base product plus outfit pairings; AI visuals must be generic concepts, not fake real-product try-on.",
+        "hook": "A specific 'which colour with which shirt' problem.",
+        "cta": "Prefer a specific garment keyword over generic 'link' (to be tested in a later cycle).",
+        "guardrails": [
+          "No prices in content",
+          "Approved product facts only",
+          "AI concept labelled",
+          "No fake try-on",
+          "Follow-gated DM"
+        ]
+      },
+      "confidence": "Medium for observed CTA association; low for cause.",
+      "limitations": [
+        "Small comment sample",
+        "Tail ASR garbled",
+        "No DM/click data",
+        "One reel per keyword style"
+      ]
+    },
+    {
+      "reel_id": "DhILyMnxm7e",
+      "url": "https://www.instagram.com/reel/DhILyMnxm7e/",
+      "publication_date_utc": "2026-12-19",
+      "duration_s": 76.672,
+      "snapshot_2026_12_24": {
+        "likes": 8428,
+        "comments": 20,
+        "comment_like_ratio_pct": 0.24,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Wedding styling mistakes (short height / ethnic wear)",
+      "format_family": "Rule / mistake explainer",
+      "hook": {
+        "type": "Problem/occasion plus '5 mistakes' promise",
+        "visual": "First sampled frames are blank cream/blurred motion; presenter with agenda list appears later, followed by cream sherwani and comparison visuals.",
+        "evidence_refs": [
+          "DhILyMnxm7e @ 0.00–5.80s",
+          "DhILyMnxm7e @ 8.80–15.80s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Blank/blurred cold open (no garment in sampled frames)",
+          "evidence_ref": "DhILyMnxm7e @ 0.00–5.80s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Presenter agenda with 5 points",
+          "evidence_ref": "DhILyMnxm7e @ 8.80–15.80s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Mistake-by-mistake demos",
+          "evidence_ref": "DhILyMnxm7e @ 17.60–23.30s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Payoff comparison and comment/save prompt",
+          "evidence_ref": "DhILyMnxm7e @ 65.80–76.60s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Styling wedding/ethnic outfits when short, avoiding fit and proportion mistakes that show up in photos.",
+      "funnel": {
+        "cta_observed": "Late comment prompt ('Which side looks better?') and save prompt; no keyword CTA.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card",
+          "spoken"
+        ],
+        "target_keyword": null,
+        "comment_sample": "20 total comments; sample includes height questions/self-identification, not link requests.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "Wedding styling is high-stakes and save-worthy; a five-point checklist addresses a specific occasion problem."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "The 76.7 s runtime, sparse OCR and 5.8 s cold open in sampled frames make the opening less direct than other reels; engagement is like-heavy and comment-light."
+        },
+        {
+          "label": "TOOL ESTIMATE",
+          "text": "ASR is notably poor in stretches and OCR share is 0.10; visual/caption evidence is more reliable than the transcript here."
+        }
+      ],
+      "cannot_claim": [
+        "No proof the cold open lowered performance",
+        "No proof the payoff frame is a real comparison",
+        "No view/retention data"
+      ],
+      "what_not_to_copy": [
+        "Do not copy a blank cold open",
+        "Do not use borrowed/credited comparison clips without rights",
+        "Do not frame height as a defect"
+      ],
+      "fitcheck_adaptation": {
+        "format": "A 40-55 s occasion-mistakes checklist with visual payoff in the first second and 3-5 concrete fixes.",
+        "hook": "Occasion + count + visible garment or comparison in frame 1.",
+        "cta": "One save/comment prompt; test one variable at a time.",
+        "guardrails": [
+          "No prices",
+          "AI concept labelled",
+          "Respectful body language",
+          "No fake before/after or fake try-on",
+          "No borrowed clips without permission"
+        ]
+      },
+      "confidence": "Medium for observed like-heavy/comment-light pattern; low for mechanism.",
+      "limitations": [
+        "Poor ASR stretches",
+        "Low OCR share",
+        "No views",
+        "Only 20 comments",
+        "Long duration confounded"
+      ]
+    },
+    {
+      "reel_id": "DhJneY2TFzr",
+      "url": "https://www.instagram.com/reel/DhJneY2TFzr/",
+      "publication_date_utc": "2026-12-20",
+      "duration_s": 54.133,
+      "snapshot_2026_12_24": {
+        "likes": 362,
+        "comments": 0,
+        "comment_like_ratio_pct": 0.0,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Hygiene / pillow-cover explainer (cross-promo @lookwell.diaries)",
+      "format_family": "Hygiene cross-promo explainer",
+      "hook": {
+        "type": "Personal hygiene question",
+        "visual": "Bubble gradient with 'chehra roz' text; sleeping man on a pillow with '1 GHANTE' label; cute pastel illustrations.",
+        "evidence_refs": [
+          "DhJneY2TFzr @ 0.10–5.50s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Pillow hygiene question hook",
+          "evidence_ref": "DhJneY2TFzr @ 0.10–5.50s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Anatomy/accumulation explanation",
+          "evidence_ref": "DhJneY2TFzr @ 7.20–15.80s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Change-frequency guide starts",
+          "evidence_ref": "DhJneY2TFzr @ 34.40–44.80s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "LookWell Diaries cross-promo end card",
+          "evidence_ref": "DhJneY2TFzr @ 52.40–54.10s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "How often to change a pillow cover and what accumulates on it.",
+      "funnel": {
+        "cta_observed": "Comment prompt and 'Follow LookWell Diaries' end card; no link keyword in observed beats.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card",
+          "spoken"
+        ],
+        "target_keyword": null,
+        "comment_sample": "0 comments captured in metadata sample; no comment evidence.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "This is a LookWell sister-account cross-promo on the fashion account; it had 362 likes and 0 comments, among the bottom five like counts."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "The single observation is consistent with off-niche content on this account, but topic/date/format/account are confounded."
+        }
+      ],
+      "cannot_claim": [
+        "Hygiene content caused low engagement",
+        "Creator health facts are medically verified",
+        "No view data"
+      ],
+      "what_not_to_copy": [
+        "Do not build hygiene content for FitCheck",
+        "Do not repeat unverified health claims",
+        "Do not copy the pastel sister-account template"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Exclude from FitCheck's 30-day test slate; note as competitor cross-promo only.",
+        "hook": "Not applicable.",
+        "cta": "Not applicable.",
+        "guardrails": [
+          "No medical/health claims",
+          "No off-niche content"
+        ]
+      },
+      "confidence": "Low; single off-niche reel, 0 comments, no views.",
+      "limitations": [
+        "Off-niche",
+        "0 comments",
+        "Health claims unverified",
+        "AI label/music not observed"
+      ]
+    },
+    {
+      "reel_id": "DhKzBhMxjKv",
+      "url": "https://www.instagram.com/reel/DhKzBhMxjKv/",
+      "publication_date_utc": "2026-12-20",
+      "duration_s": 57.609,
+      "snapshot_2026_12_24": {
+        "likes": 11569,
+        "comments": 29,
+        "comment_like_ratio_pct": 0.25,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Shoes-for-7-pants matching guide",
+      "format_family": "Numbered product listicle",
+      "hook": {
+        "type": "Question plus numbered saveable list",
+        "visual": "Flat-lay white trousers with shoe cut-outs below and a green check; yellow 'No.1' title appears; later numbered pant/shoe pairs with checks and red Xs.",
+        "evidence_refs": [
+          "DhKzBhMxjKv @ 0.00–6.30s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Question + No.1 pants/shoes flat-lay",
+          "evidence_ref": "DhKzBhMxjKv @ 0.00–6.30s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "First numbered pants × shoe combinations (seven total)",
+          "evidence_ref": "DhKzBhMxjKv @ 8.50–12.00s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Presenter/phone outro with no keyword end card observed",
+          "evidence_ref": "DhKzBhMxjKv @ 50.80–57.60s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Which shoes pair with which pants, and which combinations to avoid.",
+      "funnel": {
+        "cta_observed": "No comment keyword observed in caption or sampled end beats; comments still ask for links and specific pants.",
+        "cta_channels": [
+          "caption",
+          "spoken follow"
+        ],
+        "target_keyword": null,
+        "comment_sample": "29 total; 5 of 11 sampled comments are link requests, plus product questions (e.g., Korean trouser, wide-bottom pants).",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "A practical matrix of seven pants types with check/X shoe pairings is highly saveable and easy to scan."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "It earned 11,569 likes but only 29 comments; without a comment keyword, viewers used comments mainly for questions/link requests."
+        },
+        {
+          "label": "TOOL ESTIMATE",
+          "text": "One ASR segment is flagged suspect and not quoted."
+        }
+      ],
+      "cannot_claim": [
+        "No proof pairings are universal rules",
+        "No proof high likes mean high reach",
+        "No delivery of requested links verified"
+      ],
+      "what_not_to_copy": [
+        "Do not state subjective shoe rules as absolute",
+        "Do not leave link demand without a clear CTA if testing conversion"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Three-to-five pair matching matrix using verified product categories; flat-lay cards, sound-off labels.",
+        "hook": "Question + count, with first pair shown immediately.",
+        "cta": "Save or a specific keyword; if keyword, route through approved DM flow.",
+        "guardrails": [
+          "No prices",
+          "No brand logos on AI visuals",
+          "AI concept labelled",
+          "No fake try-on"
+        ]
+      },
+      "confidence": "Medium for observed pattern (high likes, low comments); low for cause.",
+      "limitations": [
+        "No views",
+        "Small comment sample",
+        "Suspect ASR segment",
+        "One reel per format"
+      ]
+    },
+    {
+      "reel_id": "DhMQYbuToBI",
+      "url": "https://www.instagram.com/reel/DhMQYbuToBI/",
+      "publication_date_utc": "2026-12-21",
+      "duration_s": 55.317,
+      "snapshot_2026_12_24": {
+        "likes": 200,
+        "comments": 0,
+        "comment_like_ratio_pct": 0.0,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Hygiene / phone-acne explainer (cross-promo @lookwell.diaries)",
+      "format_family": "Hygiene cross-promo explainer",
+      "hook": {
+        "type": "Relatable everyday habit callout",
+        "visual": "AI model sitting on bed with phone in morning; pills 'SUBAH UTHTE HI', 'TOILET MEIN BHI'; pastel infographic continues.",
+        "evidence_refs": [
+          "DhMQYbuToBI @ 0.10–4.50s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Morning phone habit hook",
+          "evidence_ref": "DhMQYbuToBI @ 0.10–4.50s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Bacteria/heat mechanism cards",
+          "evidence_ref": "DhMQYbuToBI @ 5.80–10.00s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Three solutions and comment/tag prompt",
+          "evidence_ref": "DhMQYbuToBI @ 36.40–45.80s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Phone hygiene habits and cheek acne concerns.",
+      "funnel": {
+        "cta_observed": "Comment/tag prompt then 'Follow LookWell Diaries'; no link keyword observed.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card",
+          "spoken"
+        ],
+        "target_keyword": null,
+        "comment_sample": "0 comments captured in metadata sample.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "Everyday phone habits are relatable, but this is off-niche for the men's fashion account and drew 200 likes and 0 comments."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "The fastest measured speech in the set (229 WPM) and 95% OCR keyframes make it dense; WPM is ASR-derived and not a quality measure."
+        }
+      ],
+      "cannot_claim": [
+        "No proven link to acne",
+        "The '7x more bacteria' claim is creator-provided and unverified here",
+        "No view data"
+      ],
+      "what_not_to_copy": [
+        "Exclude hygiene content and unverified '7x' study claims",
+        "Do not use dense speed-reading infographics as a default"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Exclude from FitCheck's test slate; no health/hygiene lane.",
+        "hook": "Not applicable.",
+        "cta": "Not applicable.",
+        "guardrails": [
+          "No medical/health claims",
+          "No unverified statistics",
+          "No off-niche content"
+        ]
+      },
+      "confidence": "Low; off-niche single reel, 0 comments, health claim unverified.",
+      "limitations": [
+        "Off-niche",
+        "0 comments",
+        "Unverified study claim",
+        "AI label/music not observed"
+      ]
+    },
+    {
+      "reel_id": "DhP7zZNRBG_",
+      "url": "https://www.instagram.com/reel/DhP7zZNRBG_/",
+      "publication_date_utc": "2026-12-22",
+      "duration_s": 32.299,
+      "snapshot_2026_12_24": {
+        "likes": 7560,
+        "comments": 1118,
+        "comment_like_ratio_pct": 14.79,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "10 jackets × 10 occasions + keyword CTA",
+      "format_family": "Numbered product listicle / rapid-swap",
+      "hook": {
+        "type": "Numbered promise plus occasion question",
+        "visual": "AI model in olive bomber, white tee and light-blue baggy jeans on beige-pink studio gradient; '10 JACKETS' title; 'KAB KAUNSI?' pill.",
+        "evidence_refs": [
+          "DhP7zZNRBG_ @ 0.00–2.20s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "10-jacket hook on one base outfit",
+          "evidence_ref": "DhP7zZNRBG_ @ 0.00–2.20s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Jacket swaps start with number and occasion tags",
+          "evidence_ref": "DhP7zZNRBG_ @ 2.20–5.80s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "End-card grid, link line and 'Comment JACKET'",
+          "evidence_ref": "DhP7zZNRBG_ @ 23.20–31.20s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Exact keyword CTA event",
+          "evidence_ref": "DhP7zZNRBG_ @ 26.64–31.17s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Which jacket fits which occasion, and where to find the jackets.",
+      "funnel": {
+        "cta_observed": "Caption and end card say to comment JACKET for links; end card also mentions links and follow.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card"
+        ],
+        "target_keyword": "JACKET",
+        "comment_sample": "10 of 12 sampled comments contain Jacket; 1 was a link request.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "One base outfit plus ten jacket swaps makes each change legible in about two seconds, with a number and occasion meaning attached."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "JACKET appears in the caption and on-screen end card, and the sampled comments include the keyword; this is an association with 1,118 comments, not proof of delivery or sales."
+        },
+        {
+          "label": "TOOL ESTIMATE",
+          "text": "WatchReel detected only 1 scene cut despite roughly ten jacket changes in sampled frames; scene-cut metrics undercount same-background swaps."
+        }
+      ],
+      "cannot_claim": [
+        "No proof keyword repetition caused comment volume",
+        "No proof comments converted to clicks/orders",
+        "No evidence all ten jackets were available or priced"
+      ],
+      "what_not_to_copy": [
+        "Do not copy the ten-jacket list or exact styling",
+        "Do not claim 'kam price' or stock without verified Truth data",
+        "Do not treat scene-cut count as swap pace"
+      ],
+      "fitcheck_adaptation": {
+        "format": "One base outfit + 3-5 product-category swaps (e.g., white tee and black jeans with polos/jackets), built from verified or generic concepts; high candidate for format test.",
+        "hook": "Numbered promise in first second with base outfit visible.",
+        "cta": "One explicit garment keyword only after auto-DM and links are owner-approved; for reach test use save/follow.",
+        "guardrails": [
+          "No prices in public content",
+          "AI concept visuals labelled; no fake product try-on",
+          "No brand logos on AI garments",
+          "Follow-gated DM",
+          "Affiliate disclosure where required"
+        ]
+      },
+      "confidence": "Medium for observed keyword/repetition association; low for cause. Confounded with short length and topic.",
+      "limitations": [
+        "Cut detector undercount",
+        "Small comment sample",
+        "No view/click/sales data",
+        "No proof prices/stock"
+      ]
+    },
+    {
+      "reel_id": "DhRdPAnT896",
+      "url": "https://www.instagram.com/reel/DhRdPAnT896/",
+      "publication_date_utc": "2026-12-23",
+      "duration_s": 54.613,
+      "snapshot_2026_12_24": {
+        "likes": 222,
+        "comments": 53,
+        "comment_like_ratio_pct": 23.87,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Hygiene / dandruff explainer (cross-promo @lookwell.diaries)",
+      "format_family": "Hygiene cross-promo explainer",
+      "hook": {
+        "type": "Social embarrassment hook",
+        "visual": "AI model in black shirt at office desk touching shoulder; 'ZAROORI MEETING' pill; white flakes on shoulder with 'KANDHE PE BARF'.",
+        "evidence_refs": [
+          "DhRdPAnT896 @ 0.10–5.50s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Office shoulder-flakes hook",
+          "evidence_ref": "DhRdPAnT896 @ 0.10–5.50s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Cause, ingredient and usage cards",
+          "evidence_ref": "DhRdPAnT896 @ 14.90–21.20s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "SHAMPOO keyword CTA and DM line",
+          "evidence_ref": "DhRdPAnT896 @ 48.50–54.60s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "DM line event",
+          "evidence_ref": "DhRdPAnT896 @ 50.72–52.04s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "Dandruff flakes on clothing in a work/social situation and wanting a shampoo link.",
+      "funnel": {
+        "cta_observed": "On-screen end card asks viewers to comment SHAMPOO for a link in DM; end card promotes LookWell Diaries.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card",
+          "spoken/overlay"
+        ],
+        "target_keyword": "SHAMPOO",
+        "comment_sample": "11 of 12 sampled comments contain Shampoo; total comments 53.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "An acute social-embarrassment hook plus a single keyword produced a high comment/like ratio (23.9%) on low absolute volume (222 likes, 53 comments)."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "This is a sister-account hygiene template; its keyword mechanics may travel, but the health topic and cross-promo do not fit FitCheck's outfit positioning."
+        },
+        {
+          "label": "TOOL ESTIMATE",
+          "text": "Health/ingredient claims are creator claims and were not medically verified."
+        }
+      ],
+      "cannot_claim": [
+        "No proof keyword mechanics caused comment ratio",
+        "No proof product efficacy",
+        "No DM delivery, clicks or sales"
+      ],
+      "what_not_to_copy": [
+        "Do not build hygiene or medical advice for FitCheck",
+        "Do not repeat ingredient/medical claims",
+        "Do not treat a high comment/like ratio on 222 likes as scalable success"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Borrow only the single-problem + single-keyword structure, not the health topic.",
+        "hook": "Relatable style problem, no medical/body shame.",
+        "cta": "Approved follow-gated DM keyword; no link promise unless live and verified.",
+        "guardrails": [
+          "No health claims",
+          "No prices",
+          "AI concept labelled",
+          "No off-niche sister cross-promo"
+        ]
+      },
+      "confidence": "Low for mechanism; medium for observed sample alignment. Off-niche and low absolute volume.",
+      "limitations": [
+        "Off-niche",
+        "Low absolute likes/comments",
+        "Small comment sample",
+        "Unverified health claims"
+      ]
+    },
+    {
+      "reel_id": "DhSLaBjxbuf",
+      "url": "https://www.instagram.com/reel/DhSLaBjxbuf/",
+      "publication_date_utc": "2026-12-23",
+      "duration_s": 50.833,
+      "snapshot_2026_12_24": {
+        "likes": 7252,
+        "comments": 369,
+        "comment_like_ratio_pct": 5.09,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "5 layered looks (sweater + shirt) + LAYER keyword CTA",
+      "format_family": "5-look seasonal lookbook",
+      "hook": {
+        "type": "Title/count promise",
+        "visual": "AI model walking toward camera in a blue cricket vest over white shirt and black wide trousers; big top-left layering title; studio cream background.",
+        "evidence_refs": [
+          "DhSLaBjxbuf @ 0.00–3.80s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Layering title hook on model",
+          "evidence_ref": "DhSLaBjxbuf @ 0.00–3.80s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "First layered look reveal starts (five looks total)",
+          "evidence_ref": "DhSLaBjxbuf @ 5.60–11.50s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "End-card grid, link line and 'Comment LAYER'",
+          "evidence_ref": "DhSLaBjxbuf @ 45.50–50.00s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Comment LAYER event",
+          "evidence_ref": "DhSLaBjxbuf @ 47.67–49.25s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "How to layer shirts under sweaters/vests for winter without looking bulky or mismatched.",
+      "funnel": {
+        "cta_observed": "End card asks 'LINK chahiye? saare kapdon ke' and 'Comment LAYER'; caption repeats LAYER.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card",
+          "spoken"
+        ],
+        "target_keyword": "LAYER",
+        "comment_sample": "11 of 12 sampled comments contain Layer; total comments 369.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "Five practical winter layering combinations, each named by occasion, with garment callouts and a single keyword CTA."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "The page did not show an 'AI content' label in the logged-out header scrape although visuals look AI-generated; FitCheck must not copy that omission."
+        }
+      ],
+      "cannot_claim": [
+        "No proof keyword CTA caused 369 comments",
+        "No proof all garments came from one white shirt as the caption claims",
+        "No views or sales"
+      ],
+      "what_not_to_copy": [
+        "Do not omit AI disclosure; page label was not observed here",
+        "Do not copy competitor's caption inconsistency ('Ek white shirt, teen looks' vs 5 looks)",
+        "Do not copy exact looks or captions"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Layered 'one base, several looks' reel anchored on the white tee/polo and black jeans; 3-5 looks, shorter 30-45 s.",
+        "hook": "Count + specific layering problem, garment visible in first frame.",
+        "cta": "Garment/layering keyword if DM flow live; otherwise save/follow.",
+        "guardrails": [
+          "Explicit AI concept label on-screen and in caption",
+          "No prices",
+          "No fake try-on",
+          "Affiliate disclosure where required"
+        ]
+      },
+      "confidence": "Medium for observed keyword sample; low for cause.",
+      "limitations": [
+        "Page AI label not observed",
+        "ASR language mislabelled in Phase 1 tool output",
+        "Small comment sample",
+        "No views/sales"
+      ]
+    },
+    {
+      "reel_id": "DhUCCkDhMT7",
+      "url": "https://www.instagram.com/reel/DhUCCkDhMT7/",
+      "publication_date_utc": "2026-12-24",
+      "duration_s": 59.733,
+      "snapshot_2026_12_24": {
+        "likes": 143,
+        "comments": 18,
+        "comment_like_ratio_pct": 12.59,
+        "views": "UNKNOWN",
+        "saves": "UNKNOWN",
+        "shares": "UNKNOWN"
+      },
+      "primary_category": "Hygiene / pimple explainer (cross-promo @lookwell.diaries)",
+      "format_family": "Hygiene cross-promo explainer",
+      "hook": {
+        "type": "Occasion tension and curiosity about a pimple",
+        "visual": "AI model in sage-green hoodie touching nose; 'KAL SHAADI HAI' pill; 'EK PIMPLE' with red circle on nose; medical-style skin diagrams follow.",
+        "evidence_refs": [
+          "DhUCCkDhMT7 @ 0.10–3.00s"
+        ]
+      },
+      "key_beats": [
+        {
+          "beat": "Wedding-eve pimple hook",
+          "evidence_ref": "DhUCCkDhMT7 @ 0.10–3.00s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Squeeze + anatomy/risk explanation cards",
+          "evidence_ref": "DhUCCkDhMT7 @ 6.40–11.00s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Remedies and PATCH keyword CTA",
+          "evidence_ref": "DhUCCkDhMT7 @ 37.80–44.80s",
+          "label": "VERIFIED"
+        },
+        {
+          "beat": "Follow LookWell Diaries end card",
+          "evidence_ref": "DhUCCkDhMT7 @ 58.40–59.70s",
+          "label": "VERIFIED"
+        }
+      ],
+      "audience_problem": "A pimple before a wedding/event and wanting a quick fix.",
+      "funnel": {
+        "cta_observed": "Caption and end card ask to comment PATCH for a link in DM; end card promotes LookWell Diaries, not Wearing Diaries.",
+        "cta_channels": [
+          "caption",
+          "on-screen end card",
+          "spoken/overlay"
+        ],
+        "target_keyword": "PATCH",
+        "comment_sample": "9 of 9 sampled comments contain Patch; total comments 18.",
+        "delivery_status": "UNKNOWN"
+      },
+      "why_it_might_work": [
+        {
+          "label": "INTERPRETATION",
+          "text": "The acute wedding-eve problem plus a single keyword produced a 12.6% comment/like ratio on only 143 likes and 18 comments."
+        },
+        {
+          "label": "INTERPRETATION",
+          "text": "It is the lowest-liked reel in the set and a sister-account template; low absolute volume limits any claim that the format 'works'."
+        },
+        {
+          "label": "TOOL ESTIMATE",
+          "text": "ASR was unusable in a long stretch (about 44.5–54.6 s speech was not transcribed); OCR and frames carry the evidence instead."
+        }
+      ],
+      "cannot_claim": [
+        "No proof of medical claims",
+        "No proof keyword mechanics scale",
+        "No DM delivery or sales"
+      ],
+      "what_not_to_copy": [
+        "Do not use medical fear claims",
+        "Do not present unverified health advice",
+        "Do not copy sister-account cross-promo into FitCheck"
+      ],
+      "fitcheck_adaptation": {
+        "format": "Exclude hygiene/medical topic; only note the single-problem + keyword structure.",
+        "hook": "Not applicable for FitCheck.",
+        "cta": "Not applicable for FitCheck.",
+        "guardrails": [
+          "No medical claims",
+          "No off-niche content",
+          "No untested DM promise"
+        ]
+      },
+      "confidence": "Low; off-niche, lowest likes, tiny absolute comments, ASR gaps.",
+      "limitations": [
+        "Off-niche",
+        "ASR unusable in stretch",
+        "Unverified health claims",
+        "AI label/music not observed"
+      ]
+    }
+  ]
+}

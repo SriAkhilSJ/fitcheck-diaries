@@ -1,0 +1,608 @@
+{
+  "schema": "fitcheck.phase2.hypothesis_database.v1",
+  "generated_date_utc": "2026-12-24",
+  "source_dataset": "compititor-research/phase1-wearing-diaries (18 public Reels, snapshot 2026-12-24)",
+  "label_policy": {
+    "VERIFIED": "Observed public snapshot/evidence facts cited in evidence_basis; they do not by themselves validate the hypothesis.",
+    "TOOL ESTIMATE": "Machine-derived draft measurement from WatchReel/ASR/OCR/cuts; not a validated outcome.",
+    "INTERPRETATION": "Analyst inference used only to motivate a hypothesis; not proof.",
+    "HYPOTHESIS": "Every item in hypotheses[] is an untested or observationally suggested proposition. None is a validated growth law.",
+    "UNKNOWN": "Views, reach, retention, saves, shares, follows-from-post, DM delivery, clicks, orders, revenue and audience demographics are unavailable."
+  },
+  "measurement_rules": {
+    "snapshot_hours": 72,
+    "same_age_comparison": true,
+    "primary_available_metrics": [
+      "likes_count at 72h",
+      "comments_count at 72h",
+      "Supabase dm_events counts only after approved live DM test",
+      "Cuelinks click/order reports only for affiliated=true links if owner exports them"
+    ],
+    "inaccessible_until_instagram_manage_insights_granted": [
+      "views/plays",
+      "reach",
+      "impressions",
+      "3s hold rate",
+      "average watch time",
+      "saves",
+      "shares",
+      "profile visits",
+      "follows from post"
+    ],
+    "notes": "instagram.py recent_media currently returns like_count and comments_count for own media. Insights steps are blocked while instagram_manage_insights is not connected. See ai_automation_requirements.md and 30_day_experiment_plan.csv.",
+    "no_fabricated_engagement_rate": "Use raw likes/comments and descriptive comments/likes ratio; never call it engagement rate or reach."
+  },
+  "experiment_map": {
+    "E1": {
+      "title": "Hook framing: numbered promise vs problem question",
+      "tested_hypotheses": [
+        "H01",
+        "H02"
+      ],
+      "block_days": "Days 1-7",
+      "pairs": 3
+    },
+    "E2": {
+      "title": "CTA presence: keyword comment CTA vs save-only CTA",
+      "tested_hypotheses": [
+        "H03"
+      ],
+      "block_days": "Days 8-14",
+      "pairs": 3
+    },
+    "E3": {
+      "title": "CTA repetition: 3-channel keyword vs 2-channel keyword",
+      "tested_hypotheses": [
+        "H05"
+      ],
+      "block_days": "Days 15-21",
+      "pairs": 3
+    },
+    "E4": {
+      "title": "Visual format: one-base rapid-swap list vs flat-lay rule comparison",
+      "tested_hypotheses": [
+        "H06"
+      ],
+      "block_days": "Days 22-28",
+      "pairs": 3
+    }
+  },
+  "decision_rules": {
+    "pre_registered_heuristic": "For a 3-pair block, directional support only if the predicted arm is higher on the primary metric in at least 2 of 3 matched pairs AND the median pair-level primary lift is at least +15% AND the experiment guardrail does not fall by more than 20%. Otherwise record 'not supported / inconclusive'.",
+    "sample_size_warning": "Three pairs per block is tiny and underpowered; results are directional, not statistical proof. If only 2 pairs are completed, label the block exploratory and do not use it for a scale decision.",
+    "same_age_and_window": "Compare each pair at 72h after posting (+/- 1h). Alternate arm order across pairs (A/B, B/A, A/B) and keep posting slot as constant as feasible; log slot as a confound.",
+    "no_winner_after_one_pair": "No format, hook, keyword or CTA is scaled or killed from one pair or one day.",
+    "insights_upgrade": "If instagram_manage_insights is granted, add reach, 3s hold, average watch time, saves and profile visits as primary/secondary endpoints in a new pre-registered cycle; do not back-fill missing historical values."
+  },
+  "hypotheses": [
+    {
+      "id": "H01",
+      "title": "Numbered-promise hook lifts likes vs problem-question hook",
+      "statement": "For the same body content and CTA, a Reel whose first 2 seconds lead with a numbered promise (e.g., '3 fit fixes') earns more 72h likes than a Reel whose first 2 seconds lead with a problem question (e.g., 'Fit off lag rahi hai?').",
+      "category": "hook",
+      "status": "planned_test_primary",
+      "tested_by": [
+        "E1"
+      ],
+      "evidence_basis": "Number/count promises are common in the competitor's hooks and captions; no matched test exists in Phase 1. DhP7zZNRBG_ opens on '10 JACKETS' and had 7,560 likes; DhAdvzwxxL3 opens with a short-height problem and had 29,267 likes, so the observational evidence is mixed and confounded.",
+      "evidence_reels": [
+        "DhP7zZNRBG_",
+        "Dg7P0xqTlDx",
+        "DhAdvzwxxL3",
+        "DhILyMnxm7e"
+      ],
+      "evidence_refs": [
+        "DhP7zZNRBG_ @ 0.00–2.20s",
+        "Dg7P0xqTlDx @ 0.00–3.50s",
+        "DhAdvzwxxL3 @ 0.00–3.80s",
+        "DhILyMnxm7e @ 8.80–15.80s"
+      ],
+      "evidence_strength": "weak_association",
+      "confounds": [
+        "Different topics, dates, lengths and CTAs",
+        "No views or reach",
+        "Only one snapshot"
+      ],
+      "primary_metric": "likes_count at 72h",
+      "secondary_metrics": [
+        "comments_count at 72h",
+        "manual comment-theme audit (no usernames stored)"
+      ],
+      "guardrail_metric": "comments_count must not fall by more than 20% versus the paired arm",
+      "test_design": "E1: three matched pairs of one Reel each on consecutive days of the block. Within a pair, body script, visual sequence, length, CTA and posting slot are held constant; only the first 2 seconds (and matching opening VO line) changes between numbered-promise and problem-question arms.",
+      "falsification_rule": "If the numbered-promise arm does not win at least 2 of 3 pairs on 72h likes or its median pair-level lift is below +15%, H01 is not supported in this cycle.",
+      "decision_rule": "Use the global 3-pair heuristic in decision_rules; report raw values and median pair lift; never call likes 'reach'.",
+      "constraints": [
+        "No price/currency in hook",
+        "No cheap/sasta wording",
+        "No body shaming",
+        "AI concept visuals labelled",
+        "No auto-publish"
+      ],
+      "label": "HYPOTHESIS"
+    },
+    {
+      "id": "H02",
+      "title": "Problem-question hook lifts comments vs numbered-promise hook",
+      "statement": "For the same body content and CTA, a problem-question opening earns more 72h comments than a numbered-promise opening.",
+      "category": "hook",
+      "status": "planned_test_secondary",
+      "tested_by": [
+        "E1"
+      ],
+      "evidence_basis": "Phase 1 shows comment/like ratios vary widely by CTA and topic; rule/mistake reels with problem hooks had low comment/like ratios in the two men's style examples (DhAdvzwxxL3 0.21%, DhILyMnxm7e 0.24%), so the prior direction is uncertain.",
+      "evidence_reels": [
+        "DhAdvzwxxL3",
+        "DhILyMnxm7e"
+      ],
+      "evidence_refs": [
+        "DhAdvzwxxL3 @ 0.00–3.80s",
+        "DhILyMnxm7e @ 8.80–15.80s"
+      ],
+      "evidence_strength": "weak_association_against_prior",
+      "confounds": [
+        "CTA is not held equal across Phase 1 reels",
+        "No views",
+        "Small comment samples"
+      ],
+      "primary_metric": "comments_count at 72h",
+      "secondary_metrics": [
+        "likes_count at 72h",
+        "comment-theme audit (manual, no usernames)"
+      ],
+      "guardrail_metric": "likes_count must not fall by more than 20%",
+      "test_design": "Secondary endpoint measured in the same E1 pairs as H01; no extra posts are created and no second variable is changed.",
+      "falsification_rule": "If the problem-question arm does not win at least 2 of 3 pairs on 72h comments with median lift >= +15%, H02 is not supported in this cycle.",
+      "decision_rule": "Exploratory secondary only; do not override H01 without a new pre-registered test.",
+      "constraints": [
+        "No change to E1 design beyond hook framing",
+        "No extra asks in the CTA"
+      ],
+      "label": "HYPOTHESIS"
+    },
+    {
+      "id": "H03",
+      "title": "Keyword comment CTA lifts comments vs save-only CTA",
+      "statement": "For the same body content, adding a single keyword comment CTA (e.g., 'Comment TEE') increases 72h comments relative to a save-only CTA, without more than a 20% drop in 72h likes.",
+      "category": "cta",
+      "status": "planned_test_primary",
+      "tested_by": [
+        "E2"
+      ],
+      "evidence_basis": "All six keyword-CTA Reels occupy the top six comment/like ratios in Phase 1, while most non-keyword fashion Reels are at or below about 4%. This is a strong descriptive association in a non-random sample, not causal proof. Keyword Reels include Dgznha8R9YS 28.35%, DhRdPAnT896 23.87%, DhP7zZNRBG_ 14.79%, DhUCCkDhMT7 12.59%, DhSLaBjxbuf 5.09%, DhC6yqxBxLo 4.64%.",
+      "evidence_reels": [
+        "Dgznha8R9YS",
+        "DhP7zZNRBG_",
+        "DhSLaBjxbuf",
+        "DhC6yqxBxLo",
+        "Dg9o1BGRqKN",
+        "DhAdvzwxxL3"
+      ],
+      "evidence_refs": [
+        "Dgznha8R9YS @ 17.10–19.30s",
+        "DhP7zZNRBG_ @ 26.64–31.17s",
+        "DhSLaBjxbuf @ 47.67–49.25s",
+        "DhC6yqxBxLo @ 55.42–55.42s",
+        "Dg9o1BGRqKN @ 66.20–66.58s",
+        "DhAdvzwxxL3 @ 59.40–61.96s"
+      ],
+      "evidence_strength": "moderate_descriptive_association_not_causal",
+      "confounds": [
+        "Keyword Reels differ in topic, length, date, absolute likes and one is off-niche hygiene",
+        "Comments can be low-effort keyword echoes",
+        "No views/reach",
+        "No DM delivery data"
+      ],
+      "primary_metric": "comments_count at 72h",
+      "secondary_metrics": [
+        "manual count of comments containing the prompted keyword (if owner-accessible)",
+        "likes_count at 72h",
+        "Supabase dm_events comment->DONE->follow-gate counts only if auto-DM is live and owner-approved"
+      ],
+      "guardrail_metric": "likes_count must not fall by more than 20% versus the paired save-only arm",
+      "test_design": "E2: three matched pairs. Both arms use the same body, hook, length and visual sequence. Arm A ends with one specific keyword comment CTA; Arm B ends with one save-only CTA. Neither arm promises a link in DM unless the auto-DM flow and link approval are live and owner-approved.",
+      "falsification_rule": "If the keyword-CTA arm does not win at least 2 of 3 pairs on 72h comments with median lift >= +15%, or the likes guardrail fails, H03 is not supported in this cycle.",
+      "decision_rule": "Use the global 3-pair heuristic in decision_rules. Do not interpret comment counts as purchases or as proof of delivery.",
+      "constraints": [
+        "No price/currency in CTA",
+        "No 'link DM mein' promise unless follow-gate flow is live and approved",
+        "Only one ask per Reel",
+        "Disclosure where affiliate/brand material appears",
+        "No auto-DM changes"
+      ],
+      "label": "HYPOTHESIS"
+    },
+    {
+      "id": "H04",
+      "title": "Specific garment keyword beats generic LINK keyword",
+      "statement": "When both arms use a keyword comment CTA, a garment-specific keyword (e.g., TEE, JEANS, POLO) produces more keyword-matching comments than the generic word LINK.",
+      "category": "cta_keyword_specificity",
+      "status": "backlog",
+      "tested_by": [],
+      "evidence_basis": "Observationally, DhP7zZNRBG_ ('JACKET'), DhSLaBjxbuf ('LAYER') and Dgznha8R9YS ('PANTS') had comment/like ratios of 14.79%, 5.09% and 28.35%; DhC6yqxBxLo ('link') had 4.64%. The generic LINK reel is also a different product format, so the comparison is confounded.",
+      "evidence_reels": [
+        "DhP7zZNRBG_",
+        "DhSLaBjxbuf",
+        "Dgznha8R9YS",
+        "DhC6yqxBxLo"
+      ],
+      "evidence_refs": [
+        "DhP7zZNRBG_ @ 26.64–31.17s",
+        "DhSLaBjxbuf @ 47.67–49.25s",
+        "Dgznha8R9YS @ 17.10–19.30s",
+        "DhC6yqxBxLo @ 55.42–55.42s"
+      ],
+      "evidence_strength": "weak_association",
+      "confounds": [
+        "Different topics and dates",
+        "Only one generic-link reel",
+        "No views",
+        "Sample sizes differ"
+      ],
+      "primary_metric": "comments_count at 72h; secondary keyword-match rate in a manual comment audit",
+      "secondary_metrics": [
+        "DM intent quality after live flow exists"
+      ],
+      "guardrail_metric": "likes_count not down more than 20%",
+      "test_design": "Future E5 after E2: same body and same link-intent CTA, with only the prompted keyword changed (specific garment word vs LINK).",
+      "falsification_rule": "If specific-keyword arm does not win at least 2 of 3 pairs on 72h comments with median lift >= +15%, not supported.",
+      "decision_rule": "Defer until E2 is complete and the follow-gate DM flow has a real published-Reel test.",
+      "constraints": [
+        "Same DM flow for both arms",
+        "No price in content",
+        "Only one keyword per Reel"
+      ],
+      "label": "HYPOTHESIS"
+    },
+    {
+      "id": "H05",
+      "title": "Repeating the keyword across three channels lifts comments vs two channels",
+      "statement": "For the same keyword-CTA Reel, placing the keyword in caption + end card + spoken line produces more 72h comments than caption + end card only.",
+      "category": "cta_repetition",
+      "status": "planned_test_primary",
+      "tested_by": [
+        "E3"
+      ],
+      "evidence_basis": "Competitor keyword Reels generally repeat the keyword across caption, speech/overlay and end card; DhP7zZNRBG_ has 'JACKET' in caption, CTA event at 26.64–31.17s and end card at 23.20–31.20s. No public experiment isolates repetition.",
+      "evidence_reels": [
+        "DhP7zZNRBG_",
+        "DhSLaBjxbuf",
+        "Dgznha8R9YS"
+      ],
+      "evidence_refs": [
+        "DhP7zZNRBG_ @ 23.20–31.20s",
+        "DhP7zZNRBG_ @ 26.64–31.17s",
+        "DhSLaBjxbuf @ 47.67–49.25s",
+        "Dgznha8R9YS @ 17.10–19.30s"
+      ],
+      "evidence_strength": "descriptive_association_only",
+      "confounds": [
+        "No isolation of spoken CTA",
+        "Audio/edit differences",
+        "No views",
+        "Keyword echo comments may be low intent"
+      ],
+      "primary_metric": "comments_count at 72h",
+      "secondary_metrics": [
+        "likes_count at 72h",
+        "manual keyword-match count if accessible"
+      ],
+      "guardrail_metric": "likes_count not down more than 20%",
+      "test_design": "E3: three matched pairs. Both arms use the same caption and end card; Arm A adds the keyword/ask in the spoken line, Arm B has no spoken CTA (the spoken line ends on the styling point instead). Only this channel-presence variable changes.",
+      "falsification_rule": "If the 3-channel arm does not win at least 2 of 3 pairs on 72h comments with median lift >= +15%, H05 is not supported in this cycle.",
+      "decision_rule": "Use the global 3-pair heuristic in decision_rules; if word-for-word caption and end-card copy must differ to sound natural, document the deviation.",
+      "constraints": [
+        "Same keyword in both arms where present",
+        "No link-in-DM promise unless approved",
+        "Audio requires owner-approved treatment; no rejected TTS style",
+        "AI visuals labelled"
+      ],
+      "label": "HYPOTHESIS"
+    },
+    {
+      "id": "H06",
+      "title": "One-base rapid-swap list lifts likes vs flat-lay rule comparison",
+      "statement": "For the same styling points and CTA, a one-base-outfit rapid-swap listicle earns more 72h likes than a flat-lay X/check rule comparison.",
+      "category": "visual_format",
+      "status": "planned_test_primary",
+      "tested_by": [
+        "E4"
+      ],
+      "evidence_basis": "Fast swap Reels did well on likes in Phase 1: DhP7zZNRBG_ 7,560 likes (32.3 s, ~10 jacket swaps) and Dg7P0xqTlDx 8,822 likes (23.0 s, 8+ jeans swaps). Rule/mistake Reels also had high likes in two cases: DhAdvzwxxL3 29,267 and DhILyMnxm7e 8,428. No matched comparison exists.",
+      "evidence_reels": [
+        "DhP7zZNRBG_",
+        "Dg7P0xqTlDx",
+        "DhAdvzwxxL3",
+        "DhILyMnxm7e"
+      ],
+      "evidence_refs": [
+        "DhP7zZNRBG_ @ 2.20–5.80s",
+        "Dg7P0xqTlDx @ 6.20–9.60s",
+        "DhAdvzwxxL3 @ 6.20–15.60s",
+        "DhILyMnxm7e @ 17.60–23.30s"
+      ],
+      "evidence_strength": "mixed_weak_association",
+      "confounds": [
+        "Topic, duration, CTA and date all differ across Phase 1 reels",
+        "No views/reach",
+        "AI vs flat-lay execution quality not rated"
+      ],
+      "primary_metric": "likes_count at 72h",
+      "secondary_metrics": [
+        "comments_count at 72h",
+        "manual comment-theme audit"
+      ],
+      "guardrail_metric": "comments_count not down more than 30%",
+      "test_design": "E4: three matched pairs. Same script points, length and save/follow CTA; Arm A renders them as one-base rapid-swap list (single model/base outfit, item changes), Arm B as flat-lay X/check comparison cards. Both arms comply with faceless/AI/no-fake-try-on rules; product-truth claims held equal.",
+      "falsification_rule": "If the rapid-swap arm does not win at least 2 of 3 pairs on 72h likes with median lift >= +15%, H06 is not supported in this cycle.",
+      "decision_rule": "Use the global 3-pair heuristic in decision_rules. Because E4 tests reach-lane preference, avoid link-intent CTAs so DM availability is not a confound.",
+      "constraints": [
+        "Zero prices in visuals/captions",
+        "AI concept visuals labelled; no fake try-on",
+        "No body shaming",
+        "One CTA (save/follow)",
+        "No auto-publish"
+      ],
+      "label": "HYPOTHESIS"
+    },
+    {
+      "id": "H07",
+      "title": "Short runtime (20-30s) beats 50-70s for the same content",
+      "statement": "For the same styling points and CTA, a 20-30 s edit earns more 72h likes than a 50-70 s edit.",
+      "category": "duration",
+      "status": "backlog",
+      "tested_by": [],
+      "evidence_basis": "A short 19.9 s pants reel (Dgznha8R9YS: 17,802 likes) and 23.0 s jeans-fit reel (Dg7P0xqTlDx: 8,822 likes) did well; the 76.7 s wedding reel had 8,428 likes and a 19.9 s reel had the highest comment/like ratio. Length is confounded with topic, format and CTA.",
+      "evidence_reels": [
+        "Dgznha8R9YS",
+        "Dg7P0xqTlDx",
+        "DhILyMnxm7e",
+        "DhP7zZNRBG_"
+      ],
+      "evidence_refs": [
+        "Dgznha8R9YS @ 19.20–19.20s",
+        "Dg7P0xqTlDx @ 18.20–23.00s",
+        "DhILyMnxm7e @ 65.80–76.60s",
+        "DhP7zZNRBG_ @ 23.20–31.20s"
+      ],
+      "evidence_strength": "weak_association",
+      "confounds": [
+        "Topic, format and CTA differ",
+        "No retention data",
+        "Only 18 reels"
+      ],
+      "primary_metric": "likes_count at 72h",
+      "secondary_metrics": [
+        "comments_count at 72h"
+      ],
+      "guardrail_metric": "comments_count not down more than 30%",
+      "test_design": "Future experiment after audio treatment is approved: same script and visual assets cut to a <=30 s edit vs a 50-60 s edit, identical CTA and posting slot, 3 pairs.",
+      "falsification_rule": "If short edit does not win at least 2 of 3 pairs with median lift >= +15%, not supported.",
+      "decision_rule": "Do not test until a repeatable audio/editing pipeline is owner-approved.",
+      "constraints": [
+        "No editing of already-published Reels without approval",
+        "No artificial pad/trim that changes factual meaning",
+        "Keep AI labels and disclosure"
+      ],
+      "label": "HYPOTHESIS"
+    },
+    {
+      "id": "H08",
+      "title": "Occasion-specific framing lifts likes vs generic styling framing",
+      "statement": "For equivalent styling content, naming a concrete occasion/season in the hook and title earns more 72h likes than a generic 'style better' framing.",
+      "category": "occasion_framing",
+      "status": "backlog",
+      "tested_by": [],
+      "evidence_basis": "Seasonal and occasion Reels span a wide range (DfojQYwxdpJ 141,041 older outlier; Dg2JeeORkXk 2,784; DgxC4Onx5cY 1,589; Dg36Xx4TAgY 456; DhILyMnxm7e 8,428; DhSLaBjxbuf 7,252). Date/order/format are heavily confounded, so the association is not usable as evidence of effect.",
+      "evidence_reels": [
+        "DgxC4Onx5cY",
+        "Dg2JeeORkXk",
+        "Dg36Xx4TAgY",
+        "DhSLaBjxbuf",
+        "DhILyMnxm7e"
+      ],
+      "evidence_refs": [
+        "DgxC4Onx5cY @ 0.10–4.50s",
+        "Dg2JeeORkXk @ 0.00–2.40s",
+        "Dg36Xx4TAgY @ 0.10–4.30s",
+        "DhSLaBjxbuf @ 0.00–3.80s",
+        "DhILyMnxm7e @ 8.80–15.80s"
+      ],
+      "evidence_strength": "weak_inconsistent",
+      "confounds": [
+        "Seasonality and posting-date proximity",
+        "Audience composition",
+        "Format and length differences",
+        "No views"
+      ],
+      "primary_metric": "likes_count at 72h",
+      "secondary_metrics": [
+        "comments_count at 72h"
+      ],
+      "guardrail_metric": "comments_count not down more than 30%",
+      "test_design": "Future pre-season test: same visual/body/CTA, title and first-line hook change from generic style promise to named occasion. Must be planned before the occasion week.",
+      "falsification_rule": "If occasion framing does not win at least 2 of 3 pairs, not supported.",
+      "decision_rule": "Backlog; do not treat New Year or wedding results in Phase 1 as proof.",
+      "constraints": [
+        "No price in hook",
+        "No cultural/religious insensitivity",
+        "No festival claim that is not sourced",
+        "Owner approval"
+      ],
+      "label": "HYPOTHESIS"
+    },
+    {
+      "id": "H09",
+      "title": "A specific keyword yields more on-intent DMs than generic LINK",
+      "statement": "Among viewers who comment, the share who proceed to DONE and follow-gate link delivery is higher for a garment-specific keyword than for generic LINK.",
+      "category": "funnel_intent",
+      "status": "backlog",
+      "tested_by": [],
+      "evidence_basis": "Phase 1 can observe only public keyword-comment counts and link requests; it has no DM delivery, follow status or purchase data. Comment samples show keyword echoes and free-text link requests, but intent quality is UNKNOWN.",
+      "evidence_reels": [
+        "Dgznha8R9YS",
+        "DhP7zZNRBG_",
+        "DhC6yqxBxLo"
+      ],
+      "evidence_refs": [
+        "Dgznha8R9YS @ 17.10–19.30s",
+        "DhP7zZNRBG_ @ 26.64–31.17s",
+        "DhC6yqxBxLo @ 55.42–55.42s"
+      ],
+      "evidence_strength": "none_for_conversion",
+      "confounds": [
+        "No DM/click/order data",
+        "Follow-gate blocks non-followers",
+        "Self-selection",
+        "No control"
+      ],
+      "primary_metric": "dm_events transitions (comment -> DONE -> follow-gate passed -> link sent) per comment, after live flow is verified",
+      "secondary_metrics": [
+        "Cuelinks clicks/orders only for affiliated=true links",
+        "manual keyword match count"
+      ],
+      "guardrail_metric": "blocked_not_following rate and opt-out/STOP rate reviewed; no spam escalation",
+      "test_design": "Future E5 after live comment-to-DM test on an owner-approved Reel and sufficient comment volume.",
+      "falsification_rule": "If specific-keyword arm does not show a higher DONE/link-delivered rate across at least 2 reels per arm, not supported.",
+      "decision_rule": "Do not test or claim until webhook is live-verified with a real comment.",
+      "constraints": [
+        "Single private reply with single DONE button",
+        "is_user_follow_business check",
+        "Links only if following; silent otherwise",
+        "STOP/DELETE opt-out; START opt-in",
+        "Ordinary DMs ignored",
+        "No change without owner approval"
+      ],
+      "label": "HYPOTHESIS"
+    },
+    {
+      "id": "H10",
+      "title": "A clear single CTA reduces free-text 'Link' requests",
+      "statement": "Reels with one explicit CTA receive a smaller share of free-text 'Link' requests in comments than Reels with no explicit link CTA.",
+      "category": "audience_expectation",
+      "status": "backlog",
+      "tested_by": [],
+      "evidence_basis": "In the 175-comment sample, 57 comments contain 'link' across 10 Reels, including Reels with no keyword CTA (e.g., Dg2JeeORkXk 10 of 12 sampled, DgueIiyzJXj 7 of 11). The sample is tiny and top-comment selection is not representative.",
+      "evidence_reels": [
+        "Dg2JeeORkXk",
+        "DgueIiyzJXj",
+        "DfojQYwxdpJ",
+        "DhKzBhMxjKv",
+        "DhC6yqxBxLo"
+      ],
+      "evidence_refs": [
+        "Dg2JeeORkXk @ 44.10–52.60s",
+        "DgueIiyzJXj @ 37.60–40.40s",
+        "DfojQYwxdpJ @ 49.20–53.70s",
+        "DhKzBhMxjKv @ 50.80–57.60s",
+        "DhC6yqxBxLo @ 46.80–56.80s"
+      ],
+      "evidence_strength": "comment_sample_only",
+      "confounds": [
+        "Comment sample is about 2% of total comments",
+        "Different reels/topics",
+        "Viewer habits from other posts",
+        "No full comment export"
+      ],
+      "primary_metric": "share of comments containing 'link' in a manual comment audit of the same top-N comments at 72h",
+      "secondary_metrics": [
+        "comments_count at 72h"
+      ],
+      "guardrail_metric": "keyword/comment relevance review; no deletion of legitimate comments",
+      "test_design": "Future comment audit across E2 arms; classify comments as keyword match, free-text link request, question, praise, negative, emoji, other.",
+      "falsification_rule": "If free-text link-request share is not lower for the explicit-CTA arm across at least 2 of 3 pairs, not supported.",
+      "decision_rule": "Backlog; requires owner-approved comment review/export process without storing usernames.",
+      "constraints": [
+        "No usernames stored",
+        "No automated comment scraping that violates platform terms",
+        "No deleting/hiding comments"
+      ],
+      "label": "HYPOTHESIS"
+    },
+    {
+      "id": "H11",
+      "title": "Real product close-up lifts keyword comments vs AI concept model",
+      "statement": "For the same product-style script and keyword CTA, a real hands-only product close-up earns more 72h comments than an AI concept model visual.",
+      "category": "product_visual",
+      "status": "backlog",
+      "tested_by": [],
+      "evidence_basis": "Phase 1 has no matched product-shot test and no conversion data. FitCheck's faceless playbook allows hands-only/flat-lay real product shots; no fake try-on or AI product misrepresentation is allowed.",
+      "evidence_reels": [
+        "DhP7zZNRBG_",
+        "DhC6yqxBxLo",
+        "DhKzBhMxjKv"
+      ],
+      "evidence_refs": [
+        "DhP7zZNRBG_ @ 0.00–2.20s",
+        "DhC6yqxBxLo @ 0.00–3.90s",
+        "DhKzBhMxjKv @ 0.00–6.30s"
+      ],
+      "evidence_strength": "none_for_conversion",
+      "confounds": [
+        "Production quality",
+        "Product availability",
+        "No views",
+        "No sales"
+      ],
+      "primary_metric": "comments_count at 72h",
+      "secondary_metrics": [
+        "likes_count at 72h",
+        "DM transitions if live"
+      ],
+      "guardrail_metric": "compliance pass; no price shown; no fake claims",
+      "test_design": "Future experiment after product truth and actual product assets are available; same script, CTA and length, visual treatment differs.",
+      "falsification_rule": "If real close-up does not win at least 2 of 3 pairs, not supported.",
+      "decision_rule": "Do not start until owned/approved product imagery exists and owner approves media generation/usage.",
+      "constraints": [
+        "No fake try-on",
+        "AI visuals labelled",
+        "No price in content",
+        "Product facts only from Truth data",
+        "No merchant images without rights"
+      ],
+      "label": "HYPOTHESIS"
+    },
+    {
+      "id": "H12",
+      "title": "One ask beats stacked asks for comment conversion",
+      "statement": "A Reel ending with one keyword ask earns more 72h comments than the same Reel ending with keyword + share + follow asks stacked together.",
+      "category": "cta_focus",
+      "status": "backlog",
+      "tested_by": [],
+      "evidence_basis": "Competitor end cards often stack asks (e.g., DhP7zZNRBG_ has link line + Comment JACKET + follow at 23.25–31.17s; Dg2JeeORkXk has comment + share + follow). No isolation exists; Phase 1 CTA events for those reels were not graded by addressee.",
+      "evidence_reels": [
+        "DhP7zZNRBG_",
+        "Dg2JeeORkXk",
+        "DhSLaBjxbuf",
+        "DhC6yqxBxLo"
+      ],
+      "evidence_refs": [
+        "DhP7zZNRBG_ @ 23.25–31.17s",
+        "Dg2JeeORkXk @ 45.40–46.70s",
+        "DhSLaBjxbuf @ 47.67–49.25s",
+        "DhC6yqxBxLo @ 55.42–55.42s"
+      ],
+      "evidence_strength": "weak_association",
+      "confounds": [
+        "Different topics and reels",
+        "Number of asks not isolated",
+        "Comment counts may be inflated by keyword echoes"
+      ],
+      "primary_metric": "comments_count at 72h",
+      "secondary_metrics": [
+        "likes_count at 72h",
+        "comment-theme audit"
+      ],
+      "guardrail_metric": "likes_count not down more than 20%",
+      "test_design": "Future experiment after E2: same body/keyword; Arm A ends on the keyword ask only, Arm B adds follow + share asks in the end card; 3 pairs.",
+      "falsification_rule": "If one-ask arm does not win at least 2 of 3 pairs on 72h comments with median lift >= +15%, not supported.",
+      "decision_rule": "Backlog; FitCheck default remains one ask per Reel until tested otherwise.",
+      "constraints": [
+        "No comment-bait or misleading promises",
+        "No link promise unless live",
+        "No spam or engagement Pods"
+      ],
+      "label": "HYPOTHESIS"
+    }
+  ]
+}
