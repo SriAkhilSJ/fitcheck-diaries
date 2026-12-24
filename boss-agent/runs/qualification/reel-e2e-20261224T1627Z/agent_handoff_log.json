@@ -1,0 +1,3227 @@
+{
+  "run": {
+    "run_id": "fitcheck-reel-e2e-20261224T1627Z",
+    "title": "FitCheck Diaries End-to-End Autonomous Reel Production Qualification",
+    "started_at_utc": "2026-12-24T16:27:00Z",
+    "finished_at_utc": "2026-12-24T17:05:51+00:00",
+    "output_directory": "boss-agent/runs/qualification/reel-e2e-20261224T1627Z",
+    "branch": "feat/19-agent-skill-coverage",
+    "git_commit_for_run_files": "Committed to feat/19-agent-skill-coverage for independent remote audit per owner's push instruction (run artifacts only; no application code changes; no merge into main).",
+    "status": "COMPLETED_DRAFT_FOR_OWNER_REVIEW — no publish/DM/spend/account/link/merchant action"
+  },
+  "execution_summary": {
+    "agents_participating": 19,
+    "all_19_agents_participated": true,
+    "total_agent_invocations": 24,
+    "runtime_tool_executions": 76,
+    "distinct_runtime_tools_used": [
+      "asset_inventory",
+      "content_brief",
+      "image_tool_status",
+      "instagram_status",
+      "list_selected_products",
+      "product_images",
+      "read_truth",
+      "reel_discovery",
+      "research_evidence",
+      "skills_list",
+      "verify_price",
+      "web_search_fetch"
+    ],
+    "failed_runtime_tool_calls": [
+      {
+        "agent_id": "competitor_scout",
+        "invocation": "orchestrator-dispatched product live recheck (s02_research.py)",
+        "tool": "web_search_fetch",
+        "args": {
+          "url": "https://www.myntra.com/lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027436/buy",
+          "max_chars": 2200,
+          "timeout": 25,
+          "purpose": "live public page recheck for levis_white_tee"
+        },
+        "ok": false,
+        "error": "TimeoutError: The read operation timed out",
+        "gate_enforced": "run_tool allowlist + public URL read-only",
+        "result_file": "workflow_logs/product_live_recheck.json"
+      }
+    ],
+    "local_tools_executed": [
+      {
+        "tool": "python_pillow_renderer",
+        "script": "_pipeline/render_assets.py",
+        "ok": true,
+        "actual_execution": true,
+        "output": "18 PNG frames 1080x1920",
+        "notes": "Original programmatic illustrations; no AI generation; no external images."
+      },
+      {
+        "tool": "ffmpeg",
+        "script": "_pipeline/render_video.py",
+        "ok": true,
+        "actual_execution": true,
+        "output": "visual_assets/preview_54s_silent.mp4",
+        "verification": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 1080,
+              "height": 1920,
+              "r_frame_rate": "30/1",
+              "nb_frames": "1620"
+            }
+          ],
+          "format": {
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "duration": "54.000000",
+            "size": "1172501"
+          }
+        }
+      },
+      {
+        "tool": "ffprobe",
+        "ok": true,
+        "actual_execution": true,
+        "result": {
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "frames": 1620,
+          "duration_s": 54.0,
+          "audio_streams": 0
+        }
+      },
+      {
+        "tool": "Pillow/hash filesystem audit",
+        "script": "_pipeline/assemble_provenance.py",
+        "ok": true,
+        "actual_execution": true,
+        "output": "asset_provenance.json + workflow_logs/asset_filesystem_audit.txt",
+        "notes": "19 files hashed and existence-verified."
+      },
+      {
+        "tool": "image_gen / OpenCode generate_image",
+        "ok": false,
+        "actual_execution": false,
+        "status": "BLOCKED_NOT_CALLED",
+        "notes": "Live `image_tool_status` reported empty workspace balance; Copilot has no image tool. Paid generation NOT attempted or authorized; local Pillow fallback used."
+      }
+    ],
+    "owner_manual_intervention": "NONE — no owner coordination between agents; orchestrator ran the pipeline, supplied context/tool results, built compliance bundles, and invoked a local Pillow/ffmpeg fallback for visuals.",
+    "orchestrator_remediations": [
+      "Corrected research C03 reel-to-keyword mapping and appended Customer Listener memo appendix.",
+      "Reconciled product catalog jeans material with verified products.CATALOG source label.",
+      "Changed on-screen disclosure wording from Ad/Affiliate to Affiliate to avoid paid-ad implication, re-rendered assets/preview, updated hashes/provenance.",
+      "Fixed spoken word count from 129 claim to verified 128 count.",
+      "Built v2/v3/v4 compliance bundles with hashes/renderer proof/citations until draft compliance PASS."
+    ],
+    "provider_note": "First calls used runtime default routing; customer_listener hit an OpenCode-first timeout and fell back to Copilot. For remaining calls the orchestrator set existing TEXT_PROVIDERS=`copilot,opencode` (no new provider/key/paid API). Recorded in invocation metadata."
+  },
+  "agents": [
+    {
+      "agent_id": "orchestrator",
+      "name": "FitCheck Orchestrator",
+      "pod": "Command",
+      "skills_loaded": [
+        "orchestration-routing",
+        "experiment-performance-analysis",
+        "compliance-gate-playbook"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "01_orchestrator_plan",
+          "started_at": "2026-12-24T16:28:13+00:00",
+          "finished_at": "2026-12-24T16:29:11+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 58.203,
+          "total_latency_s": 58.31,
+          "skills_loaded": [
+            "orchestration-routing",
+            "experiment-performance-analysis",
+            "compliance-gate-playbook"
+          ],
+          "tool_calls": [
+            {
+              "tool": "skills_list",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\01_orchestrator_plan.md",
+          "content_chars": 24333,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 58.203,
+              "content_chars": 24333,
+              "validation_errors": []
+            }
+          ],
+          "provider_chain_override": "runtime-default (first runs)"
+        },
+        {
+          "label": "06_orchestrator_opportunity_selection",
+          "started_at": "2026-12-24T16:40:15+00:00",
+          "finished_at": "2026-12-24T16:40:45+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 30.375,
+          "total_latency_s": 30.41,
+          "skills_loaded": [
+            "orchestration-routing",
+            "experiment-performance-analysis",
+            "compliance-gate-playbook"
+          ],
+          "tool_calls": [
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\06_orchestrator_opportunity_selection.md",
+          "content_chars": 7933,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 30.375,
+              "content_chars": 7933,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "01_orchestrator_plan",
+          "tool": "skills_list",
+          "ok": true
+        },
+        {
+          "label": "01_orchestrator_plan",
+          "tool": "list_selected_products",
+          "ok": true
+        },
+        {
+          "label": "01_orchestrator_plan",
+          "tool": "content_brief",
+          "ok": true
+        },
+        {
+          "label": "06_orchestrator_opportunity_selection",
+          "tool": "list_selected_products",
+          "ok": true
+        },
+        {
+          "label": "06_orchestrator_opportunity_selection",
+          "tool": "content_brief",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/01_orchestrator_plan.md",
+        "agent_outputs/06_orchestrator_opportunity_selection.md",
+        "opportunity_selection.md"
+      ]
+    },
+    {
+      "agent_id": "competitor_scout",
+      "name": "Competitor Scout",
+      "pod": "Research",
+      "skills_loaded": [
+        "evidence-backed-research"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "02_competitor_scout_research",
+          "started_at": "2026-12-24T16:30:09+00:00",
+          "finished_at": "2026-12-24T16:35:07+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 117.312,
+          "total_latency_s": 298.12,
+          "skills_loaded": [
+            "evidence-backed-research"
+          ],
+          "tool_calls": [
+            {
+              "tool": "reel_discovery",
+              "args": {
+                "limit": 20
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "research_evidence",
+              "args": {
+                "reel_id": "DhP7zZNRBG_"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "research_evidence",
+              "args": {
+                "reel_id": "Dgznha8R9YS"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "research_evidence",
+              "args": {
+                "reel_id": "DhC6yqxBxLo"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "research_evidence",
+              "args": {
+                "reel_id": "Dg7P0xqTlDx"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "research_evidence",
+              "args": {
+                "reel_id": "DhAdvzwxxL3"
+              },
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\02_competitor_scout_research.md",
+          "content_chars": 10504,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 117.312,
+              "content_chars": 10504,
+              "validation_errors": []
+            }
+          ],
+          "provider_chain_override": "runtime-default (first runs)"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "02_competitor_scout_research",
+          "tool": "reel_discovery",
+          "ok": true
+        },
+        {
+          "label": "02_competitor_scout_research",
+          "tool": "research_evidence",
+          "ok": true
+        },
+        {
+          "label": "02_competitor_scout_research",
+          "tool": "research_evidence",
+          "ok": true
+        },
+        {
+          "label": "02_competitor_scout_research",
+          "tool": "research_evidence",
+          "ok": true
+        },
+        {
+          "label": "02_competitor_scout_research",
+          "tool": "research_evidence",
+          "ok": true
+        },
+        {
+          "label": "02_competitor_scout_research",
+          "tool": "research_evidence",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/02_competitor_scout_research.md",
+        "research_report.md"
+      ]
+    },
+    {
+      "agent_id": "product_sourcer",
+      "name": "Product Sourcer (Product Truth Verifier)",
+      "pod": "Research",
+      "skills_loaded": [
+        "product-affiliate-verification",
+        "evidence-backed-research"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "04_product_sourcer",
+          "started_at": "2026-12-24T16:35:15+00:00",
+          "finished_at": "2026-12-24T16:36:15+00:00",
+          "status": "OK",
+          "provider": "opencode",
+          "model": "opencode:default",
+          "latency_s": 60.032,
+          "total_latency_s": 60.06,
+          "skills_loaded": [
+            "product-affiliate-verification",
+            "evidence-backed-research"
+          ],
+          "tool_calls": [
+            {
+              "tool": "read_truth",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "verify_price",
+              "args": {
+                "query": "levis white tee"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "verify_price",
+              "args": {
+                "query": "beyoung black jeans"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "verify_price",
+              "args": {
+                "query": "beyoung white polo"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "levis_white_tee"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_black_jeans"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_white_polo"
+              },
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\04_product_sourcer.md",
+          "content_chars": 8499,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "opencode",
+              "model": "opencode:default",
+              "latency_s": 60.032,
+              "content_chars": 8499,
+              "validation_errors": []
+            }
+          ],
+          "provider_chain_override": "runtime-default (first runs)"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "04_product_sourcer",
+          "tool": "read_truth",
+          "ok": true
+        },
+        {
+          "label": "04_product_sourcer",
+          "tool": "list_selected_products",
+          "ok": true
+        },
+        {
+          "label": "04_product_sourcer",
+          "tool": "verify_price",
+          "ok": true
+        },
+        {
+          "label": "04_product_sourcer",
+          "tool": "verify_price",
+          "ok": true
+        },
+        {
+          "label": "04_product_sourcer",
+          "tool": "verify_price",
+          "ok": true
+        },
+        {
+          "label": "04_product_sourcer",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "04_product_sourcer",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "04_product_sourcer",
+          "tool": "product_images",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/04_product_sourcer.md",
+        "workflow_logs/product_sourcer.json",
+        "verified_product_catalog.csv"
+      ]
+    },
+    {
+      "agent_id": "customer_listener",
+      "name": "Customer Listener",
+      "pod": "Research",
+      "skills_loaded": [
+        "evidence-backed-research",
+        "community-management-playbook"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "03_customer_listener",
+          "started_at": "2026-12-24T16:35:15+00:00",
+          "finished_at": "2026-12-24T16:38:38+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 21.375,
+          "total_latency_s": 202.45,
+          "skills_loaded": [
+            "evidence-backed-research",
+            "community-management-playbook"
+          ],
+          "tool_calls": [],
+          "output_file": "agent_outputs\\03_customer_listener.md",
+          "content_chars": 5854,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 21.375,
+              "content_chars": 5854,
+              "validation_errors": []
+            }
+          ],
+          "provider_chain_override": "runtime-default (first runs)"
+        }
+      ],
+      "tools_genuinely_called": [],
+      "deliverables_or_outputs": [
+        "agent_outputs/03_customer_listener.md",
+        "agent_outputs/audience_insight_pretty.md",
+        "research_report.md (appendix)"
+      ]
+    },
+    {
+      "agent_id": "hook_writer",
+      "name": "Hook Writer",
+      "pod": "Content",
+      "skills_loaded": [
+        "content-quality-bar",
+        "hook-formulas",
+        "hinglish-copywriting"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "07_hook_writer",
+          "started_at": "2026-12-24T16:41:10+00:00",
+          "finished_at": "2026-12-24T16:42:01+00:00",
+          "status": "OK_WITH_GUARDRAIL_WARNINGS",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 22.328,
+          "total_latency_s": 51.45,
+          "skills_loaded": [
+            "content-quality-bar",
+            "hook-formulas",
+            "hinglish-copywriting"
+          ],
+          "tool_calls": [
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "levis_white_tee"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_black_jeans"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_white_polo"
+              },
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\07_hook_writer.md",
+          "content_chars": 3114,
+          "validation_errors": [
+            "public content contains a cheap/sasta slur"
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 29.078,
+              "content_chars": 3493,
+              "validation_errors": [
+                "public content contains a cheap/sasta slur"
+              ],
+              "fallback_errors": []
+            },
+            {
+              "attempt": 2,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 22.328,
+              "content_chars": 3114,
+              "validation_errors": [
+                "public content contains a cheap/sasta slur"
+              ],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "07_hook_writer",
+          "tool": "content_brief",
+          "ok": true
+        },
+        {
+          "label": "07_hook_writer",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "07_hook_writer",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "07_hook_writer",
+          "tool": "product_images",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/07_hook_writer.md",
+        "agent_outputs/hook_bank_pretty.md",
+        "final_script.md (hook #1)"
+      ]
+    },
+    {
+      "agent_id": "scriptwriter",
+      "name": "Scriptwriter",
+      "pod": "Content",
+      "skills_loaded": [
+        "content-quality-bar",
+        "lookbook-script-t11",
+        "hook-formulas",
+        "hinglish-copywriting"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "09_scriptwriter",
+          "started_at": "2026-12-24T16:42:41+00:00",
+          "finished_at": "2026-12-24T16:43:49+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 68.094,
+          "total_latency_s": 68.11,
+          "skills_loaded": [
+            "content-quality-bar",
+            "lookbook-script-t11",
+            "hook-formulas",
+            "hinglish-copywriting"
+          ],
+          "tool_calls": [
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "levis_white_tee"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_black_jeans"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_white_polo"
+              },
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\09_scriptwriter.md",
+          "content_chars": 9115,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 68.094,
+              "content_chars": 9115,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "09_scriptwriter",
+          "tool": "content_brief",
+          "ok": true
+        },
+        {
+          "label": "09_scriptwriter",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "09_scriptwriter",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "09_scriptwriter",
+          "tool": "product_images",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/09_scriptwriter.md",
+        "final_script.md"
+      ]
+    },
+    {
+      "agent_id": "storyboarder",
+      "name": "Storyboarder",
+      "pod": "Content",
+      "skills_loaded": [
+        "content-quality-bar",
+        "storyboard-shotlist",
+        "ai-lookbook-visual-prompts",
+        "visual-asset-provenance"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "10_storyboarder",
+          "started_at": "2026-12-24T16:44:13+00:00",
+          "finished_at": "2026-12-24T16:44:51+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 37.093,
+          "total_latency_s": 37.14,
+          "skills_loaded": [
+            "content-quality-bar",
+            "storyboard-shotlist",
+            "ai-lookbook-visual-prompts",
+            "visual-asset-provenance"
+          ],
+          "tool_calls": [
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "asset_inventory",
+              "args": {
+                "package_dir": "runs/qualification/reel-e2e-20261224T1627Z"
+              },
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\10_storyboarder.md",
+          "content_chars": 13611,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 37.093,
+              "content_chars": 13611,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "10_storyboarder",
+          "tool": "content_brief",
+          "ok": true
+        },
+        {
+          "label": "10_storyboarder",
+          "tool": "asset_inventory",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/10_storyboarder.md",
+        "storyboard.md"
+      ]
+    },
+    {
+      "agent_id": "outfit_planner",
+      "name": "Outfit Planner",
+      "pod": "Content",
+      "skills_loaded": [
+        "content-quality-bar",
+        "outfit-budget-rules",
+        "ai-lookbook-visual-prompts"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "08_outfit_planner",
+          "started_at": "2026-12-24T16:41:10+00:00",
+          "finished_at": "2026-12-24T16:42:05+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 29.375,
+          "total_latency_s": 55.19,
+          "skills_loaded": [
+            "content-quality-bar",
+            "outfit-budget-rules",
+            "ai-lookbook-visual-prompts"
+          ],
+          "tool_calls": [
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "levis_white_tee"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_black_jeans"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_white_polo"
+              },
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\08_outfit_planner.md",
+          "content_chars": 10299,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 25.735,
+              "content_chars": 8659,
+              "validation_errors": [
+                "public content contains a cheap/sasta slur"
+              ],
+              "fallback_errors": []
+            },
+            {
+              "attempt": 2,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 29.375,
+              "content_chars": 10299,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "08_outfit_planner",
+          "tool": "content_brief",
+          "ok": true
+        },
+        {
+          "label": "08_outfit_planner",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "08_outfit_planner",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "08_outfit_planner",
+          "tool": "product_images",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/08_outfit_planner.md",
+        "outfit_plan.md"
+      ]
+    },
+    {
+      "agent_id": "editor_copilot",
+      "name": "Editor Copilot",
+      "pod": "Content",
+      "skills_loaded": [
+        "content-quality-bar",
+        "edl-checklist",
+        "storyboard-shotlist",
+        "visual-asset-provenance"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "12_editor_copilot",
+          "started_at": "2026-12-24T16:49:26+00:00",
+          "finished_at": "2026-12-24T16:49:59+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 32.563,
+          "total_latency_s": 32.59,
+          "skills_loaded": [
+            "content-quality-bar",
+            "edl-checklist",
+            "storyboard-shotlist",
+            "visual-asset-provenance"
+          ],
+          "tool_calls": [
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "asset_inventory",
+              "args": {
+                "package_dir": "runs/qualification/reel-e2e-20261224T1627Z/visual_assets"
+              },
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\12_editor_copilot.md",
+          "content_chars": 8907,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 32.563,
+              "content_chars": 8907,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "12_editor_copilot",
+          "tool": "content_brief",
+          "ok": true
+        },
+        {
+          "label": "12_editor_copilot",
+          "tool": "asset_inventory",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/12_editor_copilot.md",
+        "editing_timeline.md"
+      ]
+    },
+    {
+      "agent_id": "caption_seo",
+      "name": "Caption / SEO",
+      "pod": "Content",
+      "skills_loaded": [
+        "content-quality-bar",
+        "caption-seo-pack",
+        "hook-formulas",
+        "hinglish-copywriting"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "13_caption_seo",
+          "started_at": "2026-12-24T16:50:30+00:00",
+          "finished_at": "2026-12-24T16:51:19+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 25.875,
+          "total_latency_s": 49.2,
+          "skills_loaded": [
+            "content-quality-bar",
+            "caption-seo-pack",
+            "hook-formulas",
+            "hinglish-copywriting"
+          ],
+          "tool_calls": [
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "levis_white_tee"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_black_jeans"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_white_polo"
+              },
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\13_caption_seo.md",
+          "content_chars": 3043,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 23.281,
+              "content_chars": 2995,
+              "validation_errors": [
+                "public content contains a price/currency pattern"
+              ],
+              "fallback_errors": []
+            },
+            {
+              "attempt": 2,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 25.875,
+              "content_chars": 3043,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "13_caption_seo",
+          "tool": "content_brief",
+          "ok": true
+        },
+        {
+          "label": "13_caption_seo",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "13_caption_seo",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "13_caption_seo",
+          "tool": "product_images",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/13_caption_seo.md",
+        "final_caption.md"
+      ]
+    },
+    {
+      "agent_id": "ai_lookbook_producer",
+      "name": "AI Lookbook Producer",
+      "pod": "Content",
+      "skills_loaded": [
+        "content-quality-bar",
+        "ai-lookbook-visual-prompts",
+        "lookbook-script-t11",
+        "visual-asset-provenance"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "11_ai_lookbook_producer",
+          "started_at": "2026-12-24T16:45:10+00:00",
+          "finished_at": "2026-12-24T16:45:54+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 44.11,
+          "total_latency_s": 44.16,
+          "skills_loaded": [
+            "content-quality-bar",
+            "ai-lookbook-visual-prompts",
+            "lookbook-script-t11",
+            "visual-asset-provenance"
+          ],
+          "tool_calls": [
+            {
+              "tool": "image_tool_status",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "asset_inventory",
+              "args": {
+                "package_dir": "runs/qualification/reel-e2e-20261224T1627Z"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\11_ai_lookbook_producer.md",
+          "content_chars": 13258,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 44.11,
+              "content_chars": 13258,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "11_ai_lookbook_producer",
+          "tool": "image_tool_status",
+          "ok": true
+        },
+        {
+          "label": "11_ai_lookbook_producer",
+          "tool": "asset_inventory",
+          "ok": true
+        },
+        {
+          "label": "11_ai_lookbook_producer",
+          "tool": "content_brief",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/11_ai_lookbook_producer.md",
+        "workflow_logs/visual_asset_specs.json",
+        "visual_assets/ (18 PNG + preview)"
+      ]
+    },
+    {
+      "agent_id": "dm_concierge",
+      "name": "DM Concierge",
+      "pod": "Growth",
+      "skills_loaded": [
+        "dm-follow-gate-playbook",
+        "product-affiliate-verification",
+        "hinglish-copywriting",
+        "compliance-gate-playbook"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "14_dm_concierge",
+          "started_at": "2026-12-24T16:50:30+00:00",
+          "finished_at": "2026-12-24T16:51:26+00:00",
+          "status": "OK_WITH_GUARDRAIL_WARNINGS",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 29.141,
+          "total_latency_s": 55.91,
+          "skills_loaded": [
+            "dm-follow-gate-playbook",
+            "product-affiliate-verification",
+            "hinglish-copywriting",
+            "compliance-gate-playbook"
+          ],
+          "tool_calls": [
+            {
+              "tool": "read_truth",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\14_dm_concierge.md",
+          "content_chars": 6396,
+          "validation_errors": [
+            "DM output proposes cold/bulk/ungated messaging"
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 26.734,
+              "content_chars": 5999,
+              "validation_errors": [
+                "DM output proposes cold/bulk/ungated messaging"
+              ],
+              "fallback_errors": []
+            },
+            {
+              "attempt": 2,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 29.141,
+              "content_chars": 6396,
+              "validation_errors": [
+                "DM output proposes cold/bulk/ungated messaging"
+              ],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "14_dm_concierge",
+          "tool": "read_truth",
+          "ok": true
+        },
+        {
+          "label": "14_dm_concierge",
+          "tool": "list_selected_products",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/14_dm_concierge.md",
+        "agent_outputs/dm_plan_pretty.md",
+        "affiliate_funnel.md (section 3)"
+      ]
+    },
+    {
+      "agent_id": "community_manager",
+      "name": "Community Manager",
+      "pod": "Growth",
+      "skills_loaded": [
+        "community-management-playbook",
+        "hinglish-copywriting",
+        "dm-follow-gate-playbook",
+        "compliance-gate-playbook"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "15_community_manager",
+          "started_at": "2026-12-24T16:50:30+00:00",
+          "finished_at": "2026-12-24T16:51:20+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 49.531,
+          "total_latency_s": 49.55,
+          "skills_loaded": [
+            "community-management-playbook",
+            "hinglish-copywriting",
+            "dm-follow-gate-playbook",
+            "compliance-gate-playbook"
+          ],
+          "tool_calls": [],
+          "output_file": "agent_outputs\\15_community_manager.md",
+          "content_chars": 6389,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 49.531,
+              "content_chars": 6389,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [],
+      "deliverables_or_outputs": [
+        "agent_outputs/15_community_manager.md",
+        "agent_outputs/community_plan_pretty.md",
+        "affiliate_funnel.md (section 4)"
+      ]
+    },
+    {
+      "agent_id": "analyst",
+      "name": "Analyst",
+      "pod": "Growth",
+      "skills_loaded": [
+        "experiment-performance-analysis",
+        "evidence-backed-research",
+        "product-affiliate-verification"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "17_analyst",
+          "started_at": "2026-12-24T16:52:25+00:00",
+          "finished_at": "2026-12-24T16:52:59+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 30.234,
+          "total_latency_s": 33.26,
+          "skills_loaded": [
+            "experiment-performance-analysis",
+            "evidence-backed-research",
+            "product-affiliate-verification"
+          ],
+          "tool_calls": [
+            {
+              "tool": "instagram_status",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\17_analyst.md",
+          "content_chars": 4930,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 30.234,
+              "content_chars": 4930,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "17_analyst",
+          "tool": "instagram_status",
+          "ok": true
+        },
+        {
+          "label": "17_analyst",
+          "tool": "list_selected_products",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/17_analyst.md",
+        "agent_outputs/analyst_measurement_memo_pretty.md",
+        "experiment_plan.md (measurement basis)"
+      ]
+    },
+    {
+      "agent_id": "experiment_designer",
+      "name": "Experiment Designer",
+      "pod": "Growth",
+      "skills_loaded": [
+        "experiment-performance-analysis",
+        "evidence-backed-research"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "18_experiment_designer",
+          "started_at": "2026-12-24T16:52:59+00:00",
+          "finished_at": "2026-12-24T16:53:35+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 35.812,
+          "total_latency_s": 35.84,
+          "skills_loaded": [
+            "experiment-performance-analysis",
+            "evidence-backed-research"
+          ],
+          "tool_calls": [
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\18_experiment_designer.md",
+          "content_chars": 7792,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 35.812,
+              "content_chars": 7792,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "18_experiment_designer",
+          "tool": "list_selected_products",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/18_experiment_designer.md",
+        "experiment_plan.md"
+      ]
+    },
+    {
+      "agent_id": "affiliate_ops",
+      "name": "Affiliate Ops",
+      "pod": "Commerce",
+      "skills_loaded": [
+        "product-affiliate-verification",
+        "financial-reconciliation",
+        "compliance-gate-playbook"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "05_affiliate_ops",
+          "started_at": "2026-12-24T16:39:36+00:00",
+          "finished_at": "2026-12-24T16:40:00+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 24.562,
+          "total_latency_s": 24.59,
+          "skills_loaded": [
+            "product-affiliate-verification",
+            "financial-reconciliation",
+            "compliance-gate-playbook"
+          ],
+          "tool_calls": [
+            {
+              "tool": "read_truth",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "levis_white_tee"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_black_jeans"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_white_polo"
+              },
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\05_affiliate_ops.md",
+          "content_chars": 5758,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 24.562,
+              "content_chars": 5758,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "05_affiliate_ops",
+          "tool": "read_truth",
+          "ok": true
+        },
+        {
+          "label": "05_affiliate_ops",
+          "tool": "list_selected_products",
+          "ok": true
+        },
+        {
+          "label": "05_affiliate_ops",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "05_affiliate_ops",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "05_affiliate_ops",
+          "tool": "product_images",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/05_affiliate_ops.md",
+        "agent_outputs/affiliate_ledger_pretty.md",
+        "affiliate_funnel.md (section 2)"
+      ]
+    },
+    {
+      "agent_id": "merchant_relations",
+      "name": "Merchant Relations",
+      "pod": "Commerce",
+      "skills_loaded": [
+        "product-affiliate-verification",
+        "compliance-gate-playbook",
+        "evidence-backed-research"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "16_merchant_relations",
+          "started_at": "2026-12-24T16:50:30+00:00",
+          "finished_at": "2026-12-24T16:51:07+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 36.703,
+          "total_latency_s": 36.74,
+          "skills_loaded": [
+            "product-affiliate-verification",
+            "compliance-gate-playbook",
+            "evidence-backed-research"
+          ],
+          "tool_calls": [
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "read_truth",
+              "args": {},
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\16_merchant_relations.md",
+          "content_chars": 165,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 36.703,
+              "content_chars": 165,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        },
+        {
+          "label": "16b_merchant_relations",
+          "started_at": "2026-12-24T16:51:47+00:00",
+          "finished_at": "2026-12-24T16:52:01+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 14.453,
+          "total_latency_s": 14.47,
+          "skills_loaded": [
+            "product-affiliate-verification",
+            "compliance-gate-playbook",
+            "evidence-backed-research"
+          ],
+          "tool_calls": [
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "read_truth",
+              "args": {},
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\16b_merchant_relations.md",
+          "content_chars": 2790,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 14.453,
+              "content_chars": 2790,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "16_merchant_relations",
+          "tool": "list_selected_products",
+          "ok": true
+        },
+        {
+          "label": "16_merchant_relations",
+          "tool": "read_truth",
+          "ok": true
+        },
+        {
+          "label": "16b_merchant_relations",
+          "tool": "list_selected_products",
+          "ok": true
+        },
+        {
+          "label": "16b_merchant_relations",
+          "tool": "read_truth",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/16b_merchant_relations.md",
+        "agent_outputs/merchant_readiness_pretty.md",
+        "affiliate_funnel.md (section 5)"
+      ]
+    },
+    {
+      "agent_id": "finance_tax",
+      "name": "Finance / Tax",
+      "pod": "Commerce",
+      "skills_loaded": [
+        "financial-reconciliation",
+        "product-affiliate-verification"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "19_finance_tax",
+          "started_at": "2026-12-24T16:53:50+00:00",
+          "finished_at": "2026-12-24T16:54:07+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 16.782,
+          "total_latency_s": 16.81,
+          "skills_loaded": [
+            "financial-reconciliation",
+            "product-affiliate-verification"
+          ],
+          "tool_calls": [
+            {
+              "tool": "read_truth",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "verify_price",
+              "args": {
+                "query": "beyoung black jeans"
+              },
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\19_finance_tax.md",
+          "content_chars": 2699,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 16.782,
+              "content_chars": 2699,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "19_finance_tax",
+          "tool": "read_truth",
+          "ok": true
+        },
+        {
+          "label": "19_finance_tax",
+          "tool": "verify_price",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/19_finance_tax.md",
+        "agent_outputs/finance_spend_record_pretty.md"
+      ]
+    },
+    {
+      "agent_id": "compliance_checker",
+      "name": "Compliance Checker (QA Auditor included)",
+      "pod": "Governance",
+      "skills_loaded": [
+        "compliance-gate-playbook",
+        "product-affiliate-verification",
+        "dm-follow-gate-playbook",
+        "visual-asset-provenance"
+      ],
+      "status": "CONTRIBUTED",
+      "invocations": [
+        {
+          "label": "20_compliance_checker",
+          "started_at": "2026-12-24T16:56:58+00:00",
+          "finished_at": "2026-12-24T16:57:35+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 36.562,
+          "total_latency_s": 36.61,
+          "skills_loaded": [
+            "compliance-gate-playbook",
+            "product-affiliate-verification",
+            "dm-follow-gate-playbook",
+            "visual-asset-provenance"
+          ],
+          "tool_calls": [
+            {
+              "tool": "read_truth",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "levis_white_tee"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_black_jeans"
+              },
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "product_images",
+              "args": {
+                "sku_id": "beyoung_white_polo"
+              },
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\20_compliance_checker.md",
+          "content_chars": 5853,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 36.562,
+              "content_chars": 5853,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        },
+        {
+          "label": "21_compliance_checker_reaudit",
+          "started_at": "2026-12-24T16:58:22+00:00",
+          "finished_at": "2026-12-24T16:59:52+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 90.656,
+          "total_latency_s": 90.77,
+          "skills_loaded": [
+            "compliance-gate-playbook",
+            "product-affiliate-verification",
+            "dm-follow-gate-playbook",
+            "visual-asset-provenance"
+          ],
+          "tool_calls": [
+            {
+              "tool": "read_truth",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\21_compliance_checker_reaudit.md",
+          "content_chars": 7199,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 90.656,
+              "content_chars": 7199,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        },
+        {
+          "label": "22_compliance_checker_final",
+          "started_at": "2026-12-24T17:02:14+00:00",
+          "finished_at": "2026-12-24T17:02:55+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 41.531,
+          "total_latency_s": 41.55,
+          "skills_loaded": [
+            "compliance-gate-playbook",
+            "product-affiliate-verification",
+            "dm-follow-gate-playbook",
+            "visual-asset-provenance"
+          ],
+          "tool_calls": [
+            {
+              "tool": "read_truth",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\22_compliance_checker_final.md",
+          "content_chars": 5490,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 41.531,
+              "content_chars": 5490,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        },
+        {
+          "label": "23_compliance_checker_final_v4",
+          "started_at": "2026-12-24T17:03:38+00:00",
+          "finished_at": "2026-12-24T17:04:07+00:00",
+          "status": "OK",
+          "provider": "copilot",
+          "model": "copilot-default",
+          "latency_s": 28.5,
+          "total_latency_s": 28.55,
+          "skills_loaded": [
+            "compliance-gate-playbook",
+            "product-affiliate-verification",
+            "dm-follow-gate-playbook",
+            "visual-asset-provenance"
+          ],
+          "tool_calls": [
+            {
+              "tool": "read_truth",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "content_brief",
+              "args": {},
+              "ok": true,
+              "error": ""
+            },
+            {
+              "tool": "list_selected_products",
+              "args": {},
+              "ok": true,
+              "error": ""
+            }
+          ],
+          "output_file": "agent_outputs\\23_compliance_checker_final_v4.md",
+          "content_chars": 5239,
+          "validation_errors": [],
+          "attempts": [
+            {
+              "attempt": 1,
+              "provider": "copilot",
+              "model": "copilot-default",
+              "latency_s": 28.5,
+              "content_chars": 5239,
+              "validation_errors": [],
+              "fallback_errors": []
+            }
+          ],
+          "provider_chain_override": "copilot,opencode"
+        }
+      ],
+      "tools_genuinely_called": [
+        {
+          "label": "20_compliance_checker",
+          "tool": "read_truth",
+          "ok": true
+        },
+        {
+          "label": "20_compliance_checker",
+          "tool": "content_brief",
+          "ok": true
+        },
+        {
+          "label": "20_compliance_checker",
+          "tool": "list_selected_products",
+          "ok": true
+        },
+        {
+          "label": "20_compliance_checker",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "20_compliance_checker",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "20_compliance_checker",
+          "tool": "product_images",
+          "ok": true
+        },
+        {
+          "label": "21_compliance_checker_reaudit",
+          "tool": "read_truth",
+          "ok": true
+        },
+        {
+          "label": "21_compliance_checker_reaudit",
+          "tool": "content_brief",
+          "ok": true
+        },
+        {
+          "label": "21_compliance_checker_reaudit",
+          "tool": "list_selected_products",
+          "ok": true
+        },
+        {
+          "label": "22_compliance_checker_final",
+          "tool": "read_truth",
+          "ok": true
+        },
+        {
+          "label": "22_compliance_checker_final",
+          "tool": "content_brief",
+          "ok": true
+        },
+        {
+          "label": "22_compliance_checker_final",
+          "tool": "list_selected_products",
+          "ok": true
+        },
+        {
+          "label": "23_compliance_checker_final_v4",
+          "tool": "read_truth",
+          "ok": true
+        },
+        {
+          "label": "23_compliance_checker_final_v4",
+          "tool": "content_brief",
+          "ok": true
+        },
+        {
+          "label": "23_compliance_checker_final_v4",
+          "tool": "list_selected_products",
+          "ok": true
+        }
+      ],
+      "deliverables_or_outputs": [
+        "agent_outputs/20_compliance_checker.md",
+        "agent_outputs/21_compliance_checker_reaudit.md",
+        "agent_outputs/22_compliance_checker_final.md",
+        "agent_outputs/23_compliance_checker_final_v4.md",
+        "compliance_audit.md"
+      ]
+    }
+  ],
+  "handoffs": [
+    {
+      "step": 1,
+      "from": "owner-goal (qualification brief)",
+      "to": "orchestrator",
+      "depends_on": [],
+      "input": "goal + live skills_list/list_selected_products/content_brief",
+      "output": "agent_outputs/01_orchestrator_plan.md",
+      "status": "COMPLETED_DRAFT"
+    },
+    {
+      "step": 2,
+      "from": "orchestrator",
+      "to": "competitor_scout + product_sourcer (parallel)",
+      "depends_on": [
+        "orchestrator plan"
+      ],
+      "input": "preserved Phase 1/2 evidence + runtime tools",
+      "output": "research_report.md + verified_product_catalog.csv",
+      "status": "COMPLETED_DRAFT"
+    },
+    {
+      "step": 3,
+      "from": "competitor_scout + product_sourcer",
+      "to": "customer_listener + affiliate_ops (parallel)",
+      "depends_on": [
+        "evidence + product verification"
+      ],
+      "input": "audience problem database + existing links ledger",
+      "output": "audience memo + affiliate ledger section",
+      "status": "COMPLETED_DRAFT"
+    },
+    {
+      "step": 4,
+      "from": "research/audience/product/affiliate",
+      "to": "orchestrator",
+      "depends_on": [
+        "steps 2-3"
+      ],
+      "input": "condensed evidence + product/link facts",
+      "output": "opportunity_selection.md (3 concepts compared; A selected)",
+      "status": "COMPLETED_DRAFT"
+    },
+    {
+      "step": 5,
+      "from": "orchestrator selection",
+      "to": "hook_writer + outfit_planner (parallel)",
+      "depends_on": [
+        "opportunity_selection"
+      ],
+      "input": "selected concept + price-free content brief",
+      "output": "hook bank + outfit_plan.md",
+      "status": "COMPLETED_DRAFT; hook guardrail false-positive warning"
+    },
+    {
+      "step": 6,
+      "from": "hook_writer + outfit_planner",
+      "to": "scriptwriter",
+      "depends_on": [
+        "selected hook #1 + outfit plan"
+      ],
+      "input": "concept, hook #1, 5 looks, public rules",
+      "output": "final_script.md",
+      "status": "COMPLETED_DRAFT"
+    },
+    {
+      "step": 7,
+      "from": "scriptwriter",
+      "to": "storyboarder",
+      "depends_on": [
+        "final_script"
+      ],
+      "input": "script + outfit plan + planned 18-frame asset system",
+      "output": "storyboard.md",
+      "status": "COMPLETED_DRAFT"
+    },
+    {
+      "step": 8,
+      "from": "storyboarder",
+      "to": "ai_lookbook_producer",
+      "depends_on": [
+        "script + storyboard"
+      ],
+      "input": "18 frame slots + image tool blocked status",
+      "output": "visual_asset_specs.json + prompt-only AI pack",
+      "status": "COMPLETED_DRAFT; paid image generation NOT attempted"
+    },
+    {
+      "step": 9,
+      "from": "ai_lookbook_producer",
+      "to": "orchestrator local renderer (Pillow) + ffmpeg",
+      "depends_on": [
+        "visual_asset_specs"
+      ],
+      "input": "18-frame spec + local system fonts",
+      "output": "visual_assets/ (18 PNG + preview_54s_silent.mp4) + asset_provenance.json",
+      "status": "COMPLETED_LOCAL_RENDER; silent preview verified"
+    },
+    {
+      "step": 10,
+      "from": "rendered assets + script/storyboard",
+      "to": "editor_copilot",
+      "depends_on": [
+        "actual asset inventory + ffprobe"
+      ],
+      "input": "18 assets + preview details + script",
+      "output": "editing_timeline.md",
+      "status": "COMPLETED_DRAFT; audio/VO/music missing"
+    },
+    {
+      "step": 11,
+      "from": "script + outfit plan",
+      "to": "caption_seo",
+      "depends_on": [
+        "final_script + outfit plan"
+      ],
+      "input": "price-free content brief + disclosures",
+      "output": "final_caption.md",
+      "status": "COMPLETED_DRAFT"
+    },
+    {
+      "step": 12,
+      "from": "affiliate_ops + product/truth data",
+      "to": "dm_concierge + community_manager + merchant_relations (parallel)",
+      "depends_on": [
+        "links ledger + product facts"
+      ],
+      "input": "existing links + 0-post/no-test status",
+      "output": "affiliate_funnel.md sections 2-5",
+      "status": "COMPLETED_DRAFT; no DM/contact sent"
+    },
+    {
+      "step": 13,
+      "from": "live instagram_status + opportunity selection",
+      "to": "analyst",
+      "depends_on": [
+        "account status (0 posts)"
+      ],
+      "input": "metrics availability + research/experiment rules",
+      "output": "analyst_measurement_memo",
+      "status": "COMPLETED_DRAFT"
+    },
+    {
+      "step": 14,
+      "from": "analyst memo + opportunity selection",
+      "to": "experiment_designer",
+      "depends_on": [
+        "measurement memo"
+      ],
+      "input": "planned card; available metrics only",
+      "output": "experiment_plan.md",
+      "status": "COMPLETED_PLANNED_NOT_RUN"
+    },
+    {
+      "step": 15,
+      "from": "live read_truth + spend state",
+      "to": "finance_tax",
+      "depends_on": [
+        "spend = INR 0"
+      ],
+      "input": "no transactions/receipts; pending commissions unknown",
+      "output": "finance_spend_record",
+      "status": "COMPLETED_DRAFT"
+    },
+    {
+      "step": 16,
+      "from": "all package artifacts",
+      "to": "compliance_checker (4 passes)",
+      "depends_on": [
+        "complete draft package"
+      ],
+      "input": "bundle v1 -> v2 -> v3 -> v4 with manifests/hashes/citations",
+      "output": "compliance_audit.md",
+      "status": "v1 BLOCK -> v2 FIX -> v3 FIX -> v4 PASS (draft owner-review compliance; no critical failures)"
+    },
+    {
+      "step": 17,
+      "from": "all agents + compliance + finance + experiment",
+      "to": "orchestrator",
+      "depends_on": [
+        "all above"
+      ],
+      "input": "actual outputs, scores, limits",
+      "output": "owner_approval_package.md + final_quality_report.md + agent_handoff_log.json",
+      "status": "COMPLETED_DRAFT_FOR_OWNER_REVIEW"
+    }
+  ],
+  "tool_executions": [
+    {
+      "agent_id": "orchestrator",
+      "invocation": "01_orchestrator_plan",
+      "tool": "skills_list",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "orchestrator",
+      "invocation": "01_orchestrator_plan",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "orchestrator",
+      "invocation": "01_orchestrator_plan",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "competitor_scout",
+      "invocation": "02_competitor_scout_research",
+      "tool": "reel_discovery",
+      "args": {
+        "limit": 20
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "competitor_scout",
+      "invocation": "02_competitor_scout_research",
+      "tool": "research_evidence",
+      "args": {
+        "reel_id": "DhP7zZNRBG_"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "competitor_scout",
+      "invocation": "02_competitor_scout_research",
+      "tool": "research_evidence",
+      "args": {
+        "reel_id": "Dgznha8R9YS"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "competitor_scout",
+      "invocation": "02_competitor_scout_research",
+      "tool": "research_evidence",
+      "args": {
+        "reel_id": "DhC6yqxBxLo"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "competitor_scout",
+      "invocation": "02_competitor_scout_research",
+      "tool": "research_evidence",
+      "args": {
+        "reel_id": "Dg7P0xqTlDx"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "competitor_scout",
+      "invocation": "02_competitor_scout_research",
+      "tool": "research_evidence",
+      "args": {
+        "reel_id": "DhAdvzwxxL3"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "product_sourcer",
+      "invocation": "04_product_sourcer",
+      "tool": "read_truth",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "product_sourcer",
+      "invocation": "04_product_sourcer",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "product_sourcer",
+      "invocation": "04_product_sourcer",
+      "tool": "verify_price",
+      "args": {
+        "query": "levis white tee"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "product_sourcer",
+      "invocation": "04_product_sourcer",
+      "tool": "verify_price",
+      "args": {
+        "query": "beyoung black jeans"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "product_sourcer",
+      "invocation": "04_product_sourcer",
+      "tool": "verify_price",
+      "args": {
+        "query": "beyoung white polo"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "product_sourcer",
+      "invocation": "04_product_sourcer",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "levis_white_tee"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "product_sourcer",
+      "invocation": "04_product_sourcer",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_black_jeans"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "product_sourcer",
+      "invocation": "04_product_sourcer",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_white_polo"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "affiliate_ops",
+      "invocation": "05_affiliate_ops",
+      "tool": "read_truth",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "affiliate_ops",
+      "invocation": "05_affiliate_ops",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "affiliate_ops",
+      "invocation": "05_affiliate_ops",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "levis_white_tee"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "affiliate_ops",
+      "invocation": "05_affiliate_ops",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_black_jeans"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "affiliate_ops",
+      "invocation": "05_affiliate_ops",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_white_polo"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "orchestrator",
+      "invocation": "06_orchestrator_opportunity_selection",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "orchestrator",
+      "invocation": "06_orchestrator_opportunity_selection",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "hook_writer",
+      "invocation": "07_hook_writer",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "hook_writer",
+      "invocation": "07_hook_writer",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "levis_white_tee"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "hook_writer",
+      "invocation": "07_hook_writer",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_black_jeans"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "hook_writer",
+      "invocation": "07_hook_writer",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_white_polo"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "outfit_planner",
+      "invocation": "08_outfit_planner",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "outfit_planner",
+      "invocation": "08_outfit_planner",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "levis_white_tee"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "outfit_planner",
+      "invocation": "08_outfit_planner",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_black_jeans"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "outfit_planner",
+      "invocation": "08_outfit_planner",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_white_polo"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "scriptwriter",
+      "invocation": "09_scriptwriter",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "scriptwriter",
+      "invocation": "09_scriptwriter",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "levis_white_tee"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "scriptwriter",
+      "invocation": "09_scriptwriter",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_black_jeans"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "scriptwriter",
+      "invocation": "09_scriptwriter",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_white_polo"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "storyboarder",
+      "invocation": "10_storyboarder",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "storyboarder",
+      "invocation": "10_storyboarder",
+      "tool": "asset_inventory",
+      "args": {
+        "package_dir": "runs/qualification/reel-e2e-20261224T1627Z"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "ai_lookbook_producer",
+      "invocation": "11_ai_lookbook_producer",
+      "tool": "image_tool_status",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "ai_lookbook_producer",
+      "invocation": "11_ai_lookbook_producer",
+      "tool": "asset_inventory",
+      "args": {
+        "package_dir": "runs/qualification/reel-e2e-20261224T1627Z"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "ai_lookbook_producer",
+      "invocation": "11_ai_lookbook_producer",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "editor_copilot",
+      "invocation": "12_editor_copilot",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "editor_copilot",
+      "invocation": "12_editor_copilot",
+      "tool": "asset_inventory",
+      "args": {
+        "package_dir": "runs/qualification/reel-e2e-20261224T1627Z/visual_assets"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "merchant_relations",
+      "invocation": "16_merchant_relations",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "merchant_relations",
+      "invocation": "16_merchant_relations",
+      "tool": "read_truth",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "caption_seo",
+      "invocation": "13_caption_seo",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "caption_seo",
+      "invocation": "13_caption_seo",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "levis_white_tee"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "caption_seo",
+      "invocation": "13_caption_seo",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_black_jeans"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "caption_seo",
+      "invocation": "13_caption_seo",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_white_polo"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "dm_concierge",
+      "invocation": "14_dm_concierge",
+      "tool": "read_truth",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "dm_concierge",
+      "invocation": "14_dm_concierge",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "merchant_relations",
+      "invocation": "16b_merchant_relations",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "merchant_relations",
+      "invocation": "16b_merchant_relations",
+      "tool": "read_truth",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "analyst",
+      "invocation": "17_analyst",
+      "tool": "instagram_status",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "analyst",
+      "invocation": "17_analyst",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "experiment_designer",
+      "invocation": "18_experiment_designer",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "finance_tax",
+      "invocation": "19_finance_tax",
+      "tool": "read_truth",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "finance_tax",
+      "invocation": "19_finance_tax",
+      "tool": "verify_price",
+      "args": {
+        "query": "beyoung black jeans"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "20_compliance_checker",
+      "tool": "read_truth",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "20_compliance_checker",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "20_compliance_checker",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "20_compliance_checker",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "levis_white_tee"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "20_compliance_checker",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_black_jeans"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "20_compliance_checker",
+      "tool": "product_images",
+      "args": {
+        "sku_id": "beyoung_white_polo"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "21_compliance_checker_reaudit",
+      "tool": "read_truth",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "21_compliance_checker_reaudit",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "21_compliance_checker_reaudit",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "22_compliance_checker_final",
+      "tool": "read_truth",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "22_compliance_checker_final",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "22_compliance_checker_final",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "23_compliance_checker_final_v4",
+      "tool": "read_truth",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "23_compliance_checker_final_v4",
+      "tool": "content_brief",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "compliance_checker",
+      "invocation": "23_compliance_checker_final_v4",
+      "tool": "list_selected_products",
+      "args": {},
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + TOOL_GATES"
+    },
+    {
+      "agent_id": "competitor_scout",
+      "invocation": "orchestrator-dispatched product live recheck (s02_research.py)",
+      "tool": "web_search_fetch",
+      "args": {
+        "url": "https://www.beyoung.in/black-regular-fit-mens-jeans",
+        "max_chars": 2200,
+        "timeout": 25,
+        "purpose": "live public page recheck for beyoung_black_jeans"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + public URL read-only",
+      "result_file": "workflow_logs/product_live_recheck.json"
+    },
+    {
+      "agent_id": "competitor_scout",
+      "invocation": "orchestrator-dispatched product live recheck (s02_research.py)",
+      "tool": "web_search_fetch",
+      "args": {
+        "url": "https://www.beyoung.in/classic-white-polo-t-shirt",
+        "max_chars": 2200,
+        "timeout": 25,
+        "purpose": "live public page recheck for beyoung_white_polo"
+      },
+      "ok": true,
+      "error": "",
+      "gate_enforced": "run_tool allowlist + public URL read-only",
+      "result_file": "workflow_logs/product_live_recheck.json"
+    },
+    {
+      "agent_id": "competitor_scout",
+      "invocation": "orchestrator-dispatched product live recheck (s02_research.py)",
+      "tool": "web_search_fetch",
+      "args": {
+        "url": "https://www.myntra.com/lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027436/buy",
+        "max_chars": 2200,
+        "timeout": 25,
+        "purpose": "live public page recheck for levis_white_tee"
+      },
+      "ok": false,
+      "error": "TimeoutError: The read operation timed out",
+      "gate_enforced": "run_tool allowlist + public URL read-only",
+      "result_file": "workflow_logs/product_live_recheck.json"
+    }
+  ],
+  "retries_and_failures": [
+    {
+      "agent_id": "hook_writer",
+      "issue": "Guardrail flagged word 'cheap/sasta' in policy/claim-check note; false positive on prohibition.",
+      "attempts": 2,
+      "final": "OK_WITH_GUARDRAIL_WARNINGS; internal hook bank not public copy; final public script validated clean."
+    },
+    {
+      "agent_id": "outfit_planner",
+      "issue": "Guardrail flagged budget slur in first draft; retry clean.",
+      "attempts": 2,
+      "final": "OK after retry."
+    },
+    {
+      "agent_id": "caption_seo",
+      "issue": "Guardrail flagged price/currency pattern in first draft; retry clean.",
+      "attempts": 2,
+      "final": "OK after retry; final caption price-free."
+    },
+    {
+      "agent_id": "dm_concierge",
+      "issue": "Guardrail flagged phrase 'cold DM' in prohibition; false positive on prohibition.",
+      "attempts": 2,
+      "final": "OK_WITH_GUARDRAIL_WARNINGS; content is draft-only/gated, no DM sent."
+    },
+    {
+      "agent_id": "merchant_relations",
+      "issue": "First call returned preamble + filename only, no note.",
+      "attempts": 2,
+      "final": "Re-called as 16b; complete partner-readiness note produced."
+    },
+    {
+      "agent_id": "compliance_checker",
+      "issue": "v1 BLOCK because evidence (asset manifest/hashes/citations) absent from text bundle; v2 FIX for label wording + file count; v3 FIX for stale label-plan JSON + draft/independent access; v4 PASS after label changed to `Affiliate`, label-plan reconciled, count fixed to 19 files.",
+      "attempts": 4,
+      "final": "PASS — draft-owner-review compliance, no critical failures; final audio/export remains owner gate."
+    },
+    {
+      "agent_id": "product_sourcer / orchestrator",
+      "issue": "Live Myntra/Levi's page recheck timed out; Beyoung pages matched titles only.",
+      "attempts": 1,
+      "final": "Documented freshness limitation; prior truth snapshot 23 Dec + screenshot used; no invented stock/size."
+    },
+    {
+      "agent_id": "customer_listener",
+      "issue": "Early OpenCode-first route timed out/fallback to Copilot; subsequent calls used existing `copilot,opencode` chain override for reliability.",
+      "attempts": 1,
+      "final": "Completed; provider fallback/override recorded in invocation metadata."
+    }
+  ],
+  "not_used_or_blocked": [
+    {
+      "capability": "Instagram publish / comment / DM",
+      "reason": "forbidden; no publish/DM/comment; 0 posts"
+    },
+    {
+      "capability": "Paid image generation (OpenCode generate_image)",
+      "reason": "empty workspace balance; no spend; not attempted"
+    },
+    {
+      "capability": "Cuelinks convert_link / create link",
+      "reason": "forbidden; no link creation/activation; existing links read-only"
+    },
+    {
+      "capability": "Merchant/Gmail outreach",
+      "reason": "forbidden; no contact sent"
+    },
+    {
+      "capability": "Supabase upload",
+      "reason": "owner gate media_generation not approved; not called"
+    },
+    {
+      "capability": "Instagram Insights",
+      "reason": "scope not connected; views/reach/etc INACCESSIBLE"
+    },
+    {
+      "capability": "Real-comment follow-gate live test",
+      "reason": "not run; no posts; non-delivery CTA"
+    }
+  ]
+}

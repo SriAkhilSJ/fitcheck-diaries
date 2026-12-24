@@ -1,0 +1,110 @@
+{
+  "00_hook.png": {
+    "sha256": "084867f53812feb32cdd701119c9caa9f1efe5a87f975db3809ac74ba23edd5b",
+    "bytes": 217446,
+    "width": 1080,
+    "height": 1920
+  },
+  "01_title.png": {
+    "sha256": "5d79e5c70450e811d05891067c450c1a648b3a163ac829a5e4168e62443ddc1e",
+    "bytes": 207293,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-01-flatlay.png": {
+    "sha256": "2eb77ec4ec4bba9442395396b80058a623e5f12a4b1fa277c3687936d33f6b10",
+    "bytes": 186644,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-01-styled.png": {
+    "sha256": "3833ac7e3c60ee0e99359bd6df05e5d9b4951b5a53aadbcd84e4ad22b3aeb9b1",
+    "bytes": 209615,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-01-detail.png": {
+    "sha256": "accad000a1cc5eea806273f366c58b36b8da976200c8bfd9c603de6131e8917f",
+    "bytes": 205714,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-02-flatlay.png": {
+    "sha256": "ad9d53b7a513e5acae091450ccf103c831d7f3e23da5456a5ac1b66c92297e5b",
+    "bytes": 180662,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-02-styled.png": {
+    "sha256": "ee6a18c3c9f7499bf706f38535fb8b23e63122456856c6d18a2dd7e69a72f2d9",
+    "bytes": 206799,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-02-detail.png": {
+    "sha256": "60259bf55c5b1bb6cb4819373d1308e2a14388101c0b78d4ee4bb232845f7c39",
+    "bytes": 212673,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-03-flatlay.png": {
+    "sha256": "0819cc8f3b2f970defadc26c92fd4b14855c54ea843ae3b716d85c7a16a6625c",
+    "bytes": 184472,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-03-styled.png": {
+    "sha256": "0307a5fc56ce57dff86a7e2d7d0d7861680ac29195f5327bedbc70a79b32c322",
+    "bytes": 212455,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-03-detail.png": {
+    "sha256": "ad965a910608c58a3f2b7b389b5e57694709242c9e7e3a03b7ae637ab5660b7d",
+    "bytes": 203402,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-04-flatlay.png": {
+    "sha256": "298d7407ab967192d456e7da78525518a1351532b0e10d68126ea64df570f5ef",
+    "bytes": 181825,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-04-styled.png": {
+    "sha256": "71fb7c7cecdcb7788ca9cc7fa073f3c9c688b23d6718ca0d5d2bc5223f2dab2a",
+    "bytes": 205992,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-04-detail.png": {
+    "sha256": "92e3e2d4adc0ac6e8e05d3722c424dc0e8fde67339d757951b735188a2db284d",
+    "bytes": 200873,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-05-flatlay.png": {
+    "sha256": "95b4e981b86483b05ad796af754e154e6ed6678308353aa08ab8991223936a6d",
+    "bytes": 182324,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-05-styled.png": {
+    "sha256": "6cd6c5b0cc77119c898d2bf01308f2e45f6dd3f833be5f1ef18d4fe0481aa4ff",
+    "bytes": 205142,
+    "width": 1080,
+    "height": 1920
+  },
+  "look-05-detail.png": {
+    "sha256": "86efca7b96039de8935ae38a868421c8967151700ec25b9d7798ca7a0bce6d17",
+    "bytes": 212919,
+    "width": 1080,
+    "height": 1920
+  },
+  "cta.png": {
+    "sha256": "f369f53cd52ffca47a007fbd80a6487728db5deabcddbcf9cafe7503a32d2f92",
+    "bytes": 162905,
+    "width": 1080,
+    "height": 1920
+  }
+}
