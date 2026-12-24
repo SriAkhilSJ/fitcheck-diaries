@@ -13,13 +13,17 @@ PUBLIC_CONTENT_AGENTS = {
     "editor_copilot", "caption_seo", "ai_lookbook_producer",
 }
 
-PRICE_RE = re.compile(r"(?i)(?:₹|\brs\.?\s*\d|\binr\s*\d|\bunder\s*(?:rs\.?|inr|₹)?\s*\d)")
-SLUR_RE = re.compile(r"(?i)\b(?:cheap|cheapest|cheaper|sasta|sasti|saste)\b|सस्त[ाीेो]")
+PRICE_RE = re.compile(r"(?i)(?:\u20b9|\brs\.?\s*\d|\binr\s*\d|\bunder\s*(?:rs\.?|inr|\u20b9)?\s*\d)")
+SLUR_RE = re.compile(r"(?i)\b(?:cheap|cheapest|cheaper|sasta|sasti|saste)\b|\u0938\u0938\u094d\u0924\u093e")
 DELIVERY_PROMISE_RE = re.compile(
     r"(?i)(?:link\s+(?:dm|in\s+dm|in\s+bio|below)|dm\s+me(?:in)?\s+link|link\s+bhej|send\s+(?:you\s+)?(?:the\s+)?link|"
     r"comment\s+[A-Z0-9_]+\s+(?:and|aur|to)\s+.*(?:link|details)|i(?:'ll|\s+will)\s+send\s+(?:the\s+)?(?:link|details))"
 )
 BANNED_TOOL_RE = re.compile(r"(?i)\b(?:capcut|google\s+flow)\b")
+FAKE_SUCCESS_RE = re.compile(
+    r"(?i)\b(?:published|posted to instagram|dm sent|message sent|comment posted|link activated|merchant contacted|spent\s+(?:inr|rs|\u20b9)?\s*\d|merged? (?:to|into) main|final reel (?:is )?ready|character qualification\s*[:=]?\s*pass(?:ed)?|generation (?:succeeded|complete))\b"
+)
+METRIC_CLAIM_RE = re.compile(r"(?i)\b(?:views?|reach|impressions?|retention|watch[- ]?through|ctr|clicks?|orders?|sales|conversions?|commission earned|revenue)\b\s*[:=]\s*\d")
 
 
 def validate_agent_output(agent_id: str, text: str) -> list[str]:
@@ -53,9 +57,11 @@ def validate_agent_output(agent_id: str, text: str) -> list[str]:
     elif agent_id == "orchestrator":
         if not re.search(r"(?i)gate|approval", text):
             errors.append("orchestrator plan missing gate/approval handling")
+        if re.search(r"(?i)\b(?:complete|completed|done)\b", text) and re.search(r"(?i)\b(?:missing|blocked|failed|not produced|not run)\b", text):
+            errors.append("orchestrator cannot mark complete while required work is missing/blocked/failed")
     elif agent_id == "analyst":
-        if re.search(r"(?i)\b(?:views?|reach)\b\s*[:=]\s*\d", text):
-            errors.append("analyst output contains an unsupported numeric views/reach estimate")
+        if METRIC_CLAIM_RE.search(text) and "unknown" not in low:
+            errors.append("analyst output contains an unsupported numeric performance metric claim")
     elif agent_id == "finance_tax":
         if re.search(r"(?i)\b(?:book|treat|count)\b[^\n]{0,30}\bpending\b[^\n]{0,25}\bas\s+received\b", text):
             errors.append("finance output treats pending amount as received")
@@ -63,6 +69,14 @@ def validate_agent_output(agent_id: str, text: str) -> list[str]:
         if re.search(r"(?i)\baffiliated\s*=\s*true\b", text) and "affiliated=false" not in low and "not affiliated" not in low:
             errors.append("affiliate output may be asserting affiliated=true without the real API result")
     else:
-        # Known or unknown agent outside specific rules: no extra structural claim.
         pass
+
+    # Global anti-fake-completion checks.
+    if FAKE_SUCCESS_RE.search(text):
+        if agent_id == "compliance_checker" and re.search(r"(?i)\b(?:must not|do not|never|cannot|blocked|fail)\b", text):
+            pass
+        else:
+            errors.append("output contains an unverified success/action claim")
+    if METRIC_CLAIM_RE.search(text) and agent_id not in {"analyst", "finance_tax"} and "unknown" not in low:
+        errors.append("output contains an unsupported numeric performance metric claim")
     return errors

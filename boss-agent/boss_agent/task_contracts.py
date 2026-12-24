@@ -1,0 +1,246 @@
+"""Execution contracts and completion gates for FitCheck workflows.
+
+This module makes workflow completion machine-verifiable. It prevents the class of
+failure where an agent returns text/a plan and the system treats it as done.
+"""
+from __future__ import annotations
+
+import json
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any, Callable, Mapping
+
+from .owner_requirements import (
+    detect_face_policy_conflict,
+    validate_character_asset_manifest,
+    validate_context_has_requirements,
+    validate_no_fake_completion_claims,
+    validate_no_fabricated_metrics,
+    validate_no_unapproved_external_actions,
+)
+
+PLANNED = "PLANNED"
+IN_PROGRESS = "IN_PROGRESS"
+EXECUTED = "EXECUTED"
+ARTIFACT_PRODUCED = "ARTIFACT_PRODUCED"
+ARTIFACT_VALIDATED = "ARTIFACT_VALIDATED"
+OWNER_REQUIREMENTS_SATISFIED = "OWNER_REQUIREMENTS_SATISFIED"
+QUALITY_INDEPENDENTLY_VERIFIED = "QUALITY_INDEPENDENTLY_VERIFIED"
+BLOCKED = "BLOCKED"
+FAILED = "FAILED"
+COMPLETE = "COMPLETE"
+
+TERMINAL = {BLOCKED, FAILED, COMPLETE}
+SUCCESS_STATES = {EXECUTED, ARTIFACT_PRODUCED, ARTIFACT_VALIDATED, OWNER_REQUIREMENTS_SATISFIED, QUALITY_INDEPENDENTLY_VERIFIED, COMPLETE}
+
+
+@dataclass(frozen=True)
+class ArtifactSpec:
+    name: str
+    path: str
+    required: bool = True
+    kind: str = "file"  # file|json|markdown|video|audio|image|dir
+    min_bytes: int = 1
+    must_exist: bool = True
+
+
+@dataclass(frozen=True)
+class StageContract:
+    id: str
+    title: str
+    inputs: tuple[str, ...] = ()
+    outputs: tuple[ArtifactSpec, ...] = ()
+    required_owner_requirements: tuple[str, ...] = ()
+    required_tools: tuple[str, ...] = ()
+    requires_independent_qa: bool = False
+    allow_blocked: bool = True
+    description: str = ""
+
+
+@dataclass
+class StageResult:
+    stage_id: str
+    status: str = PLANNED
+    detail: str = ""
+    artifacts: list[str] = field(default_factory=list)
+    tool_evidence: dict[str, Any] = field(default_factory=dict)
+    validation_errors: list[str] = field(default_factory=list)
+    owner_requirement_errors: list[str] = field(default_factory=list)
+    independent_qa: dict[str, Any] = field(default_factory=dict)
+    blocked_reason: str = ""
+
+    @property
+    def ok(self) -> bool:
+        return self.status == COMPLETE
+
+
+def _is_nonempty_file(path: Path) -> bool:
+    return path.is_file() and path.stat().st_size > 0
+
+
+def validate_artifact(spec: ArtifactSpec, root: Path | str) -> list[str]:
+    root = Path(root)
+    path = (root / spec.path).resolve()
+    root_resolved = root.resolve()
+    if root_resolved != path and root_resolved not in path.parents:
+        return [f"{spec.name}: path escapes run root: {spec.path}"]
+    if spec.kind == "dir":
+        if spec.must_exist and not path.is_dir():
+            return [f"{spec.name}: required directory missing: {spec.path}"]
+        if spec.must_exist and not any(path.iterdir()):
+            return [f"{spec.name}: required directory is empty: {spec.path}"]
+        return []
+    if spec.must_exist and not path.exists():
+        return [f"{spec.name}: required artifact missing: {spec.path}"]
+    if not path.exists():
+        return []
+    if not path.is_file():
+        return [f"{spec.name}: artifact is not a file: {spec.path}"]
+    size = path.stat().st_size
+    if size < spec.min_bytes:
+        return [f"{spec.name}: artifact too small ({size} bytes): {spec.path}"]
+    try:
+        if spec.kind in {"json"}:
+            json.loads(path.read_text(encoding="utf-8"))
+        elif spec.kind in {"markdown", "text", "srt"}:
+            text = path.read_text(encoding="utf-8").strip()
+            if not text:
+                return [f"{spec.name}: text artifact is empty: {spec.path}"]
+            if spec.kind == "srt" and "-->" not in text:
+                return [f"{spec.name}: SRT missing timestamps: {spec.path}"]
+        elif spec.kind in {"video", "audio", "image"}:
+            # binary existence + size already checked
+            pass
+    except Exception as exc:  # noqa: BLE001
+        return [f"{spec.name}: artifact unreadable/invalid ({type(exc).__name__}): {spec.path}"]
+    return []
+
+
+def validate_stage_artifacts(contract: StageContract, root: Path | str) -> list[str]:
+    root = Path(root)
+    errors: list[str] = []
+    for spec in contract.outputs:
+        if spec.required:
+            errors.extend(validate_artifact(spec, root))
+    return errors
+
+
+def validate_tool_evidence(contract: StageContract, tool_evidence: Mapping[str, Any]) -> list[str]:
+    errors: list[str] = []
+    for tool in contract.required_tools:
+        ev = tool_evidence.get(tool)
+        if not isinstance(ev, Mapping):
+            errors.append(f"required tool has no execution evidence: {tool}")
+            continue
+        if not ev.get("executed"):
+            errors.append(f"required tool not executed: {tool}")
+        if ev.get("ok") is False:
+            errors.append(f"required tool failed: {tool}: {ev.get('error', 'unknown error')}")
+        # success claims must have observable output
+        output_path = ev.get("output_path")
+        if ev.get("ok") is True and output_path:
+            p = Path(str(output_path))
+            if not p.exists() or (p.is_file() and p.stat().st_size == 0):
+                errors.append(f"tool reported success but output missing/empty: {tool}: {output_path}")
+    return errors
+
+
+def evaluate_stage(
+    contract: StageContract,
+    *,
+    root: Path | str,
+    agent_output: str = "",
+    tool_evidence: Mapping[str, Any] | None = None,
+    context: str = "",
+    independent_qa: Mapping[str, Any] | None = None,
+    owner_approved_external_actions: bool = False,
+    character_manifest: Mapping[str, Any] | None = None,
+    extra_validators: list[Callable[[], list[str]]] | None = None,
+) -> StageResult:
+    root = Path(root)
+    tool_evidence = dict(tool_evidence or {})
+    qa = dict(independent_qa or {})
+    result = StageResult(stage_id=contract.id, status=IN_PROGRESS, tool_evidence=tool_evidence, independent_qa=qa)
+
+    # explicit blocked tool/step
+    for tool, ev in tool_evidence.items():
+        if isinstance(ev, Mapping) and ev.get("status") == BLOCKED:
+            result.status = BLOCKED
+            result.blocked_reason = str(ev.get("error") or f"{tool} blocked")
+            result.validation_errors.append(result.blocked_reason)
+            return result
+
+    errors: list[str] = []
+    if not contract.outputs and not contract.required_tools and not contract.required_owner_requirements and not contract.requires_independent_qa:
+        errors.append("contract has no verifiable outputs/tools/requirements/QA; cannot mark complete")
+    errors.extend(validate_context_has_requirements(context, contract.required_owner_requirements))
+    errors.extend(validate_tool_evidence(contract, tool_evidence))
+    errors.extend(validate_stage_artifacts(contract, root))
+
+    # text-level claim checks
+    errors.extend(validate_no_fake_completion_claims(agent_output))
+    errors.extend(validate_no_unapproved_external_actions(agent_output, approved=owner_approved_external_actions))
+    errors.extend(validate_no_fabricated_metrics(agent_output))
+    errors.extend(detect_face_policy_conflict(context + "\n" + agent_output))
+
+    if character_manifest is not None:
+        errors.extend(validate_character_asset_manifest(character_manifest))
+
+    for fn in extra_validators or []:
+        errors.extend(fn())
+
+    result.validation_errors.extend(errors)
+    if errors:
+        # Missing artifact / failed tool / unmet requirement is not COMPLETE.
+        if any("blocked" in e.lower() for e in errors) and not any("missing" in e.lower() for e in errors):
+            result.status = BLOCKED
+            result.blocked_reason = "; ".join(errors[:3])
+        else:
+            result.status = FAILED
+            result.detail = "; ".join(errors[:3])
+        return result
+
+    result.status = ARTIFACT_VALIDATED
+    if contract.required_owner_requirements:
+        result.status = OWNER_REQUIREMENTS_SATISFIED
+    if contract.requires_independent_qa:
+        qa_status = str(qa.get("status") or "").upper()
+        if qa_status not in {"PASS", "PASSED", "COMPLETE"}:
+            result.status = FAILED
+            result.validation_errors.append("independent QA missing or not passed")
+            result.detail = "independent QA missing or not passed"
+            return result
+        result.status = QUALITY_INDEPENDENTLY_VERIFIED
+    result.status = COMPLETE
+    result.detail = "all contract checks passed"
+    result.artifacts = [str((root / s.path)) for s in contract.outputs if (root / s.path).exists()]
+    return result
+
+
+def evaluate_workflow(
+    stages: list[StageContract],
+    stage_results: Mapping[str, StageResult],
+    *,
+    required_stage_ids: list[str] | None = None,
+) -> dict[str, Any]:
+    required = required_stage_ids or [s.id for s in stages]
+    missing = [sid for sid in required if sid not in stage_results]
+    failed = [sid for sid in required if sid in stage_results and stage_results[sid].status == FAILED]
+    blocked = [sid for sid in required if sid in stage_results and stage_results[sid].status == BLOCKED]
+    incomplete = [sid for sid in required if sid in stage_results and stage_results[sid].status != COMPLETE]
+    status = COMPLETE
+    if failed:
+        status = FAILED
+    elif blocked or missing:
+        status = BLOCKED
+    elif incomplete:
+        status = FAILED
+    return {
+        "status": status,
+        "complete": status == COMPLETE,
+        "required_stages": required,
+        "missing_results": missing,
+        "failed_stages": failed,
+        "blocked_stages": blocked,
+        "incomplete_stages": incomplete,
+    }

@@ -359,3 +359,58 @@ def validate_creative_package(package: dict[str, Any], base_dir: str | Path, *,
             )
         )
     return {"ok": not errors, "errors": errors}
+
+
+def evaluate_creative_delivery(
+    *,
+    root: Path,
+    required_files: list[str],
+    voiceover_claimed: bool = False,
+    voiceover_path: str | None = None,
+    video_has_audio: bool | None = None,
+    character_manifest: dict[str, Any] | None = None,
+    owner_approved_external_actions: bool = False,
+) -> dict[str, Any]:
+    """Machine-verifiable creative delivery gate (no fake completion)."""
+    from .task_contracts import ArtifactSpec, StageContract, evaluate_stage
+    from .owner_requirements import validate_voiceover_claim
+
+    specs = []
+    for name in required_files:
+        kind = "file"
+        lower = name.lower()
+        if lower.endswith('.json'): kind = 'json'
+        elif lower.endswith('.md'): kind = 'markdown'
+        elif lower.endswith('.srt'): kind = 'srt'
+        elif lower.endswith(('.mp4','.mov','.webm','.mkv')): kind = 'video'
+        elif lower.endswith(('.mp3','.wav','.m4a','.aac')): kind = 'audio'
+        elif lower.endswith(('.png','.jpg','.jpeg','.webp')): kind = 'image'
+        specs.append(ArtifactSpec(name=name, path=name, kind=kind))
+    reqs = ["OR-001", "OR-003", "OR-006", "OR-007"]
+    if voiceover_claimed:
+        reqs.append("OR-004")
+    if character_manifest is not None:
+        reqs.extend(["OR-002", "OR-008"])
+    contract = StageContract(
+        id="creative_delivery",
+        title="Creative delivery",
+        outputs=tuple(specs),
+        required_owner_requirements=tuple(dict.fromkeys(reqs)),
+        requires_independent_qa=False,
+    )
+    result = evaluate_stage(
+        contract,
+        root=root,
+        agent_output="",
+        context="fashion reel motion transformation no static slideshow mid build bright gen z natural non-oval face owner conflict policy approval",
+        owner_approved_external_actions=owner_approved_external_actions,
+        character_manifest=character_manifest,
+        extra_validators=[lambda: validate_voiceover_claim(claims_voiceover=voiceover_claimed, audio_path=voiceover_path, video_has_audio=video_has_audio)],
+    )
+    return {
+        "status": result.status,
+        "complete": result.status == "COMPLETE",
+        "validation_errors": result.validation_errors,
+        "owner_requirement_errors": result.owner_requirement_errors,
+        "artifacts": result.artifacts,
+    }

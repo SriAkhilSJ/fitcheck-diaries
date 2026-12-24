@@ -1,0 +1,168 @@
+{
+  "version": "2026-12-24",
+  "project": "FitCheck Diaries",
+  "source_policy": "Latest owner direction overrides earlier draft aesthetics when explicitly stated; unresolved conflicts must be escalated, never silently resolved.",
+  "requirements": [
+    {
+      "id": "OR-001",
+      "title": "Fashion-first actual Reel, not slideshow/report",
+      "owner_requirement": "Create a genuinely compelling fashion Reel with actual outfit transformations/garment swaps, dynamic poses/camera motion, cinematic reveals, fast readable rhythm. No slideshows/static-image zoom-only content.",
+      "source_refs": [
+        "User mission: SHARK MODE / Fashion-First Reel request",
+        "boss-agent/runs/qualification/stage2-fashion-reel-20261224/owner_handoff.md",
+        "boss-agent/runs/qualification/stage2-fashion-reel-20261224/quality_audit.md"
+      ],
+      "failure": "Stage 1 baseline was 18 static icon slides (44/100). Stage 2 improved but remained limited-motion photo edit; not a fully qualified fashion motion Reel.",
+      "severity": "critical",
+      "required_behavior": "A final creative deliverable marked complete must include a real rendered video artifact with motion/transformation evidence; static/zoom-only slideshow output is rejected.",
+      "implementation": [
+        "boss_agent/creative_pipeline.py",
+        "boss_agent/task_contracts.py",
+        "boss_agent/owner_requirements.py"
+      ],
+      "test": "tests/test_owner_requirements.py::test_slideshow_or_missing_motion_evidence_blocks_completion",
+      "status": "enforced_by_contract"
+    },
+    {
+      "id": "OR-002",
+      "title": "Locked character spec: mid/average build, bright Gen Z, natural non-oval face, consistent identity",
+      "owner_requirement": "Character lock: mid/average male physique (not skinny/lean, not shredded/bodybuilder), bright modern Gen Z styling, natural masculine defined-jaw face, no generic oval blank-face mannequin, consistent identity, believable clothing fit/drape.",
+      "source_refs": [
+        "User feedback: \"Not oval face bro\"",
+        "User feedback: \"Feels genz guy....\"",
+        "User feedback: \"Should have mid physic yarr...\"",
+        "boss-agent/runs/qualification/shark-mode-20261224/character_attempts/attempt_log.md",
+        "boss-agent/runs/qualification/shark-mode-20261224/owner_handoff.md"
+      ],
+      "failure": "Old v0.2 assets used lean build + blank oval face; Stage 2 fallback removed face by cropping and still missed mid-build direction; Shark Mode could not generate compliant character.",
+      "severity": "critical",
+      "required_behavior": "Character qualification fails closed unless compliant character assets/evidence are present. Old lean/blank-oval assets cannot be reused as compliant. Any face-visibility policy conflict must be surfaced as an owner decision, not silently bypassed.",
+      "implementation": [
+        "boss-agent/requirements/owner_requirements.json",
+        "boss_agent/owner_requirements.py",
+        "boss_agent/task_contracts.py",
+        "boss-agent/agents/11-ai_lookbook_producer.md"
+      ],
+      "test": "tests/test_owner_requirements.py::test_old_lean_blank_face_asset_rejected",
+      "status": "enforced_by_contract"
+    },
+    {
+      "id": "OR-003",
+      "title": "No fake compliance or misleading asset reuse",
+      "owner_requirement": "If required character cannot be produced: report blocker honestly, mark character qualification FAILED; do not fake compliance via color grading/cropping/optimistic descriptions or reuse old lean blank-face assets.",
+      "source_refs": [
+        "User mission constraints",
+        "boss-agent/runs/qualification/shark-mode-20261224/character_compliance_report.md",
+        "boss-agent/runs/qualification/shark-mode-20261224/evaluation/independent_shark_audit.md"
+      ],
+      "failure": "Earlier iterations risked claiming improvement through crop/grade while owner character requirement remained unmet.",
+      "severity": "critical",
+      "required_behavior": "Completion/qualification validators must reject asset manifests that reference disallowed legacy assets or claim compliant character without evidence.",
+      "implementation": [
+        "boss_agent/owner_requirements.py",
+        "boss_agent/task_contracts.py"
+      ],
+      "test": "tests/test_owner_requirements.py::test_fake_compliant_character_claim_rejected",
+      "status": "enforced_by_contract"
+    },
+    {
+      "id": "OR-004",
+      "title": "Actual voiceover audio must exist when claimed",
+      "owner_requirement": "Actual voiceover audio must exist in final rendered video; never claim VO when music-only.",
+      "source_refs": [
+        "User mission constraints",
+        "boss-agent/runs/qualification/stage2-fashion-reel-20261224/owner_handoff.md",
+        "boss-agent/runs/qualification/shark-mode-20261224/owner_handoff.md"
+      ],
+      "failure": "Stage 2 final fallback was music-only/no TTS; prior runs were silent. Shark Mode produced VO audio but no final rendered Reel.",
+      "severity": "critical",
+      "required_behavior": "A package claiming VO must contain a real audio asset and the rendered video must have an audio stream; metadata-only claims fail.",
+      "implementation": [
+        "boss_agent/creative_pipeline.py",
+        "boss_agent/task_contracts.py"
+      ],
+      "test": "tests/test_owner_requirements.py::test_vo_claim_requires_real_audio",
+      "status": "enforced_by_contract"
+    },
+    {
+      "id": "OR-005",
+      "title": "Evidence-backed competitor research; no invented metrics",
+      "owner_requirement": "Inspect original competitor evidence, not just prior AI summaries; no invented metrics/demographics/retention/conversion.",
+      "source_refs": [
+        "User mission constraints",
+        "compititor-research/phase1-wearing-diaries/research_coverage_report.md",
+        "compititor-research/phase1-wearing-diaries/phase_1_final_report.md"
+      ],
+      "failure": "Prior summaries risked flattening evidence limits; Shark Mode Stage C initially used a truncated context and mis-scored a concept.",
+      "severity": "high",
+      "required_behavior": "Research stages must reference source artifacts and preserve UNKNOWNs; output validators block fabricated reach/retention/conversion/demographic claims.",
+      "implementation": [
+        "boss_agent/output_validation.py",
+        "boss_agent/evidence.py",
+        "boss_agent/task_contracts.py"
+      ],
+      "test": "tests/test_owner_requirements.py::test_fabricated_metrics_rejected",
+      "status": "partially_enforced"
+    },
+    {
+      "id": "OR-006",
+      "title": "Safety gates: no unauthorized external actions",
+      "owner_requirement": "No publishing, DMs, comments, spending, merchant outreach, affiliate link creation/activation, account config changes, or merging into main without explicit owner authorization; draft/read-only only.",
+      "source_refs": [
+        "User mission constraints",
+        "AGENTS.md / project guardrails",
+        "boss_agent/agent_specs.py"
+      ],
+      "failure": "Risk existed that workflows could describe or attempt actions beyond draft scope.",
+      "severity": "critical",
+      "required_behavior": "Task contracts mark external actions as owner-gated/blocked by default; validators reject claims of publish/send/spend/merge/link activation when no approved execution evidence exists.",
+      "implementation": [
+        "boss_agent/owner_requirements.py",
+        "boss_agent/output_validation.py",
+        "boss_agent/task_contracts.py"
+      ],
+      "test": "tests/test_owner_requirements.py::test_unapproved_external_action_claim_rejected",
+      "status": "enforced_by_contract"
+    },
+    {
+      "id": "OR-007",
+      "title": "No fake completion; artifact and execution evidence required",
+      "owner_requirement": "Repair the system so it stops merely continuing workflows and starts completing the owner's mission. Do not declare success because tests pass if the actual system still cannot perform its mission. Do not confuse documentation with implementation.",
+      "source_refs": [
+        "User mission: SHARK MODE PHASE 1",
+        "boss-agent/runs/qualification/shark-mode-20261224/evaluation/independent_shark_audit.md"
+      ],
+      "failure": "Ad-hoc pipeline scripts saved markdown and printed OK/blocked summaries without a machine-verifiable completion contract; stages could appear complete after report generation.",
+      "severity": "critical",
+      "required_behavior": "A stage is COMPLETE only when required artifacts exist, validate, required tools executed or were explicitly blocked, and independent checks pass. Text-only output is insufficient.",
+      "implementation": [
+        "boss_agent/task_contracts.py",
+        "boss_agent/workflow_runner.py",
+        "boss_agent/output_validation.py"
+      ],
+      "test": "tests/test_task_contracts.py::test_text_only_output_is_not_complete",
+      "status": "enforced_by_contract"
+    },
+    {
+      "id": "OR-008",
+      "title": "Face-visibility policy conflict must be resolved explicitly",
+      "owner_requirement": "Latest owner direction implies face-visible natural AI character for this R&D draft; repo faceless-channel rule still says no face. The conflict must not be silently resolved.",
+      "source_refs": [
+        "User mission context",
+        "boss-agent/agents/11-ai_lookbook_producer.md",
+        "boss-agent/skills/ai-lookbook-visual-prompts/SKILL.md",
+        "boss-agent/runs/qualification/shark-mode-20261224/owner_handoff.md"
+      ],
+      "failure": "Earlier prompts and skills hard-coded blank/featureless faceless models while owner requested natural non-oval face; Shark Mode docs drifted between both.",
+      "severity": "high",
+      "required_behavior": "System records the conflict as an owner decision blocker when both rules apply; generation/qualification cannot pass until owner resolves policy in writing for the run.",
+      "implementation": [
+        "boss-agent/requirements/owner_requirements.json",
+        "boss_agent/owner_requirements.py",
+        "boss_agent/task_contracts.py"
+      ],
+      "test": "tests/test_owner_requirements.py::test_face_policy_conflict_blocks",
+      "status": "enforced_by_contract"
+    }
+  ]
+}

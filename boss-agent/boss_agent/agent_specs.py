@@ -132,6 +132,8 @@ AGENTS: tuple[AgentSpec, ...] = (
             "Build order first five roles: product_sourcer -> competitor_scout -> hook_writer + scriptwriter -> analyst -> dm_concierge. Others wait for 30 days of data unless the owner asks.",
             "If a connector is missing or unauthenticated, report BLOCKED_CONNECTOR; never fake a result.",
             "Summaries to the owner are <= 15 lines, plain language, no jargon.",
+            "Never mark a workflow/stage COMPLETE from text alone. COMPLETE requires required artifacts present+validated, tool execution evidence, owner requirements satisfied, and independent QA when required; otherwise BLOCKED/FAILED with explicit reason.",
+            "Carry canonical owner requirements (requirements/owner_requirements.json) into every delegated brief; if context is missing a mandatory requirement or a face-visibility policy conflict exists, stop and escalate.",
         ),
         escalation=("any request to publish, DM, spend money or change account access", "conflicting instructions between roles", "any role reports FIX/BLOCK from Compliance"),
         kpis="Leading: tasks shipped without rework. Lagging: weekly plan approved and executed within 7 days.",
