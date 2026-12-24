@@ -53,7 +53,7 @@ These counts come from `../phase1-wearing-diaries/data/reel_metadata.json → co
 |---|---|---|---|---|
 | **J1 — “Help me decide for this occasion”** | Before a wedding, party, date, college day or festival | Occasion lookbook with 3–5 options on one base, occasion labels, first-frame problem | Clear garment list in caption; AI-concept label; no price | Not “guaranteed to look good”; no fake social proof |
 | **J2 — “Help me fix the fit and matching with clothes I have”** | Standing in front of a mirror/almirah | Short fit checks and pairing matrices (fit, length, colour match, layering, shoes) | Visible before/after *illustration* or X/check comparison; measured advice framed as styling options | No body shaming; no “never wear” absolutes; no fake real try-on |
-| **J3 — “Help me find a budget-friendly option without wasting money”** | When a look feels out of reach or comments ask for links | Product spotlight/list with 1 keyword CTA and a transparent path to details | Verified product facts internally; public content price-free; approved link only after follow-gated DM | No price/currency in public content; no “cheap/sasta”; no promise of stock, discount, commission or savings; no link promise before live DM test |
+| **J3 — “Help me find a budget-friendly option without wasting money”** | When a look feels out of reach or comments ask for links | Product spotlight/list with one **opinion-only** keyword CTA by default; a delivery CTA only after the live real-comment DM test, approved link and new pre-registered test | Verified product facts internally; public content price-free; approved link only after follow-gated DM | No price/currency in public content; no “cheap/sasta”; no promise of stock, discount, commission or savings; no link/delivery promise before live DM test |
 
 `[HYPOTHESIS]` These jobs map to the two-lane content architecture in `cross_reel_pattern_database.md`: J1/J2 → reach/trust lane; J3 → conversion/product lane. The 30-day plan tests one variable at a time; it does not assume these jobs convert.
 
@@ -77,4 +77,4 @@ These counts come from `../phase1-wearing-diaries/data/reel_metadata.json → co
 3. Keep **price figures and currency out of public captions, visuals and scripts**. Budget framing can be qualitative; exact product facts stay in the internal Truth layer.
 4. Do not promise a link, discount or reply unless the approved follow-gated DM flow is live and owner-approved.
 5. Do not use health/medical claims; leave hygiene to a separate specialist account decision and outside this test slate.
-6. Treat AP-04 link demand as an `[INTERPRETATION]` from a small comment sample until FitCheck's own E2/E3 tests and DM events confirm or refute it.
+6. Treat AP-04 link demand as an `[INTERPRETATION]` from a small comment sample until FitCheck's own E2/E3 tests and, when live, real-comment DM events confirm or refute it.

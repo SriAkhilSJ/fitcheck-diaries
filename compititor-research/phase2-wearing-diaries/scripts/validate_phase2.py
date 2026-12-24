@@ -8,11 +8,13 @@ Checks:
     matches an exact interval in the preserved Phase 1 timeline for that Reel
   - per-Reel JSON consistency with Phase 1 inventory and complete coverage of 18 Reels
   - hypothesis database schema/cross-references
-  - 30-day experiment CSV: 30 days, balanced 4x3x2 design, one variable per block,
-    paired concepts, valid hypothesis IDs, no price/currency or forbidden slurs in
-    public-facing planned fields
-  - no numeric "views/reach/sales/..." assertions (fabrication guard)
-  - Phase 1 read-only validator passes and git reports no changes under Phase 1
+  - 30-day experiment CSV: 30 days, balanced 4x3x2 design, per-experiment changed-field
+    rules (E1 hook only; E2 CTA only; E3 CTA-repetition only; E4 arm-only format),
+    paired concepts, valid hypothesis IDs, public-copy scanning across all non-internal
+    CSV columns for price/currency/slurs and pre-DM-test delivery implications
+  - no numeric "views/reach/sales/..." assertions in Markdown OR structured JSON
+  - Phase 1 read-only validator passes; Phase 1 working tree clean AND
+    `git diff main...HEAD -- compititor-research/phase1-wearing-diaries/` empty
 """
 from __future__ import annotations
 
@@ -220,7 +222,23 @@ if type_counts.get("analysis_no_post", 0) != 4:
 if type_counts.get("synthesis_no_post", 0) != 2:
     fail(f"expected 2 synthesis_no_post rows, got {type_counts.get('synthesis_no_post', 0)}")
 
-# public-facing fields must not contain price/currency or forbidden slurs
+# Public-copy fields: every CSV column that is not an internal control/metadata field.
+# Future public-copy columns (e.g., script, voiceover_text, overlay_text, caption, alt_text)
+# are automatically included unless added to INTERNAL_CSV_FIELDS.
+INTERNAL_CSV_FIELDS = {
+    "day", "day_type", "experiment_id", "hypothesis_ids", "pair_id", "arm",
+    "content_pillar", "format_template", "primary_variable",
+    "public_disclosure_requirements", "production_dependencies", "approval_gates",
+    "primary_metric_72h", "secondary_metrics_72h", "min_evidence_for_decision",
+    "decision_rule", "status",
+}
+csv_columns = list(exp_rows[0].keys()) if exp_rows else []
+PUBLIC_COPY_COLS = [c for c in csv_columns if c not in INTERNAL_CSV_FIELDS]
+for required_public in ("concept_title", "hook", "cta"):
+    if required_public not in PUBLIC_COPY_COLS:
+        fail(f"expected public-copy CSV column missing: {required_public}")
+
+# Public-copy fields must not contain price/currency or forbidden slurs.
 PRICE_PATTERNS = [
     re.compile(r"₹"),
     re.compile(r"\b(?:rs\.?|inr)\s*\d", re.I),
@@ -229,7 +247,7 @@ PRICE_PATTERNS = [
     re.compile(r"\b(?:discount|sale\s+price)\b", re.I),
 ]
 SLUR_RE = re.compile(r"\b(?:cheap|cheaply|sasta|sasti|saste)\b|सस्त[ाीेो]", re.I)
-PUBLIC_FIELDS = ["concept_title", "hook", "cta"]
+DELIVERY_IMPLICATION_RE = re.compile(r"\b(?:dm|link|links|fit details|details|delivery)\b", re.I)
 for r in exp_rows:
     for fld in ("concept_title", "format_template", "primary_variable", "status"):
         if not r.get(fld):
@@ -238,13 +256,17 @@ for r in exp_rows:
         for fld in ("public_disclosure_requirements", "primary_metric_72h", "decision_rule"):
             if not r.get(fld):
                 fail(f"day {r.get('day')}: missing {fld}")
-        for fld in PUBLIC_FIELDS:
-            val = r.get(fld, "")
+        for fld in PUBLIC_COPY_COLS:
+            val = r.get(fld, "") or ""
             for pat in PRICE_PATTERNS:
                 if pat.search(val):
-                    fail(f"day {r.get('day')} {fld}: price/currency pattern matched: {pat.pattern}")
+                    fail(f"day {r.get('day')} public-copy field {fld}: price/currency pattern matched: {pat.pattern}")
             if SLUR_RE.search(val):
-                fail(f"day {r.get('day')} {fld}: forbidden budget slur matched")
+                fail(f"day {r.get('day')} public-copy field {fld}: forbidden budget slur matched")
+            # Current 30-day slate is pre-DM-test: E2/E3 public wording must be opinion-only,
+            # with no DM/link/delivery implication.
+            if r.get("experiment_id") in {"E2", "E3"} and DELIVERY_IMPLICATION_RE.search(val):
+                fail(f"day {r.get('day')} public-copy field {fld}: E2/E3 wording implies DM/link/delivery before real-comment DM test PASS")
         if r.get("status") != "PLANNED_NOT_AUTHORIZED":
             fail(f"day {r.get('day')}: test_post status must be PLANNED_NOT_AUTHORIZED")
         if r.get("experiment_id") not in {"E1", "E2", "E3", "E4"}:
@@ -252,6 +274,15 @@ for r in exp_rows:
         for hid in [x.strip() for x in r.get("hypothesis_ids", "").split(";") if x.strip()]:
             if hid not in h_ids:
                 fail(f"day {r.get('day')}: unknown hypothesis id {hid}")
+    else:
+        # Still scan public-copy cells on non-posting rows if any copy was added by mistake.
+        for fld in PUBLIC_COPY_COLS:
+            val = r.get(fld, "") or ""
+            for pat in PRICE_PATTERNS:
+                if pat.search(val):
+                    fail(f"day {r.get('day')} public-copy field {fld}: price/currency pattern matched: {pat.pattern}")
+            if SLUR_RE.search(val):
+                fail(f"day {r.get('day')} public-copy field {fld}: forbidden budget slur matched")
 
 test_rows = [r for r in exp_rows if r.get("day_type") == "test_post"]
 by_exp: dict[str, list[dict]] = defaultdict(list)
@@ -283,13 +314,38 @@ for eid in ("E1", "E2", "E3", "E4"):
             fail(f"{pid}: format_template differs within pair")
         if prs[0]["hypothesis_ids"] != prs[1]["hypothesis_ids"]:
             fail(f"{pid}: hypothesis_ids differs within pair")
-        # Only the experiment variable/arm-specific hook/CTA may differ.
-        allowed_diff = {"hook", "cta", "arm", "day", "day_type", "pair_id"}
+        # Enforce the expected manipulated field separately per experiment:
+        # E1 changes hook only; E2 changes CTA only; E3 changes CTA repetition only;
+        # E4 assigns formats only through the A/B arm (all content fields identical).
+        exp_allowed_diff = {
+            "E1": {"hook", "arm", "day", "day_type", "pair_id"},
+            "E2": {"cta", "arm", "day", "day_type", "pair_id"},
+            "E3": {"cta", "arm", "day", "day_type", "pair_id"},
+            "E4": {"arm", "day", "day_type", "pair_id"},
+        }
+        allowed_diff = exp_allowed_diff.get(eid, set())
         for k in prs[0].keys():
             if k in allowed_diff:
                 continue
             if prs[0][k] != prs[1][k]:
-                fail(f"{pid}: field {k} differs within pair (only hook/cta/arm may differ)")
+                fail(f"{pid}: field {k} differs within pair for {eid} (allowed changed content fields: {sorted(allowed_diff - {'arm', 'day', 'day_type', 'pair_id'}) or 'none'})")
+        if eid == "E1" and prs[0]["hook"] == prs[1]["hook"]:
+            fail(f"{pid}: E1 hook must differ between A and B")
+        if eid in {"E2", "E3"} and prs[0]["cta"] == prs[1]["cta"]:
+            fail(f"{pid}: {eid} cta must differ between A and B")
+        if eid == "E1" and prs[0]["cta"] != prs[1]["cta"]:
+            fail(f"{pid}: E1 cta must stay constant across arms")
+        if eid in {"E2", "E3"} and prs[0]["hook"] != prs[1]["hook"]:
+            fail(f"{pid}: {eid} hook must stay constant across arms")
+        if eid == "E4" and (prs[0]["hook"] != prs[1]["hook"] or prs[0]["cta"] != prs[1]["cta"]):
+            fail(f"{pid}: E4 hook and cta must stay constant; only A/B arm format assignment may differ")
+        if eid == "E3":
+            # E3 tests spoken CTA repetition only: the shared caption+end-card prompt
+            # (text before "; Arm ") must be identical in both arms.
+            def e3_shared_cta(s: str) -> str:
+                return s.split("; Arm ", 1)[0].strip()
+            if e3_shared_cta(prs[0]["cta"]) != e3_shared_cta(prs[1]["cta"]):
+                fail(f"{pid}: E3 caption+end-card CTA portion differs; only spoken CTA presence may differ")
     # block-day sanity for the default design
     exp_days = sorted(int(r["day"]) for r in rows_e)
     if eid == "E1" and exp_days != [1, 2, 3, 4, 5, 6]:
@@ -356,7 +412,7 @@ for lab in ("VERIFIED", "TOOL ESTIMATE", "INTERPRETATION", "HYPOTHESIS", "UNKNOW
     if lab not in hyp_doc.get("label_policy", {}):
         fail(f"hypothesis_database label_policy missing {lab}")
 
-# 10. Fabricated numeric outcomes guard
+# 10. Fabricated numeric outcomes guard (Markdown + structured JSON)
 risky_re = re.compile(r"(?i)\b(?:views?|plays?|reach|impressions?|sales|orders|revenue|commission)\b\s*[:=]\s*[\d,]+")
 risky2_re = re.compile(r"(?i)\b\d[\d,]*\s+(?:views?|plays?|reach|sales|orders|conversions?)\b")
 risky_hits = []
@@ -368,6 +424,43 @@ for h in risky_hits:
     fail("numeric outcome assertion (verify no fabricated metric): " + h)
 if re.search(r"(?i)engagement\s+rate\s*(?:is|was|=|:)\s*\d", all_text):
     fail("numeric engagement-rate assertion found")
+
+# Scan structured JSON claims/values for fabricated numeric unavailable metrics.
+UNAVAILABLE_METRIC_KEYS = {
+    "views", "view_count", "plays", "play_count", "reach", "impressions",
+    "saves", "shares", "sales", "orders", "revenue", "commission",
+    "conversions", "clicks", "ctr",
+}
+NUMERIC_STRING_RE = re.compile(r"^\s*[\d,]+(?:\.\d+)?\s*%?\s*$")
+
+def scan_json_risky(obj, source_name: str, path: str = "$") -> list[str]:
+    hits: list[str] = []
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            kp = f"{path}.{k}"
+            kl = str(k).lower()
+            if kl in UNAVAILABLE_METRIC_KEYS:
+                if isinstance(v, (int, float)) and not isinstance(v, bool):
+                    hits.append(f"{source_name}:{kp} numeric unavailable metric")
+                elif isinstance(v, str) and NUMERIC_STRING_RE.match(v):
+                    hits.append(f"{source_name}:{kp} numeric-string unavailable metric")
+            hits.extend(scan_json_risky(v, source_name, kp))
+    elif isinstance(obj, list):
+        for i, v in enumerate(obj):
+            hits.extend(scan_json_risky(v, source_name, f"{path}[{i}]"))
+    elif isinstance(obj, str):
+        if risky_re.search(obj) or risky2_re.search(obj):
+            hits.append(f"{source_name}:{path} risky numeric outcome text: {obj[:100]}")
+    return hits
+
+json_risky_hits: list[str] = []
+for jp in (reel_json_path, hyp_path):
+    try:
+        json_risky_hits.extend(scan_json_risky(json.load(open(jp, encoding="utf-8")), "data/" + jp.name))
+    except Exception as exc:
+        fail(f"JSON metric scan could not parse {jp.name}: {exc}")
+for h in json_risky_hits:
+    fail("JSON unavailable-metric assertion (verify no fabricated metric): " + h)
 
 # 11. Sample captions in content strategy: no price/currency/slur
 cs_text = (P2 / "fitcheck_content_strategy.md").read_text(encoding="utf-8") if (P2 / "fitcheck_content_strategy.md").is_file() else ""
@@ -411,11 +504,37 @@ try:
 except Exception as exc:
     warn(f"git status check errored: {exc}")
 
+# Compare Phase 1 path against main baseline (committed diff), in addition to working tree.
+phase1_diff_clean = None
+try:
+    base_ref = None
+    for ref in ("main", "origin/main"):
+        rp = subprocess.run(["git", "-C", str(REPO), "rev-parse", "--verify", "--quiet", ref], capture_output=True, text=True, timeout=30)
+        if rp.returncode == 0:
+            base_ref = ref
+            break
+    if base_ref:
+        proc = subprocess.run(
+            ["git", "-C", str(REPO), "diff", "--name-only", f"{base_ref}...HEAD", "--", "compititor-research/phase1-wearing-diaries"],
+            capture_output=True, text=True, timeout=30,
+        )
+        if proc.returncode == 0:
+            phase1_diff_clean = (proc.stdout.strip() == "")
+            if not phase1_diff_clean:
+                fail(f"Phase 1 differs from {base_ref}...HEAD baseline:\n" + proc.stdout.strip()[:500])
+        else:
+            warn("git diff baseline check failed; skipping Phase 1 diff cleanliness")
+    else:
+        warn("main/origin/main ref not found; skipping Phase 1 baseline diff check")
+except Exception as exc:
+    warn(f"git diff baseline check errored: {exc}")
+
 # 13. Summary
 print("Phase 2 validation:", "PASS" if not ERRORS else "FAIL")
 print(f"required_files={len(REQUIRED)}/{len(REQUIRED)} support_files={len(SUPPORT)}/{len(SUPPORT)} reels={len(reels)} hypotheses={len(hyps)}")
 print(f"experiment_rows={len(exp_rows)} test_posts={type_counts.get('test_post', 0)} analysis_days={type_counts.get('analysis_no_post', 0)} synthesis_days={type_counts.get('synthesis_no_post', 0)}")
-print(f"citations={cite_total} unique_citations={len(cite_unique)} citation_files={len(cite_by_file)} phase1_validator={'PASS' if phase1_passed else 'FAIL'} phase1_git_clean={phase1_git_clean}")
+print(f"citations={cite_total} unique_citations={len(cite_unique)} citation_files={len(cite_by_file)} phase1_validator={'PASS' if phase1_passed else 'FAIL'} phase1_git_clean={phase1_git_clean} phase1_diff_clean={phase1_diff_clean}")
+print(f"public_copy_fields_scanned={len(PUBLIC_COPY_COLS)} public_copy_columns={','.join(PUBLIC_COPY_COLS)}")
 print("citation_files_detail:", ", ".join(f"{k}={v}" for k, v in sorted(cite_by_file.items(), key=lambda kv: (-kv[1], kv[0]))))
 if WARNINGS:
     print("WARNINGS:")

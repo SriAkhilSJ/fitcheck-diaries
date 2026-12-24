@@ -15,7 +15,7 @@
 | **Who is FitCheck for?** | Hindi/Hinglish-speaking Indian men **18–35** who want affordable, better-fitting outfits for college, work, dates and occasions. | FitCheck's chosen positioning `[HYPOTHESIS]`; Phase 1 gives no audience demographics. Do not target minors; a sampled age-14 commenter on the competitor is outside FitCheck's 18–35 focus. |
 | **What is the promise?** | **Practical fit and outfit decisions with budget in mind — price-free public content, no fake try-on.** | Competitor problems AP-01–AP-05 (occasion, fit, matching, product discovery, wardrobe reuse) align with FitCheck's selected white tee, black jeans and white polo. |
 | **What does content look like?** | **Faceless**, with flat-lay/hanger/hands-only/chin-down/mirror shots and optional **AI concept visuals** of a blank-face model. AI visuals labelled **on-screen and in caption**. | FitCheck faceless rule; Phase 1 competitor uses AI-styled visuals heavily but is not proof AI is required or superior. |
-| **What is the CTA?** | **One ask per Reel.** Reach Reels: save, comment-your-pick, or follow. Conversion Reels: one garment keyword, only when the approved follow-gated DM flow and a verified link are live. | Phase 1 keyword-CTA Reels occupy the top six comment/like ratios, but confounded and not conversion proof. No `link DM mein` promise before live test. |
+| **What is the CTA?** | **One ask per Reel.** Reach Reels: save, comment-your-pick, or follow. Product/education Reels: one **opinion-only** keyword by default; a delivery CTA only when the approved follow-gated DM flow and a verified link are live and a new test is pre-registered. | Phase 1 keyword-CTA Reels occupy the top six comment/like ratios, but confounded and not conversion proof. No delivery wording before a real-comment test. |
 | **What is never in public content?** | **No price figures or currency; no “cheap/sasta”; no body shaming; no face/fake try-on; no unlabelled AI; no medical/income/guarantee claims; no unsupported “best/#1”.** | Hard FitCheck compliance rules and Phase 1 audit findings (competitor omissions are not a template). |
 | **How do we measure?** | 72h `likes_count` and `comments_count` only, until `instagram_manage_insights` is granted; then add reach, saves, shares, hold/watch time. | Current own-media access returns like_count/comments_count; insights step is blocked. No fabricated views/reach. |
 | **What is the test slate?** | **24 Reels in 30 days** = 4 blocks × 3 matched pairs (one variable per block), with 6 no-post analysis/synthesis days. Starts only after owner audio sign-off and approval gates. | `30_day_experiment_plan.csv`. 24 posts is ambitious for a parked pipeline; fallback is 2 pairs per block (exploratory only), never a fake "winner". |
@@ -52,14 +52,14 @@ Use only the jobs supported by `audience_problem_database.md`: **AP-01 occasion*
 
 ## 4. Content pillars and mix
 
-The mix below is a **starting planning hypothesis** (`[HYPOTHESIS]`), not a benchmark. The 30-day test slate deliberately over-samples conversion CTAs (E2/E3) relative to steady-state content so that CTA questions can be answered; that is not the long-run mix.
+The mix below is a **starting planning hypothesis** (`[HYPOTHESIS]`), not a benchmark. The 30-day test slate deliberately over-samples keyword-CTA tests (E2/E3) relative to steady-state content so that CTA questions can be answered; that is not the long-run mix.
 
 | Pillar | Job | Steady-state share `[HYPOTHESIS]` | Formats | CTA default | Primary measurable signal today |
 |---|---|---:|---|---|---|
 | **P1 — Fit Fix** | Fix fit/proportion with clothes the viewer owns | 25% | F1 short fit spotlight; F3 rule comparison | Save or comment-your-pick | Likes (reach proxy); comments secondary |
 | **P2 — One Base, More Looks** | Make more outfits from one piece / avoid wardrobe boredom | 25% | F2 rapid-swap; F5 occasion mini-lookbook | Save/follow | Likes; comments secondary |
 | **P3 — Match Matrix** | Pair shirts/jeans/shoes/accessories with confidence | 20% | F4 saveable matrix; F3 with check/X | Save | Likes; comments secondary |
-| **P4 — Product Spotlight** | Discover a verified product/option without price bait | 25% | F1/F2 around selected SKUs | One keyword, only if follow-gated DM + approved link are live; otherwise opinion-only keyword or save | Comments count; DM stage counts if live |
+| **P4 — Product Spotlight** | Discover a verified product/option without price bait | 25% | F1/F2 around selected SKUs | Opinion-only keyword or save by default; a delivery CTA only after real-comment auto-DM test PASS + verified approved link + owner approval | Comments count; DM stage counts if live |
 | **P5 — Community / Ask** | Answer a common fit/occasion doubt; self-identification prompt | 5% | Q&A card, poll-style comment prompt (no link) | Comment your pick | Comments count; no claim of representativeness |
 | **Total** | | **100%** | | | |
 
@@ -135,8 +135,9 @@ All hooks: `[HYPOTHESIS]`; no price/currency; no “cheap/sasta”; no body sham
 | Reach — save | "Save this fit guide" | Any time | Held constant in E1/E4; saves metric is not available until Insights scope. |
 | Reach — comment your pick | "Comment karo: A ya B?" / "Comment your pick" | Any time | Free-text/choice comments; softer than keyword. |
 | Reach — follow | "Follow for more fit checks" | Sparingly; one ask only | Follows-from-post metric not available until Insights. |
-| Conversion — specific keyword | "Comment TEE for fit details" / "Comment JEANS for fit details" / "Comment POLO for fit details" | **Only after** (a) real-comment auto-DM test passes, (b) approved link verified, (c) owner approves | Used in E2/E3. If any condition fails, use opinion-only keyword ("Comment TEE if you'd wear it") and **do not promise delivery**. |
-| Conversion — generic | "Comment LINK" | Not the default; backlog H04 | Generic keyword may attract ambiguous intent; test only later. |
+| Keyword — opinion-only (default E2/E3) | "Comment TEE if you'd wear it" / "Comment JEANS if you'd wear it" / "Comment POLO if you'd wear it" | Any time; default for E2/E3 and any pre-DM-test Reel | Tests whether a keyword ask raises comments **without** implying a DM, link or delivery. |
+| Delivery keyword — future only | "Comment TEE for fit details" / "Comment JEANS for fit details" / "Comment POLO for fit details" | **Only after** (a) a real-comment auto-DM test passes, (b) an approved tracked link is verified, (c) owner approves, and (d) a new experiment row is pre-registered | **Not used in the current E2/E3 rows.** Any delivery wording is prohibited before the real-comment test. |
+| Conversion — generic | "Comment LINK" | Not the default; backlog H04 | Generic keyword may attract ambiguous intent; test only later, still opinion-only until DM test passes. |
 
 **CTA guardrails:**
 - **One ask per Reel.** Do not stack `comment + share + follow` in the default tests (backlog H12 tests stacking separately).
@@ -164,16 +165,15 @@ All hooks: `[HYPOTHESIS]`; no price/currency; no “cheap/sasta”; no body sham
 > `Save this fit guide.`
 > `#MensFashionIndia #FitCheck #MenswearBasics #BudgetStyle`
 
-**Sample B — Conversion Reel (publish only after live auto-DM + link approval):**
-> `AI concept visuals · Affiliate disclosure: this post may lead to an affiliate link.`
-> `Black jeans ke saath shirt colour confuse? 3 pairings:`
+**Sample B — Product-styling Reel (opinion-only keyword; no delivery promise):**
+> `AI concept visuals · Black jeans ke saath shirt colour confuse? 3 pairings:`
 > `1. White shirt → clean evening look`
 > `2. Light blue shirt → easy daytime look`
 > `3. Black shirt → tonal evening look`
-> `Comment JEANS for fit details.`
+> `Comment JEANS if you'd wear pairing 2.`
 > `#BlackJeans #MensStyleIndia #OutfitIdeas #FitCheck`
 
-**Sample B fallback (if auto-DM is not live):** replace the CTA with `Comment JEANS if you'd wear pairing 2.` and remove “fit details” and any delivery implication. No link in caption or first comment.
+**Delivery-CTA hold rule:** Do **not** replace that CTA with “Comment JEANS for fit details” or any DM/link wording until (a) a real comment passes the approved follow-gated DM test, (b) a verified tracked link is approved, (c) the owner approves, and (d) a new experiment row is pre-registered. If affiliate/brand material is later added, put the ASCI disclosure in the first caption line and on-screen for ≥1/3 runtime. Until then, keep the opinion-only CTA and no link in caption or first comment.
 
 **Caption do-nots:** no price/currency, no “cheap/sasta”, no walls of keywords, no false scarcity (“only 2 left”), no “guaranteed”, no copied competitor captions, no medical/income claims, no unverified brand/fabric/stock claims.
 
@@ -226,7 +226,7 @@ All hooks: `[HYPOTHESIS]`; no price/currency; no “cheap/sasta”; no body sham
 ## 12. Cadence, capacity and first 30 days
 
 - **Experiment slate:** `30_day_experiment_plan.csv` — 24 planned Reels across 30 days (6 posting days + 1 analysis day per week; Days 29–30 synthesis/planning). Days are **relative days from approval + audio readiness**, not calendar dates.
-- **Pre-conditions before Day 1:** owner-approved audio treatment; product/asset truth for any SKU shown; automated compliance pass; `external_publish` owner approval; for E2/E3 any link-intent promise requires a passing real-comment DM test and approved tracked link.
+- **Pre-conditions before Day 1:** owner-approved audio treatment; product/asset truth for any SKU shown; automated compliance pass; `external_publish` owner approval. E2/E3 use **opinion-only keyword CTAs** with no DM/link delivery promise; any future delivery-CTA variant requires a passing real-comment DM test, an approved tracked link and a new pre-registered experiment row.
 - **Capacity fallback:** if 6 Reels/week is not achievable, do **not** compress or fake the test. Use 2 pairs per block (exploratory) and mark as underpowered, or defer lower-priority blocks. Never decide a “winner” from one pair.
 - **Post order within pairs:** alternate A/B, B/A, A/B within the same week and keep posting slot as constant as practical; log slot/audio/asset differences as confounds. Suggested starting windows from prior calendar: `12:30–1:30 PM` and `7:00–9:00 PM IST` `[HYPOTHESIS]`; pick and log, do not claim optimal timing.
 - **After Day 30:** choose at most one backlog hypothesis for the next cycle; no auto-scaling, no auto-spend, no auto-posting.

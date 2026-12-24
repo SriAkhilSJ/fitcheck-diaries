@@ -163,7 +163,7 @@
     {
       "id": "H03",
       "title": "Keyword comment CTA lifts comments vs save-only CTA",
-      "statement": "For the same body content, adding a single keyword comment CTA (e.g., 'Comment TEE') increases 72h comments relative to a save-only CTA, without more than a 20% drop in 72h likes.",
+      "statement": "For the same body content, adding a single opinion-only keyword comment CTA (e.g., 'Comment TEE if you'd wear it') increases 72h comments relative to a save-only CTA, without more than a 20% drop in 72h likes.",
       "category": "cta",
       "status": "planned_test_primary",
       "tested_by": [
@@ -200,15 +200,15 @@
         "Supabase dm_events comment->DONE->follow-gate counts only if auto-DM is live and owner-approved"
       ],
       "guardrail_metric": "likes_count must not fall by more than 20% versus the paired save-only arm",
-      "test_design": "E2: three matched pairs. Both arms use the same body, hook, length and visual sequence. Arm A ends with one specific keyword comment CTA; Arm B ends with one save-only CTA. Neither arm promises a link in DM unless the auto-DM flow and link approval are live and owner-approved.",
+      "test_design": "E2: three matched pairs. Both arms use the same body, hook, length and visual sequence. Arm A ends with one opinion-only keyword comment CTA; Arm B ends with one save-only CTA. Neither arm promises a link, details delivery or a DM reply; the keyword prompt is opinion-only.",
       "falsification_rule": "If the keyword-CTA arm does not win at least 2 of 3 pairs on 72h comments with median lift >= +15%, or the likes guardrail fails, H03 is not supported in this cycle.",
       "decision_rule": "Use the global 3-pair heuristic in decision_rules. Do not interpret comment counts as purchases or as proof of delivery.",
       "constraints": [
         "No price/currency in CTA",
-        "No 'link DM mein' promise unless follow-gate flow is live and approved",
+        "Opinion-only keyword: no DM/link/delivery promise in this public test",
         "Only one ask per Reel",
         "Disclosure where affiliate/brand material appears",
-        "No auto-DM changes"
+        "No auto-DM changes; any future delivery CTA needs separate owner approval after a real-comment DM test PASS"
       ],
       "label": "HYPOTHESIS"
     },
@@ -257,7 +257,7 @@
     {
       "id": "H05",
       "title": "Repeating the keyword across three channels lifts comments vs two channels",
-      "statement": "For the same keyword-CTA Reel, placing the keyword in caption + end card + spoken line produces more 72h comments than caption + end card only.",
+      "statement": "For the same opinion-only keyword Reel, placing the keyword prompt in caption + end card + spoken line produces more 72h comments than caption + end card only.",
       "category": "cta_repetition",
       "status": "planned_test_primary",
       "tested_by": [
@@ -288,14 +288,14 @@
         "manual keyword-match count if accessible"
       ],
       "guardrail_metric": "likes_count not down more than 20%",
-      "test_design": "E3: three matched pairs. Both arms use the same caption and end card; Arm A adds the keyword/ask in the spoken line, Arm B has no spoken CTA (the spoken line ends on the styling point instead). Only this channel-presence variable changes.",
+      "test_design": "E3: three matched pairs. Both arms use the same body, caption and end-card opinion-only keyword prompt with no DM/link delivery promise; Arm A adds the same opinion-only keyword prompt in the spoken line, Arm B has no spoken CTA (the spoken line ends on the styling point). Only this channel-presence variable changes.",
       "falsification_rule": "If the 3-channel arm does not win at least 2 of 3 pairs on 72h comments with median lift >= +15%, H05 is not supported in this cycle.",
       "decision_rule": "Use the global 3-pair heuristic in decision_rules; if word-for-word caption and end-card copy must differ to sound natural, document the deviation.",
       "constraints": [
-        "Same keyword in both arms where present",
-        "No link-in-DM promise unless approved",
+        "Same opinion-only keyword in both arms; no DM/link/delivery promise in the public CTA",
         "Audio requires owner-approved treatment; no rejected TTS style",
-        "AI visuals labelled"
+        "AI visuals labelled",
+        "No auto-DM or publish without owner approval"
       ],
       "label": "HYPOTHESIS"
     },

@@ -54,7 +54,7 @@ Run from this folder (`compititor-research/phase2-wearing-diaries/`):
 python scripts\validate_phase2.py
 ```
 
-The validator checks all deliverables, the 18-Reel citation set against exact Phase 1 derived-timeline intervals, snapshot counts in `data/reel_reverse_engineering.json`, hypothesis/experiment cross-references, the 30-day balanced one-variable CSV, public-facing price/slur absence, and runs the Phase 1 read-only validator.
+The validator checks all deliverables, the 18-Reel citation set against exact Phase 1 derived-timeline intervals, snapshot counts in `data/reel_reverse_engineering.json`, hypothesis/experiment cross-references, the 30-day balanced one-variable CSV with **per-experiment changed-field rules** (E1 hook only; E2 CTA only; E3 CTA-repetition only; E4 arm-only format assignment), price/slur absence across every public-copy CSV column, **no DM/link/delivery implication in E2/E3 public wording**, fabricated-metric scans across Markdown and structured JSON, runs the Phase 1 read-only validator, checks Phase 1 working-tree cleanliness **and** `git diff main...HEAD -- compititor-research/phase1-wearing-diaries/`.
 
 ## Hard limits (short version)
 
