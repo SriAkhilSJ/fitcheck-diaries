@@ -167,7 +167,7 @@ class TaskContractTests(unittest.TestCase):
                                    tool_evidence={"generate_voiceover": {"executed": True, "ok": False, "error": "timeout"}})
             self.assertNotEqual(first.status, COMPLETE)
             # recovery: actual file exists and tool evidence is now successful
-            self._write(root, "voiceover.mp3", "mp3")
+            (root / "voiceover.mp3").write_bytes(b"ID3" + b"\x00" * 100)
             second = evaluate_stage(contract, root=root, agent_output="voiceover generated after retry", context="voiceover audio real",
                                     tool_evidence={"generate_voiceover": {"executed": True, "ok": True, "output_path": str(root / "voiceover.mp3"), "attempt": 2}})
             self.assertEqual(second.status, COMPLETE)
@@ -176,8 +176,8 @@ class TaskContractTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
             self._write(root, "script.md", "script")
-            self._write(root, "voiceover.mp3", "mp3")
-            self._write(root, "final_reel.mp4", "mp4")
+            (root / "voiceover.mp3").write_bytes(b"ID3" + b"\x00" * 100)
+            (root / "final_reel.mp4").write_bytes(b"\x00\x00\x00\x1cftypisom" + b"\x00" * 100)
             contract = StageContract(
                 id="final",
                 title="Final",
