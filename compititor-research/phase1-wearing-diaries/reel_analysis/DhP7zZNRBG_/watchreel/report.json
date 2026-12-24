@@ -1,0 +1,993 @@
+{
+  "schema_version": "0.4",
+  "source": {
+    "input": "https://www.instagram.com/reel/DhP7zZNRBG_/",
+    "kind": "url",
+    "media_path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\media.mp4"
+  },
+  "metadata": {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DhP7zZNRBG_/",
+    "id": "DhP7zZNRBG_",
+    "title": "Video by wearing.diaries",
+    "uploader": "< ThreadToTrend >",
+    "channel": "wearing.diaries",
+    "duration": 32.299,
+    "upload_date": "2026-12-22",
+    "view_count": null,
+    "like_count": 7560,
+    "comment_count": 1118,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "description": "10 jackets, 10 mauke. Kab kaunsi pehni hai? 🧥\n\n1. Denim → College 🎒\n2. Bomber → Doston ke saath ☕\n3. Track jacket → Travel ✈️\n4. Varsity → College fest 🎉\n5. Overshirt → Casual office 💼\n6. Puffer → Kadak sardi ❄️\n7. Suede → Date night 🌹\n8. Leather → Night out 🏍️\n9. Blazer → Interview / office 👔\n10. Overcoat → Shaadi / party ✨\n\nSaari jackets ke link kam price mein dhoondh liye hain 💸\nLink chahiye? Comment karo \"JACKET\" 👇\n\njackets for men, winter jackets for men, types of jackets, mens winter outfit, college outfit for men, denim jacket, bomber jacket, varsity jacket, puffer jacket, suede jacket, leather jacket, blazer with jeans, overcoat for men, shaadi outfit for men, budget jackets India.\n\n#mensfashion #jackets #winteroutfits #mensstyle #indianmensfashion"
+  },
+  "has_speech": true,
+  "transcript": {
+    "source": "whisper",
+    "language": "hi",
+    "language_probability": 0.929,
+    "languages": [
+      {
+        "code": "hi",
+        "share": 0.732
+      },
+      {
+        "code": "en",
+        "share": 0.234
+      },
+      {
+        "code": "ar",
+        "share": 0.035
+      }
+    ],
+    "mixed_language": true,
+    "track": null,
+    "model": "small",
+    "device": "cpu",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 9.2,
+        "text": "जाकिट के दस टाई, और कुंसी कब पहनो, देनिम, कुलेज के लिए, बोंबर, दोस्तों के साब, ट्रैक जाकिट, ट्रावल के लिए, वासिटी.",
+        "class": "speech",
+        "confidence": 0.628,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.661,
+        "speaker": null,
+        "words": [{"start": 0.0, "end": 0.62, "text": "जाकिट", "probability": 0.567}, {"start": 0.62, "end": 0.76, "text": "के", "probability": 0.852}, {"start": 0.76, "end": 1.02, "text": "दस", "probability": 0.565}, {"start": 1.02, "end": 1.26, "text": "टाई,", "probability": 0.52}, {"start": 1.46, "end": 1.84, "text": "और", "probability": 0.862}, {"start": 1.84, "end": 2.22, "text": "कुंसी", "probability": 0.605}, {"start": 2.22, "end": 2.42, "text": "कब", "probability": 0.8}, {"start": 2.42, "end": 2.68, "text": "पहनो,", "probability": 0.9}, {"start": 3.08, "end": 3.62, "text": "देनिम,", "probability": 0.746}, {"start": 3.9, "end": 4.24, "text": "कुलेज", "probability": 0.68}, {"start": 4.24, "end": 4.42, "text": "के", "probability": 0.776}, {"start": 4.42, "end": 4.58, "text": "लिए,", "probability": 0.894}, {"start": 4.82, "end": 5.4, "text": "बोंबर,", "probability": 0.612}, {"start": 5.72, "end": 6.12, "text": "दोस्तों", "probability": 0.767}, {"start": 6.12, "end": 6.26, "text": "के", "probability": 0.757}, {"start": 6.26, "end": 6.48, "text": "साब,", "probability": 0.747}, {"start": 6.78, "end": 7.06, "text": "ट्रैक", "probability": 0.706}, {"start": 7.06, "end": 7.42, "text": "जाकिट,", "probability": 0.815}, {"start": 7.58, "end": 7.98, "text": "ट्रावल", "probability": 0.749}, {"start": 7.98, "end": 8.16, "text": "के", "probability": 0.971}, {"start": 8.16, "end": 8.56, "text": "लिए,", "probability": 0.984}, {"start": 8.62, "end": 9.2, "text": "वासिटी.", "probability": 0.747}]
+      },
+      {
+        "start": 9.47,
+        "end": 16.99,
+        "text": "college fest, overshirt, casual office, puffer, kadak sardhi, suede, date night, leather,",
+        "class": "speech",
+        "confidence": 0.628,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.699,
+        "speaker": null,
+        "words": [{"start": 9.47, "end": 9.75, "text": "college", "probability": 0.364}, {"start": 9.75, "end": 10.09, "text": "fest,", "probability": 0.83}, {"start": 10.51, "end": 11.25, "text": "overshirt,", "probability": 0.664}, {"start": 11.55, "end": 11.85, "text": "casual", "probability": 0.971}, {"start": 11.85, "end": 12.43, "text": "office,", "probability": 0.954}, {"start": 13.03, "end": 13.47, "text": "puffer,", "probability": 0.874}, {"start": 13.73, "end": 14.01, "text": "kadak", "probability": 0.759}, {"start": 14.01, "end": 14.45, "text": "sardhi,", "probability": 0.786}, {"start": 14.79, "end": 15.29, "text": "suede,", "probability": 0.921}, {"start": 15.65, "end": 15.87, "text": "date", "probability": 0.983}, {"start": 15.87, "end": 16.13, "text": "night,", "probability": 0.994}, {"start": 16.65, "end": 16.99, "text": "leather,", "probability": 0.979}]
+      },
+      {
+        "start": 17.45,
+        "end": 21.87,
+        "text": "night out, blazer, interview or office, overcoat, shi...",
+        "class": "speech",
+        "confidence": 0.628,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.699,
+        "speaker": null,
+        "words": [{"start": 17.45, "end": 17.61, "text": "night", "probability": 0.976}, {"start": 17.61, "end": 17.89, "text": "out,", "probability": 0.889}, {"start": 18.39, "end": 18.91, "text": "blazer,", "probability": 0.98}, {"start": 19.21, "end": 19.57, "text": "interview", "probability": 0.975}, {"start": 19.57, "end": 19.89, "text": "or", "probability": 0.922}, {"start": 19.89, "end": 20.21, "text": "office,", "probability": 0.993}, {"start": 20.85, "end": 21.29, "text": "overcoat,", "probability": 0.915}, {"start": 21.77, "end": 21.87, "text": "shi...", "probability": 0.261}]
+      },
+      {
+        "start": 21.9,
+        "end": 22.74,
+        "text": "अदी और पाटी",
+        "class": "speech",
+        "confidence": 0.628,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.299,
+        "speaker": null,
+        "words": [{"start": 21.9, "end": 22.16, "text": "अदी", "probability": 0.524}, {"start": 22.16, "end": 22.4, "text": "और", "probability": 0.77}, {"start": 22.4, "end": 22.74, "text": "पाटी", "probability": 0.809}]
+      },
+      {
+        "start": 22.74,
+        "end": 27.02,
+        "text": "सारी जाहिट्टस के लिंक मैने कंफ़ा्ँचाना नहीं दहुट लिंक जाहीट",
+        "class": "speech",
+        "confidence": 0.628,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.299,
+        "speaker": null,
+        "words": [{"start": 22.74, "end": 23.7, "text": "सारी", "probability": 0.631}, {"start": 23.7, "end": 24.12, "text": "जाहिट्टस", "probability": 0.496}, {"start": 24.12, "end": 24.26, "text": "के", "probability": 0.836}, {"start": 24.26, "end": 24.5, "text": "लिंक", "probability": 0.839}, {"start": 24.5, "end": 24.76, "text": "मैने", "probability": 0.699}, {"start": 24.76, "end": 25.54, "text": "कंफ़ा्ँचाना", "probability": 0.289}, {"start": 25.54, "end": 25.66, "text": "नहीं", "probability": 0.505}, {"start": 25.66, "end": 25.86, "text": "दहुट", "probability": 0.377}, {"start": 25.86, "end": 26.78, "text": "लिंक", "probability": 0.769}, {"start": 26.78, "end": 27.02, "text": "जाहीट", "probability": 0.573}]
+      },
+      {
+        "start": 27.02,
+        "end": 28.1,
+        "text": "लिंक चाहीए तो अच्वव।",
+        "class": "speech",
+        "confidence": 0.628,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.299,
+        "speaker": null,
+        "words": [{"start": 27.02, "end": 27.02, "text": "लिंक", "probability": 0.641}, {"start": 27.02, "end": 27.22, "text": "चाहीए", "probability": 0.619}, {"start": 27.22, "end": 27.42, "text": "तो", "probability": 0.784}, {"start": 27.42, "end": 28.1, "text": "अच्वव।", "probability": 0.255}]
+      },
+      {
+        "start": 28.1,
+        "end": 28.82,
+        "text": "चाकट",
+        "class": "speech",
+        "confidence": 0.628,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.299,
+        "speaker": null,
+        "words": [{"start": 28.1, "end": 28.82, "text": "चाकट", "probability": 0.382}]
+      },
+      {
+        "start": 28.82,
+        "end": 29.82,
+        "text": "फल ओग करो",
+        "class": "speech",
+        "confidence": 0.628,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.299,
+        "speaker": null,
+        "words": [{"start": 28.82, "end": 29.44, "text": "फल", "probability": 0.263}, {"start": 29.44, "end": 29.54, "text": "ओग", "probability": 0.2}, {"start": 29.54, "end": 29.82, "text": "करो", "probability": 0.551}]
+      },
+      {
+        "start": 29.82,
+        "end": 31.1,
+        "text": "वेरिंग डाएरीप",
+        "class": "speech",
+        "confidence": 0.628,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.299,
+        "speaker": null,
+        "words": [{"start": 29.82, "end": 30.64, "text": "वेरिंग", "probability": 0.647}, {"start": 30.64, "end": 31.1, "text": "डाएरीप", "probability": 0.545}]
+      }
+    ]
+  },
+  "audio": {
+    "has_audio": true,
+    "ratios": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 32.3,
+        "class": "speech",
+        "confidence": 0.628
+      }
+    ]
+  },
+  "frames": {
+    "dir": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames",
+    "items": [
+      {
+        "t": 0.1,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_001_00000.100s.jpg",
+        "reason": "start",
+        "scene_score": null
+      },
+      {
+        "t": 0.816,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_002_00000.816s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 1.531,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_003_00001.531s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 2.247,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_004_00002.247s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 2.962,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_005_00002.962s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 3.678,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_006_00003.678s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 4.394,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_007_00004.394s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 5.11,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_008_00005.110s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 5.825,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_009_00005.825s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 6.541,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_010_00006.541s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 7.257,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_011_00007.257s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 7.973,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_012_00007.973s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 8.688,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_013_00008.688s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 10.119,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_014_00010.119s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 10.835,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_015_00010.835s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 11.55,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_016_00011.550s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 12.265,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_017_00012.265s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 12.981,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_018_00012.981s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 13.697,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_019_00013.697s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 14.412,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_020_00014.412s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 15.128,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_021_00015.128s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 15.843,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_022_00015.843s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 16.559,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_023_00016.559s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 17.275,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_024_00017.275s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 17.99,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_025_00017.990s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 18.706,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_026_00018.706s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 19.422,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_027_00019.422s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 20.137,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_028_00020.137s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 20.853,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_029_00020.853s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 21.569,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_030_00021.569s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 22.285,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_031_00022.285s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 23.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_032_00023.000s.jpg",
+        "reason": "opening_end",
+        "scene_score": null
+      },
+      {
+        "t": 23.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_033_00023.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4047
+      },
+      {
+        "t": 24.381,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_034_00024.381s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 25.512,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_035_00025.512s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 26.643,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_036_00026.643s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 27.774,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_037_00027.774s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 28.905,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_038_00028.905s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 30.037,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_039_00030.037s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 31.168,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_040_00031.168s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      }
+    ]
+  },
+  "ocr": {
+    "engine": "rapidocr/PP-OCRv5 eslav (Latin+Cyrillic)",
+    "device": "cpu",
+    "items": [
+      {
+        "start": 0.1,
+        "end": 2.25,
+        "text": "10",
+        "confidence": 0.999,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.85,
+          0.06,
+          0.97,
+          0.13
+        ]
+      },
+      {
+        "start": 0.1,
+        "end": 2.25,
+        "text": "JACKETS",
+        "confidence": 0.992,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.6,
+          0.12,
+          0.98,
+          0.19
+        ]
+      },
+      {
+        "start": 2.25,
+        "end": 2.25,
+        "text": "KAB KAUNSI?",
+        "confidence": 0.987,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.2,
+          0.89,
+          0.23
+        ]
+      },
+      {
+        "start": 3.68,
+        "end": 4.39,
+        "text": "DENIM 01/10",
+        "confidence": 0.985,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.68,
+          0.04,
+          0.97,
+          0.14
+        ]
+      },
+      {
+        "start": 4.39,
+        "end": 4.39,
+        "text": "College",
+        "confidence": 0.945,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.67,
+          0.15,
+          0.87,
+          0.18
+        ]
+      },
+      {
+        "start": 5.11,
+        "end": 5.83,
+        "text": "BOMBER 02110",
+        "confidence": 0.968,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.61,
+          0.04,
+          0.97,
+          0.13
+        ]
+      },
+      {
+        "start": 5.83,
+        "end": 5.83,
+        "text": "Doston ke saath",
+        "confidence": 0.995,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.61,
+          0.14,
+          0.9,
+          0.16
+        ]
+      },
+      {
+        "start": 7.26,
+        "end": 7.97,
+        "text": "TRACK 03/10",
+        "confidence": 0.975,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.68,
+          0.04,
+          0.97,
+          0.14
+        ]
+      },
+      {
+        "start": 7.26,
+        "end": 7.97,
+        "text": "JACKET",
+        "confidence": 0.971,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.64,
+          0.12,
+          0.97,
+          0.19
+        ]
+      },
+      {
+        "start": 7.97,
+        "end": 7.97,
+        "text": "Travel",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.71,
+          0.2,
+          0.87,
+          0.23
+        ]
+      },
+      {
+        "start": 8.69,
+        "end": 10.12,
+        "text": "VARSITY 04/10",
+        "confidence": 0.979,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.04,
+          0.97,
+          0.14
+        ]
+      },
+      {
+        "start": 10.12,
+        "end": 15.84,
+        "text": "College fest Casual office PUFFER Kadak sardi Date night",
+        "confidence": 0.989,
+        "frames": 7,
+        "parts": 5,
+        "box": [
+          0.63,
+          0.06,
+          1.0,
+          0.18
+        ]
+      },
+      {
+        "start": 10.84,
+        "end": 12.27,
+        "text": "OVERSHIRT 0510",
+        "confidence": 0.995,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.6,
+          0.04,
+          0.97,
+          0.12
+        ]
+      },
+      {
+        "start": 13.7,
+        "end": 14.41,
+        "text": "PUFFER 06/10",
+        "confidence": 0.956,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.65,
+          0.04,
+          0.97,
+          0.14
+        ]
+      },
+      {
+        "start": 15.13,
+        "end": 15.84,
+        "text": "SUEDE 07/10",
+        "confidence": 0.92,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.69,
+          0.04,
+          0.98,
+          0.14
+        ]
+      },
+      {
+        "start": 17.27,
+        "end": 17.99,
+        "text": "LEATHER 08/10",
+        "confidence": 0.99,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.61,
+          0.04,
+          0.97,
+          0.14
+        ]
+      },
+      {
+        "start": 17.99,
+        "end": 20.14,
+        "text": "Night out Interview / office",
+        "confidence": 0.944,
+        "frames": 3,
+        "parts": 2,
+        "box": [
+          0.62,
+          0.14,
+          0.9,
+          0.18
+        ]
+      },
+      {
+        "start": 18.71,
+        "end": 20.14,
+        "text": "BLAZER 09/10",
+        "confidence": 0.954,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.65,
+          0.04,
+          0.97,
+          0.13
+        ]
+      },
+      {
+        "start": 20.85,
+        "end": 23.0,
+        "text": "OVERCOAT 1010",
+        "confidence": 0.993,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.6,
+          0.04,
+          0.97,
+          0.13
+        ]
+      },
+      {
+        "start": 22.29,
+        "end": 23.0,
+        "text": "Shaadi / party",
+        "confidence": 0.956,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.14,
+          0.89,
+          0.17
+        ]
+      },
+      {
+        "start": 23.25,
+        "end": 31.17,
+        "text": "SAARI JACKETS KE LINK",
+        "confidence": 0.981,
+        "frames": 8,
+        "parts": 1,
+        "box": [
+          0.03,
+          0.11,
+          0.83,
+          0.17
+        ]
+      },
+      {
+        "start": 23.25,
+        "end": 31.17,
+        "text": "DENIM",
+        "confidence": 0.996,
+        "frames": 8,
+        "parts": 1,
+        "box": [
+          0.08,
+          0.35,
+          0.15,
+          0.36
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 31.17,
+        "text": "BOMBER",
+        "confidence": 0.997,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.26,
+          0.34,
+          0.35,
+          0.36
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 31.17,
+        "text": "TRACK JACKET",
+        "confidence": 0.976,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.42,
+          0.34,
+          0.56,
+          0.36
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 31.17,
+        "text": "VARSITY",
+        "confidence": 0.996,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.65,
+          0.34,
+          0.73,
+          0.36
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 31.17,
+        "text": "OVERSHIRT",
+        "confidence": 0.998,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.82,
+          0.34,
+          0.93,
+          0.36
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 31.17,
+        "text": "PUFFER",
+        "confidence": 0.998,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.08,
+          0.51,
+          0.15,
+          0.53
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 31.17,
+        "text": "SUEDE",
+        "confidence": 0.999,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.27,
+          0.52,
+          0.34,
+          0.53
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 31.17,
+        "text": "LEATHER",
+        "confidence": 0.992,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.45,
+          0.51,
+          0.53,
+          0.53
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 31.17,
+        "text": "BLAZER",
+        "confidence": 0.998,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.65,
+          0.51,
+          0.73,
+          0.53
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 31.17,
+        "text": "OVERCOAT",
+        "confidence": 0.989,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.83,
+          0.51,
+          0.93,
+          0.53
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 31.17,
+        "text": "KAM PRICE MEIN",
+        "confidence": 0.985,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.29,
+          0.58,
+          0.65,
+          0.6
+        ]
+      },
+      {
+        "start": 26.64,
+        "end": 31.17,
+        "text": "COMMENT \"JACKET\"",
+        "confidence": 0.981,
+        "frames": 5,
+        "parts": 1,
+        "box": [
+          0.11,
+          0.65,
+          0.76,
+          0.71
+        ]
+      },
+      {
+        "start": 30.04,
+        "end": 31.17,
+        "text": "FOLLOW Wearing Diaries",
+        "confidence": 0.997,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.2,
+          0.75,
+          0.81,
+          0.79
+        ]
+      }
+    ]
+  },
+  "reel": {
+    "duration": 32.299,
+    "hook": {
+      "first_frame": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhP7zZNRBG_\\watchreel\\frames\\frame_001_00000.100s.jpg",
+      "first_frame_text": [
+        "10",
+        "JACKETS"
+      ],
+      "speech_starts": 0.0,
+      "first_cut": 23.25
+    },
+    "cuts": [
+      23.25
+    ],
+    "cuts_per_10s": 0.31,
+    "speech_words": 65,
+    "words_per_minute": 125.4,
+    "on_screen_text_share": 0.93,
+    "caption_fragments": 7,
+    "word_captions": true,
+    "loop_similarity": 0.069,
+    "loops": false,
+    "pauses": {
+      "count": 15,
+      "total": 5.6,
+      "longest": {
+        "start": 22.94,
+        "end": 23.42
+      },
+      "by_length": {
+        "0.3-0.7": 15,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "loudness": {
+      "integrated_lufs": -14.1,
+      "range_lu": 2.8,
+      "true_peak_dbfs": -1.1
+    },
+    "mentions": [
+      {
+        "kind": "hashtag",
+        "value": "#mensfashion",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#jackets",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#winteroutfits",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#mensstyle",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#indianmensfashion",
+        "source": "description",
+        "t": null
+      }
+    ]
+  },
+  "speakers": null,
+  "timings": {
+    "fetch": 16.56,
+    "audio": 7.27,
+    "speech": 143.62,
+    "frames": 7.75,
+    "ocr": 45.01,
+    "reel": 8.09,
+    "total": 229.53
+  },
+  "warnings": [],
+  "tool": {
+    "name": "watchreel",
+    "version": "0.8.1"
+  },
+  "generated_at": "2026-12-24T08:49:25+00:00"
+}

@@ -1,0 +1,1087 @@
+{
+  "schema_version": "0.4",
+  "source": {
+    "input": "https://www.instagram.com/reel/DfojQYwxdpJ/",
+    "kind": "url",
+    "media_path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\media.mp4"
+  },
+  "metadata": {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DfojQYwxdpJ/",
+    "id": "DfojQYwxdpJ",
+    "title": "Video by wearing.diaries",
+    "uploader": "< ThreadToTrend >",
+    "channel": "wearing.diaries",
+    "duration": 53.662,
+    "upload_date": "2026-11-12",
+    "view_count": null,
+    "like_count": 141041,
+    "comment_count": 1128,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "description": "Winter में चाहिए Stylish और Classy Look? ये 5 Outfit Combinations जरूर Try करो! 🧥🔥\n\n1\\. 🤎 Brown Suede Look\n* Black T-shirt\n* Blue Jeans\n* Brown Suede Jacket\n* Sneakers.\n\n2\\. 🖤 Clean Black Look\n* White T-shirt\n* Black Jeans\n* Black Denim Jacket\n* White Sneakers.\n\n3\\. 🩶 Premium Look\n* Black Pants\n* Grey Zipper Sweater\n* White Sneakers.\n\n4\\. 🤍 Classy Look\n* White T-shirt\n* Black Jeans\n* Leather Jacket\n* Chelsea Boots.\n\n5\\. 🖤 Royal Winter Look\n* Black Turtleneck Sweater\n* Black Trousers\n* Grey Long Coat\n* Chelsea Boots.\n\nWinter outfits for men, men's winter fashion, suede jacket outfit, leather jacket outfit, denim jacket styling, zipper sweater outfit, long coat outfit, Chelsea boots styling, classy men's outfits, luxury winter outfits, men's fashion ideas.\n\nMen's Winter Outfit Ideas | 5 Stylish Winter Outfit Combinations | Men's Winter Fashion 2026 | Classy & Luxury Winter Looks | Jacket and Sweater Styling.\n\n#winterwear #fashion #outfitinspiration #OutfitIdeas #winterseason❄️"
+  },
+  "has_speech": true,
+  "transcript": {
+    "source": "whisper",
+    "language": "hi",
+    "language_probability": 0.943,
+    "languages": [
+      {
+        "code": "hi",
+        "share": 0.939
+      },
+      {
+        "code": "en",
+        "share": 0.061
+      }
+    ],
+    "mixed_language": false,
+    "track": null,
+    "model": "small",
+    "device": "cpu",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.76,
+        "text": "मैं तुम बताता तु नहीं चाथा ता",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.7,
+        "speaker": null,
+        "words": [{"start": 0.0, "end": 0.32, "text": "मैं", "probability": 0.507}, {"start": 0.32, "end": 0.46, "text": "तुम", "probability": 0.732}, {"start": 0.46, "end": 1.02, "text": "बताता", "probability": 0.58}, {"start": 1.02, "end": 1.14, "text": "तु", "probability": 0.829}, {"start": 1.14, "end": 1.28, "text": "नहीं", "probability": 0.858}, {"start": 1.28, "end": 1.6, "text": "चाथा", "probability": 0.663}, {"start": 1.6, "end": 1.76, "text": "ता", "probability": 0.701}]
+      },
+      {
+        "start": 1.76,
+        "end": 4.84,
+        "text": "लिकं तुम बलाक टीशेट प्लूँ जीन्स के साथ",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.7,
+        "speaker": null,
+        "words": [{"start": 1.76, "end": 2.42, "text": "लिकं", "probability": 0.44}, {"start": 2.42, "end": 2.68, "text": "तुम", "probability": 0.89}, {"start": 2.68, "end": 3.04, "text": "बलाक", "probability": 0.751}, {"start": 3.04, "end": 3.48, "text": "टीशेट", "probability": 0.636}, {"start": 3.48, "end": 4.1, "text": "प्लूँ", "probability": 0.673}, {"start": 4.1, "end": 4.38, "text": "जीन्स", "probability": 0.745}, {"start": 4.38, "end": 4.54, "text": "के", "probability": 0.894}, {"start": 4.54, "end": 4.84, "text": "साथ", "probability": 0.854}]
+      },
+      {
+        "start": 4.84,
+        "end": 7.38,
+        "text": "ब्राँईच्ट जाकित और ये सनीकर्स पहनोगे",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.7,
+        "speaker": null,
+        "words": [{"start": 4.84, "end": 5.5, "text": "ब्राँईच्ट", "probability": 0.524}, {"start": 5.5, "end": 6.04, "text": "जाकित", "probability": 0.587}, {"start": 6.04, "end": 6.3, "text": "और", "probability": 0.869}, {"start": 6.3, "end": 6.42, "text": "ये", "probability": 0.932}, {"start": 6.42, "end": 6.96, "text": "सनीकर्स", "probability": 0.743}, {"start": 6.96, "end": 7.38, "text": "पहनोगे", "probability": 0.902}]
+      },
+      {
+        "start": 7.38,
+        "end": 9.9,
+        "text": "तु तुमें स्तालिश और ख्लासी लगोगे",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.7,
+        "speaker": null,
+        "words": [{"start": 7.38, "end": 7.86, "text": "तु", "probability": 0.913}, {"start": 7.86, "end": 8.26, "text": "तुमें", "probability": 0.636}, {"start": 8.26, "end": 8.68, "text": "स्तालिश", "probability": 0.667}, {"start": 8.68, "end": 9.0, "text": "और", "probability": 0.757}, {"start": 9.0, "end": 9.48, "text": "ख्लासी", "probability": 0.77}, {"start": 9.48, "end": 9.9, "text": "लगोगे", "probability": 0.948}]
+      },
+      {
+        "start": 9.9,
+        "end": 15.6,
+        "text": "और अगर तुमने white t-shirt plus black jeans के साथ black denim jacket और white sneakers पहन लिए",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.835,
+        "speaker": null,
+        "words": [{"start": 9.9, "end": 10.34, "text": "और", "probability": 0.611}, {"start": 10.34, "end": 10.5, "text": "अगर", "probability": 0.903}, {"start": 10.5, "end": 10.82, "text": "तुमने", "probability": 0.743}, {"start": 10.82, "end": 11.12, "text": "white", "probability": 0.201}, {"start": 11.12, "end": 11.4, "text": "t", "probability": 0.859}, {"start": 11.4, "end": 11.62, "text": "-shirt", "probability": 0.944}, {"start": 11.62, "end": 11.88, "text": "plus", "probability": 0.371}, {"start": 11.88, "end": 12.26, "text": "black", "probability": 0.987}, {"start": 12.26, "end": 12.52, "text": "jeans", "probability": 0.978}, {"start": 12.52, "end": 12.76, "text": "के", "probability": 0.846}, {"start": 12.76, "end": 13.04, "text": "साथ", "probability": 0.832}, {"start": 13.04, "end": 13.4, "text": "black", "probability": 0.95}, {"start": 13.4, "end": 13.68, "text": "denim", "probability": 0.995}, {"start": 13.68, "end": 14.08, "text": "jacket", "probability": 0.666}, {"start": 14.08, "end": 14.44, "text": "और", "probability": 0.793}, {"start": 14.44, "end": 14.72, "text": "white", "probability": 0.985}, {"start": 14.72, "end": 15.04, "text": "sneakers", "probability": 0.948}, {"start": 15.04, "end": 15.42, "text": "पहन", "probability": 0.777}, {"start": 15.42, "end": 15.6, "text": "लिए", "probability": 0.665}]
+      },
+      {
+        "start": 15.6,
+        "end": 18.52,
+        "text": "तुमने clean and stylish black look मिलेगा",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.835,
+        "speaker": null,
+        "words": [{"start": 15.6, "end": 16.42, "text": "तुमने", "probability": 0.788}, {"start": 16.42, "end": 16.82, "text": "clean", "probability": 0.975}, {"start": 16.82, "end": 17.12, "text": "and", "probability": 0.774}, {"start": 17.12, "end": 17.58, "text": "stylish", "probability": 0.971}, {"start": 17.58, "end": 17.92, "text": "black", "probability": 0.763}, {"start": 17.92, "end": 18.14, "text": "look", "probability": 0.816}, {"start": 18.14, "end": 18.52, "text": "मिलेगा", "probability": 0.831}]
+      },
+      {
+        "start": 18.52,
+        "end": 22.8,
+        "text": "और तुम black pants के साथ grey zipper sweater और white sneakers पहनोगे",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.835,
+        "speaker": null,
+        "words": [{"start": 18.52, "end": 19.04, "text": "और", "probability": 0.631}, {"start": 19.04, "end": 19.22, "text": "तुम", "probability": 0.941}, {"start": 19.22, "end": 19.5, "text": "black", "probability": 0.982}, {"start": 19.5, "end": 19.8, "text": "pants", "probability": 0.987}, {"start": 19.8, "end": 20.02, "text": "के", "probability": 0.952}, {"start": 20.02, "end": 20.3, "text": "साथ", "probability": 0.977}, {"start": 20.3, "end": 20.62, "text": "grey", "probability": 0.658}, {"start": 20.62, "end": 20.88, "text": "zipper", "probability": 0.524}, {"start": 20.88, "end": 21.26, "text": "sweater", "probability": 0.786}, {"start": 21.26, "end": 21.64, "text": "और", "probability": 0.935}, {"start": 21.64, "end": 21.88, "text": "white", "probability": 0.993}, {"start": 21.88, "end": 22.22, "text": "sneakers", "probability": 0.989}, {"start": 22.22, "end": 22.8, "text": "पहनोगे", "probability": 0.893}]
+      },
+      {
+        "start": 22.8,
+        "end": 25.62,
+        "text": "तुमने premium और luxury look मिलेगा",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.835,
+        "speaker": null,
+        "words": [{"start": 22.8, "end": 23.56, "text": "तुमने", "probability": 0.858}, {"start": 23.56, "end": 24.04, "text": "premium", "probability": 0.871}, {"start": 24.04, "end": 24.52, "text": "और", "probability": 0.906}, {"start": 24.52, "end": 24.92, "text": "luxury", "probability": 0.977}, {"start": 24.92, "end": 25.2, "text": "look", "probability": 0.898}, {"start": 25.2, "end": 25.62, "text": "मिलेगा", "probability": 0.976}]
+      },
+      {
+        "start": 25.62,
+        "end": 30.72,
+        "text": "और अगर तुम white t-shirt plus black jeans और leather jacket के साथ Chelsea boots पहनोगे",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.835,
+        "speaker": null,
+        "words": [{"start": 25.62, "end": 26.08, "text": "और", "probability": 0.884}, {"start": 26.08, "end": 26.28, "text": "अगर", "probability": 0.959}, {"start": 26.28, "end": 26.48, "text": "तुम", "probability": 0.945}, {"start": 26.48, "end": 26.74, "text": "white", "probability": 0.926}, {"start": 26.74, "end": 26.98, "text": "t", "probability": 0.951}, {"start": 26.98, "end": 27.24, "text": "-shirt", "probability": 0.979}, {"start": 27.24, "end": 27.46, "text": "plus", "probability": 0.963}, {"start": 27.46, "end": 27.82, "text": "black", "probability": 0.996}, {"start": 27.82, "end": 28.18, "text": "jeans", "probability": 0.989}, {"start": 28.18, "end": 28.5, "text": "और", "probability": 0.956}, {"start": 28.5, "end": 28.74, "text": "leather", "probability": 0.98}, {"start": 28.74, "end": 29.12, "text": "jacket", "probability": 0.93}, {"start": 29.12, "end": 29.34, "text": "के", "probability": 0.915}, {"start": 29.34, "end": 29.58, "text": "साथ", "probability": 0.979}, {"start": 29.58, "end": 29.84, "text": "Chelsea", "probability": 0.26}, {"start": 29.84, "end": 30.18, "text": "boots", "probability": 0.965}, {"start": 30.18, "end": 30.72, "text": "पहनोगे", "probability": 0.939}]
+      },
+      {
+        "start": 30.72,
+        "end": 33.4,
+        "text": "तुमने classy और decent look मिलेगा",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.835,
+        "speaker": null,
+        "words": [{"start": 30.72, "end": 31.44, "text": "तुमने", "probability": 0.935}, {"start": 31.44, "end": 31.9, "text": "classy", "probability": 0.819}, {"start": 31.9, "end": 32.36, "text": "और", "probability": 0.904}, {"start": 32.36, "end": 32.72, "text": "decent", "probability": 0.963}, {"start": 32.72, "end": 32.98, "text": "look", "probability": 0.987}, {"start": 32.98, "end": 33.4, "text": "मिलेगा", "probability": 0.976}]
+      },
+      {
+        "start": 33.4,
+        "end": 35.88,
+        "text": "And my favourite, अगर तुम black t-shirt",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.835,
+        "speaker": null,
+        "words": [{"start": 33.4, "end": 33.82, "text": "And", "probability": 0.19}, {"start": 33.82, "end": 34.0, "text": "my", "probability": 0.954}, {"start": 34.0, "end": 34.5, "text": "favourite,", "probability": 0.599}, {"start": 35.04, "end": 35.22, "text": "अगर", "probability": 0.962}, {"start": 35.22, "end": 35.44, "text": "तुम", "probability": 0.914}, {"start": 35.44, "end": 35.74, "text": "black", "probability": 0.985}, {"start": 35.74, "end": 35.86, "text": "t", "probability": 0.285}, {"start": 35.86, "end": 35.88, "text": "-shirt", "probability": 0.781}]
+      },
+      {
+        "start": 35.92,
+        "end": 38.74,
+        "text": "turtle neck sweater plus black trousers or grey long",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.609,
+        "speaker": null,
+        "words": [{"start": 35.92, "end": 36.08, "text": "turtle", "probability": 0.128}, {"start": 36.08, "end": 36.26, "text": "neck", "probability": 0.761}, {"start": 36.26, "end": 36.5, "text": "sweater", "probability": 0.992}, {"start": 36.5, "end": 36.9, "text": "plus", "probability": 0.651}, {"start": 36.9, "end": 37.24, "text": "black", "probability": 0.972}, {"start": 37.24, "end": 37.74, "text": "trousers", "probability": 0.996}, {"start": 37.74, "end": 38.08, "text": "or", "probability": 0.646}, {"start": 38.08, "end": 38.46, "text": "grey", "probability": 0.603}, {"start": 38.46, "end": 38.74, "text": "long", "probability": 0.842}]
+      },
+      {
+        "start": 38.85,
+        "end": 40.61,
+        "text": "कोट के साट चलसी बूज पहनोगे,",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.664,
+        "speaker": null,
+        "words": [{"start": 38.85, "end": 39.07, "text": "कोट", "probability": 0.61}, {"start": 39.07, "end": 39.29, "text": "के", "probability": 0.45}, {"start": 39.29, "end": 39.55, "text": "साट", "probability": 0.693}, {"start": 39.55, "end": 39.91, "text": "चलसी", "probability": 0.642}, {"start": 39.91, "end": 40.13, "text": "बूज", "probability": 0.656}, {"start": 40.13, "end": 40.61, "text": "पहनोगे,", "probability": 0.913}]
+      },
+      {
+        "start": 40.89,
+        "end": 43.61,
+        "text": "तो तो में एक दम रोयल और एक सपन्सिप लुप मिनेगा.",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.664,
+        "speaker": null,
+        "words": [{"start": 40.89, "end": 41.11, "text": "तो", "probability": 0.913}, {"start": 41.11, "end": 41.21, "text": "तो", "probability": 0.808}, {"start": 41.21, "end": 41.29, "text": "में", "probability": 0.778}, {"start": 41.29, "end": 41.45, "text": "एक", "probability": 0.594}, {"start": 41.45, "end": 41.61, "text": "दम", "probability": 0.53}, {"start": 41.61, "end": 42.17, "text": "रोयल", "probability": 0.836}, {"start": 42.17, "end": 42.37, "text": "और", "probability": 0.843}, {"start": 42.37, "end": 42.49, "text": "एक", "probability": 0.653}, {"start": 42.49, "end": 43.05, "text": "सपन्सिप", "probability": 0.536}, {"start": 43.05, "end": 43.23, "text": "लुप", "probability": 0.761}, {"start": 43.23, "end": 43.61, "text": "मिनेगा.", "probability": 0.79}]
+      },
+      {
+        "start": 44.01,
+        "end": 46.89,
+        "text": "और मैंने ये सब ही प्रोड़क्स यहां टैक किये हुए हैं.",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.664,
+        "speaker": null,
+        "words": [{"start": 44.01, "end": 44.25, "text": "और", "probability": 0.692}, {"start": 44.25, "end": 44.51, "text": "मैंने", "probability": 0.848}, {"start": 44.51, "end": 44.61, "text": "ये", "probability": 0.687}, {"start": 44.61, "end": 44.87, "text": "सब", "probability": 0.802}, {"start": 44.87, "end": 44.99, "text": "ही", "probability": 0.567}, {"start": 44.99, "end": 45.43, "text": "प्रोड़क्स", "probability": 0.667}, {"start": 45.43, "end": 45.71, "text": "यहां", "probability": 0.808}, {"start": 45.71, "end": 45.99, "text": "टैक", "probability": 0.689}, {"start": 45.99, "end": 46.21, "text": "किये", "probability": 0.542}, {"start": 46.21, "end": 46.39, "text": "हुए", "probability": 0.728}, {"start": 46.39, "end": 46.89, "text": "हैं.", "probability": 0.654}]
+      },
+      {
+        "start": 46.89,
+        "end": 49.01,
+        "text": "या तो मेरा ब्रोट्कास चनल भी जोएं कर सकते हो.",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.664,
+        "speaker": null,
+        "words": [{"start": 46.89, "end": 47.03, "text": "या", "probability": 0.845}, {"start": 47.03, "end": 47.15, "text": "तो", "probability": 0.758}, {"start": 47.15, "end": 47.41, "text": "मेरा", "probability": 0.81}, {"start": 47.41, "end": 47.87, "text": "ब्रोट्कास", "probability": 0.776}, {"start": 47.87, "end": 48.11, "text": "चनल", "probability": 0.658}, {"start": 48.11, "end": 48.25, "text": "भी", "probability": 0.892}, {"start": 48.25, "end": 48.45, "text": "जोएं", "probability": 0.659}, {"start": 48.45, "end": 48.57, "text": "कर", "probability": 0.833}, {"start": 48.57, "end": 48.89, "text": "सकते", "probability": 0.93}, {"start": 48.89, "end": 49.01, "text": "हो.", "probability": 0.928}]
+      },
+      {
+        "start": 49.01,
+        "end": 53.11,
+        "text": "यहां तुमे हर वीटियो के अइटमस के लिंक सब से पहले मिल जाएंगे",
+        "class": "speech",
+        "confidence": 0.866,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.686,
+        "speaker": null,
+        "words": [{"start": 49.01, "end": 49.83, "text": "यहां", "probability": 0.693}, {"start": 49.83, "end": 50.03, "text": "तुमे", "probability": 0.778}, {"start": 50.03, "end": 50.37, "text": "हर", "probability": 0.574}, {"start": 50.37, "end": 50.69, "text": "वीटियो", "probability": 0.609}, {"start": 50.69, "end": 50.81, "text": "के", "probability": 0.68}, {"start": 50.81, "end": 51.17, "text": "अइटमस", "probability": 0.664}, {"start": 51.17, "end": 51.33, "text": "के", "probability": 0.841}, {"start": 51.33, "end": 51.55, "text": "लिंक", "probability": 0.766}, {"start": 51.55, "end": 51.95, "text": "सब", "probability": 0.833}, {"start": 51.95, "end": 52.15, "text": "से", "probability": 0.794}, {"start": 52.15, "end": 52.55, "text": "पहले", "probability": 0.829}, {"start": 52.55, "end": 52.73, "text": "मिल", "probability": 0.824}, {"start": 52.73, "end": 53.11, "text": "जाएंगे", "probability": 0.792}]
+      }
+    ]
+  },
+  "audio": {
+    "has_audio": true,
+    "ratios": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 53.66,
+        "class": "speech",
+        "confidence": 0.866
+      }
+    ]
+  },
+  "frames": {
+    "dir": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames",
+    "items": [
+      {
+        "t": 0.1,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_001_00000.100s.jpg",
+        "reason": "start",
+        "scene_score": null
+      },
+      {
+        "t": 1.966,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_002_00001.966s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2464
+      },
+      {
+        "t": 2.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_003_00002.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2015
+      },
+      {
+        "t": 3.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_004_00003.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.254
+      },
+      {
+        "t": 4.754,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_005_00004.754s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 5.758,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_006_00005.758s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 6.762,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_007_00006.762s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 7.766,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_008_00007.766s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2717
+      },
+      {
+        "t": 8.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_009_00008.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2282
+      },
+      {
+        "t": 10.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_010_00010.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3817
+      },
+      {
+        "t": 11.633,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_011_00011.633s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 13.266,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_012_00013.266s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2258
+      },
+      {
+        "t": 14.633,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_013_00014.633s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 16.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_014_00016.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3884
+      },
+      {
+        "t": 17.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_015_00017.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4797
+      },
+      {
+        "t": 18.766,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_016_00018.766s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2276
+      },
+      {
+        "t": 20.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_017_00020.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2177
+      },
+      {
+        "t": 21.875,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_018_00021.875s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 23.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_019_00023.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3417
+      },
+      {
+        "t": 24.533,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_020_00024.533s.jpg",
+        "reason": "brief",
+        "scene_score": 0.253
+      },
+      {
+        "t": 25.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_021_00025.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3397
+      },
+      {
+        "t": 27.666,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_022_00027.666s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2266
+      },
+      {
+        "t": 28.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_023_00028.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2237
+      },
+      {
+        "t": 30.158,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_024_00030.158s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 31.566,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_025_00031.566s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2849
+      },
+      {
+        "t": 32.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_026_00032.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.296
+      },
+      {
+        "t": 33.533,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_027_00033.533s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2647
+      },
+      {
+        "t": 35.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_028_00035.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.5098
+      },
+      {
+        "t": 37.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_029_00037.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2267
+      },
+      {
+        "t": 37.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_030_00037.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.6474
+      },
+      {
+        "t": 39.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_031_00039.500s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 41.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_032_00041.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4379
+      },
+      {
+        "t": 42.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_033_00042.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4232
+      },
+      {
+        "t": 43.966,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_034_00043.966s.jpg",
+        "reason": "brief",
+        "scene_score": 0.28
+      },
+      {
+        "t": 45.766,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_035_00045.766s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 47.566,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_036_00047.566s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2593
+      },
+      {
+        "t": 49.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_037_00049.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.734
+      },
+      {
+        "t": 50.353,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_038_00050.353s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 51.456,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_039_00051.456s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 52.559,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_040_00052.559s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      }
+    ]
+  },
+  "ocr": {
+    "engine": "rapidocr/PP-OCRv5 eslav (Latin+Cyrillic)",
+    "device": "cpu",
+    "items": [
+      {
+        "start": 49.25,
+        "end": 49.25,
+        "text": "Mute",
+        "confidence": 0.985,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.69,
+          0.48,
+          0.71,
+          0.48
+        ]
+      },
+      {
+        "start": 49.25,
+        "end": 49.25,
+        "text": "2 Invite link",
+        "confidence": 0.948,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.5,
+          0.5,
+          0.59,
+          0.52
+        ]
+      },
+      {
+        "start": 49.25,
+        "end": 49.25,
+        "text": "8 People",
+        "confidence": 0.83,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.5,
+          0.52,
+          0.57,
+          0.54
+        ]
+      },
+      {
+        "start": 49.25,
+        "end": 49.25,
+        "text": "Channel controls",
+        "confidence": 0.996,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.53,
+          0.54,
+          0.63,
+          0.56
+        ]
+      },
+      {
+        "start": 49.25,
+        "end": 49.25,
+        "text": "mbers to reply",
+        "confidence": 0.985,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.58,
+          0.55,
+          0.64,
+          0.56
+        ]
+      },
+      {
+        "start": 49.25,
+        "end": 49.25,
+        "text": "Channel performance",
+        "confidence": 0.97,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.53,
+          0.57,
+          0.66,
+          0.58
+        ]
+      },
+      {
+        "start": 49.25,
+        "end": 52.56,
+        "text": "W.D updates",
+        "confidence": 0.96,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.42,
+          0.36,
+          0.5,
+          0.37
+        ]
+      },
+      {
+        "start": 50.35,
+        "end": 50.35,
+        "text": "ok 2",
+        "confidence": 0.919,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.56,
+          0.4,
+          0.79,
+          0.51
+        ]
+      },
+      {
+        "start": 50.35,
+        "end": 50.35,
+        "text": "2G",
+        "confidence": 0.944,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.7,
+          0.61,
+          0.76,
+          0.62
+        ]
+      },
+      {
+        "start": 50.35,
+        "end": 50.35,
+        "text": "a Create poll Create prompt 04 Golve Addtostory Change theme Invite o",
+        "confidence": 0.86,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.23,
+          0.65,
+          0.78,
+          0.66
+        ]
+      },
+      {
+        "start": 50.35,
+        "end": 52.56,
+        "text": "Here's the link link",
+        "confidence": 0.943,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.44,
+          0.74,
+          0.45
+        ]
+      },
+      {
+        "start": 50.35,
+        "end": 52.56,
+        "text": "Online at Filipkart.com",
+        "confidence": 0.927,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.59,
+          0.54,
+          0.71,
+          0.56
+        ]
+      },
+      {
+        "start": 50.35,
+        "end": 52.56,
+        "text": "I loved this Winter collection by Shamsher Pathan on Flipkart and hope you will too  Check",
+        "confidence": 0.968,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.23,
+          0.57,
+          0.77,
+          0.58
+        ]
+      },
+      {
+        "start": 50.35,
+        "end": 52.56,
+        "text": "it out!",
+        "confidence": 0.976,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.23,
+          0.58,
+          0.27,
+          0.59
+        ]
+      },
+      {
+        "start": 50.35,
+        "end": 52.56,
+        "text": "https://dl.fipkart.com/s/RJviPbNNNN",
+        "confidence": 0.954,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.22,
+          0.59,
+          0.45,
+          0.6
+        ]
+      },
+      {
+        "start": 50.35,
+        "end": 52.56,
+        "text": "Automatically share messages to Facebook. Create channel",
+        "confidence": 0.957,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.5,
+          0.62,
+          0.77,
+          0.63
+        ]
+      },
+      {
+        "start": 50.35,
+        "end": 52.56,
+        "text": "Seen by 742",
+        "confidence": 0.953,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.71,
+          0.63,
+          0.77,
+          0.64
+        ]
+      },
+      {
+        "start": 50.35,
+        "end": 52.56,
+        "text": "lessage.",
+        "confidence": 0.909,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.27,
+          0.67,
+          0.33,
+          0.68
+        ]
+      },
+      {
+        "start": 51.46,
+        "end": 51.46,
+        "text": "4:A2",
+        "confidence": 0.922,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.02,
+          0.3,
+          0.07,
+          0.31
+        ]
+      },
+      {
+        "start": 51.46,
+        "end": 51.46,
+        "text": "nbers",
+        "confidence": 0.988,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.43,
+          0.33,
+          0.46,
+          0.33
+        ]
+      },
+      {
+        "start": 51.46,
+        "end": 51.46,
+        "text": "Cneckit out",
+        "confidence": 0.854,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.23,
+          0.34,
+          0.31,
+          0.35
+        ]
+      },
+      {
+        "start": 51.46,
+        "end": 51.46,
+        "text": "https://dlflipkart.com/s/ZWiiBluuuN",
+        "confidence": 0.881,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.23,
+          0.34,
+          0.45,
+          0.36
+        ]
+      },
+      {
+        "start": 51.46,
+        "end": 51.46,
+        "text": "See 2updates",
+        "confidence": 0.989,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.46,
+          0.38,
+          0.54,
+          0.39
+        ]
+      },
+      {
+        "start": 51.46,
+        "end": 51.46,
+        "text": "TUE, 6:10 PM",
+        "confidence": 0.954,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.47,
+          0.4,
+          0.53,
+          0.41
+        ]
+      },
+      {
+        "start": 51.46,
+        "end": 51.46,
+        "text": "wearing.dia WINTEA",
+        "confidence": 0.88,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.67,
+          0.42,
+          0.78,
+          0.45
+        ]
+      },
+      {
+        "start": 51.46,
+        "end": 51.46,
+        "text": "V3 2",
+        "confidence": 0.832,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.67,
+          0.59,
+          0.73,
+          0.6
+        ]
+      },
+      {
+        "start": 51.46,
+        "end": 51.46,
+        "text": "Change them Invite o",
+        "confidence": 0.952,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.65,
+          0.78,
+          0.66
+        ]
+      },
+      {
+        "start": 51.46,
+        "end": 52.56,
+        "text": "Create poll Create prompt 00 Go llve",
+        "confidence": 0.922,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.27,
+          0.64,
+          0.51,
+          0.66
+        ]
+      },
+      {
+        "start": 52.56,
+        "end": 52.56,
+        "text": "446members",
+        "confidence": 0.974,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.39,
+          0.33,
+          0.46,
+          0.34
+        ]
+      },
+      {
+        "start": 52.56,
+        "end": 52.56,
+        "text": "Appliances, Clothing and More",
+        "confidence": 0.939,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.59,
+          0.54,
+          0.75,
+          0.55
+        ]
+      },
+      {
+        "start": 52.56,
+        "end": 52.56,
+        "text": "Invite o",
+        "confidence": 0.865,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.72,
+          0.65,
+          0.78,
+          0.66
+        ]
+      }
+    ]
+  },
+  "reel": {
+    "duration": 53.662,
+    "hook": {
+      "first_frame": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DfojQYwxdpJ\\watchreel\\frames\\frame_001_00000.100s.jpg",
+      "first_frame_text": [],
+      "speech_starts": 0.0,
+      "first_cut": 0.25
+    },
+    "cuts": [
+      0.25,
+      0.75,
+      2.0,
+      2.5,
+      3.75,
+      7.75,
+      8.75,
+      10.0,
+      13.25,
+      16.0,
+      17.0,
+      18.75,
+      20.25,
+      23.5,
+      24.5,
+      25.75,
+      27.75,
+      28.75,
+      31.5,
+      32.25,
+      33.5,
+      35.0,
+      37.0,
+      37.75,
+      41.25,
+      42.5,
+      44.0,
+      45.5,
+      47.5,
+      49.25
+    ],
+    "cuts_per_10s": 5.59,
+    "speech_words": 160,
+    "words_per_minute": 180.8,
+    "on_screen_text_share": 0.1,
+    "caption_fragments": 0,
+    "word_captions": false,
+    "loop_similarity": 0.0,
+    "loops": false,
+    "pauses": {
+      "count": 3,
+      "total": 1.05,
+      "longest": {
+        "start": 49.09,
+        "end": 49.47
+      },
+      "by_length": {
+        "0.3-0.7": 3,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "loudness": {
+      "integrated_lufs": -15.0,
+      "range_lu": 4.6,
+      "true_peak_dbfs": 2.8
+    },
+    "mentions": [
+      {
+        "kind": "hashtag",
+        "value": "#winterwear",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#fashion",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#outfitinspiration",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#OutfitIdeas",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#winterseason",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "url",
+        "value": "Filipkart.com",
+        "source": "text",
+        "t": 50.35
+      },
+      {
+        "kind": "url",
+        "value": "https://dl.fipkart.com/s/RJviPbNNNN",
+        "source": "text",
+        "t": 50.35
+      },
+      {
+        "kind": "url",
+        "value": "https://dlflipkart.com/s/ZWiiBluuuN",
+        "source": "text",
+        "t": 51.46
+      }
+    ]
+  },
+  "speakers": null,
+  "timings": {
+    "fetch": 4.95,
+    "audio": 0.95,
+    "speech": 178.5,
+    "frames": 7.42,
+    "ocr": 31.69,
+    "reel": 0.56,
+    "total": 224.19
+  },
+  "warnings": [],
+  "tool": {
+    "name": "watchreel",
+    "version": "0.8.1"
+  },
+  "generated_at": "2026-12-24T08:55:22+00:00"
+}

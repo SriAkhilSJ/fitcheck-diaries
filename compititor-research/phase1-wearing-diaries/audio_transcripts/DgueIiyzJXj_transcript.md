@@ -1,0 +1,113 @@
+# Transcript — DgueIiyzJXj (https://www.instagram.com/reel/DgueIiyzJXj/)
+
+- Captured: 2026-12-24 (UTC); engine WatchReel 0.8.1; ASR model: `base` on CPU
+- Language: `hi`; mixed_language: `False`; source: `whisper`
+- Audio class shares (WatchReel): {"speech": 1.0, "music": 0.0, "noise": 0.0, "silence": 0.0}
+- Loudness: {"integrated_lufs": -14.8, "range_lu": 3.5, "true_peak_dbfs": 2.7}
+- Raw timestamps: `transcript.srt` in audio_transcripts/DgueIiyzJXj.srt; full evidence: reel_analysis/DgueIiyzJXj/watchreel/report.json
+
+> ASR transcripts are machine output; misrecognition is possible (Hinglish/Hindi). `[SUSPECT]` = recognizer text flagged as likely non-speech. Do not treat as verbatim quotes.
+
+## Timestamped speech
+
+- `0:00.0–0:01.4` Get ahead, driver watch!
+- `0:01.8–0:04.0` اسے تم ان் சவی Outfits کے ساتھ வیر کروں
+- `0:04.0–0:05.8` اور یہ ہے Tono Watch
+- `0:05.8–0:08.0` اسے ان் சவی Outfits کے ساتھ پہنوں
+- `0:08.0–0:10.5` اور اسے کہتے ہیں Moon Face Watch
+- `0:10.5–0:12.7` اسے تم ان Outfits پر پہنسکتے ہو
+- `0:12.7–0:14.8` اور اس کا نان ہے Dress Watch
+- `0:14.8–0:16.6` اسے ان Outfits پر پہنوں
+- `0:16.6–0:17.8` اور یہ ہے Kru...
+- `0:17.9–0:18.6` Pronograflot.
+- `0:18.9–0:21.0` اس کو ان் சபھی Outfits پر بہیں سکتے ہو
+- `0:21.0–0:23.1` اور ان் Style-ish Watchers کو کہتے ہیں
+- `0:23.1–0:24.1` Skeleton Watch
+- `0:24.1–0:26.3` اسے تم ان Outfits کے ساتھ வیر کرو
+- `0:26.3–0:27.4` اور یہ ہے
+- `0:27.4–0:28.4` Minimalist Watch
+- `0:28.4–0:30.9` اسے ان் சபھی Outfits کے ساتھ بہیں سکتے ہو
+- `0:30.9–0:32.3` اور اسے کہتے ہیں
+- `0:32.8–0:38.4` let's hear Aviator Watch, it's an outfit with a panel, and this is SmartWatch, it's
+- `0:38.4–0:40.0` a sports or gym-making panel.
+
+## On-screen text (OCR, PP-OCRv5 eslav, draft — verify against frames)
+
+- `0:01.2–0:02.5` Diver
+- `0:01.2–0:07.6` Watch
+- `0:04.0–0:04.0` Smart Casual
+- `0:04.0–0:04.0` Business Formal
+- `0:04.0–0:04.0` Chronograph
+- `0:04.0–0:04.0` Casual
+- `0:04.0–0:04.0` Weekend / Outdoor
+- `0:05.4–0:07.6` Tonneau
+- `0:06.8–0:07.6` Resort /Vacation
+- `0:06.8–0:07.6` Modern Formal
+- `0:06.8–0:07.6` Linen Shirt + Linen Pants
+- `0:06.8–0:07.6` Blazer + Turtleneck
+- `0:06.8–0:07.6` Outfit Combinations
+- `0:06.8–0:07.6` Streetwear
+- `0:06.8–0:07.6` Ethnic Fusion
+- `0:06.8–0:07.6` Hoodie + Cargo Pants
+- `0:06.8–0:07.6` Kurta Set + Shawl
+- `0:10.1–0:13.0` Moonphase
+- `0:10.1–0:20.1` Watch
+- `0:11.8–0:13.0` XII
+- `0:11.8–0:13.0` Business Casual
+- `0:11.8–0:13.0` Formal / Business
+- `0:11.8–0:13.0` Blazer + Shirt + Chinos
+- `0:11.8–0:13.0` Three-Piece Suit
+- `0:11.8–0:13.0` Outfit Combinations
+- `0:13.0–0:13.0` Smart Casual
+- `0:13.0–0:13.0` Winter Classic
+- `0:13.0–0:13.0` Turtleneck + Trousers
+- `0:13.0–0:13.0` Overcoat + Sweater + Scarf
+- `0:14.9–0:14.9` Dress
+- `0:15.8–0:16.8` Everyday Casual
+- `0:15.8–0:16.8` Smart Casual
+- `0:15.8–0:16.8` Shirt + Pleated Pants + Sneakers
+- `0:15.8–0:16.8` Blazer + T-Shirt + Trousers
+- `0:15.8–0:16.8` Minimalist
+- `0:15.8–0:16.8` Outfit Combinations
+- `0:15.8–0:16.8` Modern Office
+- `0:15.8–0:16.8` Weekend Look
+- `0:15.8–0:16.8` Turtleneck + Trousers + Loafers
+- `0:15.8–0:16.8` Overshirt + T-Shirt + Jeans
+- `0:17.9–0:20.1` Chronograph
+- `0:20.1–0:20.1` Outdoor /Adventure
+- `0:20.1–0:20.1` Business Formal
+- `0:20.1–0:20.1` Utility Jacket + Cargo Pants + Boots
+- `0:20.1–0:20.1` Three-Piece Suit + Tie + Dress Shoes
+- `0:20.1–0:20.1` Outfit Combinations
+- `0:20.1–0:20.1` Smart Casual
+- `0:20.1–0:20.1` Streetwear
+- `0:20.1–0:20.1` Suede Jacket + Polo + Chinos
+- `0:20.1–0:20.1` Hoodie + Cargo Joggers + Sneakers
+- `0:24.2–0:25.2` Skeleton
+- `0:24.2–0:25.2` Watch
+- `0:28.4–0:29.2` Minimalist
+- `0:28.4–0:31.1` Watch
+- `0:30.0–0:31.1` Black Tie
+- `0:30.0–0:31.1` Formal Business
+- `0:30.0–0:31.1` Tuxedo + Bow Tie + Dress Shoes
+- `0:30.0–0:31.1` Suit + Tie + Oxford Shoes
+- `0:30.0–0:31.1` Dress
+- `0:31.1–0:31.1` Outfit Combinations
+- `0:31.1–0:31.1` Smart Elegant
+- `0:31.1–0:31.1` Evening Dinner
+- `0:31.1–0:31.1` Blazer + Shirt + Trousers + Loafers
+- `0:31.1–0:31.1` Turtleneck + Tailored Pants + Loafers
+- `0:32.0–0:32.0` I1
+- `0:32.9–0:35.5` Pilot / Aviator
+- `0:33.8–0:37.6` Watch
+- `0:35.5–0:35.5` Aviation Style
+- `0:35.5–0:35.5` Smart Casual
+- `0:35.5–0:35.5` Bomber Jacket + Cargo Pants + Boots
+- `0:35.5–0:35.5` Shirt + T-Shirt + Chinos + Sneakers
+- `0:35.5–0:35.5` Outfit Combinations
+- `0:35.5–0:35.5` Outdoor Explorer
+- `0:35.5–0:35.5` Travel Look
+- `0:35.5–0:35.5` Field Jacket + Scarf + Jeans + Boots
+- `0:35.5–0:35.5` Jacket + Knitwar + Cargo Pants + Sneakers
+- `0:37.6–0:37.6` Tue, 28
+- `0:37.6–0:37.6` Smart/digital

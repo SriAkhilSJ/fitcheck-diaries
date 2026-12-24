@@ -1,0 +1,55 @@
+watchreel: stage fetch: downloading https://www.instagram.com/reel/Dg7P0xqTlDx/
+watchreel: stage audio: classifying speech, music, noise, silence
+watchreel: stage speech: transcribing locally
+watchreel: loading base on cpu
+watchreel: language: hi 58%, en 30%, ta 12% (11 pieces, 5 unsure); mixed
+watchreel: stretches of speech left without text: 0, decoded alone: 0 segments
+watchreel: stage frames: finding scene changes and key frames
+watchreel: stage ocr: reading on-screen text on 40 frames
+watchreel: stage reel: hook, cuts, pace, pauses, captions, loop, loudness
+watchreel: report written to C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel
+# Video by wearing.diaries
+instagram · < ThreadToTrend > · 0:23 · 2026-12-14 · 8.8K likes
+https://www.instagram.com/reel/Dg7P0xqTlDx/
+
+**Speech:** yes · source: local recognition (base on cpu) · language: hi — mixed: hi 58%, en 30%, ta 12%
+**Audio:** speech 100%
+
+## Reel
+- **Duration:** 0:23 · loops: no (first/last frame similarity 0.064)
+- **Opening:** trusted speech starts at 0.0s · first cut at 18.2s · text on the first frame: JEANS FITS · first frame: C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_001_00000.100s.jpg
+- **Cuts:** 1 (0.43 per 10 s) at 18.2s
+- **Speech pace:** 112.5 words/min (41 words)
+- **Pauses in the voice:** 23 (8.6 s in all) · longest 1.8s–2.5s (0.7 s) · by length: 0.3-0.7 s: 22, 0.7-1.5 s: 1
+- **On-screen text:** on 100% of key frames · word-by-word captions: yes (9 word fragments joined)
+- **Accounts, links, hashtags:** #JeansFit (description) · #MensJeans (description) · #BaggyJeans (description) · #WideLegJeans (description) · #StraightFit (description) · @wearing.diaries (description)
+- **Loudness:** -14.1 LUFS integrated, range 3.6 LU, true peak -1.0 dBFS
+
+## Transcript
+[0:00–0:05] جینس کے فٹ, any out, skinny, out, slim, out
+[0:05–0:06] اب جو چل رہے
+[0:06–0:18] Regular N, straight N, relaxed N, baggy N, wide leg N, boot cut N, cargo N, carpenter N,
+[0:18–0:20] மہرہ فیوڑت کون سا کومنٹ کرو
+[0:20–0:22] فالو کرو ویرنگ دائریز
+
+## On-screen text (rapidocr/PP-OCRv5 eslav (Latin+Cyrillic), on cpu)
+[0:00–0:01] JEANS FITS
+[0:01] IN ya OuT?
+[0:02–0:12] (caption) SKINNY SLIM REGULAR STRAIGHT RELAXED BAGGY
+[0:03] XOUT
+[0:06] AB TREND | MEIN
+[0:07] VIN
+[0:09] VIN
+[0:10] NI
+[0:12] VIN
+[0:12–0:16] (caption) WIDE LEG BOOT CUT CARGO
+[0:14–0:15] VIN
+[0:16–0:17] VIN
+[0:17–0:22] CARPENTER
+[0:18–0:22] TUMHARA FAVOURITE? | REGULAR | STRAIGHT
+[0:19–0:22] RELAXED | BAGGY | WIDE LEG | BOOT CUT | CARGO
+[0:20] COMMENT KARO
+[0:21–0:22] FOLLOW Wearing Diaries
+
+## Key frames (40, in C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames)
+0:00 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_001_00000.100s.jpg · 0:01 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_002_00000.660s.jpg · 0:01 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_003_00001.219s.jpg · 0:02 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_004_00002.337s.jpg · 0:03 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_005_00002.897s.jpg · 0:03 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_006_00003.456s.jpg · 0:04 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_007_00004.016s.jpg · 0:05 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_008_00004.575s.jpg · 0:05 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_009_00005.135s.jpg · 0:06 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_010_00005.694s.jpg · 0:06 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_011_00006.253s.jpg · 0:07 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_012_00006.812s.jpg · 0:07 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_013_00007.372s.jpg · 0:08 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_014_00007.931s.jpg · 0:08 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_015_00008.491s.jpg · 0:09 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_016_00009.050s.jpg · 0:10 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_017_00009.610s.jpg · 0:10 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_018_00010.169s.jpg · 0:11 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_019_00010.729s.jpg · 0:11 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_020_00011.288s.jpg · 0:12 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_021_00011.848s.jpg · 0:12 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_022_00012.407s.jpg · 0:13 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_023_00012.966s.jpg · 0:14 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_024_00013.525s.jpg · 0:14 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_025_00014.084s.jpg · 0:15 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_026_00014.643s.jpg · 0:15 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_027_00015.203s.jpg · 0:16 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_028_00015.762s.jpg · 0:16 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_029_00016.322s.jpg · 0:17 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_030_00016.881s.jpg · 0:17 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_031_00017.441s.jpg · 0:18 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_032_00018.000s.jpg · 0:18 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_033_00018.250s.jpg · 0:19 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_034_00018.848s.jpg · 0:19 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_035_00019.446s.jpg · 0:20 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_036_00020.044s.jpg · 0:21 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_037_00020.642s.jpg · 0:21 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_038_00021.240s.jpg · 0:22 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_039_00021.838s.jpg · 0:22 C:\Users\Administrator\Downloads\Affiliate-Marketting\compititor-research\phase1-wearing-diaries\reel_analysis\Dg7P0xqTlDx\watchreel\frames\frame_040_00022.436s.jpg

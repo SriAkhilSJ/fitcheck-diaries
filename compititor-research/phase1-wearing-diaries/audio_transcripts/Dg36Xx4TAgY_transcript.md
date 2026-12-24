@@ -1,0 +1,119 @@
+# Transcript — Dg36Xx4TAgY (https://www.instagram.com/reel/Dg36Xx4TAgY/)
+
+- Captured: 2026-12-24 (UTC); engine WatchReel 0.8.1; ASR model: `base` on CPU
+- Language: `hi`; mixed_language: `True`; source: `whisper`
+- Audio class shares (WatchReel): {"speech": 1.0, "music": 0.0, "noise": 0.0, "silence": 0.0}
+- Loudness: {"integrated_lufs": -14.1, "range_lu": 2.3, "true_peak_dbfs": -1.2}
+- Raw timestamps: `transcript.srt` in audio_transcripts/Dg36Xx4TAgY.srt; full evidence: reel_analysis/Dg36Xx4TAgY/watchreel/report.json
+
+> ASR transcripts are machine output; misrecognition is possible (Hinglish/Hindi). `[SUSPECT]` = recognizer text flagged as likely non-speech. Do not treat as verbatim quotes.
+
+## Timestamped speech
+
+- `0:00.0–0:01.4` அلماری قبلوں سے بھری ہے
+- `0:01.4–0:04.1` پھر بھی میرے پہنے کو کچھ نہیں ہے
+- `0:04.1–0:06.7` ایک اتیس دسمبر سے پہلے یہ پروبлем ختم
+- `0:06.7–0:07.6` ہواس پاٹی ہو
+- `0:07.6–0:08.3` کلاب ہو
+- `0:08.3–0:09.1` یا رفتوپ
+- `0:09.1–0:11.8` یہ رہیں گلس کے لئے نیویار کے پاچھ لکس
+- `0:11.8–0:13.9` اور نمبر پاچھ پہنے تو سب پوچھیں گے
+- `0:13.9–0:15.0` یہ روس کنسلی
+- `0:15.0–0:15.8` لک ایک
+- `0:16.1–0:19.2` while satin shirt, blue wide leg jeans or
+- `0:19.2–0:19.8` white sneakers.
+- `0:20.2–0:21.4` Rath Bhadanskarna hai!
+- `0:21.6–0:22.7` Islea Thamford Pahle!
+- `0:22.9–0:23.4` Look Do!
+- `0:23.6–0:27.1` Club night, black fit at top, silver sequence skirt or black heels.
+- `0:27.8–0:28.6` நیچھے تک گلٹہ
+- `0:28.6–0:29.4` بلکل نہیں
+- `0:29.4–0:30.3` ایک ٹیم پر
+- `0:30.3–0:31.4` ایک ہی چیستم کے گئی
+- `0:31.4–0:32.0` لکتی
+- `0:32.0–0:36.2` roof top party, creel sweater dress, uber camel long coat or round boot.
+- `0:36.3–0:37.9` کیوں کی τھند میں کافتے ہوئے
+- `0:37.9–0:39.4` فٹو کبھی اچھی نہیں آتی
+- `0:39.4–0:40.2` لک چار
+- `0:40.2–0:41.0` تنگ لیتنا
+- `0:41.0–0:42.4` بوٹل رین ویلویٹ کرتا
+- `0:42.6–0:44.7` Matching pants, Golden Jutis, one jump.
+- `0:44.8–0:46.5` Traditionally or party ready
+- `0:46.5–0:48.4` or up look number 5
+- `0:48.4–0:49.0` Show,
+- `0:49.0–0:52.5` Red satin dress, golden heels, or golden clutch.
+- `0:53.2–0:55.5` Dress bold, so baki sub simple
+- `0:55.5–0:56.2` Aakri tip
+- `0:56.2–0:57.0` New heels
+- `0:57.0–0:59.0` Ikatthis ko pahili baam matpahen na
+- `0:59.0–1:00.5` Aajse ghar me pahen ka chalo
+- `1:00.5–1:02.2` Vanda party me power oing e
+- `1:02.2–1:04.1` Comment pe batao ko na luk pahen oogi
+- `1:04.1–1:04.9` Aigse paaj
+- `1:04.9–1:06.8` Aad lad ko, ye real apne pahen
+- `1:06.8–1:08.3` Dost ya girl friend ko bheech do
+- `1:08.3–1:09.9` Follow karo, wearing diaries
+
+## On-screen text (OCR, PP-OCRv5 eslav, draft — verify against frames)
+
+- `0:00.1–0:00.1` ALMARI FULL
+- `0:02.2–0:02.2` PHIR BHI...
+- `0:06.8–0:06.8` SE PEHLE
+- `0:06.8–0:06.8` DECEMBER
+- `0:06.8–0:06.8` 31
+- `0:06.8–0:06.8` PROBLEM KHATAM
+- `0:09.2–0:09.2` YE RAHE
+- `0:11.8–0:11.8` NEW YE RAHE
+- `0:11.8–0:11.8` YEAR KE
+- `0:11.8–0:11.8` LOOKS
+- `0:13.4–0:13.4` NUMBER
+- `0:13.4–0:13.4` Sab poochhenge..
+- `0:15.1–0:15.1` NU
+- `0:15.1–0:15.1` Ye dress kal
+- `0:15.1–0:15.1` OMG!
+- `0:16.4–0:19.0` 01 HOUSE
+- `0:16.4–0:19.0` PARTY
+- `0:17.7–0:19.0` WINE SATIN SHIRT
+- `0:19.0–0:19.0` WIDE-LEG JEANS
+- `0:22.8–0:22.8` RAAT BHAR DANCE
+- `0:22.8–0:22.8` COMFORT PEHLE
+- `0:25.1–0:25.1` BLACK FITTED TOP
+- `0:25.1–0:28.8` 02 CLUB
+- `0:25.1–0:28.8` NIGHT
+- `0:27.5–0:27.5` CK HEELS
+- `0:28.8–0:28.8` UPAR SE NEECHE GLITTER?
+- `0:29.8–0:29.8` EK TIME PAR
+- `0:31.5–0:31.5` 03
+- `0:34.0–0:34.0` 03 ROOFTOP
+- `0:34.0–0:34.0` PARTY
+- `0:34.0–0:34.0` SWEATER DRESS
+- `0:38.2–0:38.2` hil gayi
+- `0:40.9–0:45.0` 04 FAMILY
+- `0:40.9–0:45.0` DINNER
+- `0:42.2–0:45.0` VELVET KURTA
+- `0:43.6–0:45.0` GOLDEN JUTTIS
+- `0:43.6–0:45.0` MATCHING PANTS
+- `0:45.0–0:45.0` JHUMKE
+- `0:46.8–0:46.8` TRADITIONAL
+- `0:46.8–0:46.8` PARTY READY
+- `0:50.8–0:50.8` 05 SHOW
+- `0:50.8–0:50.8` STOPPER
+- `0:50.8–0:50.8` RED SATIN DRESS
+- `0:52.8–0:52.8` RULE SIMPLSHAI
+- `0:52.8–0:52.8` REI
+- `0:52.8–0:52.8` GO
+- `0:52.8–0:52.8` GO
+- `0:54.2–0:54.2` DRESS BOLD
+- `0:55.8–1:00.5` AAKHRI TIP
+- `0:58.1–0:58.1` DEC
+- `0:58.1–0:58.1` 31
+- `0:58.1–0:58.1` NAYE HEELS
+- `1:00.5–1:00.5` AAJ SE GHAR MEIN
+- `1:00.5–1:00.5` pehen kar chalo
+- `1:01.8–1:01.8` WARNA PARTY MEIN...
+- `1:01.8–1:01.8` ROY
+- `1:03.0–1:03.0` COMMENT KARO
+- `1:05.0–1:05.0` KAUNSA LOOK PEHNOGI?
+- `1:06.8–1:06.8` LADKO!
+- `1:06.8–1:06.8` YE REEL BHEJ DO
+- `1:06.8–1:06.8` BEHAN
