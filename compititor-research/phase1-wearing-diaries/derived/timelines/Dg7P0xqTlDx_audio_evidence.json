@@ -1,0 +1,169 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "Dg7P0xqTlDx",
+    "url": "https://www.instagram.com/reel/Dg7P0xqTlDx/",
+    "duration_s": 23.034
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.1,
+      "range_lu": 3.6,
+      "true_peak_dbfs": -1.0
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": true,
+      "speech_segment_count": 5,
+      "speech_total_duration_s": 20.84,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 21.87
+    },
+    "pauses_summary": {
+      "count": 23,
+      "total": 8.55,
+      "longest": {
+        "start": 1.76,
+        "end": 2.5
+      },
+      "by_length": {
+        "0.3-0.7": 22,
+        "0.7-1.5": 1,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 0.0,
+        "end": 4.76,
+        "text": "جینس کے فٹ, any out, skinny, out, slim, out",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 4.76,
+        "end": 5.98,
+        "text": "اب جو چل رہے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 18.37,
+        "end": 20.05,
+        "text": "மہرہ فیوڑت کون سا کومنٹ کرو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 20.05,
+        "end": 21.87,
+        "text": "فالو کرو ویرنگ دائریز",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 4.76,
+      "event": "speech",
+      "detail": "جینس کے فٹ, any out, skinny, out, slim, out",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.573
+    },
+    {
+      "start": 4.76,
+      "end": 5.98,
+      "event": "speech",
+      "detail": "اب جو چل رہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.573
+    },
+    {
+      "start": 6.27,
+      "end": 17.63,
+      "event": "speech",
+      "detail": "Regular N, straight N, relaxed N, baggy N, wide leg N, boot cut N, cargo N, carpenter N,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.715
+    },
+    {
+      "start": 17.63,
+      "end": 18.37,
+      "event": "speech_pause",
+      "detail": "0.74s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 18.37,
+      "end": 20.05,
+      "event": "speech",
+      "detail": "மہرہ فیوڑت کون سا کومنٹ کرو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.46
+    },
+    {
+      "start": 20.05,
+      "end": 21.87,
+      "event": "speech",
+      "detail": "فالو کرو ویرنگ دائریز",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.46
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

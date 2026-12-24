@@ -63,7 +63,7 @@
 
 ## F. Content-mix / account-level observations
 
-- **Visible window (Dec 9–24 UTC):** 23 own posts (17 reels, 6 carousels) + 1 sister reel in grid → ~1.4 own posts/day; 17 reels in ~16 days (~1.1/day). 149 total posts; older 125 not publicly enumerable logged-out.
+- **Visible window (Dec 9–24 UTC):** 23 own posts (17 reels, 6 carousels) + 1 sister reel in grid → ~1.4 own posts/day; 17 reels in ~16 days (~1.1/day). 149 total posts; 126 older own posts (149 − 23 visible own posts) not publicly enumerable logged-out.
 - **High volume of AI-visual production:** 18 reels in 16 days (plus 6 carousels) all with AI models/graphics; no filmed set/footage observed in keyframes. (Location footage could exist unseen, but none observed in 720 extracted frames/contact sheets.)
 - **Hygiene cross-promo cluster:** 4 hygiene reels posted Dec 20–24 interleaved with fashion; all end with "FOLLOW LookWell Diaries" → likely deliberate cross-promotion to sister account [INFERENCE]; exact arrangement unknown.
 - **One women's reel only** (`Dg36Xx4TAgY`), placed between two men's New Year reels.

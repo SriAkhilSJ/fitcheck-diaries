@@ -20,7 +20,7 @@ No data was invented from failed runs: the failed `DhAdvzwxxL3` 145 s run left o
 
 | Item | Count | Status | Reason / lawful alternative |
 |---|---:|---|---|
-| Older @wearing.diaries posts not shown logged-out | **~125 posts** (149 total − 24 visible grid items) | **UNKNOWN / not enumerated** | Instagram login wall; profile grid stops after one "Show more" load (24 items, no further button). No login or cookies used. Lawful alternative: owner logs in themselves and exports URLs, or uses Instagram's official API with an authorized account; not done in Phase 1. |
+| Older @wearing.diaries posts not shown logged-out | **126 own posts** (149 total − 23 own posts visible; the 24th grid item belongs to sister account @lookwell.diaries) | **UNKNOWN / not enumerated** | Instagram login wall; profile grid stops after one "Show more" load (24 items, no further button). No login or cookies used. Lawful alternative: owner logs in themselves and exports URLs, or uses Instagram's official API with an authorized account; not done in Phase 1. |
 | Reel post count of the account | unknown | UNKNOWN | Reels tab not separately countable logged-out; 17 visible reel posts collected + 1 older known public URL. |
 | View counts, reach, impressions, saves, shares | all 18 reels | UNKNOWN | Not displayed publicly logged-out; yt-dlp returned `view_count: null` for all. Public likes/comments only. |
 | Comment list completeness | most comments unseen | PARTIAL | yt-dlp returns only a small top-comment sample (9–12 per reel; 175 sampled across 16 reels out of 8,452 total comments). No comment pagination or commenter identities saved. |

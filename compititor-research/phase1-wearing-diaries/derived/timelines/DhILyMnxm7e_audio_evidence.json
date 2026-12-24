@@ -1,0 +1,878 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "DhILyMnxm7e",
+    "url": "https://www.instagram.com/reel/DhILyMnxm7e/",
+    "duration_s": 76.672
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 0.915,
+      "music": 0.085,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.9,
+      "range_lu": 4.9,
+      "true_peak_dbfs": 2.7
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": false,
+      "speech_segment_count": 38,
+      "speech_total_duration_s": 60.58,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 76.41
+    },
+    "pauses_summary": {
+      "count": 20,
+      "total": 14.23,
+      "longest": {
+        "start": 49.06,
+        "end": 54.05
+      },
+      "by_length": {
+        "0.3-0.7": 18,
+        "0.7-1.5": 0,
+        "1.5-3": 1,
+        "3+": 1
+      }
+    },
+    "music": {
+      "present_in_classifier": true,
+      "classifier_share": 0.085,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 0.0,
+        "end": 0.92,
+        "text": "這和 Same!",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 1.64,
+        "end": 2.14,
+        "text": "Same!",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 2.32,
+        "end": 2.48,
+        "text": "Lewis & Michelle",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 2.48,
+        "end": 2.68,
+        "text": "Height.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 5.1,
+        "end": 7.1,
+        "text": "..And tubes.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 7.1,
+        "end": 7.94,
+        "text": "So, he has 5itters.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 8.44,
+        "end": 8.84,
+        "text": "..And then",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 8.84,
+        "end": 10.44,
+        "text": "We are near.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 10.94,
+        "end": 11.94,
+        "text": "Kain.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 11.94,
+        "end": 11.96,
+        "text": "Nose.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 12.96,
+        "end": 15.8,
+        "text": "I mean sucking in.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 15.8,
+        "end": 16.66,
+        "text": "Wipe.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 18.86,
+        "end": 20.06,
+        "text": "D SungShop.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 20.26,
+        "end": 23.26,
+        "text": "So those are empty.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 24.52,
+        "end": 26.84,
+        "text": "So ne.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 28.98,
+        "end": 29.98,
+        "text": "Nose..",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 29.98,
+        "end": 33.1,
+        "text": "Number 3, Over 1 Colour, Nietzsche, Bilkulalak",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 33.1,
+        "end": 34.96,
+        "text": "اس سے Body 2 Hissomé bhajjati",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 34.96,
+        "end": 37.12,
+        "text": "Cream, Sherwani, Cream Pajama",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 37.12,
+        "end": 39.52,
+        "text": "And Bhaj Mojudi, Same Color Family",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 39.52,
+        "end": 40.96,
+        "text": "1 Lombie LINE Bhajati",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 40.96,
+        "end": 42.34,
+        "text": "And You, Toller Bikhter",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 42.34,
+        "end": 45.3,
+        "text": "Galti Number 4, Bhaari Chunky Jyotiya",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 45.5,
+        "end": 47.34,
+        "text": "Sleek Pointed Mojudi Pahna",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 47.34,
+        "end": 49.26,
+        "text": "And Pro Dip, Andarikia",
+        "reason": "watchreel_suspect"
+      },
+      {
+        "start": 53.77,
+        "end": 55.25,
+        "text": "And Galti Number 5",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 55.25,
+        "end": 57.07,
+        "text": "Which most people do",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 57.07,
+        "end": 59.37,
+        "text": "Dehle Kandhe and Lombie Sleeves",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 59.37,
+        "end": 61.31,
+        "text": "Shoulder Seam, Bilkul Kandhe",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 61.31,
+        "end": 62.51,
+        "text": "یہی کی ہڈی پہنے چاہیے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 62.51,
+        "end": 64.75,
+        "text": "اور سليو رسٹ پہ خطنے چاہیے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 64.75,
+        "end": 67.43,
+        "text": "ٹейلڑ فٹ اور لُک شاب اور لما",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 67.43,
+        "end": 68.49,
+        "text": "یاد رکھو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 68.49,
+        "end": 69.81,
+        "text": "شادی میں ہائٹ نہیں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 69.81,
+        "end": 71.01,
+        "text": "فیتing بולٹھی ہے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 71.01,
+        "end": 72.67,
+        "text": "یہrayo اس دосٹ کو بھیجو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 72.67,
+        "end": 74.79,
+        "text": "جو ہر شادی میں یہی غلتی کرتا ہے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 74.79,
+        "end": 76.41,
+        "text": "اور کمڈ میں اپنی ہائٹ باتاؤ",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 0.92,
+      "event": "speech",
+      "detail": "這和 Same!",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 0.92,
+      "end": 1.64,
+      "event": "speech_pause",
+      "detail": "0.72s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 1.64,
+      "end": 2.14,
+      "event": "speech",
+      "detail": "Same!",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 2.32,
+      "end": 2.48,
+      "event": "speech",
+      "detail": "Lewis & Michelle",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 2.48,
+      "end": 2.68,
+      "event": "speech",
+      "detail": "Height.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 2.68,
+      "end": 5.1,
+      "event": "speech_pause",
+      "detail": "2.42s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 5.1,
+      "end": 7.1,
+      "event": "speech",
+      "detail": "..And tubes.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 7.1,
+      "end": 7.94,
+      "event": "speech",
+      "detail": "So, he has 5itters.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 7.94,
+      "end": 8.44,
+      "event": "speech_pause",
+      "detail": "0.50s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 8.44,
+      "end": 8.84,
+      "event": "speech",
+      "detail": "..And then",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 8.84,
+      "end": 10.44,
+      "event": "speech",
+      "detail": "We are near.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 10.44,
+      "end": 10.94,
+      "event": "speech_pause",
+      "detail": "0.50s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 10.94,
+      "end": 11.94,
+      "event": "speech",
+      "detail": "Kain.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 11.94,
+      "end": 11.96,
+      "event": "speech",
+      "detail": "Nose.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 11.96,
+      "end": 12.96,
+      "event": "speech_pause",
+      "detail": "1.00s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 12.96,
+      "end": 15.8,
+      "event": "speech",
+      "detail": "I mean sucking in.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 15.8,
+      "end": 16.66,
+      "event": "speech",
+      "detail": "Wipe.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 16.66,
+      "end": 18.86,
+      "event": "speech_pause",
+      "detail": "2.20s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 18.86,
+      "end": 20.06,
+      "event": "speech",
+      "detail": "D SungShop.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 20.26,
+      "end": 23.26,
+      "event": "speech",
+      "detail": "So those are empty.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 23.26,
+      "end": 24.52,
+      "event": "speech_pause",
+      "detail": "1.26s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 24.52,
+      "end": 26.84,
+      "event": "speech",
+      "detail": "So ne.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 26.84,
+      "end": 28.98,
+      "event": "speech_pause",
+      "detail": "2.14s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 28.98,
+      "end": 29.98,
+      "event": "speech",
+      "detail": "Nose..",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.036
+    },
+    {
+      "start": 29.98,
+      "end": 33.1,
+      "event": "speech",
+      "detail": "Number 3, Over 1 Colour, Nietzsche, Bilkulalak",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 33.1,
+      "end": 34.96,
+      "event": "speech",
+      "detail": "اس سے Body 2 Hissomé bhajjati",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 34.96,
+      "end": 37.12,
+      "event": "speech",
+      "detail": "Cream, Sherwani, Cream Pajama",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 37.12,
+      "end": 39.52,
+      "event": "speech",
+      "detail": "And Bhaj Mojudi, Same Color Family",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 39.52,
+      "end": 40.96,
+      "event": "speech",
+      "detail": "1 Lombie LINE Bhajati",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 40.96,
+      "end": 42.34,
+      "event": "speech",
+      "detail": "And You, Toller Bikhter",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 42.34,
+      "end": 45.3,
+      "event": "speech",
+      "detail": "Galti Number 4, Bhaari Chunky Jyotiya",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 45.5,
+      "end": 47.34,
+      "event": "speech",
+      "detail": "Sleek Pointed Mojudi Pahna",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 47.34,
+      "end": 49.26,
+      "event": "speech",
+      "detail": "And Pro Dip, Andarikia",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": true,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 47.5,
+      "end": 47.5,
+      "event": "audio_transition",
+      "detail": "speech → music",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "boundary_of_audio_regions"
+    },
+    {
+      "start": 47.5,
+      "end": 54.0,
+      "event": "music_region",
+      "detail": "WatchReel classified music (region confidence 0.886)",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium"
+    },
+    {
+      "start": 49.26,
+      "end": 53.77,
+      "event": "speech_pause",
+      "detail": "4.51s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 53.77,
+      "end": 55.25,
+      "event": "speech",
+      "detail": "And Galti Number 5",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 54.0,
+      "end": 54.0,
+      "event": "audio_transition",
+      "detail": "music → speech",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "boundary_of_audio_regions"
+    },
+    {
+      "start": 55.25,
+      "end": 57.07,
+      "event": "speech",
+      "detail": "Which most people do",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 57.07,
+      "end": 59.37,
+      "event": "speech",
+      "detail": "Dehle Kandhe and Lombie Sleeves",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 59.37,
+      "end": 61.31,
+      "event": "speech",
+      "detail": "Shoulder Seam, Bilkul Kandhe",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.533
+    },
+    {
+      "start": 61.31,
+      "end": 62.51,
+      "event": "speech",
+      "detail": "یہی کی ہڈی پہنے چاہیے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.382
+    },
+    {
+      "start": 62.51,
+      "end": 64.75,
+      "event": "speech",
+      "detail": "اور سليو رسٹ پہ خطنے چاہیے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.382
+    },
+    {
+      "start": 64.75,
+      "end": 67.43,
+      "event": "speech",
+      "detail": "ٹейلڑ فٹ اور لُک شاب اور لما",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.382
+    },
+    {
+      "start": 67.43,
+      "end": 68.49,
+      "event": "speech",
+      "detail": "یاد رکھو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.382
+    },
+    {
+      "start": 68.49,
+      "end": 69.81,
+      "event": "speech",
+      "detail": "شادی میں ہائٹ نہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.382
+    },
+    {
+      "start": 69.81,
+      "end": 71.01,
+      "event": "speech",
+      "detail": "فیتing بולٹھی ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.382
+    },
+    {
+      "start": 71.01,
+      "end": 72.67,
+      "event": "speech",
+      "detail": "یہrayo اس دосٹ کو بھیجو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.382
+    },
+    {
+      "start": 72.67,
+      "end": 74.79,
+      "event": "speech",
+      "detail": "جو ہر شادی میں یہی غلتی کرتا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.382
+    },
+    {
+      "start": 74.79,
+      "end": 76.41,
+      "event": "speech",
+      "detail": "اور کمڈ میں اپنی ہائٹ باتاؤ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.382
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

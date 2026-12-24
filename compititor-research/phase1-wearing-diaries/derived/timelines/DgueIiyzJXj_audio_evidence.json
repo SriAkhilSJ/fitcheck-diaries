@@ -1,0 +1,465 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "DgueIiyzJXj",
+    "url": "https://www.instagram.com/reel/DgueIiyzJXj/",
+    "duration_s": 40.403
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.8,
+      "range_lu": 3.5,
+      "true_peak_dbfs": 2.7
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": false,
+      "speech_segment_count": 20,
+      "speech_total_duration_s": 38.88,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 40.01
+    },
+    "pauses_summary": {
+      "count": 8,
+      "total": 3.23,
+      "longest": {
+        "start": 16.48,
+        "end": 16.96
+      },
+      "by_length": {
+        "0.3-0.7": 8,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 0.0,
+        "end": 1.38,
+        "text": "Get ahead, driver watch!",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 1.76,
+        "end": 3.98,
+        "text": "اسے تم ان் சவی Outfits کے ساتھ வیر کروں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 3.98,
+        "end": 5.82,
+        "text": "اور یہ ہے Tono Watch",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 5.82,
+        "end": 8.02,
+        "text": "اسے ان் சவی Outfits کے ساتھ پہنوں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 8.02,
+        "end": 10.52,
+        "text": "اور اسے کہتے ہیں Moon Face Watch",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 10.52,
+        "end": 12.72,
+        "text": "اسے تم ان Outfits پر پہنسکتے ہو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 12.72,
+        "end": 14.76,
+        "text": "اور اس کا نان ہے Dress Watch",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 14.76,
+        "end": 16.56,
+        "text": "اسے ان Outfits پر پہنوں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 16.56,
+        "end": 17.84,
+        "text": "اور یہ ہے Kru...",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 17.87,
+        "end": 18.59,
+        "text": "Pronograflot.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 18.9,
+        "end": 20.96,
+        "text": "اس کو ان் சபھی Outfits پر بہیں سکتے ہو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 20.96,
+        "end": 23.14,
+        "text": "اور ان் Style-ish Watchers کو کہتے ہیں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 23.14,
+        "end": 24.08,
+        "text": "Skeleton Watch",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 24.08,
+        "end": 26.32,
+        "text": "اسے تم ان Outfits کے ساتھ வیر کرو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 26.32,
+        "end": 27.38,
+        "text": "اور یہ ہے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 27.38,
+        "end": 28.4,
+        "text": "Minimalist Watch",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 28.4,
+        "end": 30.94,
+        "text": "اسے ان் சபھی Outfits کے ساتھ بہیں سکتے ہو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 30.94,
+        "end": 32.34,
+        "text": "اور اسے کہتے ہیں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 32.75,
+        "end": 38.37,
+        "text": "let's hear Aviator Watch, it's an outfit with a panel, and this is SmartWatch, it's",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 38.37,
+        "end": 40.01,
+        "text": "a sports or gym-making panel.",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 1.38,
+      "event": "speech",
+      "detail": "Get ahead, driver watch!",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.396
+    },
+    {
+      "start": 1.38,
+      "end": 1.76,
+      "event": "speech_pause",
+      "detail": "0.38s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 1.76,
+      "end": 3.98,
+      "event": "speech",
+      "detail": "اسے تم ان் சவی Outfits کے ساتھ வیر کروں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.59
+    },
+    {
+      "start": 3.98,
+      "end": 5.82,
+      "event": "speech",
+      "detail": "اور یہ ہے Tono Watch",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.59
+    },
+    {
+      "start": 5.82,
+      "end": 8.02,
+      "event": "speech",
+      "detail": "اسے ان் சவی Outfits کے ساتھ پہنوں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.59
+    },
+    {
+      "start": 8.02,
+      "end": 10.52,
+      "event": "speech",
+      "detail": "اور اسے کہتے ہیں Moon Face Watch",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.59
+    },
+    {
+      "start": 10.52,
+      "end": 12.72,
+      "event": "speech",
+      "detail": "اسے تم ان Outfits پر پہنسکتے ہو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.59
+    },
+    {
+      "start": 12.72,
+      "end": 14.76,
+      "event": "speech",
+      "detail": "اور اس کا نان ہے Dress Watch",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.59
+    },
+    {
+      "start": 14.76,
+      "end": 16.56,
+      "event": "speech",
+      "detail": "اسے ان Outfits پر پہنوں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.59
+    },
+    {
+      "start": 16.56,
+      "end": 17.84,
+      "event": "speech",
+      "detail": "اور یہ ہے Kru...",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.59
+    },
+    {
+      "start": 17.87,
+      "end": 18.59,
+      "event": "speech",
+      "detail": "Pronograflot.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.357
+    },
+    {
+      "start": 18.59,
+      "end": 18.9,
+      "event": "speech_pause",
+      "detail": "0.31s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 18.9,
+      "end": 20.96,
+      "event": "speech",
+      "detail": "اس کو ان் சபھی Outfits پر بہیں سکتے ہو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.565
+    },
+    {
+      "start": 20.96,
+      "end": 23.14,
+      "event": "speech",
+      "detail": "اور ان் Style-ish Watchers کو کہتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.565
+    },
+    {
+      "start": 23.14,
+      "end": 24.08,
+      "event": "speech",
+      "detail": "Skeleton Watch",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.565
+    },
+    {
+      "start": 24.08,
+      "end": 26.32,
+      "event": "speech",
+      "detail": "اسے تم ان Outfits کے ساتھ வیر کرو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.565
+    },
+    {
+      "start": 26.32,
+      "end": 27.38,
+      "event": "speech",
+      "detail": "اور یہ ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.565
+    },
+    {
+      "start": 27.38,
+      "end": 28.4,
+      "event": "speech",
+      "detail": "Minimalist Watch",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.565
+    },
+    {
+      "start": 28.4,
+      "end": 30.94,
+      "event": "speech",
+      "detail": "اسے ان் சபھی Outfits کے ساتھ بہیں سکتے ہو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.565
+    },
+    {
+      "start": 30.94,
+      "end": 32.34,
+      "event": "speech",
+      "detail": "اور اسے کہتے ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.565
+    },
+    {
+      "start": 32.34,
+      "end": 32.75,
+      "event": "speech_pause",
+      "detail": "0.41s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 32.75,
+      "end": 38.37,
+      "event": "speech",
+      "detail": "let's hear Aviator Watch, it's an outfit with a panel, and this is SmartWatch, it's",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.407
+    },
+    {
+      "start": 38.37,
+      "end": 40.01,
+      "event": "speech",
+      "detail": "a sports or gym-making panel.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.407
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

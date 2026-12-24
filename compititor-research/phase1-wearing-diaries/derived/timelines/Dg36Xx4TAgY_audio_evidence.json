@@ -1,0 +1,886 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "Dg36Xx4TAgY",
+    "url": "https://www.instagram.com/reel/Dg36Xx4TAgY/",
+    "duration_s": 70.805
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.1,
+      "range_lu": 2.3,
+      "true_peak_dbfs": -1.2
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": true,
+      "speech_segment_count": 43,
+      "speech_total_duration_s": 66.86,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 69.9
+    },
+    "pauses_summary": {
+      "count": 0,
+      "total": 0,
+      "longest": null,
+      "by_length": {
+        "0.3-0.7": 0,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 0.0,
+        "end": 1.42,
+        "text": "அلماری قبلوں سے بھری ہے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 1.42,
+        "end": 4.08,
+        "text": "پھر بھی میرے پہنے کو کچھ نہیں ہے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 4.08,
+        "end": 6.7,
+        "text": "ایک اتیس دسمبر سے پہلے یہ پروبлем ختم",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 6.7,
+        "end": 7.64,
+        "text": "ہواس پاٹی ہو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 7.64,
+        "end": 8.3,
+        "text": "کلاب ہو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 8.3,
+        "end": 9.14,
+        "text": "یا رفتوپ",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 9.14,
+        "end": 11.78,
+        "text": "یہ رہیں گلس کے لئے نیویار کے پاچھ لکس",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 11.78,
+        "end": 13.92,
+        "text": "اور نمبر پاچھ پہنے تو سب پوچھیں گے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 13.92,
+        "end": 14.96,
+        "text": "یہ روس کنسلی",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 14.96,
+        "end": 15.78,
+        "text": "لک ایک",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 16.13,
+        "end": 19.17,
+        "text": "while satin shirt, blue wide leg jeans or",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 19.17,
+        "end": 19.77,
+        "text": "white sneakers.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 20.16,
+        "end": 21.4,
+        "text": "Rath Bhadanskarna hai!",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 21.56,
+        "end": 22.68,
+        "text": "Islea Thamford Pahle!",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 22.9,
+        "end": 23.36,
+        "text": "Look Do!",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 23.57,
+        "end": 27.15,
+        "text": "Club night, black fit at top, silver sequence skirt or black heels.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 27.81,
+        "end": 28.57,
+        "text": "நیچھے تک گلٹہ",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 28.57,
+        "end": 29.35,
+        "text": "بلکل نہیں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 29.35,
+        "end": 30.27,
+        "text": "ایک ٹیم پر",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 30.27,
+        "end": 31.43,
+        "text": "ایک ہی چیستم کے گئی",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 31.43,
+        "end": 32.03,
+        "text": "لکتی",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 32.05,
+        "end": 36.21,
+        "text": "roof top party, creel sweater dress, uber camel long coat or round boot.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 36.29,
+        "end": 37.93,
+        "text": "کیوں کی τھند میں کافتے ہوئے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 37.93,
+        "end": 39.35,
+        "text": "فٹو کبھی اچھی نہیں آتی",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 39.35,
+        "end": 40.23,
+        "text": "لک چار",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 40.23,
+        "end": 41.01,
+        "text": "تنگ لیتنا",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 41.01,
+        "end": 42.43,
+        "text": "بوٹل رین ویلویٹ کرتا",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 42.64,
+        "end": 44.72,
+        "text": "Matching pants, Golden Jutis, one jump.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 44.75,
+        "end": 46.47,
+        "text": "Traditionally or party ready",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 46.47,
+        "end": 48.39,
+        "text": "or up look number 5",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 48.39,
+        "end": 49.03,
+        "text": "Show,",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 49.03,
+        "end": 52.51,
+        "text": "Red satin dress, golden heels, or golden clutch.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 53.22,
+        "end": 55.46,
+        "text": "Dress bold, so baki sub simple",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 55.46,
+        "end": 56.16,
+        "text": "Aakri tip",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 56.16,
+        "end": 57.0,
+        "text": "New heels",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 57.0,
+        "end": 58.98,
+        "text": "Ikatthis ko pahili baam matpahen na",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 58.98,
+        "end": 60.5,
+        "text": "Aajse ghar me pahen ka chalo",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 60.5,
+        "end": 62.22,
+        "text": "Vanda party me power oing e",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 62.22,
+        "end": 64.1,
+        "text": "Comment pe batao ko na luk pahen oogi",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 64.1,
+        "end": 64.9,
+        "text": "Aigse paaj",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 64.9,
+        "end": 66.84,
+        "text": "Aad lad ko, ye real apne pahen",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 66.84,
+        "end": 68.3,
+        "text": "Dost ya girl friend ko bheech do",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 68.3,
+        "end": 69.9,
+        "text": "Follow karo, wearing diaries",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 1.42,
+      "event": "speech",
+      "detail": "அلماری قبلوں سے بھری ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.558
+    },
+    {
+      "start": 1.42,
+      "end": 4.08,
+      "event": "speech",
+      "detail": "پھر بھی میرے پہنے کو کچھ نہیں ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.558
+    },
+    {
+      "start": 4.08,
+      "end": 6.7,
+      "event": "speech",
+      "detail": "ایک اتیس دسمبر سے پہلے یہ پروبлем ختم",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.558
+    },
+    {
+      "start": 6.7,
+      "end": 7.64,
+      "event": "speech",
+      "detail": "ہواس پاٹی ہو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.558
+    },
+    {
+      "start": 7.64,
+      "end": 8.3,
+      "event": "speech",
+      "detail": "کلاب ہو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.558
+    },
+    {
+      "start": 8.3,
+      "end": 9.14,
+      "event": "speech",
+      "detail": "یا رفتوپ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.558
+    },
+    {
+      "start": 9.14,
+      "end": 11.78,
+      "event": "speech",
+      "detail": "یہ رہیں گلس کے لئے نیویار کے پاچھ لکس",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.558
+    },
+    {
+      "start": 11.78,
+      "end": 13.92,
+      "event": "speech",
+      "detail": "اور نمبر پاچھ پہنے تو سب پوچھیں گے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.558
+    },
+    {
+      "start": 13.92,
+      "end": 14.96,
+      "event": "speech",
+      "detail": "یہ روس کنسلی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.558
+    },
+    {
+      "start": 14.96,
+      "end": 15.78,
+      "event": "speech",
+      "detail": "لک ایک",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.558
+    },
+    {
+      "start": 15.78,
+      "end": 16.13,
+      "event": "speech_pause",
+      "detail": "0.35s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 16.13,
+      "end": 19.17,
+      "event": "speech",
+      "detail": "while satin shirt, blue wide leg jeans or",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.476
+    },
+    {
+      "start": 19.17,
+      "end": 19.77,
+      "event": "speech",
+      "detail": "white sneakers.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.45
+    },
+    {
+      "start": 19.77,
+      "end": 20.16,
+      "event": "speech_pause",
+      "detail": "0.39s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 20.16,
+      "end": 21.4,
+      "event": "speech",
+      "detail": "Rath Bhadanskarna hai!",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.39
+    },
+    {
+      "start": 21.56,
+      "end": 22.68,
+      "event": "speech",
+      "detail": "Islea Thamford Pahle!",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.39
+    },
+    {
+      "start": 22.9,
+      "end": 23.36,
+      "event": "speech",
+      "detail": "Look Do!",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.39
+    },
+    {
+      "start": 23.57,
+      "end": 27.15,
+      "event": "speech",
+      "detail": "Club night, black fit at top, silver sequence skirt or black heels.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.55
+    },
+    {
+      "start": 27.15,
+      "end": 27.81,
+      "event": "speech_pause",
+      "detail": "0.66s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 27.81,
+      "end": 28.57,
+      "event": "speech",
+      "detail": "நیچھے تک گلٹہ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.483
+    },
+    {
+      "start": 28.57,
+      "end": 29.35,
+      "event": "speech",
+      "detail": "بلکل نہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.483
+    },
+    {
+      "start": 29.35,
+      "end": 30.27,
+      "event": "speech",
+      "detail": "ایک ٹیم پر",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.483
+    },
+    {
+      "start": 30.27,
+      "end": 31.43,
+      "event": "speech",
+      "detail": "ایک ہی چیستم کے گئی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.483
+    },
+    {
+      "start": 31.43,
+      "end": 32.03,
+      "event": "speech",
+      "detail": "لکتی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.483
+    },
+    {
+      "start": 32.05,
+      "end": 36.21,
+      "event": "speech",
+      "detail": "roof top party, creel sweater dress, uber camel long coat or round boot.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.531
+    },
+    {
+      "start": 36.29,
+      "end": 37.93,
+      "event": "speech",
+      "detail": "کیوں کی τھند میں کافتے ہوئے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.467
+    },
+    {
+      "start": 37.93,
+      "end": 39.35,
+      "event": "speech",
+      "detail": "فٹو کبھی اچھی نہیں آتی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.467
+    },
+    {
+      "start": 39.35,
+      "end": 40.23,
+      "event": "speech",
+      "detail": "لک چار",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.467
+    },
+    {
+      "start": 40.23,
+      "end": 41.01,
+      "event": "speech",
+      "detail": "تنگ لیتنا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.467
+    },
+    {
+      "start": 41.01,
+      "end": 42.43,
+      "event": "speech",
+      "detail": "بوٹل رین ویلویٹ کرتا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.467
+    },
+    {
+      "start": 42.64,
+      "end": 44.72,
+      "event": "speech",
+      "detail": "Matching pants, Golden Jutis, one jump.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.381
+    },
+    {
+      "start": 44.75,
+      "end": 46.47,
+      "event": "speech",
+      "detail": "Traditionally or party ready",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.519
+    },
+    {
+      "start": 46.47,
+      "end": 48.39,
+      "event": "speech",
+      "detail": "or up look number 5",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.519
+    },
+    {
+      "start": 48.39,
+      "end": 49.03,
+      "event": "speech",
+      "detail": "Show,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.432
+    },
+    {
+      "start": 49.03,
+      "end": 52.51,
+      "event": "speech",
+      "detail": "Red satin dress, golden heels, or golden clutch.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.537
+    },
+    {
+      "start": 52.51,
+      "end": 53.22,
+      "event": "speech_pause",
+      "detail": "0.71s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 53.22,
+      "end": 55.46,
+      "event": "speech",
+      "detail": "Dress bold, so baki sub simple",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.502
+    },
+    {
+      "start": 55.46,
+      "end": 56.16,
+      "event": "speech",
+      "detail": "Aakri tip",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.502
+    },
+    {
+      "start": 56.16,
+      "end": 57.0,
+      "event": "speech",
+      "detail": "New heels",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.502
+    },
+    {
+      "start": 57.0,
+      "end": 58.98,
+      "event": "speech",
+      "detail": "Ikatthis ko pahili baam matpahen na",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.502
+    },
+    {
+      "start": 58.98,
+      "end": 60.5,
+      "event": "speech",
+      "detail": "Aajse ghar me pahen ka chalo",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.502
+    },
+    {
+      "start": 60.5,
+      "end": 62.22,
+      "event": "speech",
+      "detail": "Vanda party me power oing e",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.502
+    },
+    {
+      "start": 62.22,
+      "end": 64.1,
+      "event": "speech",
+      "detail": "Comment pe batao ko na luk pahen oogi",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.502
+    },
+    {
+      "start": 64.1,
+      "end": 64.9,
+      "event": "speech",
+      "detail": "Aigse paaj",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.502
+    },
+    {
+      "start": 64.9,
+      "end": 66.84,
+      "event": "speech",
+      "detail": "Aad lad ko, ye real apne pahen",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.502
+    },
+    {
+      "start": 66.84,
+      "end": 68.3,
+      "event": "speech",
+      "detail": "Dost ya girl friend ko bheech do",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.502
+    },
+    {
+      "start": 68.3,
+      "end": 69.9,
+      "event": "speech",
+      "detail": "Follow karo, wearing diaries",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.502
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

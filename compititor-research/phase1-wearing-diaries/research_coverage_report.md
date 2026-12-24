@@ -26,7 +26,7 @@
 ### Excluded from reel analysis (not reels, or not @wearing.diaries)
 - **6 carousels/photos** visible on @wearing.diaries (URLs in `data/profile_grid_items.json`): `DhNXL82EdwB`, `DhH8kp7ESYf`, `DhFvEO6EYBq`, `Dg9nNDjkfjc`, `Dg44LW2k9Cz`, `Dg2DEOTkZ9j`.
 - **1 sister-account reel** appearing in the same logged-out grid: `https://www.instagram.com/lookwell.diaries/reel/DhFi3uBS3Us/` (not @wearing.diaries; not collected as a reel, but its appearance in the grid is recorded as evidence of the sister-account link).
-- **125 older posts** (149 − 24 visible) — behind Instagram login wall; not enumerated, not accessed.
+- **126 older own posts** (149 total − 23 own posts visible in the 24-item grid, which also includes 1 sister-account reel) — behind Instagram login wall; not enumerated, not accessed.
 
 ---
 
@@ -38,7 +38,7 @@
 | All discovered own reels (17 grid + 1 older public) analysed | **18 / 18 = 100%** |
 | Visible grid items inspected at list level (own posts + sister) | 24 / 24 = 100% |
 | Visible own posts covered as reels (23 own posts; 6 are carousels, excluded) | 17 / 23 = 73.9% of visible own posts (or 23/23 at list level) |
-| Own posts visible vs account total posts (23 / 149) | **15.4%** of posts visible; ~84.6% (125 posts) not observable logged-out |
+| Own posts visible vs account total posts (23 / 149) | **15.4%** of posts visible; ~84.6% (**126 own posts**) not observable logged-out |
 | Total account reels coverage | **UNKNOWN denominator** — the platform does not show total reel count logged-out; cannot claim whole-account completeness |
 | Older history (before 2026-12-09) | Not accessible without login — **0% observed** except one older URL (`DfojQYwxdpJ`) |
 | Comment coverage | Top-of-comments samples only: **175 sampled comments across 16 reels** (9–12 per reel; 2 reels had 0 comments) out of **8,452 total comments** across the 18 reels (~2.1%) — not representative |

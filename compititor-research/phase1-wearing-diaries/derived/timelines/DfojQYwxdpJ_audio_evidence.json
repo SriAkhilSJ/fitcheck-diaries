@@ -1,0 +1,288 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "DfojQYwxdpJ",
+    "url": "https://www.instagram.com/reel/DfojQYwxdpJ/",
+    "duration_s": 53.662
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -15.0,
+      "range_lu": 4.6,
+      "true_peak_dbfs": 2.8
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "small",
+      "language": "hi",
+      "mixed_language": false,
+      "speech_segment_count": 17,
+      "speech_total_duration_s": 52.28,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 53.11
+    },
+    "pauses_summary": {
+      "count": 3,
+      "total": 1.05,
+      "longest": {
+        "start": 49.09,
+        "end": 49.47
+      },
+      "by_length": {
+        "0.3-0.7": 3,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": []
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 1.76,
+      "event": "speech",
+      "detail": "मैं तुम बताता तु नहीं चाथा ता",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.7
+    },
+    {
+      "start": 1.76,
+      "end": 4.84,
+      "event": "speech",
+      "detail": "लिकं तुम बलाक टीशेट प्लूँ जीन्स के साथ",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.7
+    },
+    {
+      "start": 4.84,
+      "end": 7.38,
+      "event": "speech",
+      "detail": "ब्राँईच्ट जाकित और ये सनीकर्स पहनोगे",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.7
+    },
+    {
+      "start": 7.38,
+      "end": 9.9,
+      "event": "speech",
+      "detail": "तु तुमें स्तालिश और ख्लासी लगोगे",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.7
+    },
+    {
+      "start": 9.9,
+      "end": 15.6,
+      "event": "speech",
+      "detail": "और अगर तुमने white t-shirt plus black jeans के साथ black denim jacket और white sneakers पहन लिए",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.835
+    },
+    {
+      "start": 15.6,
+      "end": 18.52,
+      "event": "speech",
+      "detail": "तुमने clean and stylish black look मिलेगा",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.835
+    },
+    {
+      "start": 18.52,
+      "end": 22.8,
+      "event": "speech",
+      "detail": "और तुम black pants के साथ grey zipper sweater और white sneakers पहनोगे",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.835
+    },
+    {
+      "start": 22.8,
+      "end": 25.62,
+      "event": "speech",
+      "detail": "तुमने premium और luxury look मिलेगा",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.835
+    },
+    {
+      "start": 25.62,
+      "end": 30.72,
+      "event": "speech",
+      "detail": "और अगर तुम white t-shirt plus black jeans और leather jacket के साथ Chelsea boots पहनोगे",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.835
+    },
+    {
+      "start": 30.72,
+      "end": 33.4,
+      "event": "speech",
+      "detail": "तुमने classy और decent look मिलेगा",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.835
+    },
+    {
+      "start": 33.4,
+      "end": 35.88,
+      "event": "speech",
+      "detail": "And my favourite, अगर तुम black t-shirt",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.835
+    },
+    {
+      "start": 35.92,
+      "end": 38.74,
+      "event": "speech",
+      "detail": "turtle neck sweater plus black trousers or grey long",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.609
+    },
+    {
+      "start": 38.85,
+      "end": 40.61,
+      "event": "speech",
+      "detail": "कोट के साट चलसी बूज पहनोगे,",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.664
+    },
+    {
+      "start": 40.89,
+      "end": 43.61,
+      "event": "speech",
+      "detail": "तो तो में एक दम रोयल और एक सपन्सिप लुप मिनेगा.",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.664
+    },
+    {
+      "start": 43.61,
+      "end": 44.01,
+      "event": "speech_pause",
+      "detail": "0.40s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 44.01,
+      "end": 46.89,
+      "event": "speech",
+      "detail": "और मैंने ये सब ही प्रोड़क्स यहां टैक किये हुए हैं.",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.664
+    },
+    {
+      "start": 46.89,
+      "end": 49.01,
+      "event": "speech",
+      "detail": "या तो मेरा ब्रोट्कास चनल भी जोएं कर सकते हो.",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.664
+    },
+    {
+      "start": 49.01,
+      "end": 53.11,
+      "event": "speech",
+      "detail": "यहां तुमे हर वीटियो के अइटमस के लिंक सब से पहले मिल जाएंगे",
+      "speaker": null,
+      "source": "watchreel_transcript:small",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.686
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

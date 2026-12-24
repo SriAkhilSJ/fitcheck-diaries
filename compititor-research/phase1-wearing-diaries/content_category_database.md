@@ -2,7 +2,7 @@
 
 **Scope:** 18 publicly accessible reels analysed 2026-12-24 (WatchReel 0.8.1: 40 keyframes each, OCR, ASR, scene/loudness metrics, contact-sheet visual review). 17 from the logged-out profile grid (posts 2026-12-09 → 2026-12-24 UTC) + 1 older public reel `DfojQYwxdpJ` (2026-11-12).
 **Rule:** a category with **1 reel = single observation, not a pattern**. Counts overlap because a reel can serve two purposes; the "Primary count" only counts each reel once (in `reel_inventory.csv`).
-**Not included:** views/reach/saves/shares (not public), 6 visible carousels (not reels; not analysed), 125 older posts not visible without login.
+**Not included:** views/reach/saves/shares (not public), 6 visible carousels (not reels; not analysed), 126 older own posts (149 total − 23 own posts visible; the 24th grid item is the sister-account reel) not visible without login.
 
 ## Summary table
 

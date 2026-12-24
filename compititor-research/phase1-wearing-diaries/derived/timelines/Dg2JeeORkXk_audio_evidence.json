@@ -1,0 +1,653 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "Dg2JeeORkXk",
+    "url": "https://www.instagram.com/reel/Dg2JeeORkXk/",
+    "duration_s": 52.64
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 0.978,
+      "music": 0.022,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.2,
+      "range_lu": 1.8,
+      "true_peak_dbfs": -1.5
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": true,
+      "speech_segment_count": 32,
+      "speech_total_duration_s": 49.34,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 51.52
+    },
+    "pauses_summary": {
+      "count": 0,
+      "total": 0,
+      "longest": null,
+      "by_length": {
+        "0.3-0.7": 0,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": true,
+      "classifier_share": 0.022,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 0.0,
+        "end": 0.84,
+        "text": "This New Year's World,",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 1.06,
+        "end": 2.06,
+        "text": "this is the 5 out of 5 try.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 2.32,
+        "end": 3.8,
+        "text": "Number 8. House Party.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 4.02,
+        "end": 4.46,
+        "text": "Maroon House.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 6.53,
+        "end": 8.39,
+        "text": "ویٹس نیکہs, زب تھوڑی کھولی رکھنا",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 8.39,
+        "end": 10.45,
+        "text": "پوری بند کی تو سکول کا سوڑٹر لگے گیا",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 10.45,
+        "end": 12.43,
+        "text": "Number 2, Dinodate, Base Jack",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 15.05,
+        "end": 16.39,
+        "text": "under dark uberline.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 16.49,
+        "end": 18.13,
+        "text": "نظر سیدھا جاکٹ پر جائے گی",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 18.13,
+        "end": 18.77,
+        "text": "Number 3",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 18.77,
+        "end": 19.73,
+        "text": "Roof Top Party",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 19.73,
+        "end": 20.29,
+        "text": "Round 11",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 22.35,
+        "end": 23.09,
+        "text": "or white sneakers",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 23.09,
+        "end": 24.15,
+        "text": "full edder bhi chalega",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 24.15,
+        "end": 25.19,
+        "text": "bhas matlina",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 25.19,
+        "end": 26.03,
+        "text": "chankila nahi",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 26.03,
+        "end": 26.23,
+        "text": "number",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 26.42,
+        "end": 30.72,
+        "text": "Okay, family dinner, cream sweater, under white shirt, cream trousers and brown belt.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 30.96,
+        "end": 32.36,
+        "text": "Let's call it old money look.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 32.51,
+        "end": 33.93,
+        "text": "بس گریவی سے دور رہنا",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 33.93,
+        "end": 34.83,
+        "text": "اور Number 5",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 34.83,
+        "end": 35.67,
+        "text": "سب سے ہٹ کے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 41.02,
+        "end": 42.84,
+        "text": "اور شرٹ کا کنارہ بہار دیکھنا چاہیے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 42.84,
+        "end": 43.92,
+        "text": "اصلی سٹائل وہی ہے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 43.92,
+        "end": 46.7,
+        "text": "کمنٹ کرو کانس اوٹفٹ try کروگے ایک سے پاچھ",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 46.7,
+        "end": 48.26,
+        "text": "اور یہ ریل اس دوست کو بھی جو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 48.26,
+        "end": 49.94,
+        "text": "جو ہر فٹو سے گروب ہو جاتا ہے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 49.94,
+        "end": 51.52,
+        "text": "فالو کرو ویارنگ دائریز",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 0.84,
+      "event": "speech",
+      "detail": "This New Year's World,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.416
+    },
+    {
+      "start": 1.06,
+      "end": 2.06,
+      "event": "speech",
+      "detail": "this is the 5 out of 5 try.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.416
+    },
+    {
+      "start": 2.32,
+      "end": 3.8,
+      "event": "speech",
+      "detail": "Number 8. House Party.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.416
+    },
+    {
+      "start": 4.02,
+      "end": 4.46,
+      "event": "speech",
+      "detail": "Maroon House.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.416
+    },
+    {
+      "start": 4.5,
+      "end": 6.22,
+      "event": "speech",
+      "detail": "zip, white t-shirt, black pants,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.615
+    },
+    {
+      "start": 6.22,
+      "end": 6.53,
+      "event": "speech_pause",
+      "detail": "0.31s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 6.53,
+      "end": 8.39,
+      "event": "speech",
+      "detail": "ویٹس نیکہs, زب تھوڑی کھولی رکھنا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.494
+    },
+    {
+      "start": 8.39,
+      "end": 10.45,
+      "event": "speech",
+      "detail": "پوری بند کی تو سکول کا سوڑٹر لگے گیا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.494
+    },
+    {
+      "start": 10.45,
+      "end": 12.43,
+      "event": "speech",
+      "detail": "Number 2, Dinodate, Base Jack",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.494
+    },
+    {
+      "start": 12.53,
+      "end": 15.05,
+      "event": "speech",
+      "detail": "it, black t-shirt, black jeans or Chelsea boots.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.631
+    },
+    {
+      "start": 15.05,
+      "end": 16.39,
+      "event": "speech",
+      "detail": "under dark uberline.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.38
+    },
+    {
+      "start": 16.49,
+      "end": 18.13,
+      "event": "speech",
+      "detail": "نظر سیدھا جاکٹ پر جائے گی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.475
+    },
+    {
+      "start": 18.13,
+      "end": 18.77,
+      "event": "speech",
+      "detail": "Number 3",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.475
+    },
+    {
+      "start": 18.77,
+      "end": 19.73,
+      "event": "speech",
+      "detail": "Roof Top Party",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.475
+    },
+    {
+      "start": 19.73,
+      "end": 20.29,
+      "event": "speech",
+      "detail": "Round 11",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.475
+    },
+    {
+      "start": 20.32,
+      "end": 22.16,
+      "event": "speech",
+      "detail": "the jacket, cream sweater, black jeans.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.771
+    },
+    {
+      "start": 22.35,
+      "end": 23.09,
+      "event": "speech",
+      "detail": "or white sneakers",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.456
+    },
+    {
+      "start": 23.09,
+      "end": 24.15,
+      "event": "speech",
+      "detail": "full edder bhi chalega",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.456
+    },
+    {
+      "start": 24.15,
+      "end": 25.19,
+      "event": "speech",
+      "detail": "bhas matlina",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.456
+    },
+    {
+      "start": 25.19,
+      "end": 26.03,
+      "event": "speech",
+      "detail": "chankila nahi",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.456
+    },
+    {
+      "start": 26.03,
+      "end": 26.23,
+      "event": "speech",
+      "detail": "number",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.456
+    },
+    {
+      "start": 26.42,
+      "end": 30.72,
+      "event": "speech",
+      "detail": "Okay, family dinner, cream sweater, under white shirt, cream trousers and brown belt.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.563
+    },
+    {
+      "start": 30.96,
+      "end": 32.36,
+      "event": "speech",
+      "detail": "Let's call it old money look.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.563
+    },
+    {
+      "start": 32.51,
+      "end": 33.93,
+      "event": "speech",
+      "detail": "بس گریவی سے دور رہنا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.482
+    },
+    {
+      "start": 33.93,
+      "end": 34.83,
+      "event": "speech",
+      "detail": "اور Number 5",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.482
+    },
+    {
+      "start": 34.83,
+      "end": 35.67,
+      "event": "speech",
+      "detail": "سب سے ہٹ کے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.482
+    },
+    {
+      "start": 35.7,
+      "end": 40.92,
+      "event": "speech",
+      "detail": "club night white shirt black tie upper black half zip black jeans or black boots call",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.653
+    },
+    {
+      "start": 41.02,
+      "end": 42.84,
+      "event": "speech",
+      "detail": "اور شرٹ کا کنارہ بہار دیکھنا چاہیے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.549
+    },
+    {
+      "start": 42.84,
+      "end": 43.92,
+      "event": "speech",
+      "detail": "اصلی سٹائل وہی ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.549
+    },
+    {
+      "start": 43.92,
+      "end": 46.7,
+      "event": "speech",
+      "detail": "کمنٹ کرو کانس اوٹفٹ try کروگے ایک سے پاچھ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.549
+    },
+    {
+      "start": 46.7,
+      "end": 48.26,
+      "event": "speech",
+      "detail": "اور یہ ریل اس دوست کو بھی جو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.549
+    },
+    {
+      "start": 48.26,
+      "end": 49.94,
+      "event": "speech",
+      "detail": "جو ہر فٹو سے گروب ہو جاتا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.549
+    },
+    {
+      "start": 49.94,
+      "end": 51.52,
+      "event": "speech",
+      "detail": "فالو کرو ویارنگ دائریز",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.549
+    },
+    {
+      "start": 51.5,
+      "end": 51.5,
+      "event": "audio_transition",
+      "detail": "speech → music",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "boundary_of_audio_regions"
+    },
+    {
+      "start": 51.5,
+      "end": 52.64,
+      "event": "music_region",
+      "detail": "WatchReel classified music (region confidence 0.896)",
+      "source": "watchreel_audio_timeline",
+      "status": "tool_derived_estimate",
+      "confidence": "medium"
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

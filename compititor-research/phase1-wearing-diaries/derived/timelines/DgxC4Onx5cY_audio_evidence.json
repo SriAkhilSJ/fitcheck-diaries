@@ -1,0 +1,734 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "DgxC4Onx5cY",
+    "url": "https://www.instagram.com/reel/DgxC4Onx5cY/",
+    "duration_s": 70.635
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.1,
+      "range_lu": 2.2,
+      "true_peak_dbfs": -0.9
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": true,
+      "speech_segment_count": 37,
+      "speech_total_duration_s": 66.7,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 69.83
+    },
+    "pauses_summary": {
+      "count": 0,
+      "total": 0,
+      "longest": null,
+      "by_length": {
+        "0.3-0.7": 0,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 0.0,
+        "end": 2.52,
+        "text": "ایک 30 ھ کے رات, photos サプ کی کچھے گی",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 2.52,
+        "end": 4.52,
+        "text": "اور وہ photos ھ کے سال دیکھیں گی",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 4.52,
+        "end": 6.96,
+        "text": "تو اسبار وہی پرانی چیکشٹ مطمہیں لینہ",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 6.96,
+        "end": 9.1,
+        "text": "houch party ho club ho or rooftop",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 9.1,
+        "end": 10.98,
+        "text": "یہ رہے نو your کے 5 LOOKS",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 10.98,
+        "end": 14.2,
+        "text": "اور number 5 پہینہ تو DJ سے زادہ لوگ کمیں دیکھیں گے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 14.2,
+        "end": 14.78,
+        "text": "LOOK 1",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 14.93,
+        "end": 18.09,
+        "text": "house party, maroon nitpolo, black trousers or white sn...",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 18.11,
+        "end": 20.05,
+        "text": "گھر کے انبھر جاکیٹ ہوتا رہی جاتی ہیں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 20.05,
+        "end": 21.99,
+        "text": "اسلی اصلی لوگ انڈر والا ہونا چاہی",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 21.99,
+        "end": 22.71,
+        "text": "لک دو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 22.71,
+        "end": 23.39,
+        "text": "فلب نائٹ",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 27.65,
+        "end": 29.99,
+        "text": "بالکل نہیں, Satin ki hul ki shine hi kaffi hai",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 29.99,
+        "end": 31.55,
+        "text": "Bhasik Patli Silver Chain Adkar",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 31.74,
+        "end": 35.76,
+        "text": "Look 3, rooftop party, cream turtle neck, upper charcoal overcoat, black",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 35.84,
+        "end": 36.72,
+        "text": "Jains or Chelsea",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 36.86,
+        "end": 39.56,
+        "text": "because it doesn't look like a stylish style.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 39.86,
+        "end": 42.12,
+        "text": "Look char, family dinner or office party.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 42.28,
+        "end": 44.08,
+        "text": "Navy Blazer, under plain white t-shirt,",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 44.44,
+        "end": 46.0,
+        "text": "great trousers, or brown loafers.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 46.18,
+        "end": 47.8,
+        "text": "Not as a formal, not as casual.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 48.03,
+        "end": 49.47,
+        "text": "And now look number 5.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 55.55,
+        "end": 57.67,
+        "text": "گلیزر بھولے گا باکی سب چھپ رہیں گے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 57.67,
+        "end": 58.37,
+        "text": "آخری ٹیپ",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 58.37,
+        "end": 59.43,
+        "text": "قپڑے ایک ٹیس کو نہیں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 59.43,
+        "end": 60.63,
+        "text": "آجی پہن کر دیکھو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 60.63,
+        "end": 62.35,
+        "text": "تاکی فیٹنگ ٹیک کرانے کا ٹائم میں لے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 62.35,
+        "end": 64.09,
+        "text": "کمیں میں بتاو کون سالگ پہنوں گے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 64.09,
+        "end": 64.79,
+        "text": "ایک سپ آچ",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 64.79,
+        "end": 66.33,
+        "text": "پوڑی ریل اس دوست کو بھیجو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 66.33,
+        "end": 68.23,
+        "text": "جو ہر سال وہیچ ایک شکشٹ پہنٹا ہے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 68.23,
+        "end": 68.89,
+        "text": "فالو کرو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 68.89,
+        "end": 69.83,
+        "text": "ویرنگ دائریز",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 2.52,
+      "event": "speech",
+      "detail": "ایک 30 ھ کے رات, photos サプ کی کچھے گی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.395
+    },
+    {
+      "start": 2.52,
+      "end": 4.52,
+      "event": "speech",
+      "detail": "اور وہ photos ھ کے سال دیکھیں گی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.395
+    },
+    {
+      "start": 4.52,
+      "end": 6.96,
+      "event": "speech",
+      "detail": "تو اسبار وہی پرانی چیکشٹ مطمہیں لینہ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.395
+    },
+    {
+      "start": 6.96,
+      "end": 9.1,
+      "event": "speech",
+      "detail": "houch party ho club ho or rooftop",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.395
+    },
+    {
+      "start": 9.1,
+      "end": 10.98,
+      "event": "speech",
+      "detail": "یہ رہے نو your کے 5 LOOKS",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.395
+    },
+    {
+      "start": 10.98,
+      "end": 14.2,
+      "event": "speech",
+      "detail": "اور number 5 پہینہ تو DJ سے زادہ لوگ کمیں دیکھیں گے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.395
+    },
+    {
+      "start": 14.2,
+      "end": 14.78,
+      "event": "speech",
+      "detail": "LOOK 1",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.395
+    },
+    {
+      "start": 14.93,
+      "end": 18.09,
+      "event": "speech",
+      "detail": "house party, maroon nitpolo, black trousers or white sn...",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.57
+    },
+    {
+      "start": 18.11,
+      "end": 20.05,
+      "event": "speech",
+      "detail": "گھر کے انبھر جاکیٹ ہوتا رہی جاتی ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.504
+    },
+    {
+      "start": 20.05,
+      "end": 21.99,
+      "event": "speech",
+      "detail": "اسلی اصلی لوگ انڈر والا ہونا چاہی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.504
+    },
+    {
+      "start": 21.99,
+      "end": 22.71,
+      "event": "speech",
+      "detail": "لک دو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.504
+    },
+    {
+      "start": 22.71,
+      "end": 23.39,
+      "event": "speech",
+      "detail": "فلب نائٹ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.504
+    },
+    {
+      "start": 23.41,
+      "end": 26.31,
+      "event": "speech",
+      "detail": "Black satin shirt, black trousers, or black Chelsea boots.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.604
+    },
+    {
+      "start": 26.51,
+      "end": 27.45,
+      "event": "speech",
+      "detail": "Some really sequin shirt.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.604
+    },
+    {
+      "start": 27.65,
+      "end": 29.99,
+      "event": "speech",
+      "detail": "بالکل نہیں, Satin ki hul ki shine hi kaffi hai",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.368
+    },
+    {
+      "start": 29.99,
+      "end": 31.55,
+      "event": "speech",
+      "detail": "Bhasik Patli Silver Chain Adkar",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.368
+    },
+    {
+      "start": 31.74,
+      "end": 35.76,
+      "event": "speech",
+      "detail": "Look 3, rooftop party, cream turtle neck, upper charcoal overcoat, black",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.573
+    },
+    {
+      "start": 35.84,
+      "end": 36.72,
+      "event": "speech",
+      "detail": "Jains or Chelsea",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.48
+    },
+    {
+      "start": 36.86,
+      "end": 39.56,
+      "event": "speech",
+      "detail": "because it doesn't look like a stylish style.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.599
+    },
+    {
+      "start": 39.86,
+      "end": 42.12,
+      "event": "speech",
+      "detail": "Look char, family dinner or office party.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.599
+    },
+    {
+      "start": 42.28,
+      "end": 44.08,
+      "event": "speech",
+      "detail": "Navy Blazer, under plain white t-shirt,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.599
+    },
+    {
+      "start": 44.08,
+      "end": 44.44,
+      "event": "speech_pause",
+      "detail": "0.36s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 44.44,
+      "end": 46.0,
+      "event": "speech",
+      "detail": "great trousers, or brown loafers.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.599
+    },
+    {
+      "start": 46.18,
+      "end": 47.8,
+      "event": "speech",
+      "detail": "Not as a formal, not as casual.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.599
+    },
+    {
+      "start": 48.03,
+      "end": 49.47,
+      "event": "speech",
+      "detail": "And now look number 5.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.379
+    },
+    {
+      "start": 49.47,
+      "end": 49.93,
+      "event": "speech_pause",
+      "detail": "0.46s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 49.93,
+      "end": 54.65,
+      "event": "speech",
+      "detail": "Show stopper, bottle green velvet blazer, black turtleneck, black trousers, or black loafers.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.623
+    },
+    {
+      "start": 54.81,
+      "end": 55.27,
+      "event": "speech",
+      "detail": "Roll simple.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.623
+    },
+    {
+      "start": 55.55,
+      "end": 57.67,
+      "event": "speech",
+      "detail": "گلیزر بھولے گا باکی سب چھپ رہیں گے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 57.67,
+      "end": 58.37,
+      "event": "speech",
+      "detail": "آخری ٹیپ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 58.37,
+      "end": 59.43,
+      "event": "speech",
+      "detail": "قپڑے ایک ٹیس کو نہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 59.43,
+      "end": 60.63,
+      "event": "speech",
+      "detail": "آجی پہن کر دیکھو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 60.63,
+      "end": 62.35,
+      "event": "speech",
+      "detail": "تاکی فیٹنگ ٹیک کرانے کا ٹائم میں لے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 62.35,
+      "end": 64.09,
+      "event": "speech",
+      "detail": "کمیں میں بتاو کون سالگ پہنوں گے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 64.09,
+      "end": 64.79,
+      "event": "speech",
+      "detail": "ایک سپ آچ",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 64.79,
+      "end": 66.33,
+      "event": "speech",
+      "detail": "پوڑی ریل اس دوست کو بھیجو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 66.33,
+      "end": 68.23,
+      "event": "speech",
+      "detail": "جو ہر سال وہیچ ایک شکشٹ پہنٹا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 68.23,
+      "end": 68.89,
+      "event": "speech",
+      "detail": "فالو کرو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 68.89,
+      "end": 69.83,
+      "event": "speech",
+      "detail": "ویرنگ دائریز",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

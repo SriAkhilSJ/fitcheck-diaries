@@ -1,0 +1,496 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "DhRdPAnT896",
+    "url": "https://www.instagram.com/reel/DhRdPAnT896/",
+    "duration_s": 54.613
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.1,
+      "range_lu": 2.8,
+      "true_peak_dbfs": -1.5
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": false,
+      "speech_segment_count": 27,
+      "speech_total_duration_s": 43.52,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 54.12
+    },
+    "pauses_summary": {
+      "count": 0,
+      "total": 0,
+      "longest": null,
+      "by_length": {
+        "0.3-0.7": 0,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 30.0,
+        "end": 33.0,
+        "text": "پولو جس میں کیٹو کونہ زول زینگ پائریتھیان یا سلینیم ہوں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 33.0,
+        "end": 35.82,
+        "text": "بالوں پے نہیں صر کی سکن پے لگا اور پہاچھ میںٹھ رکنے در",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 35.82,
+        "end": 38.34,
+        "text": "ہفتے میں دو بہتے میں دو بہتے لگانا ہے تو کچھ گھنٹے بہت دھو دھو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 38.34,
+        "end": 40.7,
+        "text": "رہا بھرمت چھوڑ اور نہ خون سے خو جانا بھن",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 40.7,
+        "end": 43.5,
+        "text": "کچھ ہفتوں میں کندھے پھر سے سا اور مہینے بھر میں بھی نہ جائے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 43.5,
+        "end": 44.52,
+        "text": "تو درمٹالیڈیسٹ کو دیکھا",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 44.52,
+        "end": 45.12,
+        "text": "اب سچھ بہتا",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 45.12,
+        "end": 46.7,
+        "text": "دینڈراف میں آپ تھیل لگاتے تھے یا نہیں,",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 46.9,
+        "end": 47.24,
+        "text": "کمنٹ کروں,",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 47.34,
+        "end": 49.24,
+        "text": "اور اگر آپ کو ایک اچھا اینٹی دینڈراف 샴푸 چاہئے,",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 49.34,
+        "end": 50.04,
+        "text": "تو کمنٹ میں لکھو,",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 50.18,
+        "end": 50.54,
+        "text": "샴푸,",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 50.72,
+        "end": 52.04,
+        "text": "لیکھ خود آپ کے DM میں پہنچ جائے گئے,",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 52.12,
+        "end": 52.8,
+        "text": "ایسی ٹپس کے لئے,",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 52.86,
+        "end": 54.12,
+        "text": "لکویل دائریس کو فالو کروں.",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 3.76,
+      "event": "speech",
+      "detail": "ضروری میٹنگ نائی کالیشورٹ اور کندھے پے سفیت سفیت برف",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.618
+    },
+    {
+      "start": 3.76,
+      "end": 5.4,
+      "event": "speech",
+      "detail": "سب کی نظر وہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.618
+    },
+    {
+      "start": 5.4,
+      "end": 6.96,
+      "event": "speech",
+      "detail": "سر خو جاؤ تو اور گرٹا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.618
+    },
+    {
+      "start": 6.96,
+      "end": 7.94,
+      "event": "speech",
+      "detail": "اور گھر میں سب بولتے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.618
+    },
+    {
+      "start": 7.94,
+      "end": 8.7,
+      "event": "speech",
+      "detail": "سر روکھا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.618
+    },
+    {
+      "start": 8.7,
+      "end": 9.24,
+      "event": "speech",
+      "detail": "ٹیل لگا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.618
+    },
+    {
+      "start": 9.24,
+      "end": 12.42,
+      "event": "speech",
+      "detail": "پر اسلی وجہ آپ کے سرپے رہنے والا ایک چھوٹا سفنگر سے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.618
+    },
+    {
+      "start": 12.42,
+      "end": 13.6,
+      "event": "speech",
+      "detail": "نام ہے ملا سیزیا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.618
+    },
+    {
+      "start": 13.6,
+      "end": 15.48,
+      "event": "speech",
+      "detail": "یہ فنگرز آپ کے سرکہ ٹیل کھتا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.618
+    },
+    {
+      "start": 15.48,
+      "end": 17.14,
+      "event": "speech",
+      "detail": "اور بدلے میں ایک ایسٹ چھوٹا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.618
+    },
+    {
+      "start": 17.14,
+      "end": 18.18,
+      "event": "speech",
+      "detail": "جو سکن کو چھوپتا ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.618
+    },
+    {
+      "start": 18.18,
+      "end": 20.26,
+      "event": "speech",
+      "detail": "سکن گھبرا کے تیزی سے نائے سیلز بناتی ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.618
+    },
+    {
+      "start": 20.26,
+      "end": 30.0,
+      "event": "speech_pause",
+      "detail": "9.74s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 30.0,
+      "end": 33.0,
+      "event": "speech",
+      "detail": "پولو جس میں کیٹو کونہ زول زینگ پائریتھیان یا سلینیم ہوں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.58
+    },
+    {
+      "start": 33.0,
+      "end": 35.82,
+      "event": "speech",
+      "detail": "بالوں پے نہیں صر کی سکن پے لگا اور پہاچھ میںٹھ رکنے در",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.58
+    },
+    {
+      "start": 35.82,
+      "end": 38.34,
+      "event": "speech",
+      "detail": "ہفتے میں دو بہتے میں دو بہتے لگانا ہے تو کچھ گھنٹے بہت دھو دھو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.58
+    },
+    {
+      "start": 38.34,
+      "end": 40.7,
+      "event": "speech",
+      "detail": "رہا بھرمت چھوڑ اور نہ خون سے خو جانا بھن",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.58
+    },
+    {
+      "start": 40.7,
+      "end": 43.5,
+      "event": "speech",
+      "detail": "کچھ ہفتوں میں کندھے پھر سے سا اور مہینے بھر میں بھی نہ جائے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.58
+    },
+    {
+      "start": 43.5,
+      "end": 44.52,
+      "event": "speech",
+      "detail": "تو درمٹالیڈیسٹ کو دیکھا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.58
+    },
+    {
+      "start": 44.52,
+      "end": 45.12,
+      "event": "speech",
+      "detail": "اب سچھ بہتا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.58
+    },
+    {
+      "start": 45.12,
+      "end": 46.7,
+      "event": "speech",
+      "detail": "دینڈراف میں آپ تھیل لگاتے تھے یا نہیں,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 46.9,
+      "end": 47.24,
+      "event": "speech",
+      "detail": "کمنٹ کروں,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 47.34,
+      "end": 49.24,
+      "event": "speech",
+      "detail": "اور اگر آپ کو ایک اچھا اینٹی دینڈراف 샴푸 چاہئے,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 49.34,
+      "end": 50.04,
+      "event": "speech",
+      "detail": "تو کمنٹ میں لکھو,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 50.18,
+      "end": 50.54,
+      "event": "speech",
+      "detail": "샴푸,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 50.72,
+      "end": 52.04,
+      "event": "speech",
+      "detail": "لیکھ خود آپ کے DM میں پہنچ جائے گئے,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 52.12,
+      "end": 52.8,
+      "event": "speech",
+      "detail": "ایسی ٹپس کے لئے,",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    },
+    {
+      "start": 52.86,
+      "end": 54.12,
+      "event": "speech",
+      "detail": "لکویل دائریس کو فالو کروں.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.572
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

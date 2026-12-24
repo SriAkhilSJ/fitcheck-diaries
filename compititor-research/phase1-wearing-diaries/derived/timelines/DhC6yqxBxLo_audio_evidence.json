@@ -1,0 +1,401 @@
+{
+  "schema": "fitcheck_audio_evidence_v1",
+  "reel": {
+    "id": "DhC6yqxBxLo",
+    "url": "https://www.instagram.com/reel/DhC6yqxBxLo/",
+    "duration_s": 56.843
+  },
+  "source_evidence": "reel_analysis/<id>/watchreel/report.json",
+  "audio_summary": {
+    "has_audio": true,
+    "has_speech": true,
+    "audio_class_shares": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "state_note": "Audio class shares are WatchReel classifier output (speech/music/noise/silence), not human listening.",
+    "loudness": {
+      "integrated_lufs": -14.8,
+      "range_lu": 3.0,
+      "true_peak_dbfs": 2.8
+    },
+    "transcript": {
+      "source": "whisper",
+      "model": "base",
+      "language": "hi",
+      "mixed_language": false,
+      "speech_segment_count": 19,
+      "speech_total_duration_s": 55.06,
+      "first_speech_start_s": 0.0,
+      "last_speech_end_s": 56.51
+    },
+    "pauses_summary": {
+      "count": 10,
+      "total": 4.02,
+      "longest": {
+        "start": 36.48,
+        "end": 37.09
+      },
+      "by_length": {
+        "0.3-0.7": 10,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "music": {
+      "present_in_classifier": false,
+      "classifier_share": 0.0,
+      "beat_changes": [],
+      "beat_detection": "NOT_AVAILABLE — no beat tracker/source supplied; do not infer beat timing",
+      "song_identity": {
+        "status": "NOT_DETECTED_BY_AUDIO_ANALYSIS",
+        "page_credit_unverified": null,
+        "note": "A page credit is metadata, not an acoustic identification; no song identity was detected by audio analysis."
+      }
+    },
+    "sound_effects": {
+      "events": [],
+      "status": "NOT_DETECTED (requires audio-event tagging; absence is not proof of no SFX)"
+    },
+    "uncertain_speech": [
+      {
+        "start": 16.14,
+        "end": 18.34,
+        "text": "Number 1, Washed Black Jeans",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 18.62,
+        "end": 20.64,
+        "text": "Hier du hast stylisch eine Städigung.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 20.75,
+        "end": 22.65,
+        "text": "بنا کر احرام سے دیدے گی",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 22.9,
+        "end": 24.82,
+        "text": "Number two, light blue jeans.",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 25.31,
+        "end": 28.89,
+        "text": "یہ جینس لیلینا تو تمہاری 50% خطنہ ہو جائے گی",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 28.89,
+        "end": 31.71,
+        "text": "۔ لیکن یہ لگ بھیک سبھی شرٹس پر بڑیا لکتی ہے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 31.71,
+        "end": 34.53,
+        "text": "اور کافی نیکس لیوال اوٹفٹز بنا کر دیتی ہے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 34.53,
+        "end": 36.61,
+        "text": "اور ثڑ بیس جینس",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 36.61,
+        "end": 39.17,
+        "text": "بھائی یہ جینس ایک اوڑراثر ہیں",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 39.17,
+        "end": 42.39,
+        "text": "اگر تمہیں بناؤ سوچے ہر شرٹ پر کوئی جینس پہیننی ہو",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 42.39,
+        "end": 44.35,
+        "text": "تو یہ آغ đã بھنگ کر کے اٹھھالےหนنے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 44.35,
+        "end": 46.83,
+        "text": "ایسی کوئی شرٹ نہیں جو اس پر بڑھیہ نہ لگے",
+        "reason": "low_text_confidence"
+      },
+      {
+        "start": 46.83,
+        "end": 56.51,
+        "text": "Ե եեջ։ֽ־ְְִֻּ־ְְְְִַ־ְ־ְְְְְְְְְֱִִִַַַַָָָָֹֹֹֺֹֹֹֹֺֿ֤֕־ְְְִִָָֹֹֺּּցְְְְְְְִֵֵֵָָֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹּּ֗ց",
+        "reason": "low_text_confidence"
+      }
+    ]
+  },
+  "provider_transcript": null,
+  "audio_events": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "event": "speech",
+      "detail": "آپ کو بھی کبھی نہ کبھی یہ پر اشانی آتی ہوگی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.642
+    },
+    {
+      "start": 2.4,
+      "end": 5.36,
+      "event": "speech",
+      "detail": "کہ اس شڈ پر کون سے کلر کی جینز پہنی چاہیے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.642
+    },
+    {
+      "start": 5.36,
+      "end": 8.98,
+      "event": "speech",
+      "detail": "اور آپ ہر جینز کو باری باری شڈ پر لگا کر دیکھتے ہوگے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.642
+    },
+    {
+      "start": 8.98,
+      "end": 11.22,
+      "event": "speech",
+      "detail": "لیکن پھر بھی کمینیشن اچھا نہیں لکھتا",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.642
+    },
+    {
+      "start": 11.22,
+      "end": 14.28,
+      "event": "speech",
+      "detail": "اور اس کا سلوشن ہے صرف یہ تین جینز",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.642
+    },
+    {
+      "start": 14.28,
+      "end": 15.82,
+      "event": "speech",
+      "detail": "Number 3, Ms. Muttkarna",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "suspect": false,
+      "text_confidence": 0.642
+    },
+    {
+      "start": 15.82,
+      "end": 16.14,
+      "event": "speech_pause",
+      "detail": "0.32s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 16.14,
+      "end": 18.34,
+      "event": "speech",
+      "detail": "Number 1, Washed Black Jeans",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.542
+    },
+    {
+      "start": 18.62,
+      "end": 20.64,
+      "event": "speech",
+      "detail": "Hier du hast stylisch eine Städigung.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.432
+    },
+    {
+      "start": 20.75,
+      "end": 22.65,
+      "event": "speech",
+      "detail": "بنا کر احرام سے دیدے گی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.539
+    },
+    {
+      "start": 22.9,
+      "end": 24.82,
+      "event": "speech",
+      "detail": "Number two, light blue jeans.",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.594
+    },
+    {
+      "start": 24.82,
+      "end": 25.31,
+      "event": "speech_pause",
+      "detail": "0.49s gap between speech segments",
+      "source": "watchreel_transcript_segments",
+      "status": "tool_derived_estimate",
+      "confidence": "medium",
+      "timeline_precision": "derived_from_segment_boundaries"
+    },
+    {
+      "start": 25.31,
+      "end": 28.89,
+      "event": "speech",
+      "detail": "یہ جینس لیلینا تو تمہاری 50% خطنہ ہو جائے گی",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.464
+    },
+    {
+      "start": 28.89,
+      "end": 31.71,
+      "event": "speech",
+      "detail": "۔ لیکن یہ لگ بھیک سبھی شرٹس پر بڑیا لکتی ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.464
+    },
+    {
+      "start": 31.71,
+      "end": 34.53,
+      "event": "speech",
+      "detail": "اور کافی نیکس لیوال اوٹفٹز بنا کر دیتی ہے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.464
+    },
+    {
+      "start": 34.53,
+      "end": 36.61,
+      "event": "speech",
+      "detail": "اور ثڑ بیس جینس",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.464
+    },
+    {
+      "start": 36.61,
+      "end": 39.17,
+      "event": "speech",
+      "detail": "بھائی یہ جینس ایک اوڑراثر ہیں",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.464
+    },
+    {
+      "start": 39.17,
+      "end": 42.39,
+      "event": "speech",
+      "detail": "اگر تمہیں بناؤ سوچے ہر شرٹ پر کوئی جینس پہیننی ہو",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.464
+    },
+    {
+      "start": 42.39,
+      "end": 44.35,
+      "event": "speech",
+      "detail": "تو یہ آغ đã بھنگ کر کے اٹھھالےหนنے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.464
+    },
+    {
+      "start": 44.35,
+      "end": 46.83,
+      "event": "speech",
+      "detail": "ایسی کوئی شرٹ نہیں جو اس پر بڑھیہ نہ لگے",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.464
+    },
+    {
+      "start": 46.83,
+      "end": 56.51,
+      "event": "speech",
+      "detail": "Ե եեջ։ֽ־ְְִֻּ־ְְְְִַ־ְ־ְְְְְְְְְֱִִִַַַַָָָָֹֹֹֺֹֹֹֹֺֿ֤֕־ְְְִִָָֹֹֺּּցְְְְְְְִֵֵֵָָֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹֹּּ֗ց",
+      "speaker": null,
+      "source": "watchreel_transcript:base",
+      "status": "tool_derived_estimate",
+      "confidence": "low",
+      "suspect": false,
+      "text_confidence": 0.293
+    }
+  ],
+  "limitations": [
+    "Audio semantics come from machine transcription/classification; no human listening was performed in this pipeline.",
+    "Music presence is a classifier share; exact song identity, genre, emotional intent and beat timing are NOT claimed.",
+    "Sound effects are only listed when a provider returns audio_event tags.",
+    "Speech pauses are derived from transcript segment gaps when a pause list is unavailable (marked tool estimate)."
+  ]
+}

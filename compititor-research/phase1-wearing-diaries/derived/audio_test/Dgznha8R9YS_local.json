@@ -1,0 +1,970 @@
+{
+  "schema": "fitcheck_transcript_v1",
+  "saved_at": "2026-12-24T11:07:56+00:00",
+  "result": {
+    "provider": "local-whisper",
+    "model": "base",
+    "device": "cpu",
+    "language": "hi",
+    "language_probability": 0.914,
+    "text": "اگر تمہیں نہ زیادہ باگی اور نہ زیادہ سکینی جینز اور پینڈہ پہندہ پسند ہے تمہیں نے تمہاری لیے کلیکشن بنالیا ہے جس میں straight or relaxed fit jeans, trousers or pants جن سے تم classy premium or stylish outfits بنہا سکتے ہو اور تمہیں اس کلیکشن کا لنک میں جائے گا just comment کر دو پینڈز",
+    "has_speech": true,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.54,
+        "text": "اگر تمہیں نہ زیادہ باگی اور نہ زیادہ سکینی جینز اور پینڈہ پہندہ پسند ہے",
+        "speaker": null,
+        "suspect": false,
+        "confidence": 0.616,
+        "words": [
+          {
+            "text": "اگر",
+            "start": 0.0,
+            "end": 0.36,
+            "probability": 0.642,
+            "type": "word"
+          },
+          {
+            "text": "تمہیں",
+            "start": 0.36,
+            "end": 0.66,
+            "probability": 0.552,
+            "type": "word"
+          },
+          {
+            "text": "نہ",
+            "start": 0.66,
+            "end": 0.88,
+            "probability": 0.321,
+            "type": "word"
+          },
+          {
+            "text": "زیادہ",
+            "start": 0.88,
+            "end": 1.22,
+            "probability": 0.741,
+            "type": "word"
+          },
+          {
+            "text": "باگی",
+            "start": 1.22,
+            "end": 1.68,
+            "probability": 0.692,
+            "type": "word"
+          },
+          {
+            "text": "اور",
+            "start": 1.68,
+            "end": 1.98,
+            "probability": 0.885,
+            "type": "word"
+          },
+          {
+            "text": "نہ",
+            "start": 1.98,
+            "end": 2.22,
+            "probability": 0.983,
+            "type": "word"
+          },
+          {
+            "text": "زیادہ",
+            "start": 2.22,
+            "end": 2.56,
+            "probability": 0.965,
+            "type": "word"
+          },
+          {
+            "text": "سکینی",
+            "start": 2.56,
+            "end": 3.0,
+            "probability": 0.803,
+            "type": "word"
+          },
+          {
+            "text": "جینز",
+            "start": 3.0,
+            "end": 3.32,
+            "probability": 0.728,
+            "type": "word"
+          },
+          {
+            "text": "اور",
+            "start": 3.32,
+            "end": 3.42,
+            "probability": 0.967,
+            "type": "word"
+          },
+          {
+            "text": "پینڈہ",
+            "start": 3.42,
+            "end": 3.76,
+            "probability": 0.552,
+            "type": "word"
+          },
+          {
+            "text": "پہندہ",
+            "start": 3.76,
+            "end": 4.0,
+            "probability": 0.499,
+            "type": "word"
+          },
+          {
+            "text": "پسند",
+            "start": 4.0,
+            "end": 4.38,
+            "probability": 0.797,
+            "type": "word"
+          },
+          {
+            "text": "ہے",
+            "start": 4.38,
+            "end": 4.54,
+            "probability": 0.847,
+            "type": "word"
+          }
+        ]
+      },
+      {
+        "start": 4.54,
+        "end": 7.02,
+        "text": "تمہیں نے تمہاری لیے کلیکشن بنالیا ہے",
+        "speaker": null,
+        "suspect": false,
+        "confidence": 0.616,
+        "words": [
+          {
+            "text": "تمہیں",
+            "start": 4.54,
+            "end": 5.26,
+            "probability": 0.535,
+            "type": "word"
+          },
+          {
+            "text": "نے",
+            "start": 5.26,
+            "end": 5.34,
+            "probability": 0.962,
+            "type": "word"
+          },
+          {
+            "text": "تمہاری",
+            "start": 5.34,
+            "end": 5.7,
+            "probability": 0.752,
+            "type": "word"
+          },
+          {
+            "text": "لیے",
+            "start": 5.7,
+            "end": 5.9,
+            "probability": 0.77,
+            "type": "word"
+          },
+          {
+            "text": "کلیکشن",
+            "start": 5.9,
+            "end": 6.38,
+            "probability": 0.623,
+            "type": "word"
+          },
+          {
+            "text": "بنالیا",
+            "start": 6.38,
+            "end": 6.78,
+            "probability": 0.597,
+            "type": "word"
+          },
+          {
+            "text": "ہے",
+            "start": 6.78,
+            "end": 7.02,
+            "probability": 0.83,
+            "type": "word"
+          }
+        ]
+      },
+      {
+        "start": 7.02,
+        "end": 10.5,
+        "text": "جس میں straight or relaxed fit jeans, trousers or pants",
+        "speaker": null,
+        "suspect": false,
+        "confidence": 0.616,
+        "words": [
+          {
+            "text": "جس",
+            "start": 7.02,
+            "end": 7.38,
+            "probability": 0.786,
+            "type": "word"
+          },
+          {
+            "text": "میں",
+            "start": 7.38,
+            "end": 7.48,
+            "probability": 0.984,
+            "type": "word"
+          },
+          {
+            "text": "straight",
+            "start": 7.48,
+            "end": 7.84,
+            "probability": 0.171,
+            "type": "word"
+          },
+          {
+            "text": "or",
+            "start": 7.84,
+            "end": 8.18,
+            "probability": 0.577,
+            "type": "word"
+          },
+          {
+            "text": "relaxed",
+            "start": 8.18,
+            "end": 8.62,
+            "probability": 0.974,
+            "type": "word"
+          },
+          {
+            "text": "fit",
+            "start": 8.62,
+            "end": 8.82,
+            "probability": 0.977,
+            "type": "word"
+          },
+          {
+            "text": "jeans,",
+            "start": 8.82,
+            "end": 9.26,
+            "probability": 0.528,
+            "type": "word"
+          },
+          {
+            "text": "trousers",
+            "start": 9.66,
+            "end": 9.86,
+            "probability": 0.99,
+            "type": "word"
+          },
+          {
+            "text": "or",
+            "start": 9.86,
+            "end": 10.22,
+            "probability": 0.526,
+            "type": "word"
+          },
+          {
+            "text": "pants",
+            "start": 10.22,
+            "end": 10.5,
+            "probability": 0.871,
+            "type": "word"
+          }
+        ]
+      },
+      {
+        "start": 10.5,
+        "end": 14.66,
+        "text": "جن سے تم classy premium or stylish outfits بنہا سکتے ہو",
+        "speaker": null,
+        "suspect": false,
+        "confidence": 0.616,
+        "words": [
+          {
+            "text": "جن",
+            "start": 10.5,
+            "end": 11.36,
+            "probability": 0.327,
+            "type": "word"
+          },
+          {
+            "text": "سے",
+            "start": 11.36,
+            "end": 11.48,
+            "probability": 0.733,
+            "type": "word"
+          },
+          {
+            "text": "تم",
+            "start": 11.48,
+            "end": 11.66,
+            "probability": 0.954,
+            "type": "word"
+          },
+          {
+            "text": "classy",
+            "start": 11.66,
+            "end": 12.24,
+            "probability": 0.445,
+            "type": "word"
+          },
+          {
+            "text": "premium",
+            "start": 12.24,
+            "end": 12.8,
+            "probability": 0.676,
+            "type": "word"
+          },
+          {
+            "text": "or",
+            "start": 12.8,
+            "end": 13.08,
+            "probability": 0.799,
+            "type": "word"
+          },
+          {
+            "text": "stylish",
+            "start": 13.08,
+            "end": 13.52,
+            "probability": 0.524,
+            "type": "word"
+          },
+          {
+            "text": "outfits",
+            "start": 13.52,
+            "end": 13.92,
+            "probability": 0.91,
+            "type": "word"
+          },
+          {
+            "text": "بنہا",
+            "start": 13.92,
+            "end": 14.24,
+            "probability": 0.465,
+            "type": "word"
+          },
+          {
+            "text": "سکتے",
+            "start": 14.24,
+            "end": 14.56,
+            "probability": 0.827,
+            "type": "word"
+          },
+          {
+            "text": "ہو",
+            "start": 14.56,
+            "end": 14.66,
+            "probability": 0.782,
+            "type": "word"
+          }
+        ]
+      },
+      {
+        "start": 14.66,
+        "end": 17.1,
+        "text": "اور تمہیں اس کلیکشن کا لنک میں جائے گا",
+        "speaker": null,
+        "suspect": false,
+        "confidence": 0.616,
+        "words": [
+          {
+            "text": "اور",
+            "start": 14.66,
+            "end": 15.38,
+            "probability": 0.205,
+            "type": "word"
+          },
+          {
+            "text": "تمہیں",
+            "start": 15.38,
+            "end": 15.7,
+            "probability": 0.926,
+            "type": "word"
+          },
+          {
+            "text": "اس",
+            "start": 15.7,
+            "end": 15.8,
+            "probability": 0.783,
+            "type": "word"
+          },
+          {
+            "text": "کلیکشن",
+            "start": 15.8,
+            "end": 16.16,
+            "probability": 0.927,
+            "type": "word"
+          },
+          {
+            "text": "کا",
+            "start": 16.16,
+            "end": 16.3,
+            "probability": 0.862,
+            "type": "word"
+          },
+          {
+            "text": "لنک",
+            "start": 16.3,
+            "end": 16.58,
+            "probability": 0.478,
+            "type": "word"
+          },
+          {
+            "text": "میں",
+            "start": 16.58,
+            "end": 16.66,
+            "probability": 0.733,
+            "type": "word"
+          },
+          {
+            "text": "جائے",
+            "start": 16.66,
+            "end": 16.92,
+            "probability": 0.771,
+            "type": "word"
+          },
+          {
+            "text": "گا",
+            "start": 16.92,
+            "end": 17.1,
+            "probability": 0.832,
+            "type": "word"
+          }
+        ]
+      },
+      {
+        "start": 17.1,
+        "end": 19.3,
+        "text": "just comment کر دو پینڈز",
+        "speaker": null,
+        "suspect": false,
+        "confidence": 0.616,
+        "words": [
+          {
+            "text": "just",
+            "start": 17.1,
+            "end": 17.62,
+            "probability": 0.071,
+            "type": "word"
+          },
+          {
+            "text": "comment",
+            "start": 17.62,
+            "end": 18.0,
+            "probability": 0.97,
+            "type": "word"
+          },
+          {
+            "text": "کر",
+            "start": 18.0,
+            "end": 18.26,
+            "probability": 0.373,
+            "type": "word"
+          },
+          {
+            "text": "دو",
+            "start": 18.26,
+            "end": 18.46,
+            "probability": 0.711,
+            "type": "word"
+          },
+          {
+            "text": "پینڈز",
+            "start": 18.46,
+            "end": 19.3,
+            "probability": 0.712,
+            "type": "word"
+          }
+        ]
+      }
+    ],
+    "words": [
+      {
+        "text": "اگر",
+        "start": 0.0,
+        "end": 0.36,
+        "probability": 0.642,
+        "type": "word"
+      },
+      {
+        "text": "تمہیں",
+        "start": 0.36,
+        "end": 0.66,
+        "probability": 0.552,
+        "type": "word"
+      },
+      {
+        "text": "نہ",
+        "start": 0.66,
+        "end": 0.88,
+        "probability": 0.321,
+        "type": "word"
+      },
+      {
+        "text": "زیادہ",
+        "start": 0.88,
+        "end": 1.22,
+        "probability": 0.741,
+        "type": "word"
+      },
+      {
+        "text": "باگی",
+        "start": 1.22,
+        "end": 1.68,
+        "probability": 0.692,
+        "type": "word"
+      },
+      {
+        "text": "اور",
+        "start": 1.68,
+        "end": 1.98,
+        "probability": 0.885,
+        "type": "word"
+      },
+      {
+        "text": "نہ",
+        "start": 1.98,
+        "end": 2.22,
+        "probability": 0.983,
+        "type": "word"
+      },
+      {
+        "text": "زیادہ",
+        "start": 2.22,
+        "end": 2.56,
+        "probability": 0.965,
+        "type": "word"
+      },
+      {
+        "text": "سکینی",
+        "start": 2.56,
+        "end": 3.0,
+        "probability": 0.803,
+        "type": "word"
+      },
+      {
+        "text": "جینز",
+        "start": 3.0,
+        "end": 3.32,
+        "probability": 0.728,
+        "type": "word"
+      },
+      {
+        "text": "اور",
+        "start": 3.32,
+        "end": 3.42,
+        "probability": 0.967,
+        "type": "word"
+      },
+      {
+        "text": "پینڈہ",
+        "start": 3.42,
+        "end": 3.76,
+        "probability": 0.552,
+        "type": "word"
+      },
+      {
+        "text": "پہندہ",
+        "start": 3.76,
+        "end": 4.0,
+        "probability": 0.499,
+        "type": "word"
+      },
+      {
+        "text": "پسند",
+        "start": 4.0,
+        "end": 4.38,
+        "probability": 0.797,
+        "type": "word"
+      },
+      {
+        "text": "ہے",
+        "start": 4.38,
+        "end": 4.54,
+        "probability": 0.847,
+        "type": "word"
+      },
+      {
+        "text": "تمہیں",
+        "start": 4.54,
+        "end": 5.26,
+        "probability": 0.535,
+        "type": "word"
+      },
+      {
+        "text": "نے",
+        "start": 5.26,
+        "end": 5.34,
+        "probability": 0.962,
+        "type": "word"
+      },
+      {
+        "text": "تمہاری",
+        "start": 5.34,
+        "end": 5.7,
+        "probability": 0.752,
+        "type": "word"
+      },
+      {
+        "text": "لیے",
+        "start": 5.7,
+        "end": 5.9,
+        "probability": 0.77,
+        "type": "word"
+      },
+      {
+        "text": "کلیکشن",
+        "start": 5.9,
+        "end": 6.38,
+        "probability": 0.623,
+        "type": "word"
+      },
+      {
+        "text": "بنالیا",
+        "start": 6.38,
+        "end": 6.78,
+        "probability": 0.597,
+        "type": "word"
+      },
+      {
+        "text": "ہے",
+        "start": 6.78,
+        "end": 7.02,
+        "probability": 0.83,
+        "type": "word"
+      },
+      {
+        "text": "جس",
+        "start": 7.02,
+        "end": 7.38,
+        "probability": 0.786,
+        "type": "word"
+      },
+      {
+        "text": "میں",
+        "start": 7.38,
+        "end": 7.48,
+        "probability": 0.984,
+        "type": "word"
+      },
+      {
+        "text": "straight",
+        "start": 7.48,
+        "end": 7.84,
+        "probability": 0.171,
+        "type": "word"
+      },
+      {
+        "text": "or",
+        "start": 7.84,
+        "end": 8.18,
+        "probability": 0.577,
+        "type": "word"
+      },
+      {
+        "text": "relaxed",
+        "start": 8.18,
+        "end": 8.62,
+        "probability": 0.974,
+        "type": "word"
+      },
+      {
+        "text": "fit",
+        "start": 8.62,
+        "end": 8.82,
+        "probability": 0.977,
+        "type": "word"
+      },
+      {
+        "text": "jeans,",
+        "start": 8.82,
+        "end": 9.26,
+        "probability": 0.528,
+        "type": "word"
+      },
+      {
+        "text": "trousers",
+        "start": 9.66,
+        "end": 9.86,
+        "probability": 0.99,
+        "type": "word"
+      },
+      {
+        "text": "or",
+        "start": 9.86,
+        "end": 10.22,
+        "probability": 0.526,
+        "type": "word"
+      },
+      {
+        "text": "pants",
+        "start": 10.22,
+        "end": 10.5,
+        "probability": 0.871,
+        "type": "word"
+      },
+      {
+        "text": "جن",
+        "start": 10.5,
+        "end": 11.36,
+        "probability": 0.327,
+        "type": "word"
+      },
+      {
+        "text": "سے",
+        "start": 11.36,
+        "end": 11.48,
+        "probability": 0.733,
+        "type": "word"
+      },
+      {
+        "text": "تم",
+        "start": 11.48,
+        "end": 11.66,
+        "probability": 0.954,
+        "type": "word"
+      },
+      {
+        "text": "classy",
+        "start": 11.66,
+        "end": 12.24,
+        "probability": 0.445,
+        "type": "word"
+      },
+      {
+        "text": "premium",
+        "start": 12.24,
+        "end": 12.8,
+        "probability": 0.676,
+        "type": "word"
+      },
+      {
+        "text": "or",
+        "start": 12.8,
+        "end": 13.08,
+        "probability": 0.799,
+        "type": "word"
+      },
+      {
+        "text": "stylish",
+        "start": 13.08,
+        "end": 13.52,
+        "probability": 0.524,
+        "type": "word"
+      },
+      {
+        "text": "outfits",
+        "start": 13.52,
+        "end": 13.92,
+        "probability": 0.91,
+        "type": "word"
+      },
+      {
+        "text": "بنہا",
+        "start": 13.92,
+        "end": 14.24,
+        "probability": 0.465,
+        "type": "word"
+      },
+      {
+        "text": "سکتے",
+        "start": 14.24,
+        "end": 14.56,
+        "probability": 0.827,
+        "type": "word"
+      },
+      {
+        "text": "ہو",
+        "start": 14.56,
+        "end": 14.66,
+        "probability": 0.782,
+        "type": "word"
+      },
+      {
+        "text": "اور",
+        "start": 14.66,
+        "end": 15.38,
+        "probability": 0.205,
+        "type": "word"
+      },
+      {
+        "text": "تمہیں",
+        "start": 15.38,
+        "end": 15.7,
+        "probability": 0.926,
+        "type": "word"
+      },
+      {
+        "text": "اس",
+        "start": 15.7,
+        "end": 15.8,
+        "probability": 0.783,
+        "type": "word"
+      },
+      {
+        "text": "کلیکشن",
+        "start": 15.8,
+        "end": 16.16,
+        "probability": 0.927,
+        "type": "word"
+      },
+      {
+        "text": "کا",
+        "start": 16.16,
+        "end": 16.3,
+        "probability": 0.862,
+        "type": "word"
+      },
+      {
+        "text": "لنک",
+        "start": 16.3,
+        "end": 16.58,
+        "probability": 0.478,
+        "type": "word"
+      },
+      {
+        "text": "میں",
+        "start": 16.58,
+        "end": 16.66,
+        "probability": 0.733,
+        "type": "word"
+      },
+      {
+        "text": "جائے",
+        "start": 16.66,
+        "end": 16.92,
+        "probability": 0.771,
+        "type": "word"
+      },
+      {
+        "text": "گا",
+        "start": 16.92,
+        "end": 17.1,
+        "probability": 0.832,
+        "type": "word"
+      },
+      {
+        "text": "just",
+        "start": 17.1,
+        "end": 17.62,
+        "probability": 0.071,
+        "type": "word"
+      },
+      {
+        "text": "comment",
+        "start": 17.62,
+        "end": 18.0,
+        "probability": 0.97,
+        "type": "word"
+      },
+      {
+        "text": "کر",
+        "start": 18.0,
+        "end": 18.26,
+        "probability": 0.373,
+        "type": "word"
+      },
+      {
+        "text": "دو",
+        "start": 18.26,
+        "end": 18.46,
+        "probability": 0.711,
+        "type": "word"
+      },
+      {
+        "text": "پینڈز",
+        "start": 18.46,
+        "end": 19.3,
+        "probability": 0.712,
+        "type": "word"
+      }
+    ],
+    "audio_events": [],
+    "uncertain": [
+      {
+        "start": 0.66,
+        "end": 0.88,
+        "text": "نہ",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 3.76,
+        "end": 4.0,
+        "text": "پہندہ",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 4.54,
+        "end": 5.26,
+        "text": "تمہیں",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 7.48,
+        "end": 7.84,
+        "text": "straight",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 8.82,
+        "end": 9.26,
+        "text": "jeans,",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 9.86,
+        "end": 10.22,
+        "text": "or",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 10.5,
+        "end": 11.36,
+        "text": "جن",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 11.66,
+        "end": 12.24,
+        "text": "classy",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 13.08,
+        "end": 13.52,
+        "text": "stylish",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 13.92,
+        "end": 14.24,
+        "text": "بنہا",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 14.66,
+        "end": 15.38,
+        "text": "اور",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 16.3,
+        "end": 16.58,
+        "text": "لنک",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 17.1,
+        "end": 17.62,
+        "text": "just",
+        "reason": "low_word_probability"
+      },
+      {
+        "start": 18.0,
+        "end": 18.26,
+        "text": "کر",
+        "reason": "low_word_probability"
+      }
+    ],
+    "warnings": [],
+    "duration_s": 19.9,
+    "transcript_source": "whisper",
+    "billing": {
+      "provider": "local-whisper",
+      "may_charge": false,
+      "note": "Local WatchReel/faster-whisper inference on CPU/GPU — no cloud API, no per-request charge (model download may use network once)."
+    }
+  }
+}

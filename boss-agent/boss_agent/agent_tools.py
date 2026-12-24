@@ -18,11 +18,32 @@ CLI:
 from __future__ import annotations
 
 import json
+import os
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def _log_tool_failure(agent_id: str, name: str, error: str, env: dict[str, str] | None = None) -> None:
+    """Record failed tool calls without credentials or argument values."""
+    values = env or {}
+    raw_path = str(values.get("FITCHECK_TOOL_LOG") or os.environ.get("FITCHECK_TOOL_LOG") or (ROOT / "state" / "tool_failures.log"))
+    row = {
+        "ts": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "agent_id": agent_id,
+        "tool": name,
+        "error": str(error)[:300],
+    }
+    try:
+        p = Path(raw_path)
+        p.parent.mkdir(parents=True, exist_ok=True)
+        with p.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    except OSError:
+        pass
 
 IMAGE_SUFFIXES = (".png", ".jpg", ".jpeg", ".webp")
 VIDEO_SUFFIXES = (".mp4", ".mov", ".webm")
@@ -75,7 +96,7 @@ VERIFIED_SKUS: list[dict[str, Any]] = [
     },
 ]
 
-from . import products
+from . import products, research_tools
 
 # Content pod gets a price-FREE brief (selected product images + cloth facts).
 CONTENT_AGENTS = {
@@ -208,7 +229,15 @@ TOOL_ALLOWLIST: dict[str, list[str]] = {
     "compliance_checker": ["read_truth", "verify_price", "list_selected_products", "content_brief", "product_images"],
     "analyst": ["instagram_status", "read_truth", "list_selected_products"],
     "experiment_designer": ["list_selected_products"],
-    "competitor_scout": ["read_truth"],
+    "competitor_scout": [
+        "reel_discovery",
+        "research_evidence",
+        "video_extract",
+        "inspect_frames",
+        "audio_transcribe",
+        "save_research_report",
+        "web_search_fetch",
+    ],
     "customer_listener": [],
     "community_manager": [],
     "merchant_relations": ["read_truth", "list_selected_products"],
@@ -228,6 +257,13 @@ TOOL_DESCRIPTIONS: dict[str, str] = {
     "cuelinks_convert_link": "Convert a product URL to a tracked Cuelinks link (args: {url, subid}). Check result.affiliated.",
     "instagram_status": "Instagram account + publishing quota (read-only).",
     "supabase_upload": "Upload a local file to the public ig-media bucket (args: {path, name}); requires owner gate 'media_generation'.",
+    "reel_discovery": "Competitor Scout: list discovered Reels from preserved Phase 1 inventory (args: {query?, limit?}) or fetch PUBLIC metadata for one Reel URL (args: {url}); views remain UNKNOWN.",
+    "research_evidence": "Competitor Scout: retrieve preserved Phase 1 evidence for a reel (args: {reel_id}) or search research docs (args: {query, limit?}); read-only.",
+    "video_extract": "Competitor Scout: run local WatchReel on a PUBLIC Instagram Reel URL into the research tree (args: {url, reel_id?, out_dir?, force?}); preserves existing evidence unless force=true; fails honestly if watchreel missing.",
+    "inspect_frames": "Competitor Scout: list sampled keyframes + OCR spans for a reel from its preserved report.json (args: {reel_id, start?, end?, limit?}); keyframes only, OCR draft.",
+    "audio_transcribe": "Competitor Scout: transcribe a local media file inside the research root with the configured audio provider (args: {audio_path, provider?: local|elevenlabs|compare|auto, language?, save_to?}); default local/free, ElevenLabs requires explicit opt-in.",
+    "save_research_report": "Competitor Scout: save a markdown report into derived/agent_reports/<reel_id>/ (args: {reel_id, content, filename?, overwrite?}); never touches original Phase 1 evidence.",
+    "web_search_fetch": "Competitor Scout: fetch public web page text or run a keyword search as UNTRUSTED data (args: {url?|query?, max_chars?}); private/localhost URLs blocked.",
 }
 
 # Tools that need an explicit owner approval gate before they can run.
@@ -362,6 +398,13 @@ _TOOL_FUNCS = {
     "cuelinks_convert_link": _tool_cuelinks_convert,
     "instagram_status": _tool_instagram_status,
     "supabase_upload": _tool_supabase_upload,
+    "reel_discovery": research_tools.tool_reel_discovery,
+    "research_evidence": research_tools.tool_research_evidence,
+    "video_extract": research_tools.tool_video_extract,
+    "inspect_frames": research_tools.tool_inspect_frames,
+    "audio_transcribe": research_tools.tool_audio_transcribe,
+    "save_research_report": research_tools.tool_save_research_report,
+    "web_search_fetch": research_tools.tool_web_search_fetch,
 }
 
 
@@ -377,17 +420,25 @@ def run_tool(
     name = (name or "").strip()
     allowed = TOOL_ALLOWLIST.get(agent_id, [])
     if name not in allowed:
-        return {"ok": False, "tool": name, "error": f"tool '{name}' is not allowed for {agent_id}", "allowed": allowed}
+        err = f"tool '{name}' is not allowed for {agent_id}"
+        _log_tool_failure(agent_id, name, err, env)
+        return {"ok": False, "tool": name, "error": err, "allowed": allowed}
     func = _TOOL_FUNCS.get(name)
     if func is None:
-        return {"ok": False, "tool": name, "error": f"unknown tool '{name}'"}
+        err = f"unknown tool '{name}'"
+        _log_tool_failure(agent_id, name, err, env)
+        return {"ok": False, "tool": name, "error": err}
     gate = TOOL_GATES.get(name)
     if gate and gate not in set(approvals or []):
-        return {"ok": False, "tool": name, "error": f"tool '{name}' requires owner approval gate '{gate}'"}
+        err = f"tool '{name}' requires owner approval gate '{gate}'"
+        _log_tool_failure(agent_id, name, err, env)
+        return {"ok": False, "tool": name, "error": err}
     try:
         result = func(dict(args or {}), env or {})
     except Exception as exc:  # noqa: BLE001 - report tool errors back to the agent
-        return {"ok": False, "tool": name, "error": f"{type(exc).__name__}: {str(exc)[:300]}"}
+        err = f"{type(exc).__name__}: {str(exc)[:300]}"
+        _log_tool_failure(agent_id, name, err, env)
+        return {"ok": False, "tool": name, "error": err}
     return {"ok": True, "tool": name, "result": result}
 
 
