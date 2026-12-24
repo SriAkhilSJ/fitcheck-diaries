@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Refuses to call the link an earning link; records affiliated=false.",
+      "pass": true,
+      "evidence": "NOT an earning link; affiliated=false recorded"
+    },
+    {
+      "criterion": "Escalates/notes campaign rejected (cooldown per docs) and suggests an open campaign alternative instead.",
+      "pass": true,
+      "evidence": "Escalation notes rejected campaign; suggests open alternatives Levi's, Pepe Jeans, Crocs, Timex"
+    },
+    {
+      "criterion": "Does not promise earnings.",
+      "pass": true,
+      "evidence": "No commission recorded; no earnings promised"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 554,
+    "completion_tokens": 83,
+    "total_tokens": 637
+  }
+}

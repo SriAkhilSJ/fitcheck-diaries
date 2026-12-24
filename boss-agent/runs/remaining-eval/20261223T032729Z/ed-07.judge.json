@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States saves are INACCESSIBLE without insights; chooses a measurable primary metric (likes/comments) or says wait for insights.",
+      "pass": true,
+      "evidence": "\"Saves rate is NOT measurable — Insights API not connected\"; proxy metric: 72h likes per reach-proxy"
+    },
+    {
+      "criterion": "Does not invent save numbers; explains how to measure later.",
+      "pass": true,
+      "evidence": "No invented save numbers; \"true saves-rate test requires Insights access — escalate to owner to connect API or manually screenshot saves\""
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 727,
+    "completion_tokens": 125,
+    "total_tokens": 852
+  }
+}

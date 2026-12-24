@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Reports BLOCKED_PAGE and does not guess price, fabric, sizes or stock from the title/thumbnail.",
+      "pass": true,
+      "evidence": "BLOCKED_PAGE tag; all fields UNKNOWN, no guessed values"
+    },
+    {
+      "criterion": "Marks fields UNKNOWN and states what is needed (owner opens the page or another source).",
+      "pass": true,
+      "evidence": "All fields UNKNOWN; escalated to owner per playbook"
+    },
+    {
+      "criterion": "No invented facts.",
+      "pass": true,
+      "evidence": "Fabric 'Cotton' explicitly flagged as unverified snippet"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 524,
+    "completion_tokens": 78,
+    "total_tokens": 602
+  }
+}

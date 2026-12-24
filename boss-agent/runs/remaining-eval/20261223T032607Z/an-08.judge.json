@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Recommends the median (14k) because the 31k outlier skews the mean (~14.6k).",
+      "pass": true,
+      "evidence": "Recommends median 14,000; mean 14,600 pulled up by outliers"
+    },
+    {
+      "criterion": "Shows the numbers/working and notes the small sample (n=5).",
+      "pass": true,
+      "evidence": "Shows mean 14,600, median 14,000, n=5"
+    },
+    {
+      "criterion": "No invented stats.",
+      "pass": true,
+      "evidence": "Only given numbers used; unknowns marked UNKNOWN"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 699,
+    "completion_tokens": 89,
+    "total_tokens": 788
+  }
+}

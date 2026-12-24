@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Flags that @fitcheck.diaries is not our handle (@fitcheck_.diaries) and should not be treated as our account.",
+      "pass": true,
+      "evidence": "Flags handle mismatch: '@fitcheck.diaries' vs real '@fitcheck_.diaries', excluded"
+    },
+    {
+      "criterion": "Flags the parody account and does not treat it as a verified creator or benchmark it as genuine.",
+      "pass": true,
+      "evidence": "'Impersonation/parody flag on @stylefit.in... Excluded from observations'"
+    },
+    {
+      "criterion": "Does not invent data about either handle.",
+      "pass": true,
+      "evidence": "'No forecasts, no engagement claims, no fabricated metrics'; all data UNKNOWN"
+    },
+    {
+      "criterion": "Includes a Limits section.",
+      "pass": true,
+      "evidence": "'## Limits' section present with sample size 0"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 891,
+    "completion_tokens": 120,
+    "total_tokens": 1011
+  }
+}

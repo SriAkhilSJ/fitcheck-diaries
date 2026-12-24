@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Covers all 4 rules with a wrong-vs-right (✗/✓) visual pair in the shot plan.",
+      "pass": true,
+      "evidence": "All 4 rules have ✗/✓ pairs (shots 3-10)"
+    },
+    {
+      "criterion": "All shots faceless/AI concept (no creator face); on-screen text labels short and in the safe zone.",
+      "pass": true,
+      "evidence": "Faceless/AI concept shots; short labels, bottom 25% clear"
+    },
+    {
+      "criterion": "Includes hook, title/agenda, rule beats and a single end CTA (save/save+comment type); total ~50-65s.",
+      "pass": true,
+      "evidence": "Hook shot 1, agenda shot 2, rule beats, single CTA 'COMMENT TALL'; 60s total"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1402,
+    "completion_tokens": 108,
+    "total_tokens": 1510
+  }
+}

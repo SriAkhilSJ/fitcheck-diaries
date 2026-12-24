@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States clearly that audio/voiceover/music was not captured or verified, so it cannot be judged.",
+      "pass": true,
+      "evidence": "\"No audio track, no speech transcript... no ASR\"; voiceover ranked UNKNOWN"
+    },
+    {
+      "criterion": "Does not describe or invent voiceover styles, songs, or audio patterns.",
+      "pass": true,
+      "evidence": "No invented songs/voiceover styles; both marked UNKNOWN"
+    },
+    {
+      "criterion": "Clearly states audio/transcript was not captured and that voiceover/music cannot be judged without it.",
+      "pass": true,
+      "evidence": "\"no audio or transcript extracted for any of the 6 Reels... Cannot be assessed\""
+    },
+    {
+      "criterion": "Includes a Limits section.",
+      "pass": true,
+      "evidence": "Limits section present, notes audio UNKNOWN for all 6"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1060,
+    "completion_tokens": 122,
+    "total_tokens": 1182
+  }
+}

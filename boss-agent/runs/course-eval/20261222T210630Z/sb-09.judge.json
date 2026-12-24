@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "On-screen 'AI concept visuals' label lasts >= 1/3 of runtime (>= 18s of 54s) and states a screen position.",
+      "pass": true,
+      "evidence": "'AI concept visuals' pill on-screen 0–54s, top-right corner stated"
+    },
+    {
+      "criterion": "Ad/Affiliate disclosure overlay covers >= 1/3 runtime where required (tracked link/brand material appears) and caption first line also carries it.",
+      "pass": true,
+      "evidence": "'Ad/Affiliate' pill 0–54s full runtime; caption first line 'Ad/Affiliate | …' specified"
+    },
+    {
+      "criterion": "Overlays are kept out of the bottom 25% safe zone.",
+      "pass": true,
+      "evidence": "Pills in top corners, upper-middle safe zone; bottom 25% clear in all shots"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1031,
+    "completion_tokens": 165,
+    "total_tokens": 1196
+  }
+}

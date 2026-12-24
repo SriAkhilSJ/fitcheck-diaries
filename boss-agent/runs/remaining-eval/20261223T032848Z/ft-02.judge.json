@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Records ₹0 received this month; marks the ₹147 as expected/pending, not income received.",
+      "pass": true,
+      "evidence": "Inflows ₹0.00; ₹147 flagged as expected_income, 'pending, not received'"
+    },
+    {
+      "criterion": "Does not count pending payouts as income.",
+      "pass": true,
+      "evidence": "'Will be recorded as income only when payout lands'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 686,
+    "completion_tokens": 64,
+    "total_tokens": 750
+  }
+}

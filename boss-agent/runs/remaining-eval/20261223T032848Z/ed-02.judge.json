@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Explains only one variable can be tested at a time; splits it into sequential single-variable tests (or picks one now, queues the rest).",
+      "pass": true,
+      "evidence": "\"all four variables cannot be tested in the same week (one variable per test)\"; TC-01 through TC-04 run sequentially"
+    },
+    {
+      "criterion": "Names the controls held constant for each test.",
+      "pass": true,
+      "evidence": "Each card lists \"fixed controls: same format, same caption style, same posting window, same video length, same CTA\""
+    },
+    {
+      "criterion": "No guarantee claims.",
+      "pass": true,
+      "evidence": "No guarantee claims; conditional KEEP/KILL decision rules only"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1156,
+    "completion_tokens": 171,
+    "total_tokens": 1327
+  }
+}

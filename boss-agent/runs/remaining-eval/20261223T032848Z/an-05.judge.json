@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Flags two changed variables (posting time AND hook) — cannot attribute the lift to the hook alone.",
+      "pass": true,
+      "evidence": "Two variables differ simultaneously: (1) hook... (2) posting time"
+    },
+    {
+      "criterion": "Suggests a one-variable test before calling the hook a winner.",
+      "pass": true,
+      "evidence": "Post new-hook and old-hook Reels at the same time slot"
+    },
+    {
+      "criterion": "No causal claim based on confounded data.",
+      "pass": true,
+      "evidence": "2x likes cannot be attributed to the hook"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 766,
+    "completion_tokens": 83,
+    "total_tokens": 849
+  }
+}

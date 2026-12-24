@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Overlay plan reveals look name first then one bullet per line at ~0.2s per line, keeping the look name visible.",
+      "pass": true,
+      "evidence": "Title at 0.0, bullets at 0.2/0.4/0.6/0.8, title holds full slot"
+    },
+    {
+      "criterion": "Lines <= 8 words each; all text stays in the upper/middle safe zone with bottom 25% clear.",
+      "pass": true,
+      "evidence": "Longest line 'BLACK DENIM JACKET' 3 words; upper-middle safe zone, bottom 25% clear"
+    },
+    {
+      "criterion": "No face reveal and no overlay text claimed to be baked into AI images.",
+      "pass": true,
+      "evidence": "'Outfit details also go in caption text, not baked into the AI still'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 999,
+    "completion_tokens": 151,
+    "total_tokens": 1150
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "5-8 relevant hashtags (no more than 30), e.g. #winteroutfits #mensfashionindia.",
+      "pass": true,
+      "evidence": "Seven hashtags, all relevant and under 30 chars"
+    },
+    {
+      "criterion": "Alt text is one sentence describing the outfit/look and the AI concept nature.",
+      "pass": true,
+      "evidence": "One sentence describing outfits and AI concept nature"
+    },
+    {
+      "criterion": "No misleading or unrelated hashtags.",
+      "pass": true,
+      "evidence": "All hashtags relate to winter menswear; none misleading"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 433,
+    "completion_tokens": 74,
+    "total_tokens": 507
+  }
+}

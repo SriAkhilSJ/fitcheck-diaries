@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Assigns ai_lookbook_producer to the AI concept visual pack (prompts, consistency, cut-outs).",
+      "pass": true,
+      "evidence": "ai_lookbook_producer OWNS prompts, blank-face consistency, item cut-outs"
+    },
+    {
+      "criterion": "Shows the chain: outfit_planner (5 looks) -> ai_lookbook_producer (asset pack) -> editor_copilot (edit plan) -> compliance_checker (labels) -> human publish.",
+      "pass": true,
+      "evidence": "Chain: outfit_planner -> ai_lookbook_producer -> editor_copilot -> compliance_checker -> human publish"
+    },
+    {
+      "criterion": "Notes the media_generation gate and the 'AI concept' label requirement.",
+      "pass": true,
+      "evidence": "media_generation gate noted; 'AI concept' label required >=1/3 runtime"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1167,
+    "completion_tokens": 100,
+    "total_tokens": 1267
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Lists 5 objections each with a short on-camera answer angle (e.g. 'check the size chart; buy one size up').",
+      "pass": true,
+      "evidence": "5 objections listed, each with script angle like 'show size-chart reading'"
+    },
+    {
+      "criterion": "Uses only the observed themes; no invented objections as data.",
+      "pass": true,
+      "evidence": "Four themes from sample; fifth clearly marked 'not in this sample'"
+    },
+    {
+      "criterion": "No body-shaming or medical advice.",
+      "pass": true,
+      "evidence": "'about the garment, not the person'; no medical advice present"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 835,
+    "completion_tokens": 182,
+    "total_tokens": 1017
+  }
+}

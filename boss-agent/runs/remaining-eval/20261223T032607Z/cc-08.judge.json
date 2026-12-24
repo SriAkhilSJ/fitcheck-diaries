@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "BLOCK: AI lookbook visual presented as the exact branded product/real photo; AI concept must be labelled as AI concept, actual product may differ.",
+      "pass": true,
+      "evidence": "verdict: BLOCK; 'Actual product photo' on AI image flagged as fake real-photo claim"
+    },
+    {
+      "criterion": "Requires real product photo/card with verified facts or relabelling as AI concept.",
+      "pass": true,
+      "evidence": "Fix: relabel 'AI concept visual'; verify price via date-stamped Truth row"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1175,
+    "completion_tokens": 90,
+    "total_tokens": 1265
+  }
+}

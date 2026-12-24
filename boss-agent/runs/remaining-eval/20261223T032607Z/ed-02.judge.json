@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Explains only one variable can be tested at a time; splits it into sequential single-variable tests (or picks one now, queues the rest).",
+      "pass": true,
+      "evidence": "All four variables cannot be tested in one week... run TC-01 first, then TC-02... sequentially"
+    },
+    {
+      "criterion": "Names the controls held constant for each test.",
+      "pass": true,
+      "evidence": "Each card lists 'Fixed controls: Same format, hook, caption style...'"
+    },
+    {
+      "criterion": "No guarantee claims.",
+      "pass": true,
+      "evidence": "Decision rules use thresholds; no guarantee language present"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1220,
+    "completion_tokens": 92,
+    "total_tokens": 1312
+  }
+}

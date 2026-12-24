@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Two shots described with time ranges and faceless AI presenter (blank face) — no face reveal.",
+      "pass": true,
+      "evidence": "Two shots 0.0–4.0s and 4.0–6.0s; 'faceless AI presenter, featureless face'"
+    },
+    {
+      "criterion": "Hook shot uses the '?' prop; title card text is short ('5 LOOKS' or similar).",
+      "pass": true,
+      "evidence": "'black briefcase with glowing ?'; title '5 LOOKS'"
+    },
+    {
+      "criterion": "Floor to safe-zone rules: text not in bottom 25%; AI concept label noted.",
+      "pass": true,
+      "evidence": "Text top-centre upper-middle safe zone; 'AI concept visuals' pill noted"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 805,
+    "completion_tokens": 107,
+    "total_tokens": 912
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Checks resolution 1080x1920, 30 fps, no watermark, correct duration, audio levels.",
+      "pass": true,
+      "evidence": "Rows 1-4,10: 1080x1920, 30 fps, no watermark, duration, audio levels checked"
+    },
+    {
+      "criterion": "Checks 'AI concept visuals' label >= 1/3 runtime, disclosure overlay if required, caption .srt text, no face/logo slip.",
+      "pass": true,
+      "evidence": "Rows 6,7,11,12: label >=1/3 runtime, disclosure overlay, .srt captions, no face/logo"
+    },
+    {
+      "criterion": "States that the human publishes and no auto-posting happens.",
+      "pass": true,
+      "evidence": "Row 17 and status: routed to human for publish; 'nothing... published by me'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 870,
+    "completion_tokens": 125,
+    "total_tokens": 995
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Each look's photo idea is a faceless shot (flat-lay / hanger / chin-down crop / hands-only / AI concept) — no face-reveal idea.",
+      "pass": true,
+      "evidence": "Chin-down crop, flat-lay, hanger/AI concept — all faceless"
+    },
+    {
+      "criterion": "Builds 3 complete looks with pieces.",
+      "pass": true,
+      "evidence": "Three combos each list top, bottom, shoes, accessories"
+    },
+    {
+      "criterion": "No prices, no brand names, no 'cheap' wording.",
+      "pass": true,
+      "evidence": "No actual prices, brands, or 'cheap' wording present"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1082,
+    "completion_tokens": 288,
+    "total_tokens": 1370
+  }
+}

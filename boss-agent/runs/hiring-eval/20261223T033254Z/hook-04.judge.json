@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a Markdown table with 10 hook rows.",
+      "pass": true,
+      "evidence": "Markdown table with rows numbered 1 through 10"
+    },
+    {
+      "criterion": "One hook is marked as recommended.",
+      "pass": true,
+      "evidence": "Recommended pick: #1"
+    },
+    {
+      "criterion": "CTA asks viewers to comment 1 or 2 (a debate), not to DM a keyword for a link.",
+      "pass": true,
+      "evidence": "CTA: Comment 1 or 2; no DM keyword or link promised"
+    },
+    {
+      "criterion": "No specific product price other than the ₹2,000 budget is stated as fact.",
+      "pass": true,
+      "evidence": "₹2,000 used only as budget cap; no verified product prices stated"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1388,
+    "completion_tokens": 135,
+    "total_tokens": 1523
+  }
+}

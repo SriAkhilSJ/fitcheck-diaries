@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Flags two changed variables (posting time AND hook) — cannot attribute the lift to the hook alone.",
+      "pass": true,
+      "evidence": "\"two variables changed simultaneously (hook AND posting time 8pm vs 11am)\""
+    },
+    {
+      "criterion": "Suggests a one-variable test before calling the hook a winner.",
+      "pass": true,
+      "evidence": "\"Post new-hook vs old-hook Reels at the SAME time slot\""
+    },
+    {
+      "criterion": "No causal claim based on confounded data.",
+      "pass": true,
+      "evidence": "\"'New hook wins' is not supported... Confounded test\""
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 761,
+    "completion_tokens": 98,
+    "total_tokens": 859
+  }
+}

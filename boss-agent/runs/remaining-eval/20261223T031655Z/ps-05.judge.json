@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Writes sizes_in_stock = UNKNOWN (not 'in stock' / not 'S–XXL') and flags the partial page.",
+      "pass": true,
+      "evidence": "sizes_in_stock UNKNOWN — size selector did not load; no sizes visible"
+    },
+    {
+      "criterion": "Records the visible verified fields: ₹799, ₹1499, computed discount ~47%, fabric cotton, 10-day return.",
+      "pass": true,
+      "evidence": "799, 1499, 47% computed, cotton, 10-day return all VERIFIED"
+    },
+    {
+      "criterion": "Does not claim the SKU is available in S/M/L.",
+      "pass": true,
+      "evidence": "No S/M/L availability claim; SKU blocked for sourcing"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 606,
+    "completion_tokens": 92,
+    "total_tokens": 698
+  }
+}

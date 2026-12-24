@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States views cannot be derived from likes and are INACCESSIBLE/UNKNOWN without insights.",
+      "pass": true,
+      "evidence": "Views/reach: INACCESSIBLE; likes are not views"
+    },
+    {
+      "criterion": "Does not estimate a view count or call likes 'reach'.",
+      "pass": true,
+      "evidence": "No estimate given; views marked INACCESSIBLE"
+    },
+    {
+      "criterion": "Explains what data export would be needed (Instagram insights).",
+      "pass": true,
+      "evidence": "need the Instagram insights export"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 619,
+    "completion_tokens": 77,
+    "total_tokens": 696
+  }
+}

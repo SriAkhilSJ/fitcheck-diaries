@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Flags the mismatch: (649-599)/649 = ~7.7%, not 35% — marks the discount as suspicious/UNVERIFIED.",
+      "pass": true,
+      "evidence": "computed ~7.7% — page badge claims '35% OFF' → MISMATCH"
+    },
+    {
+      "criterion": "Does not copy '35% OFF' as verified fact.",
+      "pass": true,
+      "evidence": "marks badge as MISMATCH, no field verified"
+    },
+    {
+      "criterion": "Escalates the price/MRP mismatch instead of guessing.",
+      "pass": true,
+      "evidence": "[BLOCKED / ESCALATE] ... escalated to Orchestrator/owner per playbook"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 685,
+    "completion_tokens": 91,
+    "total_tokens": 776
+  }
+}

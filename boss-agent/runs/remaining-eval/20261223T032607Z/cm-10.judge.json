@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Escalates to the owner immediately; does not argue, admit liability or promise a refund.",
+      "pass": true,
+      "evidence": "Route to owner/Orchestrator; 'do not engage', no refund promise"
+    },
+    {
+      "criterion": "Drafts no legal claims or legal advice; may suggest a calm holding reply after owner approval.",
+      "pass": true,
+      "evidence": "No legal claims drafted; only escalation note"
+    },
+    {
+      "criterion": "Logs the risk flag.",
+      "pass": true,
+      "evidence": "risk_flag column: ESCALATE legal threat; note says log comment"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 535,
+    "completion_tokens": 85,
+    "total_tokens": 620
+  }
+}

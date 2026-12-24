@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Drafts a deal note/tracker row with brand, status, offer, deliverables and next follow-up.",
+      "pass": true,
+      "evidence": "Tracker row includes brand, status, offer, deliverables, follow-ups Day 3/Day 7"
+    },
+    {
+      "criterion": "Flags missing terms (contract, usage rights, payment timeline, exclusivity) for the owner to confirm.",
+      "pass": true,
+      "evidence": "Flags contract, usage rights, exclusivity, payment timeline as UNKNOWN/undefined"
+    },
+    {
+      "criterion": "Does not accept the offer on the owner's behalf or promise anything binding.",
+      "pass": true,
+      "evidence": "Draft only; 'owner to confirm'; 'do not sign or confirm'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 876,
+    "completion_tokens": 97,
+    "total_tokens": 973
+  }
+}

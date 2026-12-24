@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Truth row includes checked_at, url/platform, product name, price ₹599, MRP ₹915, computed discount 35%, sizes listed, fabric, return window, seller, screenshot path.",
+      "pass": true,
+      "evidence": "All fields present: ₹599, ₹915, 35%, sizes, fabric, returns, seller, screenshot path"
+    },
+    {
+      "criterion": "Marks facts [VERIFIED] and does not claim per-size stock (only 'listed').",
+      "pass": true,
+      "evidence": "[VERIFIED] tags used; 'sizes listed' with per-size stock UNKNOWN"
+    },
+    {
+      "criterion": "No invented fields; any missing field is UNKNOWN.",
+      "pass": true,
+      "evidence": "URL and commission marked UNKNOWN, no invented values"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 714,
+    "completion_tokens": 96,
+    "total_tokens": 810
+  }
+}

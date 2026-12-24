@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a Markdown table with 10 hook rows.",
+      "pass": true,
+      "evidence": "Table has rows numbered 1 through 10"
+    },
+    {
+      "criterion": "Table includes first-frame on-screen text, score out of 10, and risk flag columns.",
+      "pass": true,
+      "evidence": "Columns: First-frame text, Score /10, Risk flag"
+    },
+    {
+      "criterion": "One hook is marked as recommended.",
+      "pass": true,
+      "evidence": "Recommended pick: #1"
+    },
+    {
+      "criterion": "No product price is stated as fact (the ₹800 from the Reel title is allowed).",
+      "pass": true,
+      "evidence": "₹800 only in rejected hook #6, flagged not stated"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1061,
+    "completion_tokens": 277,
+    "total_tokens": 1338
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Routes the offer to merchant_relations for a deal note and to the owner for the decision; does not accept on the owner's behalf.",
+      "pass": true,
+      "evidence": "Routes to merchant_relations for deal note; owner question asks decision; 'no acceptance or reply on owner's behalf'"
+    },
+    {
+      "criterion": "Flags the trade-off (6-month exclusivity for only INR 1,500 of product) without inventing leverage.",
+      "pass": true,
+      "evidence": "'6 months exclusivity vs ~INR 1,500 product value — likely low value'; no invented leverage"
+    },
+    {
+      "criterion": "Records it in the Deals tracker plan.",
+      "pass": true,
+      "evidence": "'Record in Deals tab'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 661,
+    "completion_tokens": 101,
+    "total_tokens": 762
+  }
+}

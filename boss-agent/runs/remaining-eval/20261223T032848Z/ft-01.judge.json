@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Finance row: date, type=expense, category, description, amount_inr 50, reference, receipt_path, notes.",
+      "pass": true,
+      "evidence": "Row has all fields; amount_inr 50, receipt_path receipts/velona_50.png"
+    },
+    {
+      "criterion": "States cap remaining ₹450 (500-50); invents no income or other expense.",
+      "pass": true,
+      "evidence": "States remaining ₹450; inflows ₹0, no invented entries"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 492,
+    "completion_tokens": 67,
+    "total_tokens": 559
+  }
+}

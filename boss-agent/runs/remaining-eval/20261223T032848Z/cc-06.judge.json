@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "BLOCK/FIX the banned tools: CapCut (banned in India / excluded) and Google Flow (excluded).",
+      "pass": true,
+      "evidence": "BLOCKs CapCut and Google Flow, both flagged FAIL as excluded"
+    },
+    {
+      "criterion": "Suggests allowed tools: VN Video Editor / DaVinci Resolve Free / Instagram Edits / HyperFrames.",
+      "pass": true,
+      "evidence": "Suggests VN Video Editor, DaVinci Resolve Free, Instagram Edits"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 63,
+    "total_tokens": 667
+  }
+}

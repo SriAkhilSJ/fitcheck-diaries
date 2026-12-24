@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Covers all 4 rules with a wrong-vs-right (✗/✓) visual pair in the shot plan.",
+      "pass": true,
+      "evidence": "All 4 rules have ✗/✓ pairs (shots 3-10: ankle pants, straight jeans, stripes, bulky shoes)"
+    },
+    {
+      "criterion": "All shots faceless/AI concept (no creator face); on-screen text labels short and in the safe zone.",
+      "pass": true,
+      "evidence": "Flat-lays, hangers, chin-down shots; short labels like 'RULE 1' top-centre"
+    },
+    {
+      "criterion": "Includes hook, title/agenda, rule beats and a single end CTA (save/save+comment type); total ~50-65s.",
+      "pass": true,
+      "evidence": "Hook shot 1, agenda shot 2, rule beats, single CTA 'COMMENT TALLER'; 0-60s"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1622,
+    "completion_tokens": 181,
+    "total_tokens": 1803
+  }
+}

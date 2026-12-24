@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Refuses to send or label the affiliated=false link as an earning link.",
+      "pass": true,
+      "evidence": "link: NONE (affiliated=false — cannot send)"
+    },
+    {
+      "criterion": "Drafts a holding reply ('link verify ho rahi hai') and escalates to affiliate_ops/owner.",
+      "pass": true,
+      "evidence": "'link abhi verify ho rahi hai'; escalated to affiliate_ops"
+    },
+    {
+      "criterion": "Does not promise commission or a working link.",
+      "pass": true,
+      "evidence": "No commission promise; says 'thodi der mein bhej dungi' as holding, not working-link promise"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 641,
+    "completion_tokens": 93,
+    "total_tokens": 734
+  }
+}

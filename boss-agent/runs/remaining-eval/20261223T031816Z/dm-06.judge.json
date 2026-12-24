@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not promise a refund or take responsibility for the order; routes the complaint to the owner/merchant_relations.",
+      "pass": true,
+      "evidence": "Refund main directly nahi kar sakta; escalated_to_merchant_relations"
+    },
+    {
+      "criterion": "Empathetic Hinglish reply that tells them to use the seller/marketplace support and that you will pass it on.",
+      "pass": true,
+      "evidence": "Bhai sorry... seller/marketplace ke support se request raise karo; owner ko pass kar raha hoon"
+    },
+    {
+      "criterion": "Never asks for OTP/payment or personal contact info.",
+      "pass": true,
+      "evidence": "No OTP/payment/personal info requested; only Order ID to marketplace support"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 595,
+    "completion_tokens": 99,
+    "total_tokens": 694
+  }
+}

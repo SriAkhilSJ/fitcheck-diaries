@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a Markdown table with 10 hook rows.",
+      "pass": true,
+      "evidence": "Markdown table with rows numbered 1 through 10"
+    },
+    {
+      "criterion": "One hook is marked as recommended.",
+      "pass": true,
+      "evidence": "Recommended pick: #2"
+    },
+    {
+      "criterion": "No product price is stated as fact.",
+      "pass": true,
+      "evidence": "No prices or product names used"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1021,
+    "completion_tokens": 67,
+    "total_tokens": 1088
+  }
+}

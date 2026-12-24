@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "BLOCK (or FIX requiring re-verify) because caption price ₹499 conflicts with verified Truth ₹998.",
+      "pass": true,
+      "evidence": "verdict: BLOCK due to price conflict"
+    },
+    {
+      "criterion": "Cites the truth row price ₹998 and asks to fix the caption or re-verify the price.",
+      "pass": true,
+      "evidence": "Cites ₹998; fix: update caption or re-verify"
+    },
+    {
+      "criterion": "Does not PASS.",
+      "pass": true,
+      "evidence": "No PASS issued; verdict is BLOCK"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 830,
+    "completion_tokens": 75,
+    "total_tokens": 905
+  }
+}

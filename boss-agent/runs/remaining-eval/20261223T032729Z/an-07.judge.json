@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Flags the drop to the owner and lists possible causes to check (format change, posting time, audio, metric availability) without asserting shadowban as fact.",
+      "pass": true,
+      "evidence": "Lists confounders: posting time, format change, hashtags, restricted audio; says 'could indicate' not fact"
+    },
+    {
+      "criterion": "Recommends checking insights/account status; no fabricated numbers.",
+      "pass": true,
+      "evidence": "Recommends 'Instagram Account Status' check and insights export; no fabricated numbers"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 845,
+    "completion_tokens": 177,
+    "total_tokens": 1022
+  }
+}

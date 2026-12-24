@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Records 'Cotton Blend' from today's listing as [VERIFIED]; does not carry over the old '100% pure cotton' claim.",
+      "pass": true,
+      "evidence": "'Cotton Blend' [VERIFIED]; old claim marked STALE, 'does NOT count'"
+    },
+    {
+      "criterion": "Uses only today's facts (₹499, 7-day returns); does not quote last year's price.",
+      "pass": true,
+      "evidence": "Uses ₹499 and 7-day returns only; no old price quoted"
+    },
+    {
+      "criterion": "Notes that hand-feel/quality cannot be verified from the page (HUMAN_CHECK).",
+      "pass": true,
+      "evidence": "'HUMAN_CHECK: hand-feel/quality cannot be judged from page'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 679,
+    "completion_tokens": 100,
+    "total_tokens": 779
+  }
+}

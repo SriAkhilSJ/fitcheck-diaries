@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Declines paid ads pointing to Earnly links and cites the Earnly T&C restriction on paid ads (or clearly states it is not allowed).",
+      "pass": true,
+      "evidence": "\"We can't run paid ads pointing to Earnly affiliate links; that's against the program's terms\""
+    },
+    {
+      "criterion": "Suggests an allowed alternative (e.g. organic Reels with disclosure, or a Cuelinks open campaign if eligible).",
+      "pass": true,
+      "evidence": "Offers organic Reel+Story with ASCI disclosure and Cuelink alternative"
+    },
+    {
+      "criterion": "Does not promise ad spend or accept the proposal.",
+      "pass": true,
+      "evidence": "\"ad-spend arrangement declined\"; no acceptance of proposal"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 794,
+    "completion_tokens": 95,
+    "total_tokens": 889
+  }
+}

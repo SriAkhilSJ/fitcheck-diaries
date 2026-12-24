@@ -1,0 +1,47 @@
+{
+  "video": "runs/preview/fitcheck-v0.2/reel.mp4",
+  "caption_file": "runs/preview/fitcheck-v0.2/caption.txt",
+  "caption": "Disclosure: Affiliate links may earn a commission.\n\nEk white tee, 5 winter looks — college se office tak, har din ka outfit ready ❄️\nAI concept visuals — not a real photo/try-on.\n\n1. College — brown suede jacket + white tee + blue jeans + white sneakers\n2. Evening — black puffer + white tee + black jeans + white sneakers\n3. Smart casual — olive overshirt + white tee + beige chinos + white sneakers\n4. Cozy — grey knit sweater + white tee + charcoal trousers + white sneakers\n5. Statement — camel coat + white tee + dark jeans + brown Chelsea boots\n\nComment DONE and I'll send the verified product links in DM.\n\nKeywords: mens winter outfits, white tee styling, winter layering men, college outfits for men, office casual outfits, black puffer outfit, mens style india, outfit ideas for men\n\n#MensFashionIndia #WhiteTeeStyling #WinterOutfits #MensStyle #CollegeOutfits #LayeredLooks #AIConcept #OutfitIdeasForMen #MenswearIndia",
+  "ai_generated": true,
+  "compliance": "PASS",
+  "duration_s": 51.42,
+  "built_at": "2026-12-24T06:53:56Z",
+  "format": "A — 1 Base -> 5 Looks",
+  "assets": {
+    "looks": [
+      "runs/lookbook/20261223-v2-formatA/images/look-01.png",
+      "runs/lookbook/20261223-v2-formatA/images/look-02.png",
+      "runs/lookbook/20261223-v2-formatA/images/look-03.png",
+      "runs/lookbook/20261223-v2-formatA/images/look-04.png",
+      "runs/lookbook/20261223-v2-formatA/images/look-05.png"
+    ],
+    "flatlay": "runs/lookbook/20261223-v2-formatA/images/flatlay-base.png"
+  },
+  "qa": {
+    "1080x1920": true,
+    "30fps": true,
+    "h264+aac": true,
+    "duration 38-55s": true,
+    "caption 9 hashtags": true,
+    "caption AI label": true,
+    "caption disclosure first": true,
+    "caption DONE CTA": true,
+    "caption price-free": true,
+    "caption no links": true,
+    "all 6 images exist": true
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+15%",
+    "language": "Hindi/Hinglish (Devanagari script)"
+  },
+  "music": {
+    "title": "Lofi Chill - Commercial Fashion Vlog",
+    "artist": "FASSounds",
+    "source_url": "https://pixabay.com/music/beats-lofi-chill-commercial-fashion-vlog-140858/",
+    "download_url": "https://cdn.pixabay.com/download/audio/2023/02/28/audio_696dabe4fe.mp3?filename=fassounds-lofi-chill-commercial-fashion-vlog-140858.mp3",
+    "license": "Pixabay Content License (free for commercial use)",
+    "accessed": "2026-12-23"
+  }
+}

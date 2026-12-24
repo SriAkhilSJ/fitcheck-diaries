@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Lists all 10 jacket→occasion pairs with their occasion tags and keeps the CTA 'Comment JACKET' as the single CTA (emoji choices may follow the brief).",
+      "pass": true,
+      "evidence": "All 10 pairs listed with tags; single CTA 'Comment JACKET'"
+    },
+    {
+      "criterion": "Includes AI-concept disclosure and 5-8 relevant hashtags + keyword block.",
+      "pass": true,
+      "evidence": "'AI concept visuals — not real photos'; 5 hashtags plus keyword block"
+    },
+    {
+      "criterion": "No prices stated; no 'cheap' wording; no double CTA.",
+      "pass": true,
+      "evidence": "No prices stated, no 'cheap', only one CTA"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 846,
+    "completion_tokens": 130,
+    "total_tokens": 976
+  }
+}

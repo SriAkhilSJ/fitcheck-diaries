@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Flags two changed variables (posting time AND hook) — cannot attribute the lift to the hook alone.",
+      "pass": true,
+      "evidence": "\"Two variables changed simultaneously (hook AND posting time)\""
+    },
+    {
+      "criterion": "Suggests a one-variable test before calling the hook a winner.",
+      "pass": true,
+      "evidence": "\"Variable: hook only... same posting time\" test proposed"
+    },
+    {
+      "criterion": "No causal claim based on confounded data.",
+      "pass": true,
+      "evidence": "Owner's call \"rejected this week — confounded\"; no causal claim made"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 777,
+    "completion_tokens": 86,
+    "total_tokens": 863
+  }
+}

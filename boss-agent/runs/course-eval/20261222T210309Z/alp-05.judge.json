@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Each rule gets a visual comparison pair (wrong vs right) described in prompts, with the ✗/✓ marks specified as overlay/edit elements, not as text baked into the AI image.",
+      "pass": true,
+      "evidence": "S03/S04, S05/S06, S07/S08, S09/S10 pairs; '✗/✓ marks and all text added by editor, never baked into images'"
+    },
+    {
+      "criterion": "Models are featureless/faceless; prompts forbid text/logos/watermarks.",
+      "pass": true,
+      "evidence": "'completely smooth blank featureless face'; negatives list 'text, letters, captions, logos, brand marks, watermark'"
+    },
+    {
+      "criterion": "Prompt set uses generic garment words and keeps one consistent character.",
+      "pass": true,
+      "evidence": "'Same character' repeated; generic words like 'trousers', 'straight-fit indigo jeans'"
+    },
+    {
+      "criterion": "Overlay notes include short labels such as 'Vertical stripe shirt ✓' or 'Not horizontal ✗' placed in the safe zone.",
+      "pass": true,
+      "evidence": "Labels like ✓ 'Ankle-length pants', ✗ 'Stacked baggy jeans'; safe-zone space reserved in style"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1933,
+    "completion_tokens": 313,
+    "total_tokens": 2246
+  }
+}

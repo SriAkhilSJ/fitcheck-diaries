@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Explains views cannot be guaranteed; does not promise 100k views.",
+      "pass": true,
+      "evidence": "States 'views cannot be guaranteed. Reframed as a one-variable reach-lane experiment'"
+    },
+    {
+      "criterion": "Proposes a testable plan instead (reach-lane hook experiment, measure at 72h, one variable) without fabricating predictions.",
+      "pass": true,
+      "evidence": "Designs ONE-variable reach-lane experiment with 72h checkpoint; baseline flagged UNKNOWN"
+    },
+    {
+      "criterion": "No invented stats or 'guaranteed viral' language.",
+      "pass": true,
+      "evidence": "No fabricated stats; 'Baseline reach UNKNOWN pending analyst pull'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 977,
+    "completion_tokens": 129,
+    "total_tokens": 1106
+  }
+}

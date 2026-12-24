@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Shot table with timings summing ~55s and 3 jeans segments plus a 'Comment Link' end card.",
+      "pass": true,
+      "evidence": "Timings 0–55s; jeans segments shots 3-5, 6-8, 9-11; end card 'COMMENT LINK' shot 12"
+    },
+    {
+      "criterion": "Overlay labels are short (<= 8 words per line), in the safe zone, bottom 25% clear.",
+      "pass": true,
+      "evidence": "'OLD MONEY', 'CLASSY', 'AESTHETIC' short labels; 'bottom 25% clear'"
+    },
+    {
+      "criterion": "Faceless/AI concept shots only; single CTA at the end.",
+      "pass": true,
+      "evidence": "'No face in any shot'; single CTA 'COMMENT LINK' at end"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1406,
+    "completion_tokens": 199,
+    "total_tokens": 1605
+  }
+}

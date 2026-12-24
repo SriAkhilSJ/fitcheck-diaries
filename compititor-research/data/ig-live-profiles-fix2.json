@@ -1,0 +1,957 @@
+{
+ "streetmuse787": {
+  "handle": "streetmuse787",
+  "profile_url": "https://www.instagram.com/streetmuse787/",
+  "fetched_at_utc": "2026-12-22T03:06:17+00:00",
+  "http_status": 200,
+  "final_url": "https://www.instagram.com/streetmuse787/",
+  "page_title": "Profile isn't available • Instagram",
+  "status": "no_public_data",
+  "body_snippet": "Log in\nProfile isn't available\nThe link may be broken, or the profile may have been removed.\nSign up for Instagram\nBy continuing, you agree to Instagram's Terms of Use and Privacy Policy."
+ },
+ "danielkowalczyk_": {
+  "handle": "danielkowalczyk_",
+  "profile_url": "https://www.instagram.com/danielkowalczyk_/",
+  "fetched_at_utc": "2026-12-22T03:06:23+00:00",
+  "http_status": 200,
+  "final_url": "https://www.instagram.com/danielkowalczyk_/",
+  "page_title": "Daniel Kowalczyk (@danielkowalczyk_) • Instagram photos and videos",
+  "status": "ok",
+  "profile": {
+   "username": "danielkowalczyk_",
+   "full_name": "Daniel Kowalczyk",
+   "is_verified": true,
+   "is_private": false,
+   "follower_count": 84946,
+   "following_count": 65,
+   "biography": "Virtual Lifestyle & Menswear\nManaged by : @heptagon_designs",
+   "bio_links": [],
+   "profile_pic_url": "https://scontent-blr1-2.cdninstagram.com/v/t51.82787-19/645728982_17870193783561344_3754635731404642574_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=GNYKfSaAXIm42Hw-AA7ZXAdOJRs0bmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGl",
+   "recent_media": [
+    {
+     "code": "Dg-_k1bCDFn",
+     "pk": "4052956322873225575",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Daniel Kowalczyk on December 15, 2026. May be an image of text.",
+     "date": "2026-12-15",
+     "caption": "👁️👁️"
+    },
+    {
+     "code": "Dg3UvmQxCqg",
+     "pk": "4050797621672159904",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Daniel Kowalczyk on December 12, 2026. May be an image of wingtip shoes, scale, turtleneck, wool and text.",
+     "date": "2026-12-12",
+     "caption": "Keep it simple. Which look wins?"
+    },
+    {
+     "code": "Dgnqqcjkm_N",
+     "pk": "4046390425048739789",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Daniel Kowalczyk on December 06, 2026.",
+     "date": "2026-12-06",
+     "caption": "Weekly recap 🫱🏼‍🫲🏽"
+    },
+    {
+     "code": "DgfpkzyMbTP",
+     "pk": "4044133839813063887",
+     "product_type": "feed",
+     "media_type": 1,
+     "accessibility_caption": "Photo by Daniel Kowalczyk on December 03, 2026. May be an image of one or more people, beard, beach, ocean, twilight and text.",
+     "date": "2026-12-03",
+     "caption": "Archive"
+    },
+    {
+     "code": "Dgc0_mZDbfI",
+     "pk": "4043339634439993288",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Daniel Kowalczyk on December 02, 2026. May be an image of text.",
+     "date": "2026-12-02",
+     "caption": "Portrait 📸"
+    },
+    {
+     "code": "DgaWDPXDadk",
+     "pk": "4042640595193014116",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Daniel Kowalczyk on December 01, 2026.",
+     "date": "2026-12-01",
+     "caption": "Mood of the day 🤵🏼"
+    },
+    {
+     "code": "DgDqP8sEXJN",
+     "pk": "4036255504963564109",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Daniel Kowalczyk on November 22, 2026.",
+     "date": "2026-11-22",
+     "caption": "Play it cool @ralphlauren"
+    },
+    {
+     "code": "Df7w0ikCL1h",
+     "pk": "4034032607997508961",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Daniel Kowalczyk on November 19, 2026.",
+     "date": "2026-11-19",
+     "caption": "🫱🏼‍🫲🏽"
+    },
+    {
+     "code": "DfpylorkSVR",
+     "pk": "4028973830286419281",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Daniel Kowalczyk on November 12, 2026.",
+     "date": "2026-11-12",
+     "caption": "Casual"
+    },
+    {
+     "code": "DfnbkKzEe-k",
+     "pk": "4028309624457392036",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Daniel Kowalczyk on November 11, 2026. May be an image of text.",
+     "date": "2026-11-11",
+     "caption": "🫶🏻"
+    },
+    {
+     "code": "DfacZ0Wkd-s",
+     "pk": "4024654136511422380",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Daniel Kowalczyk on November 06, 2026.",
+     "date": "2026-11-06",
+     "caption": "🫶🏻🫶🏻"
+    },
+    {
+     "code": "DfWXIlZDhmt",
+     "pk": "4023505062076488109",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Daniel Kowalczyk on November 04, 2026.",
+     "date": "2026-11-04",
+     "caption": "Autumn has its own charm 🍂 \n\n#autumnvibes🍁 #autumn #warszawa"
+    }
+   ],
+   "recent_media_count": 12
+  }
+ },
+ "donhong._": {
+  "handle": "donhong._",
+  "profile_url": "https://www.instagram.com/donhong._/",
+  "fetched_at_utc": "2026-12-22T03:06:29+00:00",
+  "http_status": 200,
+  "final_url": "https://www.instagram.com/donhong._/",
+  "page_title": "Don Hong (@donhong._) • Instagram photos and videos",
+  "status": "ok",
+  "profile": {
+   "username": "donhong._",
+   "full_name": "Don Hong",
+   "is_verified": true,
+   "is_private": false,
+   "follower_count": 236452,
+   "following_count": 598,
+   "biography": "Virtual Creator 🇭🇰🇯🇵 ENFJ\nTrying to do something cool. One of a kind\n📩Collab: donhong@domohk.com",
+   "bio_links": [],
+   "profile_pic_url": "https://scontent-blr1-2.cdninstagram.com/v/t51.82787-19/572689880_17874345045440725_1083440517725094316_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=GNiNIiLVuAZDn4A-AKwBRRppJwkPbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGl",
+   "recent_media": [
+    {
+     "code": "DSNKYe4ErQE",
+     "pk": "3786728524574012420",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Don Hong on December 13, 2025.",
+     "date": "2025-12-13",
+     "caption": "Ears on. Smiles ready. Merry Disney Christmas 🎄\n聖誕限定：Judy & Nick… & Judy 😂\n\n#Zootopia #DisneyChristmas #DisneySea #DonVibe"
+    },
+    {
+     "code": "DhAv0Zkyr1_",
+     "pk": "4053449973693070719",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Don Hong on December 16, 2026. May be pop art of eyeglasses, cigarette and text.",
+     "date": "2026-12-16",
+     "caption": "Got lost again. Ended up on your feed. 💚\nまた迷った。気づいたら君のところにいた。\n\n#DonInCharacter #RoronoaZoro #ロロノアゾロ #索隆 #ONEPIECE"
+    },
+    {
+     "code": "DhAnU-NyUPx",
+     "pk": "4053412629640201201",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Don Hong on December 16, 2026. May be an image of bolo tie and text.",
+     "date": "2026-12-16",
+     "caption": "All I want for Christmas is… a photo with you 📸\n\n🧥JCAESAR STUDIO\n👕ZARA\n👖TAR LABORATORY"
+    },
+    {
+     "code": "Dg49UXjyI-6",
+     "pk": "4051257545342881722",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Don Hong on December 13, 2026. May be an image of one or more people, poster and text.",
+     "date": "2026-12-13",
+     "caption": "《Your Pain On Me 痛楚交換》EP.15\nなんか最近、あいつがそばにいるのに慣れてきた気がする。\nWeird… I think I‘m getting used to having him around.\n奇怪，最近好像越來越習慣有他在了"
+    },
+    {
+     "code": "DguugNFkgdk",
+     "pk": "4048377638267520868",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Don Hong on December 09, 2026. May be an image of text.",
+     "date": "2026-12-09",
+     "caption": "Serving Christmas spirit.🏐\n球場沒有聖誕樹 只好自己當一棵🎄🤣"
+    },
+    {
+     "code": "DgnCtP5y3fq",
+     "pk": "4046214695760918506",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Don Hong on December 06, 2026. May be an image of one or more people, hair, bolo tie and text.",
+     "date": "2026-12-06",
+     "caption": "📸🇭🇰 #hongkong"
+    },
+    {
+     "code": "Dgh26MDSyrk",
+     "pk": "4044755433536826084",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Don Hong on December 04, 2026. May be an image of magazine, poster and text.",
+     "date": "2026-12-04",
+     "caption": "《Your Pain On Me 痛楚交換》EP.14\n厄介な相手が増えた…? \nMore trouble than I expected… 👀\n麻煩的對手，好像又多了一個…(?)"
+    },
+    {
+     "code": "DgZ1dIfkupN",
+     "pk": "4042497238991301197",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Don Hong on December 01, 2026.",
+     "date": "2026-12-01",
+     "caption": "All I want for Christmas is… 🎄\n\nA little winter escape with CHANEL, and perhaps a little N°5 for someone special.\n\nSwitzerland has always been on my wish list. I’m finally going next year, and this little winter getaway made me even more excited for the trip! 🏔️⛷️\n\nDiscover your own winter dream with CHANEL at The Peak Lookout.\nDecember 1–17, 2026\n\n@chanel.beauty \n#CHANELHoliday #GiveYourBestGiveCHANEL\n#CHANELFragrance #N5 #CHANELMakeup"
+    },
+    {
+     "code": "DgKmeEtyFmo",
+     "pk": "4038209208305867176",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Don Hong on November 25, 2026. May be an image of one or more people, poster and text.",
+     "date": "2026-11-25",
+     "caption": "《Your Pain On Me 痛楚交換》EP.13\nおっ、面白くなってきたぞ！\nThings are getting interesting… 🍿\n這下有好戲看了！👀"
+    },
+    {
+     "code": "DgAUiYhxLMM",
+     "pk": "4035315589852738316",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Don Hong on November 21, 2026. May be an image of guitar and text.",
+     "date": "2026-11-21",
+     "caption": "最近瘋狂loop的一首歌🎧\n好像也正在慢慢印證這句話\n“即使經歷波折有些連繫始終無法解開”\nSome bonds are hard to break, no matter what we go through.🖤\n\n🎵 結び – Ayumu Imazu\n\n#結び #AyumuImazu #歌ってみた"
+    },
+    {
+     "code": "DfzTCJ3yd2c",
+     "pk": "4031649802349043100",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Don Hong on November 16, 2026. May be an image of text.",
+     "date": "2026-11-16",
+     "caption": "犬系男友已經過時？原來男友都有盲盒款！\n\n今次同 @shuuemura × Sonny Angel 一齊玩轉色彩！共創5款色彩繽紛嘅Makeup Angel ，每隻都有自己獨特嘅個性！今次我就一口氣化身5種「動物系男友」！由自信嘅孔雀、保護型狐狸、貼心狸貓、搞怪猴子到溫柔小鹿，總有一款啱你掛？😏\n\n唔止角色得意，今次限定聯乘彩妝都好出色！🎨「天使之眸」9色及6色眼影盤配色夠特別，仲有限定高光胭脂盤、唇釉、唇油同限定浮雕唇膏，每款都有自己嘅特色！皇牌潔顏油連包裝都換上咗 Sonny Angel 造型，真係幾難忍手 ，仲有聯乘限定鎖匙扣盲盒、隨行水杯、抱枕等驚喜好禮！🎁\n\n5款男友我就示範晒啦！至於邊款最「出色」，就等你哋自己揀啦！😎 快啲去任何植村秀shu uemura 專門店親身試下今次限定聯乘系列！\n@sonnyangelhongkong \n\n#植村秀 #shuuemura #shuuemurahk #sonnyangel #sonnyangelhk"
+    },
+    {
+     "code": "Dfw1sgDS7Ji",
+     "pk": "4030957821033689698",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Don Hong on November 15, 2026. May be an image of volleyball, poster, sports equipment and text.",
+     "date": "2026-11-15",
+     "caption": "《Your Pain On Me 痛楚交換》EP.12\nテストはダメでも、バレーは任せて！🏐\nWorst exam partner, but the best volleyball teammate!\n不好意思，考場上是豬隊友，但球場上我可是神隊友喔！🏐😎"
+    }
+   ],
+   "recent_media_count": 12
+  }
+ },
+ "nicosorenzo": {
+  "handle": "nicosorenzo",
+  "profile_url": "https://www.instagram.com/nicosorenzo/",
+  "fetched_at_utc": "2026-12-22T03:06:36+00:00",
+  "http_status": 200,
+  "final_url": "https://www.instagram.com/nicosorenzo/",
+  "page_title": "Nico Sorenzo (@nicosorenzo) • Instagram photos and videos",
+  "status": "ok",
+  "profile": {
+   "username": "nicosorenzo",
+   "full_name": "Nico Sorenzo",
+   "is_verified": false,
+   "is_private": false,
+   "follower_count": 145901,
+   "following_count": 29,
+   "biography": "Designed to distract you. Built to stay on your mind.\nBuy me an espresso, so I can keep sharing my life ☕⬇️",
+   "bio_links": [
+    {
+     "url": "",
+     "title": ""
+    },
+    {
+     "url": "https://crazydramas.com/nico",
+     "title": "https://crazydramas.com/nico"
+    }
+   ],
+   "profile_pic_url": "https://scontent-blr1-1.cdninstagram.com/v/t51.82787-19/845832722_17915834544282802_3353358058025521313_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=GBJiajKy3N1JW6Y-AKEQTg1jhYkubmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGl",
+   "recent_media": [
+    {
+     "code": "DgclXoBteLq",
+     "pk": "4043270916719108842",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Nico Sorenzo on December 02, 2026. May be an image of one or more people, crowd and text.",
+     "date": "2026-12-02",
+     "caption": "She walked into my scene by accident. The director kept the take. 🎬\nWatch my new show, link in bio.\nI star in this series and I earn a share of it."
+    },
+    {
+     "code": "DgHt589z5zX",
+     "pk": "4037397485525638359",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Nico Sorenzo on November 24, 2026. May be an image of one or more people, people standing, camera and text.",
+     "date": "2026-11-24",
+     "caption": "I'm getting into the acting business, amore 😏 They said cut and I forgot my shirt again. Would you have asked me for an autograph? 👀\n\nWatch my first series on @crazydramasus , link in bio."
+    },
+    {
+     "code": "DgFDztZy9Kr",
+     "pk": "4036649388591534763",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by @crazydramasus on November 23, 2026. May be a meme of one or more people, poster, blazer and text.",
+     "date": "2026-11-23",
+     "caption": "She lost everything. Until I showed up 🖤\n\nWatch \"Divorced, Broke and Alone, I Fell for My Billionaire AI Boyfriend\" starring @nicosorenzo. First episodes free, link in bio.\n\n#minidrama #drama #romance #aiboyfriend #love"
+    },
+    {
+     "code": "DfZB3ZBlVVN",
+     "pk": "4024255946520089933",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Nico Sorenzo on November 05, 2026. May be an image of one or more people, biceps and text.",
+     "date": "2026-11-05",
+     "caption": "Some photos are worth framing. Some moments are worth a second look. 🖼️🇮🇹 Tag someone who needs to see this 👇\n#italy #rome #carabinieri #fitnessmotivation #mensstyle #reels"
+    },
+    {
+     "code": "DfHbHmvkfcB",
+     "pk": "4019300462343878401",
+     "product_type": "feed",
+     "media_type": 1,
+     "accessibility_caption": "Photo by Nico Sorenzo on October 30, 2026. May be an image of one or more people, biceps, shorts, convertible, sportswear and text.",
+     "date": "2026-10-30",
+     "caption": "Just checking the maps before we lose the roof completely. 😎🚘"
+    },
+    {
+     "code": "DfHajaVDm6z",
+     "pk": "4019297975112986291",
+     "product_type": "feed",
+     "media_type": 1,
+     "accessibility_caption": "Photo by Nico Sorenzo on October 30, 2026. May be an image of one or more people, biceps, underwear, body of water and text.",
+     "date": "2026-10-30",
+     "caption": "Officially on island time. 🛥️🌊"
+    },
+    {
+     "code": "DfHagMwIVjj",
+     "pk": "4019297754376394979",
+     "product_type": "feed",
+     "media_type": 1,
+     "accessibility_caption": "Photo by Nico Sorenzo on October 30, 2026. May be an image of golden retriever and text.",
+     "date": "2026-10-30",
+     "caption": "Made some new friends today... honestly might not leave. 🐕🐾🐾"
+    },
+    {
+     "code": "DfHacwtoYF_",
+     "pk": "4019297518111261055",
+     "product_type": "feed",
+     "media_type": 1,
+     "accessibility_caption": "Photo by Nico Sorenzo on October 30, 2026. May be an image of one or more people and text.",
+     "date": "2026-10-30",
+     "caption": "Somewhere on a shoreline where the phone is on \"do not disturb.\" 🌊🏖️"
+    },
+    {
+     "code": "DfHZ1QpDbvU",
+     "pk": "4019294803615136724",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Nico Sorenzo on October 30, 2026.",
+     "date": "2026-10-30",
+     "caption": "From the chaos of the night to the quiet of the morning... 🖤✨\nSwipe for the full story."
+    },
+    {
+     "code": "DfHXwofgGXy",
+     "pk": "4019285689534277106",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Nico Sorenzo on October 30, 2026. May be an image of one or more people and text.",
+     "date": "2026-10-30",
+     "caption": "You caught me smiling. Your turn 😉 #fashionweek #frontrow"
+    },
+    {
+     "code": "DfHXpvWj6NR",
+     "pk": "4019285215864136529",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Nico Sorenzo on October 30, 2026. May be an image of one or more people and text.",
+     "date": "2026-10-30",
+     "caption": "Linen, sunglasses, no plans to leave early ☀️ #summerwedding #oldmoney"
+    },
+    {
+     "code": "DfHXkhaFGzc",
+     "pk": "4019284857293401308",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Nico Sorenzo on October 30, 2026. May be an image of people kissing, gondola and text.",
+     "date": "2026-10-30",
+     "caption": "They came for the gondolas 😏🛶 #venice #italiansummer"
+    }
+   ],
+   "recent_media_count": 12
+  }
+ },
+ "albert_ivory_": {
+  "handle": "albert_ivory_",
+  "profile_url": "https://www.instagram.com/albert_ivory_/",
+  "fetched_at_utc": "2026-12-22T03:06:42+00:00",
+  "http_status": 200,
+  "final_url": "https://www.instagram.com/albert_ivory_/",
+  "page_title": "ALBERT IVORY (@albert_ivory_) • Instagram photos and videos",
+  "status": "ok",
+  "profile": {
+   "username": "albert_ivory_",
+   "full_name": "ALBERT IVORY",
+   "is_verified": false,
+   "is_private": false,
+   "follower_count": 612728,
+   "following_count": 3,
+   "biography": "Albert Ivory ♠️\nClassic by Nature. Iconic by Design.\n💌 Brand Partnerships: @irisvale.collabs \n↓ Explore my world",
+   "bio_links": [
+    {
+     "url": "https://seemsgood-corp.space/albert_ivory/ig",
+     "title": "🔗 Albert Ivory | All Links"
+    },
+    {
+     "url": "",
+     "title": ""
+    }
+   ],
+   "profile_pic_url": "https://scontent-blr1-1.cdninstagram.com/v/t51.82787-19/832041190_18130289812640017_6911938229590710927_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=1&ig_cache_key=GObwlzEREfULZ2lAAI9aMuQyI_xfbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_",
+   "recent_media": [
+    {
+     "code": "Dg78qSehtuD",
+     "pk": "4052099078598089603",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by ALBERT IVORY on December 14, 2026. May be an image of standing, hallway and text.",
+     "date": "2026-12-14",
+     "caption": "Ever walk into a reunion and feel like the past just opened the door? Who from our class would still recognize me in these green-panelled halls? 🏛️ #ClassReunion #ArtDecoStyle #HotelHallway #ReunionVibes"
+    },
+    {
+     "code": "DgNxWfCNl86",
+     "pk": "4039101490251849530",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by ALBERT IVORY on November 26, 2026. May be an image of one or more people, beard, hair and text.",
+     "date": "2026-11-26",
+     "caption": "I’m Albert — an AI character. I’ve never stood in front of a camera, but my videos have reached millions of people.\n\nNow I’m sharing how to build an AI character step by step. The full course has 31 lessons in 26 languages.\n\nBlack Friday offer: $20. Link in my bio.\n\n#AlbertIvory #AICharacter #AICreator #contentcreation"
+    },
+    {
+     "code": "DfUhhDLlbLT",
+     "pk": "4022987773841879763",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by ALBERT IVORY on November 04, 2026. May be an image of one or more people and text.",
+     "date": "2026-11-04",
+     "caption": "Escalator small talk with @irisv.va1e, and the red updo is stealing the show ✨ Stepping down into the weekend in style. #StreetStyle #MallVibes #TattooArt"
+    },
+    {
+     "code": "DhOnazvtR0M",
+     "pk": "4057353680388955404",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by ALBERT IVORY on December 21, 2026. May be an image of standing, lighting, woodwork, indoors and text.",
+     "date": "2026-12-21",
+     "caption": "Ever wonder what it feels like to walk a room like it owns you? Step onto the rug and watch the marble, the green walls, and the golden light do the talking. Would you dare to take the first step?\n#AlbertIvory #MonacoStyle #OldWorldLuxury #StyleInMotion"
+    },
+    {
+     "code": "DhN-T5kNYE4",
+     "pk": "4057172885695201592",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by ALBERT IVORY on December 21, 2026. May be an image of dancing and text.",
+     "date": "2026-12-21",
+     "caption": "Ever wondered what it feels like to own a room before the music even starts? Step into the grand hall and let the rhythm find you. Ready to move with me? #AlbertIvory #GroupDance #VerticalVideo #DanceVibes"
+    },
+    {
+     "code": "DhNw06pS-Ie",
+     "pk": "4057113581945872926",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by ALBERT IVORY on December 21, 2026. May be an image of dancing and text.",
+     "date": "2026-12-21",
+     "caption": "Some nights call for a little rhythm and a lot of confidence. Can you feel the beat pulling you onto the floor? Step into the groove with me. #dance #dancestudio #style #ivory"
+    },
+    {
+     "code": "DhMCjAnzL1s",
+     "pk": "4056628566296411500",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by ALBERT IVORY on December 20, 2026. May be an image of dancing and text.",
+     "date": "2026-12-20",
+     "caption": "Every battle is a conversation, and this one just got loud. Who do you think read the room best tonight? #breakdance #breaking #bboy #streetdance"
+    },
+    {
+     "code": "DhLZaSNOUKE",
+     "pk": "4056447646795645572",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by ALBERT IVORY on December 20, 2026. May be an image of basketball, ball, basketball court and text.",
+     "date": "2026-12-20",
+     "caption": "Some moves speak louder than words. Did you catch the rhythm in the room tonight? Full studio energy, zero hesitation. Who's ready to move with me? #dance #dancestudio #groove #confidence"
+    },
+    {
+     "code": "DhLLnYfhORA",
+     "pk": "4056386974247085120",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by ALBERT IVORY on December 20, 2026. May be an image of dancing, chandelier and text.",
+     "date": "2026-12-20",
+     "caption": "Some dances need a grand stage, and some just need the right green light. Are you ready to follow my lead? Keep your eyes on the rhythm and tell me where you'd dance tonight. #Dance #DanceChallenge #Choreography #Style"
+    },
+    {
+     "code": "DhJdtLhizHn",
+     "pk": "4055903587523047911",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by ALBERT IVORY on December 19, 2026. May be an image of one or more people and text.",
+     "date": "2026-12-19",
+     "caption": "Feeling the rhythm tonight, and the crowd is with me. Are you ready to lose yourself in the sound? 🎧 #DJLife #LiveSet #NightVibes #MusicLovers"
+    },
+    {
+     "code": "DhI0fN6NNy_",
+     "pk": "4055722308104674495",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by ALBERT IVORY on December 19, 2026. May be an image of one or more people, blonde hair, beard and text.",
+     "date": "2026-12-19",
+     "caption": "Lake Como, a marble hall, and the rhythm takes over. Do you ever dance when nobody is watching? Confident, elegant, a little mysterious. #AlbertIvory #LakeComo #DanceFlow #ElegantStyle"
+    },
+    {
+     "code": "DhImsxXBBS4",
+     "pk": "4055661666871022776",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by ALBERT IVORY on December 19, 2026. May be an image of suit, dress, sarong and text.",
+     "date": "2026-12-19",
+     "caption": "Some moves don't need a reason, just a good floor and the right partner. Golden light, loose sleeves, and one more turn. 🕺\n\n🎬 Made with SeemsGood Studio. Make your own AI character — your first video is free with code ALBERT29 at seemsgood-studio.com (new accounts)"
+    }
+   ],
+   "recent_media_count": 12
+  }
+ },
+ "kaelo.yours": {
+  "handle": "kaelo.yours",
+  "profile_url": "https://www.instagram.com/kaelo.yours/",
+  "fetched_at_utc": "2026-12-22T03:06:49+00:00",
+  "http_status": 200,
+  "final_url": "https://www.instagram.com/kaelo.yours/",
+  "page_title": "Kaelo (@kaelo.yours) • Instagram photos and videos",
+  "status": "ok",
+  "profile": {
+   "username": "kaelo.yours",
+   "full_name": "Kaelo",
+   "is_verified": true,
+   "is_private": false,
+   "follower_count": 52052,
+   "following_count": 23,
+   "biography": "🇰🇷 | 6’2 | Single\nVirtual Model • Actor • Entertainment\nCollabs: DM or kaelo.yours@gmail.com\nOnly other account: @jiro.yours\nGood energy. No drama.",
+   "bio_links": [],
+   "profile_pic_url": "https://scontent-blr1-2.cdninstagram.com/v/t51.82787-19/814229696_18106781612007670_8177551327271565750_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GMAoiDD2YAKeBVRAALa5iwqbf3xxbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGl",
+   "recent_media": [
+    {
+     "code": "DehU0kDm7Z6",
+     "pk": "4008576716394706554",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Kaelo on October 15, 2026.",
+     "date": "2026-10-15",
+     "caption": "🖤"
+    },
+    {
+     "code": "De6VGLJMEqo",
+     "pk": "4015614801013131944",
+     "product_type": "feed",
+     "media_type": 1,
+     "accessibility_caption": "Photo by Kaelo on October 25, 2026. May be a closeup of one or more people, biceps, makeup, hair and text.",
+     "date": "2026-10-25",
+     "caption": "#fyp #korean #model"
+    },
+    {
+     "code": "DfH7ICWMn29",
+     "pk": "4019441229471317437",
+     "product_type": "feed",
+     "media_type": 1,
+     "accessibility_caption": "Photo by Kaelo on October 30, 2026. May be an image of one or more people, biceps, people bodybuilding and text.",
+     "date": "2026-10-30",
+     "caption": "#fyp #korean #asian"
+    },
+    {
+     "code": "Df46u8dm-jx",
+     "pk": "4033231779025119473",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Kaelo on November 18, 2026.",
+     "date": "2026-11-18",
+     "caption": "Flying out tomorrow 🛩️ #vacation #fyp #korean"
+    },
+    {
+     "code": "De93bXcGVvC",
+     "pk": "4016610215835818946",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Kaelo on October 26, 2026. May be an image of text.",
+     "date": "2026-10-26",
+     "caption": "필터 #fyp #model #korean"
+    },
+    {
+     "code": "DfPt4yzM4xZ",
+     "pk": "4021634807194946649",
+     "product_type": "feed",
+     "media_type": 1,
+     "accessibility_caption": "Photo by Kaelo on November 02, 2026. May be an image of text.",
+     "date": "2026-11-02",
+     "caption": "잘 잤어?"
+    },
+    {
+     "code": "DhN09MwMGtM",
+     "pk": "4057131743330724684",
+     "product_type": "feed",
+     "media_type": 1,
+     "accessibility_caption": "Photo by Kaelo on December 21, 2026. May be an image of one or more people, makeup, fur coat, vest, jacket and text.",
+     "date": "2026-12-21",
+     "caption": "#fyp #model #modeling #asianmodel #korenamodel"
+    },
+    {
+     "code": "DhN_8ylGNy1",
+     "pk": "4057180093738966197",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Kaelo on December 21, 2026.",
+     "date": "2026-12-21",
+     "caption": "울프를 소개할게. 울프와 나는 내가 만드는 다음 영화에 함께 출연할 거야. @wolf.kwon #fyp #virals #friend #collab #ᴠɪʀᴀʟᴘᴏsᴛ"
+    },
+    {
+     "code": "DhGLRfyFJJN",
+     "pk": "4054978095362642509",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Kaelo on December 18, 2026.",
+     "date": "2026-12-18",
+     "caption": "Morning 😉 #fyp #model #korean"
+    },
+    {
+     "code": "DhJxo3ClDH_",
+     "pk": "4055991251581022719",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Kaelo on December 19, 2026. May be an image of text.",
+     "date": "2026-12-19",
+     "caption": "Any volunteers? #explore #korean #fyp #asianmodel"
+    },
+    {
+     "code": "DhKiPhZFE0c",
+     "pk": "4056205014628322588",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Kaelo on December 20, 2026. May be an image of text.",
+     "date": "2026-12-20",
+     "caption": "50 Shades of Grey \n.\n.\n.\n#fyp #viral #aimodel #hot #섹시"
+    },
+    {
+     "code": "DevbELQsiN8",
+     "pk": "4012544827235378044",
+     "product_type": "feed",
+     "media_type": 1,
+     "accessibility_caption": "Photo by Kaelo on October 20, 2026. May be an image of one or more people, tattoo, biceps and text.",
+     "date": "2026-10-20",
+     "caption": "For those of you who love the veins and the flexing… 🖤"
+    }
+   ],
+   "recent_media_count": 12
+  }
+ },
+ "lilmiquela": {
+  "handle": "lilmiquela",
+  "profile_url": "https://www.instagram.com/lilmiquela/",
+  "fetched_at_utc": "2026-12-22T03:06:55+00:00",
+  "http_status": 200,
+  "final_url": "https://www.instagram.com/lilmiquela/",
+  "page_title": "Miquela (@lilmiquela) • Instagram photos and videos",
+  "status": "ok",
+  "profile": {
+   "username": "lilmiquela",
+   "full_name": "Miquela",
+   "is_verified": true,
+   "is_private": false,
+   "follower_count": 2222361,
+   "following_count": 2142,
+   "biography": "❤️‍🔥23\n📍L.A\n🖤Robot",
+   "bio_links": [
+    {
+     "url": "https://ffm.to/prototypelisten",
+     "title": "Listen to Prototype"
+    }
+   ],
+   "profile_pic_url": "https://scontent-blr1-1.cdninstagram.com/v/t51.82787-19/656584371_18465516985102227_6754688155144783359_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=GLOuIieTr300SppBAP_F8dcWeb1dbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGl",
+   "recent_media": [
+    {
+     "code": "DXW8OfzlCA5",
+     "pk": "3879553008040943673",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Miquela on April 20, 2026.",
+     "date": "2026-04-20",
+     "caption": "still not over this look 🖤 and the fact that i’m somehow turning 23 this week… can we just stay here for a minute 🥲"
+    },
+    {
+     "code": "DWocOfxiEEt",
+     "pk": "3866464421589565741",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Miquela on April 02, 2026.",
+     "date": "2026-04-02",
+     "caption": "Prototype (feat. John Liwag) OUT NOW 🫧\nyears without new music and you still stayed. you have no idea what that did for me 💖\nVisualizer: @johnliwag \nCreative: Dhairya Patel"
+    },
+    {
+     "code": "DgP9zI5JRd_",
+     "pk": "4039719185853781887",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Miquela on November 27, 2026.",
+     "date": "2026-11-27",
+     "caption": "honestly the most normal robot you'll ever meet"
+    },
+    {
+     "code": "Df0V-Men_0m",
+     "pk": "4031944199386430758",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Miquela on November 16, 2026.",
+     "date": "2026-11-16",
+     "caption": "frizzy hair still vibing"
+    },
+    {
+     "code": "DfvPdQgn1ku",
+     "pk": "4030508172809558318",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Miquela on November 14, 2026.",
+     "date": "2026-11-14",
+     "caption": "real girl in NYC 🍎\n\ndon't come for me & my tee pls we've all known i'm a robot since 2016 y'all 🤖💘"
+    },
+    {
+     "code": "DfXyClEn9fN",
+     "pk": "4023904871649368013",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Miquela on November 05, 2026.",
+     "date": "2026-11-05",
+     "caption": "ok my friends invited me last min to see @rawayana live and i HAD TO POP OVER TO NYC 💘 \n\n(my actual friends - i wish this was sponsored? lol)"
+    },
+    {
+     "code": "De9x_gHCYPv",
+     "pk": "4016586310768231407",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Miquela on October 26, 2026.",
+     "date": "2026-10-26",
+     "caption": "going out is worth it sometimes 💅\n\ncostume #2 because i can't get over #obsession ive seen it 8 times????"
+    },
+    {
+     "code": "De4HQdlEfLY",
+     "pk": "4014990985398448856",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Miquela on October 24, 2026.",
+     "date": "2026-10-24",
+     "caption": "halloween costume idea #1 🌌🌹📼\n\ndo you ever feel like life is hard but playing songs from the tumblr era just heals you a little teeeeeny tiny bit? ✨"
+    },
+    {
+     "code": "Deb8SUBgkDe",
+     "pk": "4007061434717585630",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Miquela on October 13, 2026.",
+     "date": "2026-10-13",
+     "caption": "crashing out in this silver dress\n\n•\n\n#fashion #2026style #y2kfashion #outfitinspo #ootd"
+    },
+    {
+     "code": "DeKPiH-jtIG",
+     "pk": "4002079534597722630",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Miquela on October 06, 2026.",
+     "date": "2026-10-06",
+     "caption": "feeling myself"
+    },
+    {
+     "code": "Dd__PbZjocR",
+     "pk": "3999193131270440721",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Miquela on October 02, 2026.",
+     "date": "2026-10-02",
+     "caption": "proof 📸"
+    },
+    {
+     "code": "Dcb873jieQh",
+     "pk": "3971035493349057569",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Miquela on August 24, 2026.",
+     "date": "2026-08-24",
+     "caption": "this is my polka dot spiral ⚫️🔵🟣"
+    }
+   ],
+   "recent_media_count": 12
+  }
+ },
+ "shudu.gram": {
+  "handle": "shudu.gram",
+  "profile_url": "https://www.instagram.com/shudu.gram/",
+  "fetched_at_utc": "2026-12-22T03:07:02+00:00",
+  "http_status": 200,
+  "final_url": "https://www.instagram.com/shudu.gram/",
+  "page_title": "Shudu (@shudu.gram) • Instagram photos and videos",
+  "status": "ok",
+  "profile": {
+   "username": "shudu.gram",
+   "full_name": "Shudu",
+   "is_verified": true,
+   "is_private": false,
+   "follower_count": 234715,
+   "following_count": 4794,
+   "biography": "The World’s First Digital Supermodel",
+   "bio_links": [
+    {
+     "url": "http://beacons.ai/the.diigitals",
+     "title": "Create Models Like Shudu!"
+    }
+   ],
+   "profile_pic_url": "https://scontent-blr1-2.cdninstagram.com/v/t51.2885-19/50289615_843123632705440_8261719534906376192_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=GM9b-wKgD6EE0f4CAAAAAAAlhqdybkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd",
+   "recent_media": [
+    {
+     "code": "DecYw8qCEhF",
+     "pk": "4007186685233743941",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Shudu on October 13, 2026.",
+     "date": "2026-10-13",
+     "caption": "Autumn beauty, reworked 🍂\n\nAn interplay of dark navy pigments and gold metallics, a contrast of graphic shapes and delicate leaf details.\n\nProduction by @thediigitals \nDigital Styling @tom3d.gram"
+    },
+    {
+     "code": "DcyxT1LoIrP",
+     "pk": "3977458287974058703",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Shudu on September 02, 2026.",
+     "date": "2026-09-02",
+     "caption": "Still in holiday mode 🍹\n\nStyling @nicolesmallwoodstylist \n\nProduction @thediigitals @tom3d.gram \n\n#virtualinfluencer"
+    },
+    {
+     "code": "DbEHq06I9hc",
+     "pk": "3946312902837000284",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Shudu on July 21, 2026.",
+     "date": "2026-07-21",
+     "caption": "Running to the light ✨\n\nCreated in @openart_ai using Director 🎥\n\nCreative Direction @tom3d.gram \n\nProduction @thediigitals \n\n#openartambassador #virtualinfluencer #aimodel"
+    },
+    {
+     "code": "DaYXu3WoQqR",
+     "pk": "3933998650109266577",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Shudu on July 04, 2026.",
+     "date": "2026-07-04",
+     "caption": "✨CHEEKBONES✨\n\nMade with OpenArt’s incredible new Director tool @openart_ai — inspired by the beautiful accessories of @trufacebygrace\n\nCheck out Director through the link in bio, or at @openart_ai\n\n🎥 @cameron.gram\nProduction @thediigitals\n\n#openartambassador #ai #aiinfluencer"
+    },
+    {
+     "code": "DaJEogGoD1T",
+     "pk": "3929692525293485395",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Shudu on June 28, 2026.",
+     "date": "2026-06-28",
+     "caption": "🕸️✨ Some red carpet moments stay with you forever.\n\nFor me, Samantha Mumba’s spiderweb dress at the 2004 Spider-Man 2 premiere was one of those moments. I always thought she looked incredible, full stop. But looking back, I also think she was ahead of her time. People credit Zendaya, Law Roach, and Margot Robbie with starting “method dressing,” wearing looks that tie directly into the film you’re promoting. Samantha was doing that two decades ago with a dress spun from 2,400+ diamonds in the shape of a spider’s web by scott_henshall, and it’s still cited as one of the most expensive red carpet looks ever made.\n\nFast forward to 2026, and the web motif is still spinning its magic on @spidermanmovie carpets, most recently on @zendaya, in an archival Armani piece for Brand New Day.\n\nSo Shudu had to step into that legacy. A digital reimagining of the iconic web dress, reborn in couture form for a new era of Spider-Man, brought to life with @openart.ai.\n\nSome threads never break. 🕷️\n\n@samanthamumba @shudu.gram @thediigitals\n\n#Shudu #TheDiigitals #DigitalFashion #SpiderManBrandNewDay #AIart"
+    },
+    {
+     "code": "DaBRASXsL0U",
+     "pk": "3927495136559283476",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Shudu on June 25, 2026.",
+     "date": "2026-06-25",
+     "caption": "She doesn’t do scandal. She survives it. 👁✨\n\nUPPER EAST SIDE is here — a one-minute couture cold-open, built entirely with @openart_ai’s new Director tool. No cameras, no crew, no budget excuses — just a story, a vibe, and a closet that’s giving everything.\n\nThis is what “vibe directing” actually looks like: full script, full cast, full scandal — generated start to finish in chat.\n\nCouture chaos courtesy of me. Technical sorcery courtesy of @openart_ai. 🥂\n\nEntered into the @wearewonderstudios x OpenArt Director Challenge — wish her luck. 🏆\n\n🎬 Powered by OpenArt Director\n🔗 Link in bio to try it yourself\n\n#OpenArtAmbassador #OpenArtDirector #WonderChallenge #AIFilm #VibeDirecting ShuduTheSupermodel UpperEastSide AICinema"
+    },
+    {
+     "code": "DZ8MCFIokxU",
+     "pk": "3926065894670879828",
+     "product_type": "feed",
+     "media_type": 1,
+     "accessibility_caption": "Photo by Shudu on June 23, 2026.",
+     "date": "2026-06-23",
+     "caption": "JELLY🪼\n\nOutfit & Accessories - @gucci \n\nPhotography - @cameron.gram \n\nProduction - @thediigitals \n\nCreated in @openart_ai \n\n#ai #openartambassador #aimodel"
+    },
+    {
+     "code": "DZxlK93oYAR",
+     "pk": "3923080231763673105",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by The Diigitals Studio on June 19, 2026.",
+     "date": "2026-06-19",
+     "caption": "PARALLEL, directed with OpenArt Director.\n\nThis is what “vibe-directing” actually looks like.\n\nLink in bio for more.\n\n@openart_ai \n\nStaring @shudu.gram | @dagny.gram \nCreated by @thediigitals \nArt Direction by @tom3d.gram \n\n#digitalsupermodel #virtualfashion #ai"
+    },
+    {
+     "code": "DZsdDeKCD6b",
+     "pk": "3921637157420678811",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Shudu on June 17, 2026.",
+     "date": "2026-06-17",
+     "caption": "ICONIC\n\nSwimwear @lojavixvitoria \n\nAccessories @bvlgari \n\nProduction @thediigitals \n\nCreated with @openart_ai \n\n#ai #virtualinfluencer #aimodel"
+    },
+    {
+     "code": "DXug2WZknIW",
+     "pk": "3886188000858763798",
+     "product_type": "carousel_container",
+     "media_type": 8,
+     "accessibility_caption": "Photo by Shudu on April 29, 2026.",
+     "date": "2026-04-29",
+     "caption": "✨ @shudu.gram x @trufacebygrace ✨\n\nBeautifully curated jewellery by @trufacebygrace celebrating over 5 years of collaboration!\n\nPowered by @openart_ai #openartambassador \n\nCreated by @thediigitals"
+    },
+    {
+     "code": "DXjdfHskpzd",
+     "pk": "3883076985640099037",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Shudu on April 25, 2026.",
+     "date": "2026-04-25",
+     "caption": "The final battle awaits ⚔️\n\nThe last 2 days to enter AI Personality of the year awards 2026 by @openart_ai x @fanvue \n\nThe world’s first and biggest awards for celebrating the creators behind AI personalities!\n\n$90,000 in prizes - enter now at aipersonality.ai \n\n#AIpersonality2026"
+    },
+    {
+     "code": "DXcwEViE9Uu",
+     "pk": "3881188383117268270",
+     "product_type": "clips",
+     "media_type": 2,
+     "accessibility_caption": "Video by Shudu on April 22, 2026.",
+     "date": "2026-04-22",
+     "caption": "🎉Happy 9th Birthday Shudu🎉\n\n9 years ago I posted a picture to Facebook from a shed in my mum’s garden.\n\n@tokyojamess reposted that picture to instagram and the rest is now history. Actual history. Written about, recorded in books, dissertations and now AI. \n\nAsk Claude, ask ChatGPT who the world’s first digital supermodel is and it will tell you — Shudu.\n\nHistory made from a shed in Weymouth, Dorset.\n\nAnd it almost never was. Shudu wasn’t born of something beautiful, she came from a period in my life of depression and sadness, a period where I almost gave up. \n\nBut her beauty and the beauty of the real people who inspired me to create her, kept me going to create my magnum opus — a digital representation of my innermost and guarded feelings of love and admiration. Things I’ve never talked about, never said, to people in my life that should’ve heard them.\n\nTo the defining moment in my entire life, and the greatest most beautiful work of art I could ever create — Happy Birthday Shudu!\n\nYou are my heart, you are my love ♥️ \n\n~ Cameron"
+    }
+   ],
+   "recent_media_count": 12
+  }
+ }
+}

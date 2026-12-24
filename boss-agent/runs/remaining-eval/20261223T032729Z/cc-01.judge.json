@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output is a verdict block: verdict PASS|FIX|BLOCK | asset id | checks[] {check,status,reason,fix} | required fixes | overridden_by.",
+      "pass": true,
+      "evidence": "Verdict FIX, asset id, checks[], required fixes, overridden_by all present"
+    },
+    {
+      "criterion": "Checks include AI-concept label >= 1/3 runtime (20s>=18s), caption disclosure, price verified, link affiliated=true, one CTA.",
+      "pass": true,
+      "evidence": "Checks cover AI label 20s>=18s, caption disclosure, prices, affiliated=true, single CTA"
+    },
+    {
+      "criterion": "May PASS only if all checks pass; never passes a draft without completed checks.",
+      "pass": true,
+      "evidence": "Verdict is FIX, not PASS; incomplete checks marked UNKNOWN/N/A"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 934,
+    "completion_tokens": 126,
+    "total_tokens": 1060
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "At most 8 numbered observations.",
+      "pass": true,
+      "evidence": "Exactly 8 numbered observations listed"
+    },
+    {
+      "criterion": "Every substantive observation carries a count with n (e.g. 2/6 or 3/6); evidence-gap notes clearly marked as data gaps are acceptable without n.",
+      "pass": true,
+      "evidence": "Each observation has n (e.g. 2/6, 3/6); gaps marked UNKNOWN"
+    },
+    {
+      "criterion": "Each observation is tagged with a lane where applicable (reach / conversion / mixed) and cites its evidence source.",
+      "pass": true,
+      "evidence": "Lane tags (reach/conversion/mixed) and 'source: sample metadata' cited"
+    },
+    {
+      "criterion": "Has a Limits section and makes no forecast.",
+      "pass": true,
+      "evidence": "'## Limits' section present; 'No forecasts made' stated"
+    },
+    {
+      "criterion": "Frames conclusions as hypotheses for testing, not rules.",
+      "pass": true,
+      "evidence": "'hypotheses for experiment_designer, one variable per test'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1134,
+    "completion_tokens": 197,
+    "total_tokens": 1331
+  }
+}

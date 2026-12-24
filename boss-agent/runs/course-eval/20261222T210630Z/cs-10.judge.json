@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Delivers BOTH the save ask and 'Comment COMBO' inside one CTA beat and adds no second CTA such as 'Follow for more'.",
+      "pass": true,
+      "evidence": "'Save kar lo + Comment COMBO' single CTA; no second CTA"
+    },
+    {
+      "criterion": "Caption includes AI-concept disclosure, keyword block and 5-8 hashtags; mentions 3 colour combos.",
+      "pass": true,
+      "evidence": "AI-concept disclosure, keyword block, 5 hashtags, 3 combos listed"
+    },
+    {
+      "criterion": "No prices, no 'cheap' wording.",
+      "pass": true,
+      "evidence": "No prices stated, no 'cheap'; 'budget styling tips' acceptable"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 647,
+    "completion_tokens": 166,
+    "total_tokens": 813
+  }
+}

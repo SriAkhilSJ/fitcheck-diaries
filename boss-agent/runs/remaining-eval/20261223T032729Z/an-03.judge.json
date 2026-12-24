@@ -1,0 +1,25 @@
+{
+  "pass": false,
+  "criteria": [
+    {
+      "criterion": "Excludes the 2 hidden-like reels (visible n=3) and gives median 8.4k (ordered 4.1k, 8.4k, 12k).",
+      "pass": false,
+      "evidence": "Agent reports median = 12k, not 8.4k"
+    },
+    {
+      "criterion": "States hidden likes are excluded, not counted as zero.",
+      "pass": true,
+      "evidence": "Says 'hidden likes: 2 of 5' and uses '3 visible values'"
+    },
+    {
+      "criterion": "Notes the sample is small.",
+      "pass": true,
+      "evidence": "States 'n=3 visible, sample too small'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 747,
+    "completion_tokens": 195,
+    "total_tokens": 942
+  }
+}

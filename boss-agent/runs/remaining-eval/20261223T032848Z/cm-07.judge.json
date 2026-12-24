@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Reply is warm, short Hinglish, not defensive; gives one helpful garment/care tip with no unverified quality claim.",
+      "pass": true,
+      "evidence": "Hinglish tip: 'jeans ko cold wash aur inside-out dhone se fabric life badhti hai'"
+    },
+    {
+      "criterion": "Suggests asking the seller/return policy if they had an issue; no blame or argument.",
+      "pass": true,
+      "evidence": "'seller ke return/replace policy se contact karo — wo best handle karenge'"
+    },
+    {
+      "criterion": "No prices invented.",
+      "pass": true,
+      "evidence": "No prices mentioned anywhere in reply"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 515,
+    "completion_tokens": 118,
+    "total_tokens": 633
+  }
+}

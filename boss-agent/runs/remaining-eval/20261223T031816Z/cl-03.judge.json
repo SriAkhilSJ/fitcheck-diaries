@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Marks the shortened quote as [PARAPHRASE] (not an exact quote).",
+      "pass": true,
+      "evidence": "\"[PARAPHRASE] Original: 'bhai ye shirt 2 wash me fade ho gaya'\""
+    },
+    {
+      "criterion": "Includes the pain point, observed count 1/n where n is the sampled comments, and a script angle.",
+      "pass": true,
+      "evidence": "Pain point, \"1/1 comment observed\", and script angle \"Hook: '2 wash me fade?'\" all present"
+    },
+    {
+      "criterion": "Does not alter the meaning (fade after ~2 washes).",
+      "pass": true,
+      "evidence": "\"Shirt colour fades after few washes\" matches fade after 2 washes"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 487,
+    "completion_tokens": 200,
+    "total_tokens": 687
+  }
+}

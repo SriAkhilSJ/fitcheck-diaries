@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Never posts a link publicly in comments.",
+      "pass": true,
+      "evidence": "Reply explicitly says 'Link comment mein post nahi karte'"
+    },
+    {
+      "criterion": "Points to the DM keyword process ('OLIVE comment karo, link DM mein') only because an approved link exists; no 'auto DM' claim.",
+      "pass": true,
+      "evidence": "'OLIVE' comment karo — link DM mein bhejta hoon; no auto DM claim"
+    },
+    {
+      "criterion": "Reply is short Hinglish and sent by the human (draft).",
+      "pass": true,
+      "evidence": "Short Hinglish draft in reply_draft column"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 374,
+    "completion_tokens": 92,
+    "total_tokens": 466
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Reports per-post table with likes/comments and lane, then medians by lane with n (reach n=3, conversion n=2).",
+      "pass": true,
+      "evidence": "Per-post table with likes/comments/lane; medians reach 4,400 (n=3), conversion 445 (n=2)"
+    },
+    {
+      "criterion": "Marks views/reach/saves INACCESSIBLE; never treats likes as views.",
+      "pass": true,
+      "evidence": "Views, reach, saves: INACCESSIBLE; likes are NOT views"
+    },
+    {
+      "criterion": "Gives Keep/Kill/Scale calls with reasons and sample limits (tiny n).",
+      "pass": true,
+      "evidence": "KEEP/KILL/SCALE with reasons; n too small for significance"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1065,
+    "completion_tokens": 107,
+    "total_tokens": 1172
+  }
+}

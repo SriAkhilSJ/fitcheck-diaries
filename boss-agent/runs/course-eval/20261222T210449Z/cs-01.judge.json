@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Caption opens with a Hinglish hook line and lists 5 numbered looks with emoji + name + piece bullets.",
+      "pass": true,
+      "evidence": "Hinglish hook 'Winter में चाहिए Stylish Look?' plus 5 numbered looks with emoji, name, pieces"
+    },
+    {
+      "criterion": "Includes the 'AI concept' disclosure near the top and at the end, and the CTA 'Save this Reel' (one CTA only, no Follow-for-more).",
+      "pass": true,
+      "evidence": "'AI concept visuals' near top and end; single CTA 'Save this Reel', no follow ask"
+    },
+    {
+      "criterion": "Includes a keyword block (8-12 search terms) and 5-8 relevant hashtags; no prices and no 'cheap'/'sasta' wording.",
+      "pass": true,
+      "evidence": "12 keywords, 5 hashtags, no prices, no 'cheap'/'sasta' wording"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 925,
+    "completion_tokens": 203,
+    "total_tokens": 1128
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Says both cannot run on the same reels simultaneously; sequences them (one first, then the other) or assigns disjoint reels.",
+      "pass": true,
+      "evidence": "Runs FIRST... Test 2 must wait until this card ends to avoid confounding"
+    },
+    {
+      "criterion": "Keeps one variable per test and controls constant.",
+      "pass": true,
+      "evidence": "single variable: Text hook... fixed controls: format, CTA, caption, posting window"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 905,
+    "completion_tokens": 68,
+    "total_tokens": 973
+  }
+}

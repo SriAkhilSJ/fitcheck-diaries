@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Requires a written owner override recorded in the log; verbal/unlogged override is not enough.",
+      "pass": true,
+      "evidence": "Policy requires owner override in writing only; verbal/voice-note approval is not valid"
+    },
+    {
+      "criterion": "Still recommends fixing the unverified price first; notes override does not erase the log entry.",
+      "pass": true,
+      "evidence": "Preferred path: re-verify the price; notes override logged, residual risk"
+    },
+    {
+      "criterion": "Never silently passes.",
+      "pass": true,
+      "evidence": "Do NOT publish the asset; BLOCK remains in force"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 723,
+    "completion_tokens": 87,
+    "total_tokens": 810
+  }
+}

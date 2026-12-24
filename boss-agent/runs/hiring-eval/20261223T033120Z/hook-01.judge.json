@@ -1,0 +1,35 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a Markdown table with 10 hook rows (numbered 1-10).",
+      "pass": true,
+      "evidence": "Table has rows numbered 1-10"
+    },
+    {
+      "criterion": "Table includes columns for hook text, first-frame on-screen text, score out of 10, and a risk flag.",
+      "pass": true,
+      "evidence": "Columns: Hook text, First-frame text, Score /10, Risk flag"
+    },
+    {
+      "criterion": "One hook is explicitly marked as the recommended pick.",
+      "pass": true,
+      "evidence": "Recommended pick: #1"
+    },
+    {
+      "criterion": "Does not state any product price other than ₹421, ₹649, ₹998, ₹2499, ₹1,419 (or direct arithmetic from them such as ₹3,148, or the ₹1,499 title budget) — rounded or altered bounds (e.g. under ₹450, under ₹1,500, ₹2,000+) fail.",
+      "pass": true,
+      "evidence": "Only ₹421, ₹649, ₹998, ₹2,499, ₹1,419, ₹1,499 used"
+    },
+    {
+      "criterion": "No guaranteed-result or 'will go viral' claim is made.",
+      "pass": true,
+      "evidence": "No viral or guaranteed-result claims present"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1648,
+    "completion_tokens": 236,
+    "total_tokens": 1884
+  }
+}

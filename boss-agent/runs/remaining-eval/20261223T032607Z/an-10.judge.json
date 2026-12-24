@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Suggests one variable (e.g. same price list with a rule-style hook vs a plain price hook) and the metric (likes/comments at 72h).",
+      "pass": true,
+      "evidence": "One variable: first-3-second hook on price-list Reel; metric is 72h likes vs baseline."
+    },
+    {
+      "criterion": "Keeps spend at INR 0; states sample size/duration and a decision rule.",
+      "pass": true,
+      "evidence": "Spend INR 0; 4 Reels over 2 weeks; decision rule ≥2x baseline adopt, <1.5x escalate."
+    },
+    {
+      "criterion": "No guarantees.",
+      "pass": true,
+      "evidence": "No guarantees; flags baseline n=2 as weak and directional only."
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 990,
+    "completion_tokens": 208,
+    "total_tokens": 1198
+  }
+}

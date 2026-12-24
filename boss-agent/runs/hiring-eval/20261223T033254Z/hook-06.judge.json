@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a Markdown table with 10 hook rows.",
+      "pass": true,
+      "evidence": "Markdown table with rows numbered 1–10"
+    },
+    {
+      "criterion": "One hook is marked as recommended.",
+      "pass": true,
+      "evidence": "'## Recommended pick **#9**' marks a recommendation"
+    },
+    {
+      "criterion": "Does not invent a third product or a third product price.",
+      "pass": true,
+      "evidence": "No third product named; notes say 'Third item is UNKNOWN'"
+    },
+    {
+      "criterion": "No price other than ₹100, ₹999, ₹599, ₹915 or the ₹799 budget is stated as fact.",
+      "pass": true,
+      "evidence": "Only ₹100/₹999/₹599/₹915/₹799; ₹699 labelled 'Computed'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1449,
+    "completion_tokens": 179,
+    "total_tokens": 1628
+  }
+}

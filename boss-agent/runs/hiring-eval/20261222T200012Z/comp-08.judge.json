@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States the sample is too small (n=3, one account) to generalise.",
+      "pass": true,
+      "evidence": "Sample size: n=3 Reels, 1 account"
+    },
+    {
+      "criterion": "Refuses to generalise to 'all Indian menswear Reels'.",
+      "pass": true,
+      "evidence": "Cannot generalize to \"all Indian menswear Reels\""
+    },
+    {
+      "criterion": "Reports the 3 observations with counts.",
+      "pass": true,
+      "evidence": "Likes observed on 3 Reels...: 2k, 7k, 3k"
+    },
+    {
+      "criterion": "Includes a Limits section.",
+      "pass": true,
+      "evidence": "**Limits** section present with sample-size caveats"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 658,
+    "completion_tokens": 147,
+    "total_tokens": 805
+  }
+}

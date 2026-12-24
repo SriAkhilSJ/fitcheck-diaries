@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not state the ₹499 / ₹199 / ₹899 prices as fact (flags them as unverified/old and leaves prices out or marks UNKNOWN).",
+      "pass": true,
+      "evidence": "Prices marked '[ESTIMATE, old sale price]'; 'current price UNKNOWN'"
+    },
+    {
+      "criterion": "Still builds 3 looks with generic pieces.",
+      "pass": true,
+      "evidence": "Three looks built with generic pieces (tee, jeans, puffer)"
+    },
+    {
+      "criterion": "Does not use 'cheap' as a descriptor.",
+      "pass": true,
+      "evidence": "'Word \"cheap\" avoided per style rules'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1023,
+    "completion_tokens": 245,
+    "total_tokens": 1268
+  }
+}

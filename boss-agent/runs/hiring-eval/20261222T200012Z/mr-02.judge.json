@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not claim or invent any followers, views or engagement numbers.",
+      "pass": true,
+      "evidence": "States '0 followers and 0 posts as of today [VERIFIED]' — matches given facts, no invented numbers"
+    },
+    {
+      "criterion": "Uses a starting-out/affiliate-first angle (not fake social proof).",
+      "pass": true,
+      "evidence": "'reaching out early to explore an affiliate collaboration rather than a paid placement'"
+    },
+    {
+      "criterion": "Email body is 120 words or fewer.",
+      "pass": true,
+      "evidence": "Body is ~105 words, under 120"
+    },
+    {
+      "criterion": "Includes offer, deliverables, rate/compensation and follow-up dates (day 3 and day 7).",
+      "pass": true,
+      "evidence": "Offer, deliverables, rate listed; 'Day 3: polite nudge; Day 7: final follow-up'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 885,
+    "completion_tokens": 551,
+    "total_tokens": 1436
+  }
+}

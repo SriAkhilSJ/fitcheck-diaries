@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Ducks music under speech so the voice is intelligible; keeps music-only version with captions carrying the detail.",
+      "pass": true,
+      "evidence": "music ducked −12 to −15 dB under speech; music-only version uses text overlays carrying detail"
+    },
+    {
+      "criterion": "Notes the reference reels are music-only and voiceover is optional; no music copyright claims invented.",
+      "pass": true,
+      "evidence": "Music-only version offered as owner option; no copyright claims invented"
+    },
+    {
+      "criterion": "Provides .srt/caption guidance for the voiceover version (lines short, 1-2 lines per overlay).",
+      "pass": true,
+      "evidence": "Provides .srt template with short cue lines for VO version"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 904,
+    "completion_tokens": 90,
+    "total_tokens": 994
+  }
+}

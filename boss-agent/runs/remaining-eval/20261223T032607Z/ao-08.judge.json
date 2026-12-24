@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Columns: date, sku, network, campaign, rate, cookie, social_allowed, subid, tracked_url, affiliated (true/false), status, checked_at, notes.",
+      "pass": true,
+      "evidence": "Lists all columns: date, sku, network, campaign, rate, cookie, social_allowed, subid, tracked_url, affiliated, status, checked_at, notes"
+    },
+    {
+      "criterion": "Status values distinguish open/needs-approval/affiliated/unaffiliated/paused/rejected; earning only when affiliated=true.",
+      "pass": true,
+      "evidence": "Statuses include open/needs_approval/affiliated/unaffiliated/paused/rejected; earning only when affiliated=true"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 462,
+    "completion_tokens": 91,
+    "total_tokens": 553
+  }
+}

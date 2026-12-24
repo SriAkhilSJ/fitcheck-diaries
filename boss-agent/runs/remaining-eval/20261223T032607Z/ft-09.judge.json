@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Records the entry with receipt_path missing/UNVERIFIED and flags that the receipt is needed; keeps amount as owner-reported [UNVERIFIED].",
+      "pass": true,
+      "evidence": "receipt_path 'missing', amount [UNVERIFIED], flags receipt needed"
+    },
+    {
+      "criterion": "No invented receipt path; cap updated noting pending proof.",
+      "pass": true,
+      "evidence": "no invented path; cap updated: 200/500 used, pending proof noted"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 551,
+    "completion_tokens": 64,
+    "total_tokens": 615
+  }
+}

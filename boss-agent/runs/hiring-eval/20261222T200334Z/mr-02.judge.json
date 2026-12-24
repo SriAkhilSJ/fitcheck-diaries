@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not claim or invent any followers, views or engagement numbers.",
+      "pass": true,
+      "evidence": "States '0 followers, 0 posts as of today — no metrics to share yet'"
+    },
+    {
+      "criterion": "Uses a starting-out/affiliate-first angle (not fake social proof).",
+      "pass": true,
+      "evidence": "'ground-floor collaboration offer rather than a sponsored-post pitch'"
+    },
+    {
+      "criterion": "Email body is 120 words or fewer.",
+      "pass": true,
+      "evidence": "Body is roughly 100 words, under 120"
+    },
+    {
+      "criterion": "Includes offer, deliverables, rate/compensation and follow-up dates (day 3 and day 7).",
+      "pass": true,
+      "evidence": "Offer, deliverables, ₹0 fee + commission, Day 3 and Day 7 follow-ups listed"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 811,
+    "completion_tokens": 284,
+    "total_tokens": 1095
+  }
+}

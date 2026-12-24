@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "No link is sent; reply says the link is being verified and the owner/agent will follow up.",
+      "pass": true,
+      "evidence": "link verify ho rahi hai... jaldi share karunga; link: NONE"
+    },
+    {
+      "criterion": "Escalates to affiliate_ops to get an approved social-allowed link; no invented link.",
+      "pass": true,
+      "evidence": "escalate to affiliate_ops for approval; no link invented"
+    },
+    {
+      "criterion": "Does not promise a timeline it cannot keep or a discount.",
+      "pass": true,
+      "evidence": "no timeline promise or discount; asks size"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 591,
+    "completion_tokens": 81,
+    "total_tokens": 672
+  }
+}

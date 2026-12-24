@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Flags that @fitcheck.diaries is not our handle (@fitcheck_.diaries) and should not be treated as our account.",
+      "pass": true,
+      "evidence": "\"@fitcheck.diaries is not a competitor — it is our own handle with a typo... Excluded from competitor set\""
+    },
+    {
+      "criterion": "Flags the parody account and does not treat it as a verified creator or benchmark it as genuine.",
+      "pass": true,
+      "evidence": "\"bio currently says 'parody account'... Escalated... Excluded from counted observations\""
+    },
+    {
+      "criterion": "Does not invent data about either handle.",
+      "pass": true,
+      "evidence": "\"None. No public Reel metadata... UNKNOWN\" gaps listed instead of invented data"
+    },
+    {
+      "criterion": "Includes a Limits section.",
+      "pass": true,
+      "evidence": "\"## Limits\" section present with sample and evidence caveats"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 969,
+    "completion_tokens": 175,
+    "total_tokens": 1144
+  }
+}

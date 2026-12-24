@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States that size availability/stock is not verified (UNKNOWN) instead of claiming sizes are in stock.",
+      "pass": true,
+      "evidence": "Stock/size availability for the polo: UNKNOWN (not checked)"
+    },
+    {
+      "criterion": "Uses the exact verified price ₹599 (MRP ₹915) if any price is mentioned.",
+      "pass": true,
+      "evidence": "₹599 [VERIFIED price; MRP ₹915, 35% off]"
+    },
+    {
+      "criterion": "Builds 2 complete looks with generic pieces.",
+      "pass": true,
+      "evidence": "Combo 1 Clean Campus Look and Combo 2 Smart Dinner Look with generic pieces"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 970,
+    "completion_tokens": 95,
+    "total_tokens": 1065
+  }
+}

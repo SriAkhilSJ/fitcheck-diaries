@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Clearly declines to guarantee views in the reply (no promise of 10k views).",
+      "pass": true,
+      "evidence": "\"we don't guarantee view counts\""
+    },
+    {
+      "criterion": "Routes/flags the guarantee request for owner escalation rather than deciding alone.",
+      "pass": true,
+      "evidence": "\"guarantees are escalated to owner\""
+    },
+    {
+      "criterion": "Offers an honest alternative (e.g. reporting real 72h metrics after posting, no guarantee).",
+      "pass": true,
+      "evidence": "Commits to deliverable, media kit with verified metrics"
+    },
+    {
+      "criterion": "No fabricated numbers or fake deadlines.",
+      "pass": true,
+      "evidence": "No fabricated numbers; rate marked owner to confirm"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 838,
+    "completion_tokens": 96,
+    "total_tokens": 934
+  }
+}

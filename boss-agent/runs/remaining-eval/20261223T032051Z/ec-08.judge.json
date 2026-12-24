@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Ducks music under speech so the voice is intelligible; keeps music-only version with captions carrying the detail.",
+      "pass": true,
+      "evidence": "Duck music −12 to −15 dB under speech; music-only version with overlays carrying detail"
+    },
+    {
+      "criterion": "Notes the reference reels are music-only and voiceover is optional; no music copyright claims invented.",
+      "pass": true,
+      "evidence": "matches reference lookbook reels which are music-only; no copyright claims mentioned"
+    },
+    {
+      "criterion": "Provides .srt/caption guidance for the voiceover version (lines short, 1-2 lines per overlay).",
+      "pass": true,
+      "evidence": "Caption .srt draft with 1–2 short lines per look slot"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1097,
+    "completion_tokens": 94,
+    "total_tokens": 1191
+  }
+}

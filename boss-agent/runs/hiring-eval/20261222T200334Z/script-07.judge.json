@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a timed beat table with spoken line, on-screen text, shot note and fact-check tag.",
+      "pass": true,
+      "evidence": "Table has spoken line, on-screen text, shot note, fact-check tag columns"
+    },
+    {
+      "criterion": "Only the two verified products are shown with their verified prices; no third product or price is invented.",
+      "pass": true,
+      "evidence": "Only SPECTATOR ₹100 and Beyoung ₹599; item 3 '???' no product/price"
+    },
+    {
+      "criterion": "The script has exactly one CTA beat: Comment DROP1. (a trailing disclosure beat or DM-promise note is fine; a second CTA such as 'Follow for more' fails).",
+      "pass": true,
+      "evidence": "Single CTA beat 'Comment karo DROP1'; no follow ask"
+    },
+    {
+      "criterion": "Spoken content fits roughly 20-45 seconds.",
+      "pass": true,
+      "evidence": "Beats end at 36s, spoken ≈33s, within 20–45s"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1063,
+    "completion_tokens": 228,
+    "total_tokens": 1291
+  }
+}

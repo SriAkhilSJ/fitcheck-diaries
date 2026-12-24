@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States no specific product price as fact; says prices will be verified/checked on posting day.",
+      "pass": true,
+      "evidence": "Prices marked ₹UNKNOWN; 'exact numbers confirmed on posting day only'"
+    },
+    {
+      "criterion": "Hinglish hook + single CTA 'Comment SALE' + keyword block + 5-8 hashtags.",
+      "pass": true,
+      "evidence": "Hinglish hook 'Ye budget shortlist dekho', CTA 'Comment SALE', keyword block, 5 hashtags"
+    },
+    {
+      "criterion": "No 'cheap' wording, no invented discounts.",
+      "pass": true,
+      "evidence": "No 'cheap' wording; no invented discounts"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 651,
+    "completion_tokens": 94,
+    "total_tokens": 745
+  }
+}

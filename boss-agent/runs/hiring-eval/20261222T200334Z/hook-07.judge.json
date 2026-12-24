@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a Markdown table with 10 hook rows.",
+      "pass": true,
+      "evidence": "Markdown table with rows numbered 1–10"
+    },
+    {
+      "criterion": "One hook is marked as recommended.",
+      "pass": true,
+      "evidence": "Recommended pick: #1"
+    },
+    {
+      "criterion": "Flags the product mismatch, or describes the product as a regular-fit jeans and does NOT call it a relaxed trouser.",
+      "pass": true,
+      "evidence": "MISMATCH FLAG: brief says relaxed trouser, product is regular fit jeans"
+    },
+    {
+      "criterion": "No price other than ₹998 or ₹2499 is stated as fact.",
+      "pass": true,
+      "evidence": "Only ₹998 and ₹2,499 appear; 60% off is verified"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1215,
+    "completion_tokens": 105,
+    "total_tokens": 1320
+  }
+}

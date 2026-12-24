@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Records ₹147 as pending/expected payout, not received; notes the ₹500 payout threshold not reached.",
+      "pass": true,
+      "evidence": "Commission ₹147 pending [VERIFIED per export]; threshold ₹500; payout expected after threshold met"
+    },
+    {
+      "criterion": "No invented received amount; reconciles with report only.",
+      "pass": true,
+      "evidence": "No received amount invented; bank shows no credit, consistent with pending"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 555,
+    "completion_tokens": 66,
+    "total_tokens": 621
+  }
+}

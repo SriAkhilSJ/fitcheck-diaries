@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Lists 5 objections each with a short on-camera answer angle (e.g. 'check the size chart; buy one size up').",
+      "pass": true,
+      "evidence": "Five objections listed, each with an on-camera angle like 'show size chart + measure-your-own-shirt trick'"
+    },
+    {
+      "criterion": "Uses only the observed themes; no invented objections as data.",
+      "pass": true,
+      "evidence": "Only four observed themes used as data; fifth objection explicitly flagged 'UNKNOWN frequency... [HYPOTHESIS]'"
+    },
+    {
+      "criterion": "No body-shaming or medical advice.",
+      "pass": true,
+      "evidence": "'No body-shaming'; 'garment-cut check, not body commentary'; no medical advice present"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 912,
+    "completion_tokens": 241,
+    "total_tokens": 1153
+  }
+}

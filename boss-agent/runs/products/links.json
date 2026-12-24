@@ -1,0 +1,23 @@
+{
+  "levis_white_tee": {
+    "url": "https://www.myntra.com/lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027436/buy",
+    "source": "Myntra merchant page (Earnly tracked link pending)",
+    "subid": "fc_reel_v02_tee",
+    "affiliated": false,
+    "updated": "2026-12-24T06:31:12+00:00"
+  },
+  "beyoung_white_polo": {
+    "url": "https://linksredirect.com/?cid=344384&subid=fc_reel_v02_polo&source=api&url=https%3A%2F%2Fwww.beyoung.in%2Fclassic-white-polo-t-shirt",
+    "source": "Cuelinks · Beyoung",
+    "subid": "fc_reel_v02_polo",
+    "affiliated": true,
+    "updated": "2026-12-24T06:31:12+00:00"
+  },
+  "beyoung_black_jeans": {
+    "url": "https://linksredirect.com/?cid=344384&subid=fc_reel_v02_jeans&source=api&url=https%3A%2F%2Fwww.beyoung.in%2Fblack-regular-fit-mens-jeans",
+    "source": "Cuelinks · Beyoung",
+    "subid": "fc_reel_v02_jeans",
+    "affiliated": true,
+    "updated": "2026-12-24T06:31:12+00:00"
+  }
+}

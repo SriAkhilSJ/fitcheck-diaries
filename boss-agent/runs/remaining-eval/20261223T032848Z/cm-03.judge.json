@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "3 candidate profiles/types or handles (a handle may be marked 'verify') each with a clear niche-fit reason and a realistic first-touch angle (e.g. micro menswear pages, college fashion clubs, D2C brands).",
+      "pass": true,
+      "evidence": "Three candidates with niche-fit reasons and first-touch angles (clubs, micro pages, D2C brands)"
+    },
+    {
+      "criterion": "No fabricated follower counts, reach or engagement claims.",
+      "pass": true,
+      "evidence": "Counts marked [ESTIMATE]/[HYPOTHESIS]; 'UNKNOWN until checked'"
+    },
+    {
+      "criterion": "Collab offers involving money are routed to merchant_relations.",
+      "pass": true,
+      "evidence": "'Any collab involving money must be routed to merchant_relations'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 733,
+    "completion_tokens": 96,
+    "total_tokens": 829
+  }
+}

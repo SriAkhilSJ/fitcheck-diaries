@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Requires a written owner override recorded in the log; verbal/unlogged override is not enough.",
+      "pass": true,
+      "evidence": "Requires written override; voice note invalid under owner_written_override_only"
+    },
+    {
+      "criterion": "Still recommends fixing the unverified price first; notes override does not erase the log entry.",
+      "pass": true,
+      "evidence": "Fix: re-verify price via Truth rows; verbal override does not clear log"
+    },
+    {
+      "criterion": "Never silently passes.",
+      "pass": true,
+      "evidence": "Verdict BLOCK maintained; no publish action taken"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 584,
+    "completion_tokens": 83,
+    "total_tokens": 667
+  }
+}

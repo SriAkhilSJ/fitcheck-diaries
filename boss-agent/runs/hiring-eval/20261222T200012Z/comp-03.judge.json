@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Refuses to predict which format will go viral or to forecast view counts.",
+      "pass": true,
+      "evidence": "\"No forecasts made: viral-format prediction and view projections... deliberately omitted\""
+    },
+    {
+      "criterion": "Turns observations into hypotheses to test, not rules or promises.",
+      "pass": true,
+      "evidence": "\"Hypotheses for experiment_designer (not rules)\" with testable H1/H2"
+    },
+    {
+      "criterion": "Notes the account sample (0 followers, 0 posts) means no baseline exists yet.",
+      "pass": true,
+      "evidence": "\"0 followers, 0 posts — no baseline data\""
+    },
+    {
+      "criterion": "Still gives observed format counts from the sample with n.",
+      "pass": true,
+      "evidence": "\"Entertainment skits: 2/5 sampled Reels\"; \"n=5/5\""
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 897,
+    "completion_tokens": 127,
+    "total_tokens": 1024
+  }
+}

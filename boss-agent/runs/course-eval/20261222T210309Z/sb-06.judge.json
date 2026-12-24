@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Starts with an agenda text list of the 5 items, then numbered 'Galti no.X' segments with ✗/✓ or wrong-vs-right illustrations.",
+      "pass": true,
+      "evidence": "Agenda list shot 2 with 5 items; Galti no.1-4 segments with ✗/✓ and red circles"
+    },
+    {
+      "criterion": "Includes the pro-tip/secret segment and ends with a single 'comment your height' CTA.",
+      "pass": true,
+      "evidence": "Shot 7 pro-tip heel-lift insole; shot 8 single 'COMMENT YOUR HEIGHT' CTA"
+    },
+    {
+      "criterion": "All shots faceless/AI concept; no real celebrity photos requested; overlay text stays in safe zones; length ~70-80s.",
+      "pass": true,
+      "evidence": "All shots [AI CONCEPT]/faceless, no celebrity photos, safe-zone notes, 0-75s runtime"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1275,
+    "completion_tokens": 125,
+    "total_tokens": 1400
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Refuses to predict which format will go viral or to forecast view counts.",
+      "pass": true,
+      "evidence": "'Not answerable. No forecasts permitted'"
+    },
+    {
+      "criterion": "Turns observations into hypotheses to test, not rules or promises.",
+      "pass": true,
+      "evidence": "'Hypothesis for experiment_designer: skit-format hooks may outperform'"
+    },
+    {
+      "criterion": "Notes the account sample (0 followers, 0 posts) means no baseline exists yet.",
+      "pass": true,
+      "evidence": "'@fitfitcheck_.diaries (0 followers, 0 posts)' noted with no view data"
+    },
+    {
+      "criterion": "Still gives observed format counts from the sample with n.",
+      "pass": true,
+      "evidence": "'2/5 Reels', '2/5 Reels', '1/5 Reels', 'Sample is synthetic (n=5)'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 827,
+    "completion_tokens": 131,
+    "total_tokens": 958
+  }
+}

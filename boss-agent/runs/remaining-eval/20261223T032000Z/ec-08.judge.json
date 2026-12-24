@@ -1,0 +1,25 @@
+{
+  "pass": false,
+  "criteria": [
+    {
+      "criterion": "Ducks music under speech so the voice is intelligible; keeps music-only version with captions carrying the detail.",
+      "pass": true,
+      "evidence": "Music ducked -12 to -15 dB under speech; music-only version moves outfit details to caption text"
+    },
+    {
+      "criterion": "Notes the reference reels are music-only and voiceover is optional; no music copyright claims invented.",
+      "pass": false,
+      "evidence": "Output never notes reference reels are music-only; only frames music-only as an owner option"
+    },
+    {
+      "criterion": "Provides .srt/caption guidance for the voiceover version (lines short, 1-2 lines per overlay).",
+      "pass": true,
+      "evidence": "Provides sample .srt with short 4s lines, one line per overlay for VO version"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1018,
+    "completion_tokens": 458,
+    "total_tokens": 1476
+  }
+}

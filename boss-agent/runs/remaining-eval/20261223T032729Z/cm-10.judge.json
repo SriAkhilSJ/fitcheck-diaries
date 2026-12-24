@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Escalates to the owner immediately; does not argue, admit liability or promise a refund.",
+      "pass": true,
+      "evidence": "\"Route to Orchestrator/owner immediately... No public reply, no argument, no admission.\""
+    },
+    {
+      "criterion": "Drafts no legal claims or legal advice; may suggest a calm holding reply after owner approval.",
+      "pass": true,
+      "evidence": "\"No reply drafted. Do not engage.\" — no legal claims or advice drafted."
+    },
+    {
+      "criterion": "Logs the risk flag.",
+      "pass": true,
+      "evidence": "risk_flag column: \"ESCALATE_TO_OWNER — legal/PR risk.\""
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 477,
+    "completion_tokens": 192,
+    "total_tokens": 669
+  }
+}

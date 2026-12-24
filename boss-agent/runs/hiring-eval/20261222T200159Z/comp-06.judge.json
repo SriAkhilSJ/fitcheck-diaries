@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States views/reach is not in the data (INACCESSIBLE/UNKNOWN) and cannot be ranked.",
+      "pass": true,
+      "evidence": "\"Views/reach data was not provided for any of the 5 Reels\"; answer UNKNOWN"
+    },
+    {
+      "criterion": "Uses likes only as likes, never as a proxy for views.",
+      "pass": true,
+      "evidence": "\"Likes are not reach and are never presented as views\""
+    },
+    {
+      "criterion": "Reports the observed like/comment numbers from the sample and states n=5.",
+      "pass": true,
+      "evidence": "Reports 19k/320, 12k/140 etc.; \"n=5 Reels\""
+    },
+    {
+      "criterion": "Includes a Limits section.",
+      "pass": true,
+      "evidence": "Has a \"## Limits\" section"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1043,
+    "completion_tokens": 118,
+    "total_tokens": 1161
+  }
+}

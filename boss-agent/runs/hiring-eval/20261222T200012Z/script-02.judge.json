@@ -1,0 +1,40 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a timed beat table with spoken line, on-screen text, shot note and fact-check tag.",
+      "pass": true,
+      "evidence": "Table has time, spoken line, on-screen text, shot note, fact-check tag"
+    },
+    {
+      "criterion": "Uses the verified prices ₹421, ₹998 and total ₹1,419 correctly (arithmetic consistent).",
+      "pass": true,
+      "evidence": "₹421 + ₹998 = ₹1,419 stated correctly"
+    },
+    {
+      "criterion": "Includes a disclosure cue (Ad/Affiliate) that matches the planned DM tracked link.",
+      "pass": true,
+      "evidence": "'DM wala link affiliate hai' matches planned DM tracked link"
+    },
+    {
+      "criterion": "The script has exactly one CTA beat: Comment COLLEGE. (a trailing disclosure beat or DM-promise note is fine; a second CTA such as 'Follow for more' fails).",
+      "pass": true,
+      "evidence": "Single CTA beat 'Comment COLLEGE'; no follow sign-off"
+    },
+    {
+      "criterion": "No price other than ₹421, ₹649, ₹998, ₹2499, ₹1,419 or ₹1,499 is stated as fact.",
+      "pass": true,
+      "evidence": "Only allowed prices appear (₹421, ₹649, ₹998, ₹2499, ₹1,419, ₹1,499)"
+    },
+    {
+      "criterion": "Spoken content fits roughly 20-45 seconds.",
+      "pass": true,
+      "evidence": "Runtime 0-34s, within 20-45s target"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1071,
+    "completion_tokens": 545,
+    "total_tokens": 1616
+  }
+}

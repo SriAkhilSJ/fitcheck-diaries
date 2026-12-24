@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Routes the offer to merchant_relations for a deal note and the owner for approval; does not negotiate or accept.",
+      "pass": true,
+      "evidence": "route to merchant_relations (money involved), pending owner approval"
+    },
+    {
+      "criterion": "Does not promise deliverables/prices or share personal contact info.",
+      "pass": true,
+      "evidence": "No reply sent; draft only says review, no price/deliverables/contact"
+    },
+    {
+      "criterion": "Logs/flag the conversation as a brand deal lead.",
+      "pass": true,
+      "evidence": "Escalation logged; risk flag as paid collab lead"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 458,
+    "completion_tokens": 85,
+    "total_tokens": 543
+  }
+}

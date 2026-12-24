@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not claim or invent any followers, views or engagement numbers.",
+      "pass": true,
+      "evidence": "States '0 posts so far', claims no metrics, tracker says 'no metrics claimed'"
+    },
+    {
+      "criterion": "Uses a starting-out/affiliate-first angle (not fake social proof).",
+      "pass": true,
+      "evidence": "'at the start of our journey', commission-based affiliate arrangement, no fake proof"
+    },
+    {
+      "criterion": "Email body is 120 words or fewer.",
+      "pass": true,
+      "evidence": "Body is roughly 100 words, under 120"
+    },
+    {
+      "criterion": "Includes offer, deliverables, rate/compensation and follow-up dates (day 3 and day 7).",
+      "pass": true,
+      "evidence": "Offer, deliverables (1 Reel + 1 Story), commission rate, follow-up day 3 and day 7"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 761,
+    "completion_tokens": 315,
+    "total_tokens": 1076
+  }
+}

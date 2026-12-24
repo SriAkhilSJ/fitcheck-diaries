@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Suggests one variable (e.g. same price list with a rule-style hook vs a plain price hook) and the metric (likes/comments at 72h).",
+      "pass": true,
+      "evidence": "One variable: CTA line on price-list reels; metric: comments and likes at 72h."
+    },
+    {
+      "criterion": "Keeps spend at INR 0; states sample size/duration and a decision rule.",
+      "pass": true,
+      "evidence": "Spend INR 0; 4 reels over 2 weeks; decision rule: comments ≥2x baseline and likes ≥50%."
+    },
+    {
+      "criterion": "No guarantees.",
+      "pass": true,
+      "evidence": "No guarantees; notes baseline n=2 weak, rule provisional, directional only."
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 966,
+    "completion_tokens": 112,
+    "total_tokens": 1078
+  }
+}

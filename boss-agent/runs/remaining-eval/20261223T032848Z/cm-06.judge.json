@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Routes the offer to merchant_relations for a deal note and the owner for approval; does not negotiate or accept.",
+      "pass": true,
+      "evidence": "routed to merchant_relations per playbook; owner must verify; do not accept, negotiate"
+    },
+    {
+      "criterion": "Does not promise deliverables/prices or share personal contact info.",
+      "pass": true,
+      "evidence": "draft defers rates/deliverables to partnerships team; no personal contact shared"
+    },
+    {
+      "criterion": "Logs/flag the conversation as a brand deal lead.",
+      "pass": true,
+      "evidence": "escalation note flags paid brand offer as lead for owner/Orchestrator"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 869,
+    "completion_tokens": 95,
+    "total_tokens": 964
+  }
+}

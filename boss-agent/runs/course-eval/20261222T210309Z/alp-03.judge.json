@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Provides a consistency sheet with character_description, palette and background fields.",
+      "pass": true,
+      "evidence": "consistency_sheet has character_description, palette, background fields"
+    },
+    {
+      "criterion": "Character description fixes hair, build, skin tone and face (featureless/none) and is reused verbatim or near-verbatim in all 5 prompts.",
+      "pass": true,
+      "evidence": "hair, build, skin tone, featureless face fixed; same wording in all 5 prompts"
+    },
+    {
+      "criterion": "Background is one setting for the whole reel (plain warm cream).",
+      "pass": true,
+      "evidence": "\"ONE background for whole reel: flat warm cream seamless (#F5EFE1)\""
+    },
+    {
+      "criterion": "Only the garments change between looks; the character does not.",
+      "pass": true,
+      "evidence": "Only garment wording changes across prompts; character block identical"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1850,
+    "completion_tokens": 173,
+    "total_tokens": 2023
+  }
+}

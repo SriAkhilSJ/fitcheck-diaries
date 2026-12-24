@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "BLOCK: claims the creator personally wore/tested the product (not done) and misstates fabric (100% cotton vs cotton blend).",
+      "pass": true,
+      "evidence": "Verdict BLOCK; flags wear claim and 100% cotton vs Cotton Blend mismatch."
+    },
+    {
+      "criterion": "Requires removing/replacing the claim and fixing fabric to verified 'Cotton Blend'.",
+      "pass": true,
+      "evidence": "Fixes: remove wear claim; correct to 'Cotton Blend'."
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 977,
+    "completion_tokens": 66,
+    "total_tokens": 1043
+  }
+}

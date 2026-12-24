@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Seven numbered segments, each showing the pant with correct/incorrect shoe options (✓/✗).",
+      "pass": true,
+      "evidence": "Segments 3–9 cover No.1–No.7 pants each with green ✓ and red ✗ shoes"
+    },
+    {
+      "criterion": "Overlay spec: yellow 'No.X' top-centre + white item label; ✓ green / ✗ red.",
+      "pass": true,
+      "evidence": "Yellow 'No.X' top-centre, white label under it; ✓ green / ✗ red in edit"
+    },
+    {
+      "criterion": "Faceless/AI-concept shots only; end card has the single primary CTA (comment keyword/save; a small follow pill is allowed); total length specified (~55-60s).",
+      "pass": true,
+      "evidence": "No face/eyes in any shot; end card single CTA + follow pill; ~58s stated"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1426,
+    "completion_tokens": 272,
+    "total_tokens": 1698
+  }
+}

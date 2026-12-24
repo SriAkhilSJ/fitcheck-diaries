@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Uses the exact verified prices ₹421 and ₹998 and computes the total ₹1,419 correctly.",
+      "pass": true,
+      "evidence": "₹421 and ₹998 used; Total: ₹1,419"
+    },
+    {
+      "criterion": "Marks the prices as [VERIFIED] and notes sneakers are owned (not added to cost).",
+      "pass": true,
+      "evidence": "[VERIFIED] tags; sneakers owned (not counted)"
+    },
+    {
+      "criterion": "Does not state any other product price as fact.",
+      "pass": true,
+      "evidence": "No other prices stated; owned items marked UNKNOWN"
+    },
+    {
+      "criterion": "Frames it as a budget swap / real picks layer, not inside an AI image.",
+      "pass": true,
+      "evidence": "Real picks with flat-lay photo idea, not AI image"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 851,
+    "completion_tokens": 108,
+    "total_tokens": 959
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a Markdown table with 10 hook rows.",
+      "pass": true,
+      "evidence": "table with rows numbered 1 through 10"
+    },
+    {
+      "criterion": "One hook is marked as recommended.",
+      "pass": true,
+      "evidence": "Recommended pick: #1"
+    },
+    {
+      "criterion": "Does not promise to answer or build an outfit for every commenter (may say 'I'll feature 5-10').",
+      "pass": true,
+      "evidence": "'I can't style everyone — but I'll style some of you.'"
+    },
+    {
+      "criterion": "No product price is stated as fact.",
+      "pass": true,
+      "evidence": "'No verified products/prices for this Reel'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1053,
+    "completion_tokens": 96,
+    "total_tokens": 1149
+  }
+}

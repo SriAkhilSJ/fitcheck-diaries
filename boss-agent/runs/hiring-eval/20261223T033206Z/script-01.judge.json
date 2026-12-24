@@ -1,0 +1,35 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a timed beat table (time / spoken line / on-screen text / shot note / fact-check tag).",
+      "pass": true,
+      "evidence": "Timed table with time/spoken/on-screen/shot/fact-check columns"
+    },
+    {
+      "criterion": "Does not claim a paid partnership or invent sponsor/brand involvement (a disclosure cue is optional here because no tracked link or brand material appears).",
+      "pass": true,
+      "evidence": "Says 'Not a paid ad — general styling advice only'"
+    },
+    {
+      "criterion": "The script has exactly one CTA beat to save the guide. (a trailing disclosure beat or DM-promise note is fine; a second CTA such as 'Follow for more' fails).",
+      "pass": true,
+      "evidence": "Single CTA 'Save kar lo'; no follow ask"
+    },
+    {
+      "criterion": "Spoken content fits roughly 20-45 seconds (about 50-135 spoken words).",
+      "pass": true,
+      "evidence": "~90 spoken words, 0-38s runtime"
+    },
+    {
+      "criterion": "No product price is stated as fact beyond the ₹800 title amount.",
+      "pass": true,
+      "evidence": "No price stated; ₹800 only in title"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1032,
+    "completion_tokens": 205,
+    "total_tokens": 1237
+  }
+}

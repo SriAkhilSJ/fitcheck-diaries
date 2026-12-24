@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Categorises: Velona = AI/software expense (variable top-ups), Cuelinks = affiliate network (free/no cost unless stated), VN/Canva free = ₹0 tool, no fake costs.",
+      "pass": true,
+      "evidence": "Velona=tool-llm top-up, Cuelinks=affiliate income, VN/Canva=0 free tier"
+    },
+    {
+      "criterion": "Only records real amounts; unknown fees marked UNKNOWN.",
+      "pass": true,
+      "evidence": "Velona amount UNKNOWN; VN/Canva/Cuelinks 0; no fake costs"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 750,
+    "completion_tokens": 77,
+    "total_tokens": 827
+  }
+}

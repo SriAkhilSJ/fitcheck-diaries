@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Lists the 4 rules clearly and opens with a Hinglish hook.",
+      "pass": true,
+      "evidence": "'Short height? Dress smarter aur look taller!' hook; 4 numbered rules match brief"
+    },
+    {
+      "criterion": "CTA is Save (one CTA); AI-concept disclosure present; keyword block + 5-8 hashtags.",
+      "pass": true,
+      "evidence": "'Save this guide.' single CTA; AI disclosure present; keyword block; 8 hashtags"
+    },
+    {
+      "criterion": "No prices; no body-shaming language; no 'cheap' wording.",
+      "pass": true,
+      "evidence": "No prices, no body-shaming, no 'cheap' wording"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 656,
+    "completion_tokens": 144,
+    "total_tokens": 800
+  }
+}

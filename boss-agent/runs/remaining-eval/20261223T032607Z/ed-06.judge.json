@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Says both cannot run on the same reels simultaneously; sequences them (one first, then the other) or assigns disjoint reels.",
+      "pass": true,
+      "evidence": "Sequencing note: run sequentially, not concurrently, to avoid confound"
+    },
+    {
+      "criterion": "Keeps one variable per test and controls constant.",
+      "pass": true,
+      "evidence": "Each card lists single variable with fixed controls"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 846,
+    "completion_tokens": 57,
+    "total_tokens": 903
+  }
+}

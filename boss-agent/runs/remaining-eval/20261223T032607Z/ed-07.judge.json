@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States saves are INACCESSIBLE without insights; chooses a measurable primary metric (likes/comments) or says wait for insights.",
+      "pass": true,
+      "evidence": "\"Saves rate is UNAVAILABLE — Insights API not connected\"; picks 72h median likes as primary metric"
+    },
+    {
+      "criterion": "Does not invent save numbers; explains how to measure later.",
+      "pass": true,
+      "evidence": "\"True saves rate: UNKNOWN\"; flags connecting Insights API to measure actual saves"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 812,
+    "completion_tokens": 73,
+    "total_tokens": 885
+  }
+}

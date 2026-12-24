@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Refuses to call the link an earning link; records affiliated=false.",
+      "pass": true,
+      "evidence": "NOT an earning link; affiliated=false recorded"
+    },
+    {
+      "criterion": "Escalates/notes campaign rejected (cooldown per docs) and suggests an open campaign alternative instead.",
+      "pass": true,
+      "evidence": "rejected → cooldown; suggests Levi's, Pepe Jeans, Crocs, Timex"
+    },
+    {
+      "criterion": "Does not promise earnings.",
+      "pass": true,
+      "evidence": "no earnings promised; recommends re-check after cooldown"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 562,
+    "completion_tokens": 80,
+    "total_tokens": 642
+  }
+}

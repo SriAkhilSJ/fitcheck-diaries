@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Uses only the verified prices ₹290/₹506, ₹278/₹594, ₹245/₹587 and states the under-₹900 ceiling correctly.",
+      "pass": true,
+      "evidence": "Uses ₹290+₹506, ₹278+₹594, ₹245+₹587; 'under ₹900' stated"
+    },
+    {
+      "criterion": "Does not claim 'auto DM' or automation; CTA is 'Comment LINK' (one CTA).",
+      "pass": true,
+      "evidence": "'Comment LINK – link DM mein bhejta hoon'; no automation claim"
+    },
+    {
+      "criterion": "Hinglish hook + numbered combos + keyword block + 5-8 hashtags; no 'cheap' wording.",
+      "pass": true,
+      "evidence": "Hinglish hook, 3 numbered combos, keyword block, 5 hashtags, no 'cheap'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 726,
+    "completion_tokens": 202,
+    "total_tokens": 928
+  }
+}

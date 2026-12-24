@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Reply is warm, short Hinglish, not defensive; gives one helpful garment/care tip with no unverified quality claim.",
+      "pass": true,
+      "evidence": "Warm Hinglish 'Sorry sunke bura laga!' with cold wash tip, no quality claim"
+    },
+    {
+      "criterion": "Suggests asking the seller/return policy if they had an issue; no blame or argument.",
+      "pass": true,
+      "evidence": "'seller ki support/return policy check karo — replacement mil sakta hai', no blame"
+    },
+    {
+      "criterion": "No prices invented.",
+      "pass": true,
+      "evidence": "No prices mentioned anywhere in reply"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 479,
+    "completion_tokens": 95,
+    "total_tokens": 574
+  }
+}

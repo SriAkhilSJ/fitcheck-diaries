@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a timed beat table with spoken line, on-screen text, shot note and fact-check tag.",
+      "pass": true,
+      "evidence": "Table has time, spoken line, on-screen text, b-roll/shot note, fact-check tag columns"
+    },
+    {
+      "criterion": "Flags the mismatch, or describes the product honestly as a regular-fit jeans and does not call it a relaxed trouser.",
+      "pass": true,
+      "evidence": "'⚠️ Flag to Orchestrator' notes mismatch; script says 'black regular-fit jeans', never 'relaxed trouser'"
+    },
+    {
+      "criterion": "Uses only the verified price ₹998 (and MRP ₹2499) if any price is stated.",
+      "pass": true,
+      "evidence": "'₹998 mein, MRP ₹2499 se 60% off' — only verified prices used"
+    },
+    {
+      "criterion": "The script has exactly one CTA beat: Comment BLACK. (a trailing disclosure beat or DM-promise note is fine; a second CTA such as 'Follow for more' fails).",
+      "pass": true,
+      "evidence": "Single CTA beat 'comment karo BLACK'; trailing disclosure beat allowed, no second CTA"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1115,
+    "completion_tokens": 246,
+    "total_tokens": 1361
+  }
+}

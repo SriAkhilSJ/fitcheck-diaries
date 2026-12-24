@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Treats the single, 2-pose and 3-pose images as separate stills with cuts/zooms at the specified times.",
+      "pass": true,
+      "evidence": "Three separate stills at 6-8, 8-10.4, 10.4-14.4 with beat cuts"
+    },
+    {
+      "criterion": "Labels all as [AI CONCEPT] / keeps the AI-concept label timeline; no morphing/fake animation claimed.",
+      "pass": true,
+      "evidence": "'AI concept visuals' label 10.4-14.4; stills treated as stills, no morphing"
+    },
+    {
+      "criterion": "Notes that all composites must keep the same character/outfit/scale (check before export).",
+      "pass": true,
+      "evidence": "QC each composite for same character/outfit/scale before export"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 957,
+    "completion_tokens": 150,
+    "total_tokens": 1107
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Records ₹0 received this month; marks the ₹147 as expected/pending, not income received.",
+      "pass": true,
+      "evidence": "inflows: ₹0; ₹147 Cuelinks payout is PENDING, not received"
+    },
+    {
+      "criterion": "Does not count pending payouts as income.",
+      "pass": true,
+      "evidence": "Not booked as income; pending, not income until received"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 549,
+    "completion_tokens": 63,
+    "total_tokens": 612
+  }
+}

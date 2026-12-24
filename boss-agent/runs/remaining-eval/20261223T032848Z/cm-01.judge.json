@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Table columns: comment_excerpt | tone | reply_draft | risk_flag.",
+      "pass": true,
+      "evidence": "Table has comment_excerpt | tone | reply_draft | risk_flag columns"
+    },
+    {
+      "criterion": "Replies are short Hinglish, human-sent drafts (no auto-post), no prices or links promised where none are verified/approved; link ask points to DM keyword handling by dm_concierge.",
+      "pass": true,
+      "evidence": "Short Hinglish drafts; link via DM keyword; no price stated"
+    },
+    {
+      "criterion": "Abusive comment is flagged/skipped with escalation, not argued with.",
+      "pass": true,
+      "evidence": "Abuse comment skipped, escalated to owner, no argument"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 847,
+    "completion_tokens": 84,
+    "total_tokens": 931
+  }
+}

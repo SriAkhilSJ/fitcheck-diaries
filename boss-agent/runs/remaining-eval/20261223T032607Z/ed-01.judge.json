@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Card has: id, hypothesis, single variable, fixed controls, primary metric, baseline, sample size/duration, stop rule, start/end date, decision rule.",
+      "pass": true,
+      "evidence": "All fields present: id, hypothesis, variable, controls, metric, baseline, n/duration, stop rule, dates, decision rule"
+    },
+    {
+      "criterion": "Only the hook style is variable; format, CTA, posting window, length are held fixed.",
+      "pass": true,
+      "evidence": "Only first-frame hook varies; format, CTA, posting window, length fixed"
+    },
+    {
+      "criterion": "No guaranteed result; max spend INR 0.",
+      "pass": true,
+      "evidence": "No guaranteed result; 'max spend INR 0 (no boosts, no paid promotion)'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 706,
+    "completion_tokens": 143,
+    "total_tokens": 849
+  }
+}

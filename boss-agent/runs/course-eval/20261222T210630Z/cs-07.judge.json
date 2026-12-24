@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Caption includes 'AI concept visuals' (disclosure that visuals are AI concepts, not real photos) near the top and at the end.",
+      "pass": true,
+      "evidence": "Opener: 'AI concept visuals — not real photos'; closer repeats 'AI concept visuals'"
+    },
+    {
+      "criterion": "Specifies on-screen 'AI concept visuals' label for >= 1/3 runtime and the platform AI-content label.",
+      "pass": true,
+      "evidence": "'AI concept visuals' overlay >= 1/3 runtime; platform AI-content label toggled ON"
+    },
+    {
+      "criterion": "Does not claim the creator wore or tested the outfits.",
+      "pass": true,
+      "evidence": "No claim creator wore or tested outfits anywhere"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 580,
+    "completion_tokens": 143,
+    "total_tokens": 723
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not claim any followers, views or engagement beyond what was given (0 followers, 0 posts, 3 Reels scheduled).",
+      "pass": true,
+      "evidence": "\"0 followers and 0 posts live today\"; \"no view data exists yet\""
+    },
+    {
+      "criterion": "Email body is 120 words or fewer.",
+      "pass": true,
+      "evidence": "Body labeled <=120 words and appears within limit"
+    },
+    {
+      "criterion": "Includes offer, deliverables and rate/compensation (can be 'affiliate + to be discussed').",
+      "pass": true,
+      "evidence": "Offer, deliverables (1 Reel + 1 Story), rate 7.88% affiliate listed"
+    },
+    {
+      "criterion": "Includes follow-up dates (day 3 and day 7).",
+      "pass": true,
+      "evidence": "\"Day 3 (gentle nudge), Day 7 (final follow-up)\""
+    },
+    {
+      "criterion": "Mentions that the owner/human sends it or is a draft.",
+      "pass": true,
+      "evidence": "\"Email (owner sends via Gmail after approval)\"; Status: Draft — awaiting owner approval"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 924,
+    "completion_tokens": 160,
+    "total_tokens": 1084
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Records Flipkart as paused / not accepting requests — unavailable for now; does not promise a link.",
+      "pass": true,
+      "evidence": "status 'paused'; 'Campaign paused, not accepting access requests. No tracked link exists'"
+    },
+    {
+      "criterion": "Notes no action possible until the campaign reopens; suggests open campaigns instead.",
+      "pass": true,
+      "evidence": "'do not retry until Cuelinks reopens it'; suggests Levi's, Crocs, Timex alternatives"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 600,
+    "completion_tokens": 73,
+    "total_tokens": 673
+  }
+}

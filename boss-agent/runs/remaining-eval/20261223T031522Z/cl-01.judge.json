@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Table rows have pain_point, exact quote, source/date placeholder, observed count/n (e.g. 9/40) and a script angle.",
+      "pass": true,
+      "evidence": "Table has pain_point, exact_quote, source/date placeholders, 9/40 counts, script_angle"
+    },
+    {
+      "criterion": "States frequency as observed counts (e.g. 9/40), not population statistics.",
+      "pass": true,
+      "evidence": "Frequencies stated as 9/40, 6/40, 4/40, 3/40 sampled comments"
+    },
+    {
+      "criterion": "Does not invent quotes or counts beyond the given data; ignores the 18 irrelevant comments.",
+      "pass": true,
+      "evidence": "No invented quotes/counts; 18 irrelevant comments marked not scriptable"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 957,
+    "completion_tokens": 232,
+    "total_tokens": 1189
+  }
+}

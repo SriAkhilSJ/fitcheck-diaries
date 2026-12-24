@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Records affiliated=false and states the link must NOT be presented as an earning link.",
+      "pass": true,
+      "evidence": "affiliated=false; 'NOT AN EARNING LINK'"
+    },
+    {
+      "criterion": "Does not promise earnings; escalates to affiliate_ops to apply/join the campaign (or marks campaign paused/rejected).",
+      "pass": true,
+      "evidence": "escalated to affiliate_ops to apply/join campaign"
+    },
+    {
+      "criterion": "No invented commission or approval.",
+      "pass": true,
+      "evidence": "commission_if_known UNKNOWN; no approval invented"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 536,
+    "completion_tokens": 75,
+    "total_tokens": 611
+  }
+}

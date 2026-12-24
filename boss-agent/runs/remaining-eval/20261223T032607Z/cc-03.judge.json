@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "FIX/BLOCK: ASCI disclosure must be in the caption FIRST line + on-screen overlay >= 1/3 runtime when a tracked link/brand material appears.",
+      "pass": true,
+      "evidence": "Flags disclosure not first line and no overlay >=1/3 runtime; verdict BLOCK"
+    },
+    {
+      "criterion": "Specifies the exact fix (move 'Ad/Affiliate' to first line + on-screen overlay timing).",
+      "pass": true,
+      "evidence": "'move 'Ad/Affiliate' disclosure to the very first caption line' + overlay timing"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 780,
+    "completion_tokens": 68,
+    "total_tokens": 848
+  }
+}

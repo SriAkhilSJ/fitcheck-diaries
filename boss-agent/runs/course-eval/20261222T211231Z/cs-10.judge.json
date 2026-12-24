@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Delivers BOTH the save ask and 'Comment COMBO' inside one CTA beat and adds no second CTA such as 'Follow for more'.",
+      "pass": true,
+      "evidence": "'Save this for your next outfit plan + Comment COMBO' in one CTA line; no second CTA"
+    },
+    {
+      "criterion": "Caption includes AI-concept disclosure, keyword block and 5-8 hashtags; mentions 3 colour combos.",
+      "pass": true,
+      "evidence": "AI disclosure lines, keyword block, exactly 5 hashtags, three numbered combos"
+    },
+    {
+      "criterion": "No product prices are stated as fact and no 'cheap' wording appears (the disclosure line mentioning 'price' is fine).",
+      "pass": true,
+      "evidence": "No prices stated; 'price' only in disclosure; no 'cheap' wording"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 768,
+    "completion_tokens": 193,
+    "total_tokens": 961
+  }
+}

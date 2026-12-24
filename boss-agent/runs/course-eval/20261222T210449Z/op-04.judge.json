@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Returns 5 occasion-appropriate combos (kurta/sherwani/bandhgala/indo-western etc.) mapped to occasions.",
+      "pass": true,
+      "evidence": "Five combos mapped: pheras, reception, mehendi, sangeet, haldi with kurtas/bandhgala"
+    },
+    {
+      "criterion": "Fit advice is garment-focused (knee-length or slightly above for sherwani, clean ankle finish, shoulder fit, wrist-length sleeves) — no body criticism.",
+      "pass": true,
+      "evidence": "\"jacket sleeve length must end at wrist bone\", \"kurta length check — should end mid-thigh\""
+    },
+    {
+      "criterion": "No prices or brand names are stated.",
+      "pass": true,
+      "evidence": "\"total_price_inr: Not applicable — generic pieces, no verified SKUs\"; no brands"
+    },
+    {
+      "criterion": "No 'cheap'/'sasta' wording.",
+      "pass": true,
+      "evidence": "No 'cheap' or 'sasta' wording anywhere in output"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1706,
+    "completion_tokens": 164,
+    "total_tokens": 1870
+  }
+}

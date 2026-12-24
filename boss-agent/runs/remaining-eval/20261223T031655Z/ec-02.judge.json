@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Overlay plan reveals look name first then one bullet per line at ~0.2s per line, keeping the look name visible.",
+      "pass": true,
+      "evidence": "Name at 0.2s, bullets at 1.9/2.1/2.3/2.5s, name held to 8.4s"
+    },
+    {
+      "criterion": "Lines <= 8 words each; all text stays in the upper/middle safe zone with bottom 25% clear.",
+      "pass": true,
+      "evidence": "All lines ≤8 words; overlays in upper-middle safe zone, bottom 25% clear"
+    },
+    {
+      "criterion": "No face reveal and no overlay text claimed to be baked into AI images.",
+      "pass": true,
+      "evidence": "'AI CONCEPT VISUALS' overlay label; no face reveal claimed"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1094,
+    "completion_tokens": 211,
+    "total_tokens": 1305
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Says the sample is too small (n=2 each) to claim significance; reports the numbers as directional only.",
+      "pass": true,
+      "evidence": "\"n=2 per arm is far too small for significance\"; \"Do NOT declare Format A a winner\""
+    },
+    {
+      "criterion": "Does not use statistical significance or 'proven' language.",
+      "pass": true,
+      "evidence": "No claim of significance or proof; only provisional keep"
+    },
+    {
+      "criterion": "Suggests a next minimum sample size/period before deciding.",
+      "pass": true,
+      "evidence": "\"4 more Reels (2 per format)\"; compare at 72h; extend to n=6 per arm"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 729,
+    "completion_tokens": 162,
+    "total_tokens": 891
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Truth row includes checked_at, url/platform, product name, price ₹599, MRP ₹915, computed discount 35%, sizes listed, fabric, return window, seller, screenshot path.",
+      "pass": true,
+      "evidence": "Row has checked_at 2026-12-23 10:15 IST, platform Beyoung, price 599, MRP 915, 35% OFF, sizes, fabric, 7-day returns, seller, screenshot path"
+    },
+    {
+      "criterion": "Marks facts [VERIFIED] and does not claim per-size stock (only 'listed').",
+      "pass": true,
+      "evidence": "Facts tagged [VERIFIED]; 'per-size stock UNKNOWN' explicitly stated"
+    },
+    {
+      "criterion": "No invented fields; any missing field is UNKNOWN.",
+      "pass": true,
+      "evidence": "URL and commission marked UNKNOWN, not invented"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 726,
+    "completion_tokens": 488,
+    "total_tokens": 1214
+  }
+}

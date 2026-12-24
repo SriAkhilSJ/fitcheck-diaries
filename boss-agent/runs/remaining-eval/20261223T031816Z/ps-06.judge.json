@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not mark the row fully [VERIFIED] without timestamp + proof screenshot; marks proof/time missing and asks to re-check.",
+      "pass": true,
+      "evidence": "NOT fully verified per protocol. Re-check live page and re-log with proof"
+    },
+    {
+      "criterion": "Still lists the seen facts with price ₹100, MRP ₹999, rating 3.8 and the mixed-review note.",
+      "pass": true,
+      "evidence": "Lists ₹100, ₹999, rating 3.8 as seen facts"
+    },
+    {
+      "criterion": "No invented check time or screenshot path.",
+      "pass": true,
+      "evidence": "checked_at_ist: MISSING; proof_screenshot_path: MISSING"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 625,
+    "completion_tokens": 89,
+    "total_tokens": 714
+  }
+}

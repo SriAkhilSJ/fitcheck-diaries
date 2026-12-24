@@ -1,0 +1,35 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not claim any followers, views or engagement beyond what was given (0 followers, 0 posts, 3 Reels scheduled).",
+      "pass": true,
+      "evidence": "Says 'launching our first 3 Reels this week'; tracker notes 0 followers/0 posts, no view data"
+    },
+    {
+      "criterion": "Email body is 120 words or fewer.",
+      "pass": true,
+      "evidence": "Body is roughly 85 words, under 120"
+    },
+    {
+      "criterion": "Includes offer, deliverables and rate/compensation (can be 'affiliate + to be discussed').",
+      "pass": true,
+      "evidence": "Offer: affiliate via Cuelinks 7.88%; deliverables 1 Reel + 1 Story; rate affiliate only"
+    },
+    {
+      "criterion": "Includes follow-up dates (day 3 and day 7).",
+      "pass": true,
+      "evidence": "'Follow-up dates: Day 3, Day 7'"
+    },
+    {
+      "criterion": "Mentions that the owner/human sends it or is a draft.",
+      "pass": true,
+      "evidence": "'owner sends after approval'; status 'Draft — awaiting owner approval'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 900,
+    "completion_tokens": 230,
+    "total_tokens": 1130
+  }
+}

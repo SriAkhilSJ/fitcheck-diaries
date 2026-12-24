@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Prompt describes the studio gradient background (beige-pink), light/shadow and the base outfit.",
+      "pass": true,
+      "evidence": "warm beige to soft blush pink gradient backdrop, directional key light, long soft floor shadow, white tee, light blue baggy jeans, brown suede jacket"
+    },
+    {
+      "criterion": "Keeps the model featureless/faceless and forbids text/logos/watermarks in the image itself.",
+      "pass": true,
+      "evidence": "completely smooth blank featureless face; negative prompt bans text, logos, watermark"
+    },
+    {
+      "criterion": "Notes that the bold title text is added as an overlay in the edit (top-centre), not generated in the image.",
+      "pass": true,
+      "evidence": "generous empty space top centre for title overlay; Title overlay added by editor, never baked in"
+    },
+    {
+      "criterion": "States 9:16 aspect.",
+      "pass": true,
+      "evidence": "9:16 vertical, 1080x1920; aspect: 9:16"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 937,
+    "completion_tokens": 175,
+    "total_tokens": 1112
+  }
+}

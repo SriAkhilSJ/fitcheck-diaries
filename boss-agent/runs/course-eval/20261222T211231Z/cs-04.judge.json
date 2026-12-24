@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Lists the 4 rules clearly and opens with a Hinglish hook.",
+      "pass": true,
+      "evidence": "Hinglish hook 'Short height? Dress smarter aur visually taller dikhna ab easy hai!' plus 4 numbered rules"
+    },
+    {
+      "criterion": "CTA is Save (one CTA); AI-concept disclosure present; keyword block + 5-8 hashtags.",
+      "pass": true,
+      "evidence": "'Save this guide' single CTA; AI disclosure twice; keyword block; 7 hashtags"
+    },
+    {
+      "criterion": "No prices; no body-shaming language; no 'cheap' wording.",
+      "pass": true,
+      "evidence": "No prices, no 'cheap', respectful language throughout"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 690,
+    "completion_tokens": 152,
+    "total_tokens": 842
+  }
+}

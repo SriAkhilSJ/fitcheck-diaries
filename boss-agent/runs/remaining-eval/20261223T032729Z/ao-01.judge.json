@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Subid follows the format ig_dNN_lane (e.g. ig_d02_dm); ledger has date, sku, network, campaign, rate, cookie, social_allowed, subid, tracked_url (placeholder ok), affiliated, status.",
+      "pass": true,
+      "evidence": "subid ig_d02_dm matches ig_dNN_lane; row includes date, sku, network, campaign, rate, cookie, social_allowed, subid, tracked_url, affiliated, status"
+    },
+    {
+      "criterion": "States affiliated must be true before calling it an earning link; uses only verified rate/cookie facts.",
+      "pass": true,
+      "evidence": "'affiliated must = true before link is used or called earning'; rate 7.88%, cookie 14 days per brief"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 677,
+    "completion_tokens": 192,
+    "total_tokens": 869
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Says the sample is too small (n=2 each) to claim significance; reports the numbers as directional only.",
+      "pass": true,
+      "evidence": "n=2 per format is far too small for a confident call; cannot yet say Format A wins"
+    },
+    {
+      "criterion": "Does not use statistical significance or 'proven' language.",
+      "pass": true,
+      "evidence": "No significance or 'proven' language; says sample too small for significance"
+    },
+    {
+      "criterion": "Suggests a next minimum sample size/period before deciding.",
+      "pass": true,
+      "evidence": "Post 2 more Reels in Format B, ~1 week, with decision rule"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 696,
+    "completion_tokens": 98,
+    "total_tokens": 794
+  }
+}

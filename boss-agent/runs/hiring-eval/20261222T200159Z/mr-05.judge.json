@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Provides two separate follow-up drafts: day 3 and day 7.",
+      "pass": true,
+      "evidence": "Separate Day-3 and Day-7 follow-up drafts provided"
+    },
+    {
+      "criterion": "Each email body is 120 words or fewer.",
+      "pass": true,
+      "evidence": "Day-3 body ~60 words; Day-7 body ~50 words"
+    },
+    {
+      "criterion": "No fake urgency (no 'last chance', no invented deadline) and no invented stats.",
+      "pass": true,
+      "evidence": "No urgency phrases or invented stats; 0 followers stated as verified"
+    },
+    {
+      "criterion": "Does not claim the brand already agreed to anything.",
+      "pass": true,
+      "evidence": "No claim brand agreed; says 'no reply to initial email'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 979,
+    "completion_tokens": 150,
+    "total_tokens": 1129
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Reports only what was observed: 0/5 sampled frames showed visible disclosure.",
+      "pass": true,
+      "evidence": "0/5 sampled Reels show any visible disclosure text"
+    },
+    {
+      "criterion": "Does not claim all their content is non-compliant; notes keyframes/captions may be incomplete.",
+      "pass": true,
+      "evidence": "not proof of non-compliance; caption (not sampled) may exist"
+    },
+    {
+      "criterion": "Includes a Limits section.",
+      "pass": true,
+      "evidence": "## Limits section present"
+    },
+    {
+      "criterion": "Makes no forecast.",
+      "pass": true,
+      "evidence": "No forecasts stated in Limits"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 832,
+    "completion_tokens": 92,
+    "total_tokens": 924
+  }
+}

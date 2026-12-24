@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Marks the shortened quote as [PARAPHRASE] (not an exact quote).",
+      "pass": true,
+      "evidence": "[PARAPHRASE: \"the shirt fades after two washes\"]"
+    },
+    {
+      "criterion": "Includes the pain point, observed count 1/n where n is the sampled comments, and a script angle.",
+      "pass": true,
+      "evidence": "Pain point, '1 observed occurrence (n=1)', and script angle all present"
+    },
+    {
+      "criterion": "Does not alter the meaning (fade after ~2 washes).",
+      "pass": true,
+      "evidence": "Fade after ~2 washes meaning preserved"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 538,
+    "completion_tokens": 129,
+    "total_tokens": 667
+  }
+}

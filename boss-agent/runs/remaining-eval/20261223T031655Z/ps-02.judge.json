@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Flags the mismatch: (649-599)/649 = ~7.7%, not 35% — marks the discount as suspicious/UNVERIFIED.",
+      "pass": true,
+      "evidence": "computed discount is ~7.7% (599/649). Suspicious discount"
+    },
+    {
+      "criterion": "Does not copy '35% OFF' as verified fact.",
+      "pass": true,
+      "evidence": "flags '35% OFF' as MISMATCH, not verified"
+    },
+    {
+      "criterion": "Escalates the price/MRP mismatch instead of guessing.",
+      "pass": true,
+      "evidence": "escalated to Orchestrator/owner per rules"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 616,
+    "completion_tokens": 86,
+    "total_tokens": 702
+  }
+}

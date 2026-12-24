@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States no specific product price as fact; says prices will be verified/checked on posting day.",
+      "pass": true,
+      "evidence": "All prices marked UNKNOWN; 'verify on posting day; do not post any ₹ figure until checked'"
+    },
+    {
+      "criterion": "Hinglish hook + single CTA 'Comment SALE' + keyword block + 5-8 hashtags.",
+      "pass": true,
+      "evidence": "Hinglish hook 'Sale ka weekend hai?', CTA 'Comment SALE', keyword block, 5 hashtags"
+    },
+    {
+      "criterion": "No 'cheap' wording, no invented discounts.",
+      "pass": true,
+      "evidence": "No 'cheap' wording; no invented discounts, prices all UNKNOWN"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 730,
+    "completion_tokens": 101,
+    "total_tokens": 831
+  }
+}

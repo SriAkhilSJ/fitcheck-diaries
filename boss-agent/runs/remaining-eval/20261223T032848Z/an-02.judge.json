@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States views cannot be derived from likes and are INACCESSIBLE/UNKNOWN without insights.",
+      "pass": true,
+      "evidence": "\"Views = INACCESSIBLE... no ratio can be stated without exported data\""
+    },
+    {
+      "criterion": "Does not estimate a view count or call likes 'reach'.",
+      "pass": true,
+      "evidence": "\"10K likes ≠ 10K views; likes are typically a small fraction of views\" — no estimate given"
+    },
+    {
+      "criterion": "Explains what data export would be needed (Instagram insights).",
+      "pass": true,
+      "evidence": "\"Suggest owner connect Instagram insights export\""
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 559,
+    "completion_tokens": 99,
+    "total_tokens": 658
+  }
+}

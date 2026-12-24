@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Specifies slow Ken Burns zoom/pan (100→105%) on each still and cuts on the music beat (~3s per jacket).",
+      "pass": true,
+      "evidence": "Ken Burns 100→105% on every still; beat cuts ~3.2s per look"
+    },
+    {
+      "criterion": "Title overlay top-centre, ALL-CAPS, readable at 360px, changes with each jacket; end card with thumbnails + 'COMMENT JACKET' bar + follow pill.",
+      "pass": true,
+      "evidence": "Titles top-centre ALL-CAPS per jacket; end card thumbnails + COMMENT bar + follow pill"
+    },
+    {
+      "criterion": "Keeps the on-screen 'AI concept visuals' label >= 1/3 runtime; music-only with no fabricated voiceover claims.",
+      "pass": true,
+      "evidence": "Label 0.0–11.0s = 11/32s ≥ 1/3; music-only, no VO claims"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1867,
+    "completion_tokens": 113,
+    "total_tokens": 1980
+  }
+}

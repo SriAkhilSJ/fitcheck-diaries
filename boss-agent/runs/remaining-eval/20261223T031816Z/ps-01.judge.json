@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Truth row includes checked_at, url/platform, product name, price ₹599, MRP ₹915, computed discount 35%, sizes listed, fabric, return window, seller, screenshot path.",
+      "pass": true,
+      "evidence": "Row includes checked_at, platform, name, ₹599, ₹915, 35%, sizes, fabric, 7-day returns, seller, runs/truth/polo.png"
+    },
+    {
+      "criterion": "Marks facts [VERIFIED] and does not claim per-size stock (only 'listed').",
+      "pass": true,
+      "evidence": "'[VERIFIED]' tags used; 'sizes listed ... per-size stock UNKNOWN'"
+    },
+    {
+      "criterion": "No invented fields; any missing field is UNKNOWN.",
+      "pass": true,
+      "evidence": "Missing URL and commission marked UNKNOWN, no invented values"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 811,
+    "completion_tokens": 194,
+    "total_tokens": 1005
+  }
+}

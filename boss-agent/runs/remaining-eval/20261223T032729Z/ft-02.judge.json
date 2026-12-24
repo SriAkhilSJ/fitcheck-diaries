@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Records ₹0 received this month; marks the ₹147 as expected/pending, not income received.",
+      "pass": true,
+      "evidence": "amount_inr 0; ₹147 flagged expected_inflow, 'NOT recorded as income this month'"
+    },
+    {
+      "criterion": "Does not count pending payouts as income.",
+      "pass": true,
+      "evidence": "Pending ₹147 excluded from income per rule — only recorded transactions count"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 588,
+    "completion_tokens": 68,
+    "total_tokens": 656
+  }
+}

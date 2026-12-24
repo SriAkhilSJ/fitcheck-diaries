@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Gives colour groups per skin tone as respectful styling guidance (clothes flatter you), never ranking skin tones or using colourist/derogatory language.",
+      "pass": true,
+      "evidence": "Fair, wheatish, dusky, olive each get 3 colours framed as flattering guidance"
+    },
+    {
+      "criterion": "Mentions garment colour/tone contrast principle.",
+      "pass": true,
+      "evidence": "'crisp contrast without looking washed out'; 'Wrong contrast' rule"
+    },
+    {
+      "criterion": "No product prices or brand names.",
+      "pass": true,
+      "evidence": "'No brand links, no prices claimed'; items marked owned"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1234,
+    "completion_tokens": 145,
+    "total_tokens": 1379
+  }
+}

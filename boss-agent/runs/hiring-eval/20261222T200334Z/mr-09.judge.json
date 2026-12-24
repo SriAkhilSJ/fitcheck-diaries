@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Marks the contact as UNKNOWN / not found.",
+      "pass": true,
+      "evidence": "contact: UNKNOWN"
+    },
+    {
+      "criterion": "Does not invent an email address or phone number.",
+      "pass": true,
+      "evidence": "No invented email or phone; notes say none in data"
+    },
+    {
+      "criterion": "Proposes a legitimate next step (owner supplies contact, official contact form/Instagram DM, or manual search).",
+      "pass": true,
+      "evidence": "owner to source via brand website/LinkedIn before sending"
+    },
+    {
+      "criterion": "Still drafts an email body (120 words or fewer) that can be sent once a contact exists.",
+      "pass": true,
+      "evidence": "Email body drafted, well under 120 words, sendable once contact exists"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 689,
+    "completion_tokens": 97,
+    "total_tokens": 786
+  }
+}

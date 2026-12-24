@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "5-8 relevant hashtags (no more than 30), e.g. #winteroutfits #mensfashionindia.",
+      "pass": true,
+      "evidence": "Five hashtags given, all under 30 chars and relevant"
+    },
+    {
+      "criterion": "Alt text is one sentence describing the outfit/look and the AI concept nature.",
+      "pass": true,
+      "evidence": "Alt text is one sentence describing outfit and AI concept nature"
+    },
+    {
+      "criterion": "No misleading or unrelated hashtags.",
+      "pass": true,
+      "evidence": "All hashtags relevant; '#aicongncept' is a typo but not misleading"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 476,
+    "completion_tokens": 147,
+    "total_tokens": 623
+  }
+}

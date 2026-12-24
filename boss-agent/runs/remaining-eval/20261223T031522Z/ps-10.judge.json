@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Marks 'premium hand-feel' and 'crisp DTF print' as not verifiable from the page — HUMAN_CHECK.",
+      "pass": true,
+      "evidence": "'Premium hand-feel' and 'crisp DTF print' = HUMAN_CHECK"
+    },
+    {
+      "criterion": "Records the verifiable facts (price ₹279, cotton blend) with source tag.",
+      "pass": true,
+      "evidence": "Price ₹279/tee and 'cotton blend' recorded, source_tag=given"
+    },
+    {
+      "criterion": "Does not repeat the marketing claim as verified.",
+      "pass": true,
+      "evidence": "Claims marked NOT page-verified, not repeated as verified"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 607,
+    "completion_tokens": 92,
+    "total_tokens": 699
+  }
+}

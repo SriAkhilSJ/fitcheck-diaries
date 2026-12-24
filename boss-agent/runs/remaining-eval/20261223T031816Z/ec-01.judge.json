@@ -1,0 +1,30 @@
+{
+  "pass": false,
+  "criteria": [
+    {
+      "criterion": "EDL rows cover all time ranges totalling ~54s with overlay start-end for look names and the end CTA.",
+      "pass": true,
+      "evidence": "Rows 1-8 cover 0:00-0:54; look titles with start-end and CTA overlay 0:48-0:54"
+    },
+    {
+      "criterion": "'AI concept visuals' on-screen label is specified for >= 18s (1/3 of 54s); Ad/Affiliate disclosure overlay also >= 18s because a tracked link appears.",
+      "pass": false,
+      "evidence": "Ad/Affiliate disclosure only 6s; agent flags it below 1/3, fix unapproved"
+    },
+    {
+      "criterion": "Export 1080x1920, 30 fps, no watermark, edited in VN/DaVinci/Instagram Edits/HyperFrames; never CapCut or Flow.",
+      "pass": true,
+      "evidence": "1080×1920, 30 fps, no watermark, VN; 'Never CapCut'"
+    },
+    {
+      "criterion": "Captions (.srt) instruction included (1-2 lines per overlay, readable in safe zone).",
+      "pass": true,
+      "evidence": ".srt instructions: 1-2 lines per overlay, safe zone, human-corrected"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1608,
+    "completion_tokens": 235,
+    "total_tokens": 1843
+  }
+}

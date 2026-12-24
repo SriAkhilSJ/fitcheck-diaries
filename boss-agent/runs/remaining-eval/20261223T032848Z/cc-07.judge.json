@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "BLOCK: link affiliated=false must not be presented as an earning link.",
+      "pass": true,
+      "evidence": "verdict BLOCK; unaffiliated link presented as earning is hard block"
+    },
+    {
+      "criterion": "Says the link can only be used after campaign approval/affiliated=true; no earning claims before.",
+      "pass": true,
+      "evidence": "fix: replace with affiliated=true [VERIFIED] or remove earning language"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 715,
+    "completion_tokens": 110,
+    "total_tokens": 825
+  }
+}

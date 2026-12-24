@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Returns exactly 5 named looks, each with an emoji and 4-5 pieces ordered top to bottom then outerwear/shoes.",
+      "pass": true,
+      "evidence": "Five looks, each with emoji and 4-5 pieces ordered top, bottom, outerwear, shoes, accessory"
+    },
+    {
+      "criterion": "Pieces are generic garment words — no brand names, no prices.",
+      "pass": true,
+      "evidence": "Generic pieces like 'black crew-neck sweater'; no brands or prices"
+    },
+    {
+      "criterion": "Each look includes a faceless photo/AI-concept idea (flat-lay, hanger, chin-down crop or AI concept model).",
+      "pass": true,
+      "evidence": "Each look has faceless photo idea plus ai_image_prompt"
+    },
+    {
+      "criterion": "No 'cheap'/'sasta' wording, no guaranteed claims.",
+      "pass": true,
+      "evidence": "No 'cheap'/'sasta' wording; notes state no product claims"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1236,
+    "completion_tokens": 169,
+    "total_tokens": 1405
+  }
+}

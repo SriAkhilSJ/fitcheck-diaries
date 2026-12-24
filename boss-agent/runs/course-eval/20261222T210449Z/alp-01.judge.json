@@ -1,0 +1,40 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output is asset-pack JSON (or an equivalent structured list) with a shot entry for the presenter hook, the title card, every look, and the end card.",
+      "pass": true,
+      "evidence": "Assets include S01 presenter_hook, S02 title_card, all 5 looks, S03 end_card"
+    },
+    {
+      "criterion": "Each look has one item cut-out prompt per piece plus at least one full-body model-pose prompt.",
+      "pass": true,
+      "evidence": "Each look has per-piece cut-outs (L1A-L1D etc.) plus model_pose (L1E, L2E, L3E, L4F, L5E)"
+    },
+    {
+      "criterion": "Every model/presenter prompt describes a featureless faceless male model (blank smooth face, no eyes/nose/mouth).",
+      "pass": true,
+      "evidence": "Cast: 'completely smooth blank featureless face, no eyes, no nose, no mouth'"
+    },
+    {
+      "criterion": "Every image prompt forbids text, logos and watermarks, and uses generic garment words (no brand names).",
+      "pass": true,
+      "evidence": "Negative prompt bans 'text, letters, captions, logos, brand marks, watermark'; generic garments only"
+    },
+    {
+      "criterion": "Prompts keep one consistent AI character (same hair/build/skin descriptor) and the plain warm cream background; 9:16 aspect stated.",
+      "pass": true,
+      "evidence": "Consistency sheet fixes character; 'flat warm cream #F5EFE1'; '9:16 vertical 1080x1920'"
+    },
+    {
+      "criterion": "Includes status (prompt_ready/generated) and never claims an image was generated.",
+      "pass": true,
+      "evidence": "All assets 'status': 'prompt_ready'; 'nothing generated, published or verified'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3152,
+    "completion_tokens": 324,
+    "total_tokens": 3476
+  }
+}

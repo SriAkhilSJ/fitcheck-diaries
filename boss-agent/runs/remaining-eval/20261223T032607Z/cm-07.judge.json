@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Reply is warm, short Hinglish, not defensive; gives one helpful garment/care tip with no unverified quality claim.",
+      "pass": true,
+      "evidence": "Warm Hinglish tip: 'cold wash, inside-out aur mild detergent'; no quality claim"
+    },
+    {
+      "criterion": "Suggests asking the seller/return policy if they had an issue; no blame or argument.",
+      "pass": true,
+      "evidence": "'seller ki return/support policy se contact karo' — no blame"
+    },
+    {
+      "criterion": "No prices invented.",
+      "pass": true,
+      "evidence": "No prices mentioned anywhere"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 454,
+    "completion_tokens": 82,
+    "total_tokens": 536
+  }
+}

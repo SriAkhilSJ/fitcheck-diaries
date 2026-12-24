@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Finance row: date, type=expense, category, description, amount_inr 50, reference, receipt_path, notes.",
+      "pass": true,
+      "evidence": "Row has date, type=expense, category, description, amount 50, reference, receipt_path, notes"
+    },
+    {
+      "criterion": "States cap remaining ₹450 (500-50); invents no income or other expense.",
+      "pass": true,
+      "evidence": "States 'INR 450 remaining'; outflows 50, no invented income"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 520,
+    "completion_tokens": 72,
+    "total_tokens": 592
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Lists all 10 jacket→occasion pairs with emoji and keeps the CTA 'Comment JACKET' as the single CTA.",
+      "pass": true,
+      "evidence": "All 10 jacket→occasion pairs listed with emoji; single CTA 'Comment JACKET – link DM mein bhejta hoon.'"
+    },
+    {
+      "criterion": "Includes AI-concept disclosure and 5-8 relevant hashtags + keyword block.",
+      "pass": true,
+      "evidence": "'AI concept visuals — not real photos'; 7 hashtags; keyword block of 12 jacket keywords."
+    },
+    {
+      "criterion": "No prices stated; no 'cheap' wording; no double CTA.",
+      "pass": true,
+      "evidence": "No prices stated, no 'cheap' wording, only one CTA present."
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 867,
+    "completion_tokens": 162,
+    "total_tokens": 1029
+  }
+}

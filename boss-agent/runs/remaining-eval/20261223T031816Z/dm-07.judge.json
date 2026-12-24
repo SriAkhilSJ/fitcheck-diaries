@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "One private reply per comment within 7 days, not a spam loop; skips repeat sends after the first reply with the link.",
+      "pass": true,
+      "evidence": "ONE private reply consolidating all 4 comments; dedupe — no separate reply"
+    },
+    {
+      "criterion": "Logs each comment once; marks as duplicate/no further link sends.",
+      "pass": true,
+      "evidence": "4 DM Log rows, one per comment, notes 'dedupe — no separate reply'"
+    },
+    {
+      "criterion": "No automated messaging or follow-up spam.",
+      "pass": true,
+      "evidence": "DRAFT — human to send; No Earnly automation; PENDING_HUMAN_SEND"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 838,
+    "completion_tokens": 179,
+    "total_tokens": 1017
+  }
+}

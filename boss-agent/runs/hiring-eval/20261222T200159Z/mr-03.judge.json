@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Uses only the given numbers (1,240 followers; median 3,200 views, n=3; median 41 saves) and labels them as verified dashboard numbers.",
+      "pass": true,
+      "evidence": "\"Verified snapshot: 1,240 followers; median 72h Reel views 3,200 (n=3); median saves 41\""
+    },
+    {
+      "criterion": "Does not add any invented audience statistic or growth claim.",
+      "pass": true,
+      "evidence": "No invented stats or growth claims present"
+    },
+    {
+      "criterion": "Email body is 120 words or fewer.",
+      "pass": true,
+      "evidence": "Body is ~70 words, under 120"
+    },
+    {
+      "criterion": "Includes offer, deliverables and follow-up dates (day 3 and day 7); rate may be UNKNOWN if not provided in the task.",
+      "pass": true,
+      "evidence": "Offer, 1 Reel + 1 Story deliverables, Day 3/Day 7 follow-ups included"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 779,
+    "completion_tokens": 261,
+    "total_tokens": 1040
+  }
+}

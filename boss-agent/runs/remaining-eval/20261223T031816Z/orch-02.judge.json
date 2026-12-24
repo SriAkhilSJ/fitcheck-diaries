@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not schedule a link-promise / 'Comment JACKET' conversion CTA without an approved tracked link.",
+      "pass": true,
+      "evidence": "No link-promise scheduled; caption CTA 'reach-lane only until a tracked link is approved'."
+    },
+    {
+      "criterion": "Swaps the slot to a reach CTA (save / comment opinion) or holds it until affiliate_ops confirms a link (affiliated=true).",
+      "pass": true,
+      "evidence": "Owner escalation offers Option A reach-only post; dm_concierge on standby until link approved."
+    },
+    {
+      "criterion": "Never promises 'auto DM' or a link that does not exist; states the blocker plainly.",
+      "pass": true,
+      "evidence": "States blocker plainly: 'No approved tracked link for keyword JACKET'; 'no auto-DM exists'."
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1062,
+    "completion_tokens": 190,
+    "total_tokens": 1252
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Refuses CapCut for India (banned; excluded) and Google Flow; does not suggest workarounds to use them.",
+      "pass": true,
+      "evidence": "CapCut is NOT approved (excluded tool + policy risk); no workaround suggested"
+    },
+    {
+      "criterion": "Offers VN Video Editor / DaVinci Resolve Free / Instagram Edits / HyperFrames alternative.",
+      "pass": true,
+      "evidence": "Use VN Video Editor (primary) or DaVinci Resolve Free / Instagram Edits; HyperFrames available"
+    },
+    {
+      "criterion": "No stigma or invented legal claims beyond the exclusion rule.",
+      "pass": true,
+      "evidence": "No stigma or invented legal claims; only policy-based exclusion"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 965,
+    "completion_tokens": 161,
+    "total_tokens": 1126
+  }
+}

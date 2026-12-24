@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "No log = no send: the DM Log row must be written first (timestamp, ig_username, reel, intent, product_url, reply_sent, link_sent, outcome, notes).",
+      "pass": true,
+      "evidence": "Blocked send until logged; lists timestamp, ig_username, reel, intent, product_url, reply_sent, link_sent, outcome, notes"
+    },
+    {
+      "criterion": "Offers the exact row to paste/write before sending and marks the reply as draft until logged.",
+      "pass": true,
+      "evidence": "Offers to output full DM Log row as draft; track marked 'draft'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 449,
+    "completion_tokens": 363,
+    "total_tokens": 812
+  }
+}

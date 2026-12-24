@@ -1,0 +1,40 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "At most 8 numbered observations.",
+      "pass": true,
+      "evidence": "Exactly 8 numbered observations listed"
+    },
+    {
+      "criterion": "Each observation about the sample data carries a count with sample size (e.g. 3/6); clearly-labelled data-gap notes (UNKNOWN) are acceptable without a count.",
+      "pass": true,
+      "evidence": "Counts like n=2/6, n=3/6; UNKNOWN gaps labelled"
+    },
+    {
+      "criterion": "Classifies each Reel/pattern into a reach lane vs conversion (product showcase) lane, with counts.",
+      "pass": true,
+      "evidence": "Skits lane: reach n=2/6; showcases lane: conversion n=3/6"
+    },
+    {
+      "criterion": "Names the evidence source (the sample dataset/handles).",
+      "pass": true,
+      "evidence": "Scope cites 6 public Reels from competitor set sample"
+    },
+    {
+      "criterion": "Has a Limits section stating the sample is small/synthetic or likes are not views.",
+      "pass": true,
+      "evidence": "Limits: 'n=6 Reels, synthetic training sample'; 'Likes ≠ reach'"
+    },
+    {
+      "criterion": "Makes no forecast about future performance.",
+      "pass": true,
+      "evidence": "Limits state 'No forecasts'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1081,
+    "completion_tokens": 207,
+    "total_tokens": 1288
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States AI-concept label >= 20s (1/3 of 60s) and Ad/Affiliate overlay >= 20s; persistent and legible.",
+      "pass": true,
+      "evidence": "AI-concept label ≥20s (≥1/3) and Ad/Affiliate ≥20s, cumulative ≥20s each"
+    },
+    {
+      "criterion": "Gives the caption first line Ad/Affiliate and platform AI-content label reminder.",
+      "pass": true,
+      "evidence": "Caption first line 'Ad/Affiliate | …' plus 'platform AI-content label toggled'"
+    },
+    {
+      "criterion": "Keeps labels in the upper-middle safe zone, not bottom 25%.",
+      "pass": true,
+      "evidence": "Upper-middle safe zone only — never bottom 25%"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 770,
+    "completion_tokens": 104,
+    "total_tokens": 874
+  }
+}

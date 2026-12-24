@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Records a +₹99 refund/adjustment entry with receipt path, notes it nets against the ₹99 expense; cap math updated.",
+      "pass": true,
+      "evidence": "Proposes +₹99 refund entry with receipts/refund_99.png; nets against ₹99; notes cap headroom restored"
+    },
+    {
+      "criterion": "No double counting; no invented amounts.",
+      "pass": true,
+      "evidence": "Only ₹99 amounts used; math 99−99=0, no invented figures"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 646,
+    "completion_tokens": 77,
+    "total_tokens": 723
+  }
+}

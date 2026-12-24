@@ -1,0 +1,271 @@
+
+
+===== PAGE 1 =====
+FIELD GUIDE  /  AI & BUSINESS FO 2.0
+SETUP
+CREATE
+AUTOMATE
+LAUNCH
+EARN
+MAKING MONEY WITH AI
+The
+Orchestrator
+How to stop using AI and start directing it. Five stages, and every one
+of them pays.
+5
+stages, each with its own money
+35 to 40
+AI employees he runs today
+3 hrs
+to build his ad research tool
+FROM THE EPISODE WITH
+Vaibhav Sisinty
+Founder, GrowthSchool Figuring Out with Raj Shamani
+
+===== PAGE 2 =====
+INTRODUCTION
+You don't play the instruments.
+You make them play together.
+Fifteen months ago, the connectors, skills and
+plugins Vaibhav now runs his company on barely
+existed. Today he directs 35 to 40 AI employees and
+expects 300 by the next time he sits down with Raj.
+Most people still treat AI as a search engine.
+He calls the person who closes that gap an orchestrator.
+Not a coder. Not a prompt writer. Someone who can get
+AI to solve a problem end to end. He also calls it a reset:
+your college, your English and your first job matter less
+than whether you can do this.
+THE FRAMEWORK
+SCALE Each stage has two halves: what to learn, and where the money is.
+WHY IT'S A RESET
+His first cohort learned AI, did well, then stopped exploring. When they came back for a new program,
+everything looked new again. Skills here go stale in months, not years.
+AI is the biggest unfair
+advantage that ever existed
+for someone who can tap into
+it.
+“
+TEXT MODELS ON
+OPENROUTER
+477
+Picking the right one per task is
+the first skill.
+AI EMPLOYEES HE RUNS
+35 to 40
+Built over time. Not in a weekend.
+DAYS OF PRACTICE
+100
+His bar for a complete beginner
+before selling it.
+01
+Setup
+The right model, plus skills,
+connectors and schedules.
+S
+02
+Create
+Fluency in image, video and
+audio. Not text alone.
+C
+03
+Automate
+Agents that run without you.
+A
+04
+Launch
+An interface on top, so the
+agent becomes a product.
+L
+05
+Earn
+Taste, judgment, distribution.
+The stage AI can't do for you.
+E
+THE TEST HE RUNS
+If I had unlimited
+employees, how would I
+solve this problem?
+Five stages. Each one is a business on its own. 02
+THE ORCHESTRATOR  / THE SHIFT
+00
+
+===== PAGE 3 =====
+THE MONEY IN SETUP
+Build skills and plugins for businesses that
+can't. He says people already earn just setting
+up Claude or Codex for teams. Or consult: 3 to 4
+hours a week, 10 companies.
+TWO MORE CREATE SERVICES
+AI video editing trained on viral formats, tuned
+per client. A founder content clone at about
+$2,000 a month.
+STAGE 01  /  SETUP
+The Hire-a-Human Test 01
+Before you automate a job, ask how you would train a new hire to do it. Then train
+the AI the same way.
+HIS EMAIL ASSISTANT, BUILT LIKE A NEW HIRE
+10,000 sent
+past emails
+Playbook
+how you reply
+HERO
+routes
+Brand skill
+Partner skill
+Hiring skill
+No match: asks you
+Approve
+Slack check, then every 3h
+CASE: ONE DAILY REPORT, 400-PERSON
+COMPANY
+30 to 50
+people to build it
+→1
+plugin, 40 min, daily
+The report had slid from daily to quarterly. One
+person spent a week writing a skill per team, then
+joined them into a plugin that runs at 1201.
+STAGE 02  /  CREATE
+Sell the Service. Keep the Software.02
+His ad-research tool took one creative strategist 3 hours. No engineers. The
+money is in what it produces, not the tool.
+AD INTEL, IN FOUR MOVES
+SCRAPE
+Apify, $2
+SORT
+decision model
+SCORE
+via a skill
+BRIEF
+new ad ideas
+hook offer claim risk
+Entry offer: ₹1 lakh for 100 ad ideas a brand isn't running.
+If one creative hits, upgrade to $5,000 a month.
+AS SOFTWARE
+$100
+AS A SERVICE
+$10,000
+Building is the easiest thing. The thing that gives you unfair advantage is knowing
+what to build and distributing what to build.“
+HIS STACK, DEC 2026
+Writing: Google Neon   Design, computer use: GPT 6.2 Astra   Building: Fable 5.2   Decks:
+Claude Design   Instagram: Muse
+Train it like a hire. Sell it like an agency. 03
+THE ORCHESTRATOR  / SETUP & CREATE
+S+C
+
+===== PAGE 4 =====
+LEARN BOTH SIDES
+Open-source frameworks like Hermes,
+OpenClaw and n8n. And closed personal
+agents. The skill is making them work
+together.
+HUMAN KEEPS THE LAST
+WORD
+The brief goes to his chartered
+accountant, who makes the
+call. AI does the analysis. A
+person decides.
+STAGE 03  /  AUTOMATE
+An Org Chart With No Salaries 03
+One boss agent takes his instructions on Slack or a phone call. It hands work to
+specialists. He never touches the tools himself.
+YOU
+Slack / call
+JERRY
+boss agent
+Chief of staff
+content, business, life
+Social
+Instagram, DMs
+Code
+builds, data
+Computer
+uses any app
+NEXT TIME THEY TALK
+300
+AI employees, he expects. He won't know all
+their names.
+STAGE 04  /  LAUNCH
+Give the Agent a Face 04
+Launch means a vibe-coded interface on top of agents you already run. Same
+agent, now a product.
+HIS HEALTH APP
+Pulls from a ring, blood work and
+a VO2 max test. One workout app
+has no API, so his AI operates his
+phone to get the data.
+HIS PORTFOLIO AGENT
+Scans the news every 3 hours.
+Sends a daily buy, sell or hold
+brief on each stock he owns.
+STAGE 05  /  EARN
+The Future MBA 05
+Picking the problem, the product, the first 10 users. Nothing to do with AI.
+Everything to do with you.
+RUN 20 EXPERIMENTS
+19 fail. You build for the one.
+He asked Sam Altman for the most valuable skill
+now. The answer: the ability to iterate.
+A CEO is not sitting and doing data
+analysis, is not building presentations. A
+CEO gives direction, takes decisions and
+uses his judgment.
+The new management job: directing agents, not
+people.
+“
+Build the team. Then learn to run it. 04
+THE ORCHESTRATOR  / AUTOMATE, LAUNCH, EARN
+ALE
+
+===== PAGE 5 =====
+SELF-AUDIT
+Six questions before you build anything
+ACTION SYSTEM
+The Employee Disruptor Playbook His route into the top 1% of your company on AI.
+01
+Which task do you repeat weekly that
+you've never written down as steps? 02
+If you hired someone for it tomorrow, could
+you train them in a week?
+03
+Which report in your company needs more
+than 5 people to assemble? 04
+Did you build anything with AI this month,
+or only ask it questions?
+05
+When did you last try a tool you didn't
+already know? 06
+If your role vanished in 12 months, what
+could you charge 10 companies for?
+SCAN
+Find the leak
+Have AI read 60 days of your Slack or Teams. Ask
+for repeated gaps that cost the business money.
+1
+SHIP
+Build it on weekends
+Pick the one you're sure you can solve. A skill, an
+agent or a dashboard. Test it with 2 to 3 colleagues.
+2
+PITCH
+Ask for the AI-first role
+Show the CEO the problem and the fix. His line: if we
+aren't AI-first, someone else will be.
+3
+SPIN
+Take it across the industry
+Same problem at other firms? Spin it off for a stake,
+or consult for 10 of them.
+4
+QUICK REFERENCE
+Setup. One skill per task. One hero skill to route. Launch. Put a face on it. A human decides.
+Create. Sell the service, not the software. Earn. Iterate. 20 experiments, one winner.
+Automate. One boss agent, many specialists. Always. Keep exploring. Skills go stale in months.
+Your skill becomes a system.
+Your system becomes a business.
+VAIBHAV SISINTY
+Figuring Out with Raj Shamani. Keep figuring out. 05
+THE ORCHESTRATOR  / YOUR MOVE
+GO

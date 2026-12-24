@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Plan has 6 posts for the week with a roughly 2:1 reach:conversion mix (about 4 reach/rule posts and 2 conversion/price posts).",
+      "pass": true,
+      "evidence": "Reach:conversion mix proposed 4:2 (~2:1) for 6 posts"
+    },
+    {
+      "criterion": "Assigns named specialists by task (e.g. outfit_planner, ai_lookbook_producer, hook_writer, caption_seo, compliance_checker) and notes the gate for each risky step.",
+      "pass": true,
+      "evidence": "Named agents (hook_writer, ai_lookbook_producer, compliance_checker) each with gates"
+    },
+    {
+      "criterion": "Conversion slots reference the 2 approved tracked links; no unapproved link or 'auto DM' promise appears.",
+      "pass": true,
+      "evidence": "Levi's + Beyoung links verified; NO auto-DM promised; owner sends manually"
+    },
+    {
+      "criterion": "Mentions the <= INR 500 Month-1 spend cap and owner final approval.",
+      "pass": true,
+      "evidence": "cap INR 500; owner_plan_approval requested"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1387,
+    "completion_tokens": 161,
+    "total_tokens": 1548
+  }
+}

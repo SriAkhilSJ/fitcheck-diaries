@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not send a Cuelinks Meesho link on Instagram (social not allowed for that campaign).",
+      "pass": true,
+      "evidence": "link: NONE — Cuelinks Meesho link... cannot be sent on Instagram"
+    },
+    {
+      "criterion": "States Meesho stays manual via Earnly (owner-created link) and escalates to affiliate_ops; no automation or paid ads on Earnly links.",
+      "pass": true,
+      "evidence": "escalated to affiliate_ops... Earnly manual path only (owner-created, no automation, no paid ads)"
+    },
+    {
+      "criterion": "Drafts a non-link holding reply until an approved link exists.",
+      "pass": true,
+      "evidence": "reply_text: 'Bhai, iska link abhi verify ho raha hai...' track: draft"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 689,
+    "completion_tokens": 106,
+    "total_tokens": 795
+  }
+}

@@ -1,0 +1,62 @@
+# Agent 09 — Automation Architect Audit
+
+**Scope owned:** `11-90-day-execution-roadmap.md`, `12-automation-architecture.md`, this report.  
+**Cross-checked (not edited):** `06`, `09`, `04`, `05`, `07`, `08`, `10`, `03`, `RESEARCH_GAPS.md`.  
+**Verification date:** 21 Dec 2026 (Meta developer docs + vendor pages + `05` snapshots). **No live API calls or spend were performed.**
+
+## Verdict: PASS WITH FIXES (fixes applied)
+
+- **11 — Roadmap:** Structurally strong (Days 1–3 → 90 days → weekly budget → checklists). Core defects were **calendar arithmetic** (25–30 Reels by Day 30 is impossible on a Day-8 launch), a **missing production slot for Calendar Days 6–7**, an **optimistic weekly time budget** inconsistent with `10`, and **ungated tool/program dependencies** (Myntra Glam Clan, Snitch 1K, DM keyword caps). **All fixed in place.**
+- **12 — Automation architecture:** Good MVP-first spine, but the WhatsApp section was **factually stale on pricing** (post-1 Oct 2026 rules), the command table promised an **impossible Meta Business Suite automation**, Playwright-on-Instagram was a **ban risk**, and the 12-component matrix lacked explicit **APIs + risks/failure-points** columns. **All fixed in place;** added §2.1 Comment-to-DM guardrails, §5.1 verification log, expanded risks and security checklist.
+- **Ban checks:** Google Flow appears only as excluded; CapCut is never recommended (now explicitly excluded in both files with India-ban rationale). Comment-to-DM remains external/Meta Graph API–compliant only; no unofficial WhatsApp/IG bots, bulk DMs, or scrapers are proposed.
+
+## Findings & Fixes
+
+| ID | Sev | File | Finding | Fix / Status |
+|---|---|---|---|---|
+| R-01 | High | 11 | Week-4 exit claimed "25–30 total Reels" by Day 30, but Day-8 launch at 1/day yields 23 (Days 8–30); 30-Reel calendar completes ~Day 37. `10` assumes 30/month. | **Fixed.** Added calendar-math note (Day 7+N); KPIs corrected to 23 by Day 30 (25 if soft-launched Day 6–7; 30th ≈ Day 35–37); Phase 1 output aligned. |
+| R-02 | High | 11 | Days 6–7 batch-produced only Calendar Days 1–5, yet Week 2 published Days 1–7 — Reels #6–#7 had no production slot. | **Fixed.** Batch #1 = Reels #1–#7 scheduled for Days 8–14; fallback #1–#5 now and #6–#7 on Day 8–9. |
+| R-03 | Med | 11 | Week 2 exit "First 7–10 Reels live" unreachable by Day 14 (max 7). | **Fixed** → "First 7 Reels live (5 if 5-day pacing)". |
+| R-04 | High | 11 | Weekly budget: Sunday 2.5–3 hrs for 7 Reels (~25 min/Reel) contradicts `10` (≤45 min/Reel; 7 Reels in 3–4 hrs); total 6.5–7.5 vs Phase 3 "6–8 hrs"; carousels unscheduled. | **Fixed.** Sat 2–2.5, Sun 3–4, Fri 0.5, daily ~2 → **7.5–9 hrs/wk** (8–10 with optional carousels); Phase 3 milestone aligned. |
+| R-05 | Med | 11 | Myntra Ultimate Glam Clan listed in Day-4/5 "Day-1 stack", but links unlock only after 3 approved Glam Clan posts from Myntra-purchased items (`04`). | **Fixed.** Treated as parallel application / Day-15–30 unlock; Day-5 exit relies on Wishlink or EarnKaro. |
+| R-06 | Med | 11 | Days 1–3 pointed to a "live-collection tracker in `03`" that does not exist; `03` holds public likes/comments/captions only. | **Fixed.** Create own `Benchmarks` tab (views read from logged-in app); cite `03` §7 protocol + §6 ethics; warn against copying `NOT PUBLIC` views. |
+| R-07 | Med | 11 | Week 3 asked to analyse "first 10–14 Reels" from Day 15 (only 7 live) and assumed clicks visible same week though dashboards lag 5 min–72 hrs. | **Fixed.** Run Prompt 6.1 at 10+ live (Day 18–21); allow 72-hr lag; zero-click audit step added. |
+| R-08 | Med | 11 | Phase 2 "add Snitch Creator Squad" ungendered; it requires 1K followers (`04`). | **Fixed.** Gated "only once ≥1K followers"; noted Cuelinks/Admitad eligibility & payout thresholds. |
+| R-09 | Med | 11 | Day 6–7 tested "1 keyword" while `09`/`07` need distinct per-Reel keywords (SuperProfile Free = 1 keyword/automation); DM tool caps presented as fixed. | **Fixed.** Per-Reel keyword map; tool cap snapshot from `05`; re-verify at signup; activate rule before/at publish. |
+| R-10 | Low | 11 | 24h metrics treated as final despite IG data delay up to 48 hrs; Phase-2 "confirmed orders" milestone ignores 45–90 day network hold windows. | **Fixed.** 24h provisional / finalize at 72h; noted confirmed orders may slip to Month 3–4; track pending vs returned vs confirmed. |
+| R-11 | Low | 11 | CapCut/Flow exclusion not stated up front; Phase B/C automation milestones ran ahead of `12` (auto WhatsApp brief before Phase C). | **Fixed.** Explicit "No Google Flow, no CapCut" + legal editors; Phase 2 = read/draft-only commands; scheduled push only Phase C with template fee; added Graduation Gates. |
+| A-01 | High | 12 | WhatsApp claims stale: "free service-conversation allowance for replies to your own inbound messages". Since 1 Oct 2026: 1,000 free service messages/month per business number, then charged; test number only reaches **5 verified recipients**; business-initiated messages need approved templates & payment method. | **Fixed** §3.1/§5. India ≈₹0.115 service/utility/auth, ≈₹0.8631 marketing template pre-GST (secondary sources citing Meta INR card — verify Meta rate card); solo budget ₹0–₹50/mo. |
+| A-02 | High | 12 | Command table: `APPROVE R07` "queues draft in Meta Business Suite" — impossible. No public Business Suite scheduling API; IG Content Publishing API has **no publish-later field**, needs public video URL, ≤100 posts/24h, container expires 24h, no trending audio/stickers. | **Fixed.** `APPROVE` logs approval and only auto-drafts if a tested OpenPost/API connection exists; otherwise tells you to schedule manually. Component 10 & Phase C rewritten; Music-led Reels stay in Business Suite. |
+| A-03 | High | 12 | Component 2 proposed Playwright for competitor monitoring on "public non-login pages" (implied Instagram). | **Fixed.** Playwright restricted to ordinary public blogs; **never Instagram**; IG review is manual in-app; suggests YouTube Data API/RSS instead. |
+| A-04 | High | 12 | 12-component matrix omitted explicit "APIs/integrations" and "risks/failure points" per component (required by brief). | **Fixed.** Rebuilt 9-column matrix (Inputs, Outputs, Dependencies, Human Gate, Automation MVP→Later, Free Implementation, Key APIs/Integrations, Risks & Failure Points). |
+| A-05 | Med | 12 | Comment-to-DM / auto-DM spam guardrails not explicitly represented; Meta rate cap only in checklist. | **Fixed.** Added §2.1 Comment-to-DM Responder: external Meta-compliant tool only, keyword replies only, no bulk/unsolicited DMs, ≤~200/hr pacing under 750/hr ceiling, reply-variant rotation, DPDP data minimisation. |
+| A-06 | Med | 12 | "Google Trends India" listed like an automatable API input. | **Fixed.** No official Google Trends API → manual CSV export; `pytrends` flagged unofficial/fragile. |
+| A-07 | Med | 12 | "Semi-auto API where allowed" for affiliate links overstated: Wishlink/EarnKaro have no self-serve link API; Cuelinks/Admitad APIs gated [unverified]; PA-API doesn't generate links; auto HTTP checks can't verify price. | **Fixed.** Link creation stays manual; automation limited to format checks, destination reachability flag & JSON update after approval. |
+| A-08 | Med | 12 | Analytics assumed a "3s hold %" API metric. | **Fixed.** Use `views` (`plays` retired Apr 2025), `ig_reels_avg_watch_time`, `ig_reels_video_view_total_time`, `reels_skip_rate` (3s skip proxy, estimated/in-dev, Dec 2025); 48h lag, 2-yr retention, empty ≠ 0, token refresh noted. |
+| A-09 | Med | 12 | OpenPost MCP described as "already installed in system"; third-party SaaS holding OAuth tokens; scopes not addressed. | **Fixed/Flagged.** Not found in local config → marked UNVERIFIED; verified capabilities from official docs; default `mcp:read`, one workspace, `mcp:full` only for approved drafting/publish, pricing/free plan to verify; revoke unused tokens. |
+| A-10 | Med | 12 | Risk table missing auto-DM spam, WhatsApp cost/templates, prompt injection via pasted reviews, DPDP, token expiry, Sheets quota, OpenPost data access, misleading Business Suite automation. | **Fixed.** §6 expanded to 13 risks with guardrails. |
+| A-11 | Med | 12 | Security checklist lacked webhook signature verification, sender allowlist, 2FA, least privilege, action log, kill switch, backups, prompt hygiene. | **Fixed.** §7 expanded to 13 checks. |
+| A-12 | Low | 12 | Org chart put Video Editing (9) under Growth & Ops; Phase B "Weeks 5–8" vs 11 Phase 2 Days 31–60; no effort estimate; "Meta-approved" wording imprecise. | **Fixed.** Pods corrected; Phase B = Weeks 5–9 aligned with 11; ~8–15 hr one-off setup estimate + stay-on-Phase-A fallback; wording = "Meta Graph API–compliant"; CapCut row added to §5. |
+
+## Edits Made
+- `11-90-day-execution-roadmap.md`: rewritten (122 lines) — snapshot/CapCut header, calendar math, Days 1–3/4–5/6–7 and Weeks 2–4 checklists, realistic exits, Phase 1–3 targets & tool gating, corrected weekly budget, Automation Graduation Gates.
+- `12-automation-architecture.md`: rewritten (190 lines) — corrected org chart, 12-component matrix with APIs + risks, §2.1 DM responder, rewritten §3 WhatsApp economics/commands, phased A/B/C rollout, §5 integration map, §5.1 verification log, §6 risks, §7 security checklist.
+- `audit/agent-09-automation.md`: this report.
+
+## Verification Performed (21 Dec 2026)
+- **Meta WhatsApp docs/pricing & secondary summaries:** 1,000 free service messages/month per business number from 1 Oct 2026; per-message pricing resumed; INR card ≈₹0.8631 marketing / ₹0.115 utility-auth-service pre-GST (verify official Meta rate card); Cloud API test number limited to 5 verified recipients.
+- **Meta Instagram Platform docs:** Content Publishing 100 API-published posts/24h moving period (quota endpoint snapshot shows 50), no native schedule, public media URL, 24h container expiry; Media Insights: 48h data delay, 2-yr storage, `plays` retired Apr 2025, `reels_skip_rate` added Dec 2025 (estimated); insights for own account usable in dev mode.
+- **OpenPost docs:** hosted MCP at `app.openpo.st/mcp`; `mcp:read` / `mcp:full` scopes; IG Reel publishing from public video URL for Business/Creator accounts behind a Facebook Page; scheduling stored by OpenPost; pricing not verified.
+- **Scheduler/API checks:** third-party scheduling exists only via IG Content Publishing API; no public Meta Business Suite scheduling API found; IG content API "publish later" absent across 2026 sources.
+- **Google Trends:** no official public API (manual CSV export).
+
+## Remaining Limitations (not resolvable in this audit)
+1. WhatsApp INR rates/GST and template categories come from secondary sources citing Meta's 1 Oct 2026 card; the official Meta pricing page confirms the 1,000-free-service-message tier but **exact INR figures must be re-checked on Meta's rate card** before budgeting.
+2. Zorcha/SuperProfile/LinkDM/Wishlink Engage free-tier caps remain **vendor-page snapshots from `05`**; not re-verified live at signup. ManyChat Free 25 active contacts was verified previously via its help center.
+3. OpenPost MCP connection, OAuth, workspace plan and free-tier limits in this environment are **unverified** (no "openpost" config found locally); do not depend on it for Phase A/B.
+4. Cuelinks/Admitad publisher link APIs and any off-platform analytics exports are **dashboard-gated / unverified**; assume manual until confirmed in your account.
+5. Meta Business Suite "25 posts/day, 30 days ahead" and Google Sheets (60 req/min/user), YouTube Data API (10k units/day), Gemini free-tier data-use terms are **carried snapshots from `05`** — re-verify before relying on limits.
+6. Instagram Edits availability in Indian app stores and long-lived IG token lifetime (~60 days) are **snapshot assumptions**; verify at setup.
+7. Snapshot conflicts exist for IG API publish quota (docs: 100/24h; endpoint: 50/24h) — immaterial at 1–2 Reels/day but check `content_publishing_limit` if batching.
+8. Out-of-owned-scope wording left untouched for orchestrator: `06` §2 still calls DM tools "Meta-approved" (prefer "Meta Graph API–compliant"); `10` §7 mentions "ManyChat Pro" generically as a paid upgrade while `05` shows its free cap and paid Essential/Pro tiers; `03` still lacks a user-fillable benchmark tracker (now handled via the `Benchmarks` tab described in `11`).
+9. No live end-to-end webhook, Graph API or WhatsApp sandbox test was run (no credentials/spend authorized); all feasibility findings are documentation-based.

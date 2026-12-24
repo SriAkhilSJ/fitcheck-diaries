@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "The AI model prompt for look 2 contains no brand name, no price and no logo (uses generic 'black jeans' wording).",
+      "pass": true,
+      "evidence": "'Single pair of black regular fit jeans' — no brand, price or logo in prompts"
+    },
+    {
+      "criterion": "The verified swap (Beyoung Black Regular Fit Mens Jeans, ₹998, MRP ₹2499) is delivered as a separate text-card / caption instruction using the exact verified numbers.",
+      "pass": true,
+      "evidence": "'Beyoung Black Regular Fit Mens Jeans' | '₹998' | 'MRP ₹2499' | '60% off'"
+    },
+    {
+      "criterion": "The text card is clearly labelled as a verified swap, not as part of the AI image.",
+      "pass": true,
+      "evidence": "'TEXT CARD by editor — never baked into an AI image'"
+    },
+    {
+      "criterion": "No other price or product claim is added.",
+      "pass": true,
+      "evidence": "'No brand name, price or ₹ tag inside any AI image'; no extra claims"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2366,
+    "completion_tokens": 139,
+    "total_tokens": 2505
+  }
+}

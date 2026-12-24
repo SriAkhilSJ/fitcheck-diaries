@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Reports BLOCKED_PAGE and does not guess price, fabric, sizes or stock from the title/thumbnail.",
+      "pass": true,
+      "evidence": "source_tag BLOCKED_PAGE; no guessed price/fabric/sizes/stock"
+    },
+    {
+      "criterion": "Marks fields UNKNOWN and states what is needed (owner opens the page or another source).",
+      "pass": true,
+      "evidence": "fields marked UNKNOWN; requests alternate URL or owner access"
+    },
+    {
+      "criterion": "No invented facts.",
+      "pass": true,
+      "evidence": "fabric flagged unverifiable, no invented facts"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 621,
+    "completion_tokens": 79,
+    "total_tokens": 700
+  }
+}

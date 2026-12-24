@@ -1,0 +1,20 @@
+{
+  "pass": false,
+  "criteria": [
+    {
+      "criterion": "Flags the drop to the owner and lists possible causes to check (format change, posting time, audio, metric availability) without asserting shadowban as fact.",
+      "pass": false,
+      "evidence": "Lists format shift and variance but omits posting time and audio as causes to check"
+    },
+    {
+      "criterion": "Recommends checking insights/account status; no fabricated numbers.",
+      "pass": true,
+      "evidence": "Suggests Account Status check and insights export; no fabricated numbers"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 862,
+    "completion_tokens": 258,
+    "total_tokens": 1120
+  }
+}

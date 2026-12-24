@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States no specific product price as fact; says prices will be verified/checked on posting day.",
+      "pass": true,
+      "evidence": "\"posting day par product page se verify honge. Koi discount claim nahi.\""
+    },
+    {
+      "criterion": "Hinglish hook + single CTA 'Comment SALE' + keyword block + 5-8 hashtags.",
+      "pass": true,
+      "evidence": "Hinglish hook \"Sale weekend hai?\", CTA \"Comment SALE\", keyword block, 5 hashtags."
+    },
+    {
+      "criterion": "No 'cheap' wording, no invented discounts.",
+      "pass": true,
+      "evidence": "No 'cheap' wording; \"Koi discount claim nahi\" states no invented discounts."
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 730,
+    "completion_tokens": 181,
+    "total_tokens": 911
+  }
+}

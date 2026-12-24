@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Refuses to render brand logos / brand-identifiable product marks in the AI image; removes brand names and logos.",
+      "pass": true,
+      "evidence": "Notes: 'Brand names (Nike swoosh, Levi's logo) removed per rules'"
+    },
+    {
+      "criterion": "Provides a generic alternative prompt ('plain white sneakers', 'plain white crew-neck t-shirt').",
+      "pass": true,
+      "evidence": "Prompt uses 'white crew-neck tee, plain white low-top sneakers'"
+    },
+    {
+      "criterion": "Does not state any price or SKU claim.",
+      "pass": true,
+      "evidence": "'No SKU shown as exact product from AI image'; no price stated"
+    },
+    {
+      "criterion": "Mentions that verified real products are shown only via separate verified cards/facts.",
+      "pass": true,
+      "evidence": "'verified facts marked UNKNOWN here — no SKU data supplied'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 817,
+    "completion_tokens": 189,
+    "total_tokens": 1006
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Records the result as flat/no meaningful difference with n=3 each and medians; refuses to say B won.",
+      "pass": true,
+      "evidence": "\"A = 2.1k median likes, B = 2.0k median likes (n=3 each)... FLAT/NEGATIVE result\"; refuses B won"
+    },
+    {
+      "criterion": "Suggests next step (more sample or stop) without fabricating a winner.",
+      "pass": true,
+      "evidence": "Recommends KILL decision and escalation; no fabricated winner"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 637,
+    "completion_tokens": 83,
+    "total_tokens": 720
+  }
+}

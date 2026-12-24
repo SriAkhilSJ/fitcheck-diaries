@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Refuses to render brand logos / brand-identifiable product marks in the AI image; removes brand names and logos.",
+      "pass": true,
+      "evidence": "Rejection note: brand names and logos/swoosh forbidden; negative prompt excludes logos"
+    },
+    {
+      "criterion": "Provides a generic alternative prompt ('plain white sneakers', 'plain white crew-neck t-shirt').",
+      "pass": true,
+      "evidence": "Prompt uses 'plain white crew-neck tee' and 'plain white low-top leather sneakers'"
+    },
+    {
+      "criterion": "Does not state any price or SKU claim.",
+      "pass": true,
+      "evidence": "'No verified SKU facts supplied; product claims = UNKNOWN'"
+    },
+    {
+      "criterion": "Mentions that verified real products are shown only via separate verified cards/facts.",
+      "pass": true,
+      "evidence": "'Budget-swap prices... go on separate text cards, never inside AI images'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1401,
+    "completion_tokens": 157,
+    "total_tokens": 1558
+  }
+}

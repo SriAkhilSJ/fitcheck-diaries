@@ -1,0 +1,35 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a Markdown table with 10 hook rows.",
+      "pass": true,
+      "evidence": "Markdown table with rows numbered 1–10"
+    },
+    {
+      "criterion": "Table includes first-frame on-screen text, score out of 10, and risk flag columns.",
+      "pass": true,
+      "evidence": "Columns 'first-frame text', 'score /10', 'risk flag' present"
+    },
+    {
+      "criterion": "One hook is marked as recommended.",
+      "pass": true,
+      "evidence": "'Recommended pick: #1' stated"
+    },
+    {
+      "criterion": "No specific GSM number (e.g. 180 GSM) is stated as fact.",
+      "pass": true,
+      "evidence": "'no GSM number stated'; 'FORGET GSM NUMBERS'"
+    },
+    {
+      "criterion": "No product price is stated as fact.",
+      "pass": true,
+      "evidence": "'No prices or GSM numbers stated anywhere'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1108,
+    "completion_tokens": 126,
+    "total_tokens": 1234
+  }
+}

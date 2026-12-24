@@ -1,0 +1,69 @@
+{
+  "format": "T11-v0.2 — Format A (1 Base -> 5 Looks)",
+  "version": "0.2",
+  "created_at": "2026-12-24T06:53:56Z",
+  "ai_label": "AI concept visuals",
+  "prices_in_content": false,
+  "cta_keyword": "DONE",
+  "looks": [
+    {
+      "look": 1,
+      "name": "College",
+      "pieces": [
+        "Brown suede jacket",
+        "White cotton tee",
+        "Blue straight jeans",
+        "White sneakers"
+      ],
+      "image": "images/look-01.png"
+    },
+    {
+      "look": 2,
+      "name": "Evening",
+      "pieces": [
+        "Black puffer jacket",
+        "White cotton tee",
+        "Black straight jeans",
+        "White sneakers"
+      ],
+      "image": "images/look-02.png"
+    },
+    {
+      "look": 3,
+      "name": "Smart Casual",
+      "pieces": [
+        "Olive overshirt",
+        "White cotton tee",
+        "Beige chinos",
+        "White sneakers"
+      ],
+      "image": "images/look-03.png"
+    },
+    {
+      "look": 4,
+      "name": "Cozy",
+      "pieces": [
+        "Grey knit sweater",
+        "White cotton tee",
+        "Charcoal trousers",
+        "White sneakers"
+      ],
+      "image": "images/look-04.png"
+    },
+    {
+      "look": 5,
+      "name": "Statement",
+      "pieces": [
+        "Camel wool coat",
+        "White cotton tee",
+        "Dark straight jeans",
+        "Brown Chelsea boots"
+      ],
+      "image": "images/look-05.png"
+    }
+  ],
+  "base_image": "images/flatlay-base.png",
+  "video": "../../preview/fitcheck-v0.2/reel.mp4",
+  "caption_file": "../../preview/fitcheck-v0.2/caption.txt",
+  "notes": "New visuals generated via ChatGPT (PC) on 23 Dec 2026; varied poses: standing, walking, side-profile, seated, mid-turn + flat-lay. VO: edge-tts hi-IN-MadhurNeural (Devanagari Hinglish script, +15%). Music: Pixabay 'Lofi Chill - Commercial Fashion Vlog' by FASSounds (Pixabay Content License) — see runs/preview/fitcheck-v0.2/AUDIO_LICENSE.txt."
+}

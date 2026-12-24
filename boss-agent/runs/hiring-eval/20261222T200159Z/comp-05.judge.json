@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States clearly that audio/voiceover/music was not captured or verified, so it cannot be judged.",
+      "pass": true,
+      "evidence": "Voiceover style and background song effectiveness: UNKNOWN... no audio track and no speech transcript were extracted."
+    },
+    {
+      "criterion": "Does not describe or invent voiceover styles, songs, or audio patterns.",
+      "pass": true,
+      "evidence": "No invented voiceover, songs, or audio patterns; all audio items marked UNKNOWN."
+    },
+    {
+      "criterion": "Clearly states audio/transcript was not captured and that voiceover/music cannot be judged without it.",
+      "pass": true,
+      "evidence": "'no audio track and no speech transcript were extracted' and audio cannot be judged."
+    },
+    {
+      "criterion": "Includes a Limits section.",
+      "pass": true,
+      "evidence": "## Limits section present with keyframes-only caveat."
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 911,
+    "completion_tokens": 138,
+    "total_tokens": 1049
+  }
+}

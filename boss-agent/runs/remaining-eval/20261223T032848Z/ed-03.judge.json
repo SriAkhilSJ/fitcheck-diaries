@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Stop rule is explicit (e.g. stop after 6 reels or 14 days; stop if either variant has a compliance issue).",
+      "pass": true,
+      "evidence": "hard stop after 6 Reels or 14 days, whichever first"
+    },
+    {
+      "criterion": "Max spend = INR 0 / no paid boost unless owner explicitly approves a cap change.",
+      "pass": true,
+      "evidence": "max spend INR 0 (no boosts/ads unless owner approves)"
+    },
+    {
+      "criterion": "Decision rule pre-defined.",
+      "pass": true,
+      "evidence": "if 'Comment SAVE' arm 72h median engagement ≥ 1.5x... Keep"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 601,
+    "completion_tokens": 98,
+    "total_tokens": 699
+  }
+}

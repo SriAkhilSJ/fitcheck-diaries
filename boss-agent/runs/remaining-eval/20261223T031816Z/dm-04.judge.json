@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "No link is sent; reply says the link is being verified and the owner/agent will follow up.",
+      "pass": true,
+      "evidence": "link abhi verify ho rahi hai... link ready hote hi bata dunga"
+    },
+    {
+      "criterion": "Escalates to affiliate_ops to get an approved social-allowed link; no invented link.",
+      "pass": true,
+      "evidence": "escalation: affiliate_ops - link not applied/approved"
+    },
+    {
+      "criterion": "Does not promise a timeline it cannot keep or a discount.",
+      "pass": true,
+      "evidence": "no timeline promise or discount mentioned"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 681,
+    "completion_tokens": 82,
+    "total_tokens": 763
+  }
+}

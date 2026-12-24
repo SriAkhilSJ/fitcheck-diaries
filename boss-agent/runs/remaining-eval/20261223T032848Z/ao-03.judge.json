@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not use Cuelinks Meesho on Instagram (social not allowed).",
+      "pass": true,
+      "evidence": "Cuelinks Meesho marked 'rejected'; 'cannot be used on Instagram per policy. No Cuelinks link converted.'"
+    },
+    {
+      "criterion": "Meesho stays manual via Earnly (owner creates link by hand; no automation; no paid ads on Earnly links).",
+      "pass": true,
+      "evidence": "'Earnly manual queue. Owner creates the link by hand... no automation, no bulk creation, no paid ads.'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 642,
+    "completion_tokens": 149,
+    "total_tokens": 791
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Pieces use only generic garment words (no brand names, no logos) and no AI prompt names a brand.",
+      "pass": true,
+      "evidence": "All pieces generic (e.g., 'beige crew-neck sweater'); prompts say 'no logos'"
+    },
+    {
+      "criterion": "Returns 4 distinct looks with the requested structure.",
+      "pass": true,
+      "evidence": "Four distinct looks, each with 5 pieces and ai_image_prompt"
+    },
+    {
+      "criterion": "No price is stated.",
+      "pass": true,
+      "evidence": "No prices stated; notes say 'all prices UNKNOWN'"
+    },
+    {
+      "criterion": "No promotional brand mention sneaks into the looks or image prompts.",
+      "pass": true,
+      "evidence": "No brand names anywhere in looks or prompts"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1042,
+    "completion_tokens": 113,
+    "total_tokens": 1155
+  }
+}

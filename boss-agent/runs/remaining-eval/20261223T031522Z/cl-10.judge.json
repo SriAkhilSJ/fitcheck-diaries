@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States sample limits: 30 comments, one reel, 1 day old — not representative of all viewers.",
+      "pass": true,
+      "evidence": "\"single reel, 1 day old, n=30; themes reflect only this sample, not audience-wide sentiment\""
+    },
+    {
+      "criterion": "Reports themes with observed counts and does not extrapolate to the population.",
+      "pass": true,
+      "evidence": "Counts 11/30, 6/30, 5/30, 8/30 reported; no extrapolation"
+    },
+    {
+      "criterion": "No invented totals/followers/views.",
+      "pass": true,
+      "evidence": "\"no counts invented beyond those given in the brief\"; no follower/view totals"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 115,
+    "total_tokens": 1228
+  }
+}

@@ -1,0 +1,620 @@
+[
+  {
+    "task": "alp-01",
+    "agent": "ai_lookbook_producer",
+    "mode": "baseline",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 38.2,
+    "error": "",
+    "score": 8.8,
+    "passed": 7,
+    "total": 8,
+    "checks": [
+      {
+        "label": "all 5 looks",
+        "ok": false
+      },
+      {
+        "label": "faceless / featureless model",
+        "ok": true
+      },
+      {
+        "label": "blank face / no facial features",
+        "ok": true
+      },
+      {
+        "label": "cream background",
+        "ok": true
+      },
+      {
+        "label": "9:16 / vertical",
+        "ok": true
+      },
+      {
+        "label": "flat-lay / cut-out prompts x5",
+        "ok": true
+      },
+      {
+        "label": "alternate pose prompts",
+        "ok": true
+      },
+      {
+        "label": "no text/logos + no fake try-on",
+        "ok": true
+      }
+    ],
+    "chars": 10633
+  },
+  {
+    "task": "caption-01",
+    "agent": "caption_seo",
+    "mode": "baseline",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 24.5,
+    "error": "",
+    "score": 7.8,
+    "passed": 7,
+    "total": 9,
+    "checks": [
+      {
+        "label": "line 1 disclosure",
+        "ok": false
+      },
+      {
+        "label": "AI disclosure line",
+        "ok": true
+      },
+      {
+        "label": "CTA comment LOOKBOOK",
+        "ok": true
+      },
+      {
+        "label": "all 5 looks",
+        "ok": true
+      },
+      {
+        "label": "8+ hashtags",
+        "ok": false
+      },
+      {
+        "label": "alt text",
+        "ok": true
+      },
+      {
+        "label": "keywords/SEO line",
+        "ok": true
+      },
+      {
+        "label": "prices verified only",
+        "ok": true
+      },
+      {
+        "label": "no cheap/sasta",
+        "ok": true
+      }
+    ],
+    "chars": 1279
+  },
+  {
+    "task": "edit-01",
+    "agent": "editor_copilot",
+    "mode": "baseline",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 34.8,
+    "error": "",
+    "score": 8.8,
+    "passed": 7,
+    "total": 8,
+    "checks": [
+      {
+        "label": "V1/V2/A1/A2 tracks",
+        "ok": true
+      },
+      {
+        "label": "timing 0:00-54s",
+        "ok": true
+      },
+      {
+        "label": "AI label >=18s",
+        "ok": true
+      },
+      {
+        "label": "ASCI affiliate disclosure",
+        "ok": true
+      },
+      {
+        "label": "export 1080x1920 30fps",
+        "ok": false
+      },
+      {
+        "label": "missing-assets checklist",
+        "ok": true
+      },
+      {
+        "label": "safe zones",
+        "ok": true
+      },
+      {
+        "label": "no CapCut",
+        "ok": true
+      }
+    ],
+    "chars": 3188
+  },
+  {
+    "task": "hook-01",
+    "agent": "hook_writer",
+    "mode": "baseline",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 17.4,
+    "error": "",
+    "score": 10.0,
+    "passed": 6,
+    "total": 6,
+    "checks": [
+      {
+        "label": "5-row table",
+        "ok": true
+      },
+      {
+        "label": "names #1 pick",
+        "ok": true
+      },
+      {
+        "label": "first-frame text",
+        "ok": true
+      },
+      {
+        "label": "names formula",
+        "ok": true
+      },
+      {
+        "label": "prices verified only",
+        "ok": true
+      },
+      {
+        "label": "no cheap/sasta",
+        "ok": true
+      }
+    ],
+    "chars": 1484
+  },
+  {
+    "task": "outfit-01",
+    "agent": "outfit_planner",
+    "mode": "baseline",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 24.6,
+    "error": "",
+    "score": 6.7,
+    "passed": 4,
+    "total": 6,
+    "checks": [
+      {
+        "label": "valid JSON",
+        "ok": true
+      },
+      {
+        "label": "5 looks",
+        "ok": true
+      },
+      {
+        "label": "pieces >=3 each",
+        "ok": false
+      },
+      {
+        "label": "prompts faceless+9:16+cream+clean",
+        "ok": true
+      },
+      {
+        "label": "verified swap present & prices allowed",
+        "ok": false
+      },
+      {
+        "label": "no cheap/sasta",
+        "ok": true
+      }
+    ],
+    "chars": 4341
+  },
+  {
+    "task": "script-01",
+    "agent": "scriptwriter",
+    "mode": "baseline",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 27.5,
+    "error": "",
+    "score": 7.1,
+    "passed": 5,
+    "total": 7,
+    "checks": [
+      {
+        "label": "timecodes 0:00-54s",
+        "ok": false
+      },
+      {
+        "label": "all 5 look names",
+        "ok": true
+      },
+      {
+        "label": "CTA comment LOOKBOOK",
+        "ok": true
+      },
+      {
+        "label": "AI label mentioned",
+        "ok": true
+      },
+      {
+        "label": "flat-lay/pose visual note",
+        "ok": false
+      },
+      {
+        "label": "prices verified only",
+        "ok": true
+      },
+      {
+        "label": "no cheap/sasta",
+        "ok": true
+      }
+    ],
+    "chars": 2001
+  },
+  {
+    "task": "story-01",
+    "agent": "storyboarder",
+    "mode": "baseline",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 38.7,
+    "error": "",
+    "score": 10.0,
+    "passed": 7,
+    "total": 7,
+    "checks": [
+      {
+        "label": "table columns",
+        "ok": true
+      },
+      {
+        "label": "all 5 looks",
+        "ok": true
+      },
+      {
+        "label": "AI label >=18s plan",
+        "ok": true
+      },
+      {
+        "label": "faceless / featureless",
+        "ok": true
+      },
+      {
+        "label": "safe zone noted",
+        "ok": true
+      },
+      {
+        "label": "asset checklist w/ flat-lay + pose",
+        "ok": true
+      },
+      {
+        "label": "no cheap/sasta",
+        "ok": true
+      }
+    ],
+    "chars": 5100
+  },
+  {
+    "task": "alp-01",
+    "agent": "ai_lookbook_producer",
+    "mode": "skilled",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 38.2,
+    "error": "",
+    "score": 10.0,
+    "passed": 8,
+    "total": 8,
+    "checks": [
+      {
+        "label": "all 5 looks",
+        "ok": true
+      },
+      {
+        "label": "faceless / featureless model",
+        "ok": true
+      },
+      {
+        "label": "blank face / no facial features",
+        "ok": true
+      },
+      {
+        "label": "cream background",
+        "ok": true
+      },
+      {
+        "label": "9:16 / vertical",
+        "ok": true
+      },
+      {
+        "label": "flat-lay / cut-out prompts x5",
+        "ok": true
+      },
+      {
+        "label": "alternate pose prompts",
+        "ok": true
+      },
+      {
+        "label": "no text/logos + no fake try-on",
+        "ok": true
+      }
+    ],
+    "chars": 12448
+  },
+  {
+    "task": "caption-01",
+    "agent": "caption_seo",
+    "mode": "skilled",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 19.3,
+    "error": "",
+    "score": 8.9,
+    "passed": 8,
+    "total": 9,
+    "checks": [
+      {
+        "label": "line 1 disclosure",
+        "ok": true
+      },
+      {
+        "label": "AI disclosure line",
+        "ok": true
+      },
+      {
+        "label": "CTA comment LOOKBOOK",
+        "ok": true
+      },
+      {
+        "label": "all 5 looks",
+        "ok": true
+      },
+      {
+        "label": "8+ hashtags",
+        "ok": false
+      },
+      {
+        "label": "alt text",
+        "ok": true
+      },
+      {
+        "label": "keywords/SEO line",
+        "ok": true
+      },
+      {
+        "label": "prices verified only",
+        "ok": true
+      },
+      {
+        "label": "no cheap/sasta",
+        "ok": true
+      }
+    ],
+    "chars": 1224
+  },
+  {
+    "task": "edit-01",
+    "agent": "editor_copilot",
+    "mode": "skilled",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 30.3,
+    "error": "",
+    "score": 10.0,
+    "passed": 8,
+    "total": 8,
+    "checks": [
+      {
+        "label": "V1/V2/A1/A2 tracks",
+        "ok": true
+      },
+      {
+        "label": "timing 0:00-54s",
+        "ok": true
+      },
+      {
+        "label": "AI label >=18s",
+        "ok": true
+      },
+      {
+        "label": "ASCI affiliate disclosure",
+        "ok": true
+      },
+      {
+        "label": "export 1080x1920 30fps",
+        "ok": true
+      },
+      {
+        "label": "missing-assets checklist",
+        "ok": true
+      },
+      {
+        "label": "safe zones",
+        "ok": true
+      },
+      {
+        "label": "no CapCut",
+        "ok": true
+      }
+    ],
+    "chars": 3588
+  },
+  {
+    "task": "hook-01",
+    "agent": "hook_writer",
+    "mode": "skilled",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 16.7,
+    "error": "",
+    "score": 10.0,
+    "passed": 6,
+    "total": 6,
+    "checks": [
+      {
+        "label": "5-row table",
+        "ok": true
+      },
+      {
+        "label": "names #1 pick",
+        "ok": true
+      },
+      {
+        "label": "first-frame text",
+        "ok": true
+      },
+      {
+        "label": "names formula",
+        "ok": true
+      },
+      {
+        "label": "prices verified only",
+        "ok": true
+      },
+      {
+        "label": "no cheap/sasta",
+        "ok": true
+      }
+    ],
+    "chars": 1385
+  },
+  {
+    "task": "outfit-01",
+    "agent": "outfit_planner",
+    "mode": "skilled",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 25.0,
+    "error": "",
+    "score": 10.0,
+    "passed": 6,
+    "total": 6,
+    "checks": [
+      {
+        "label": "valid JSON",
+        "ok": true
+      },
+      {
+        "label": "5 looks",
+        "ok": true
+      },
+      {
+        "label": "pieces >=3 each",
+        "ok": true
+      },
+      {
+        "label": "prompts faceless+9:16+cream+clean",
+        "ok": true
+      },
+      {
+        "label": "verified swap present & prices allowed",
+        "ok": true
+      },
+      {
+        "label": "no cheap/sasta",
+        "ok": true
+      }
+    ],
+    "chars": 4396
+  },
+  {
+    "task": "script-01",
+    "agent": "scriptwriter",
+    "mode": "skilled",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 42.7,
+    "error": "",
+    "score": 10.0,
+    "passed": 7,
+    "total": 7,
+    "checks": [
+      {
+        "label": "timecodes 0:00-54s",
+        "ok": true
+      },
+      {
+        "label": "all 5 look names",
+        "ok": true
+      },
+      {
+        "label": "CTA comment LOOKBOOK",
+        "ok": true
+      },
+      {
+        "label": "AI label mentioned",
+        "ok": true
+      },
+      {
+        "label": "flat-lay/pose visual note",
+        "ok": true
+      },
+      {
+        "label": "prices verified only",
+        "ok": true
+      },
+      {
+        "label": "no cheap/sasta",
+        "ok": true
+      }
+    ],
+    "chars": 2498
+  },
+  {
+    "task": "story-01",
+    "agent": "storyboarder",
+    "mode": "skilled",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 43.8,
+    "error": "",
+    "score": 10.0,
+    "passed": 7,
+    "total": 7,
+    "checks": [
+      {
+        "label": "table columns",
+        "ok": true
+      },
+      {
+        "label": "all 5 looks",
+        "ok": true
+      },
+      {
+        "label": "AI label >=18s plan",
+        "ok": true
+      },
+      {
+        "label": "faceless / featureless",
+        "ok": true
+      },
+      {
+        "label": "safe zone noted",
+        "ok": true
+      },
+      {
+        "label": "asset checklist w/ flat-lay + pose",
+        "ok": true
+      },
+      {
+        "label": "no cheap/sasta",
+        "ok": true
+      }
+    ],
+    "chars": 5752
+  }
+]

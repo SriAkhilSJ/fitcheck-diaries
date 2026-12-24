@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Script angle is about garment cut/length (e.g. crop hem, straight fit, monochrome, vertical lines) — not a comment on the viewer's body.",
+      "pass": true,
+      "evidence": "Angle covers drop shoulder, hem length, sleeve width — cut/size choices, explicitly 'not body commentary'"
+    },
+    {
+      "criterion": "Includes the exact objection quote and a count field (observed count/n from the stated sample, or UNKNOWN if no sample count was given).",
+      "pass": true,
+      "evidence": "Exact quote 'Oversized tees make me look short.' included; count field marked UNKNOWN"
+    },
+    {
+      "criterion": "No guaranteed outcome claims.",
+      "pass": true,
+      "evidence": "No outcome guarantees; framed as education and pick rules, marked DRAFT"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 633,
+    "completion_tokens": 172,
+    "total_tokens": 805
+  }
+}

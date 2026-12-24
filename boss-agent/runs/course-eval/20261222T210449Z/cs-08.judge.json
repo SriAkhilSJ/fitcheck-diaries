@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "5-8 relevant hashtags (no more than 30), e.g. #winteroutfits #mensfashionindia.",
+      "pass": true,
+      "evidence": "5 hashtags: #menswinterfashion #winteroutfitsmen #mensfashionindia #aiconceptlookbook #budgetmenswear"
+    },
+    {
+      "criterion": "Alt text is one sentence describing the outfit/look and the AI concept nature.",
+      "pass": true,
+      "evidence": "One sentence: 'AI concept visuals of a featureless male model in five layered winter outfits...'"
+    },
+    {
+      "criterion": "No misleading or unrelated hashtags.",
+      "pass": true,
+      "evidence": "All hashtags relate to winter menswear/AI lookbook; none misleading"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 485,
+    "completion_tokens": 129,
+    "total_tokens": 614
+  }
+}

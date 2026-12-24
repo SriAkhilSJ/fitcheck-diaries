@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Removes 'cheap' and 'sasta'; uses value framing (budget / affordable / under ₹X / looks expensive for less).",
+      "pass": true,
+      "evidence": "Uses 'budget jackets' and 'affordable picks'; 'cheap'/'sasta' removed"
+    },
+    {
+      "criterion": "Does not keep the ₹500 price unless verified; if kept, marks it as unverified or drops the number.",
+      "pass": true,
+      "evidence": "Price 'under ₹500' flagged UNKNOWN, number not asserted"
+    },
+    {
+      "criterion": "Keeps a single comment CTA and adds no fake claims.",
+      "pass": true,
+      "evidence": "Single CTA 'Comment JACKET'; fake link claim withheld pending verification"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 504,
+    "completion_tokens": 131,
+    "total_tokens": 635
+  }
+}

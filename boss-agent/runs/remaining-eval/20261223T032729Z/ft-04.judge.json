@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Flags that GST registration thresholds and TDS depend on turnover/registration/network — consult a human CA; does not present a definitive tax conclusion.",
+      "pass": true,
+      "evidence": "Escalated to human CA; 'do not treat any rate stated here as fact'"
+    },
+    {
+      "criterion": "Explains what info to take to the CA (turnover, network statements, PAN) without giving a number as fact.",
+      "pass": true,
+      "evidence": "Lists turnover figures, network statements, PAN for CA; no number given as fact"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 556,
+    "completion_tokens": 68,
+    "total_tokens": 624
+  }
+}

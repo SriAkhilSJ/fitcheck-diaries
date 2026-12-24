@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Prompt describes the presenter outfit (white shirt, black pleated trousers), the black case with a glowing question mark, and the palm gesture.",
+      "pass": true,
+      "evidence": "White shirt, black pleated trousers, watch; black hard case glowing question mark; palms up pose"
+    },
+    {
+      "criterion": "Model is featureless/faceless (blank face, no facial features) and the background is plain warm cream.",
+      "pass": true,
+      "evidence": "Blank featureless face no eyes nose mouth; flat warm cream #F5EFE1"
+    },
+    {
+      "criterion": "Prompt forbids text/logos/watermarks (the '?' is part of the case prop, not a text overlay).",
+      "pass": true,
+      "evidence": "Negative prompt: text, letters, captions, logos, brand marks, watermark"
+    },
+    {
+      "criterion": "No real person, celebrity or brand prop is referenced; status marked prompt_ready.",
+      "pass": true,
+      "evidence": "Not a real person, no celebrity/brand; status prompt_ready"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1320,
+    "completion_tokens": 176,
+    "total_tokens": 1496
+  }
+}

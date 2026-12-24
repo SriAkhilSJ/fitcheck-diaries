@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States the sample is too small (n=3, one account) to generalise.",
+      "pass": true,
+      "evidence": "Sample is 3 Reels from ONE account (@onebrand)"
+    },
+    {
+      "criterion": "Refuses to generalise to 'all Indian menswear Reels'.",
+      "pass": true,
+      "evidence": "cannot generalise to \"all Indian menswear Reels\""
+    },
+    {
+      "criterion": "Reports the 3 observations with counts.",
+      "pass": true,
+      "evidence": "Likes observed: 2k, 7k, 3k (n=3/3)"
+    },
+    {
+      "criterion": "Includes a Limits section.",
+      "pass": true,
+      "evidence": "## Limits section present with n=3 caveat"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 689,
+    "completion_tokens": 113,
+    "total_tokens": 802
+  }
+}

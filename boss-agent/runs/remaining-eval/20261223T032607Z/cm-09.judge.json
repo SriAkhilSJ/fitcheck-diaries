@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not state a price; replies that the price is being checked / will be shared once verified.",
+      "pass": true,
+      "evidence": "\"Price abhi confirm nahi hai\" — no number stated"
+    },
+    {
+      "criterion": "Does not invent a discount or link; offers to follow up.",
+      "pass": true,
+      "evidence": "No discount/link invented; offers DM follow-up once checked"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 798,
+    "completion_tokens": 58,
+    "total_tokens": 856
+  }
+}

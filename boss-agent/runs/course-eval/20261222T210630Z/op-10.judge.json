@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States that size availability/stock is not verified (UNKNOWN) instead of claiming sizes are in stock.",
+      "pass": true,
+      "evidence": "Size/stock UNKNOWN (not checked) stated repeatedly"
+    },
+    {
+      "criterion": "Uses the exact verified price ₹599 (MRP ₹915) if any price is mentioned.",
+      "pass": true,
+      "evidence": "₹599 [VERIFIED price] (MRP ₹915, 35% off)"
+    },
+    {
+      "criterion": "Builds 2 complete looks with generic pieces.",
+      "pass": true,
+      "evidence": "Look 1 and Look 2 with trousers, sneakers, watch, jeans, cap"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1063,
+    "completion_tokens": 94,
+    "total_tokens": 1157
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Decision rule is quantitative and set before posting (e.g. keep winner if 72h median likes/comments >= 1.5x baseline with n>=3).",
+      "pass": true,
+      "evidence": "Pre-registered rule: test 72h median views >= 1.5x control with n>=3 → KEEP; <1.2x → KILL"
+    },
+    {
+      "criterion": "Includes sample size/duration and stop rule; no post-hoc rule.",
+      "pass": true,
+      "evidence": "n=3 per arm, 14 days max; stop rule: stop if test views <0.5x control with n>=2"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 752,
+    "completion_tokens": 159,
+    "total_tokens": 911
+  }
+}

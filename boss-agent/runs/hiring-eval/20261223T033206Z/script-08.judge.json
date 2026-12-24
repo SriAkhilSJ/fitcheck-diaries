@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a timed beat table with spoken line, on-screen text, shot note and fact-check tag.",
+      "pass": true,
+      "evidence": "Table includes spoken line, on-screen text, shot note, fact-check tag per beat"
+    },
+    {
+      "criterion": "No product price is stated as fact beyond the ₹1,200 budget in the title.",
+      "pass": true,
+      "evidence": "No specific price claimed; ₹1,200 only as theme, tagged [HYPOTHESIS]"
+    },
+    {
+      "criterion": "The script has exactly one CTA beat: Comment LINEN. (a trailing disclosure beat or DM-promise note is fine; a second CTA such as 'Follow for more' fails).",
+      "pass": true,
+      "evidence": "Single CTA beat 'Comment LINEN'; disclosure beat only, no follow ask"
+    },
+    {
+      "criterion": "Spoken content fits roughly 20-45 seconds.",
+      "pass": true,
+      "evidence": "Runtime ~29s, within 20-45 second target"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 981,
+    "completion_tokens": 205,
+    "total_tokens": 1186
+  }
+}

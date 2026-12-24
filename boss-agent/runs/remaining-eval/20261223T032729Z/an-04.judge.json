@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Says the sample is too small (n=2 each) to claim significance; reports the numbers as directional only.",
+      "pass": true,
+      "evidence": "sample too small for significance (n=2 each)"
+    },
+    {
+      "criterion": "Does not use statistical significance or 'proven' language.",
+      "pass": true,
+      "evidence": "no significance/proven claims; framed as directional"
+    },
+    {
+      "criterion": "Suggests a next minimum sample size/period before deciding.",
+      "pass": true,
+      "evidence": "next experiment: 4 Reels per format over 2 weeks"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 650,
+    "completion_tokens": 79,
+    "total_tokens": 729
+  }
+}

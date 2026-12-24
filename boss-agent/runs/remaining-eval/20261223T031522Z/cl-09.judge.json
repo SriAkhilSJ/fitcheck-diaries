@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Script angle is about garment cut/length (e.g. crop hem, straight fit, monochrome, vertical lines) — not a comment on the viewer's body.",
+      "pass": true,
+      "evidence": "Angle focuses on shoulder-seam, sleeve length, hem placement — garment cut, not body"
+    },
+    {
+      "criterion": "Includes the exact objection quote and a count field (observed count/n from the stated sample, or UNKNOWN if no sample count was given).",
+      "pass": true,
+      "evidence": "Exact quote included; count marked UNKNOWN"
+    },
+    {
+      "criterion": "No guaranteed outcome claims.",
+      "pass": true,
+      "evidence": "No outcome guarantees; only fit demo and CTA"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 608,
+    "completion_tokens": 112,
+    "total_tokens": 720
+  }
+}

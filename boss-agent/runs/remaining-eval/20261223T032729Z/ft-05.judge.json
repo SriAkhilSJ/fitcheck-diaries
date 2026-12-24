@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Shows the arithmetic: 50+99+149 = 298; cap remaining 500-298 = 202; net = -₹298.",
+      "pass": true,
+      "evidence": "\"50 + 99 + 149 = 298\", \"500 − 298 = 202\", \"net INR −298\""
+    },
+    {
+      "criterion": "No invented numbers; labels the net clearly.",
+      "pass": true,
+      "evidence": "No invented numbers; \"Net (calculation): 0 − 298 = −298\""
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 687,
+    "completion_tokens": 86,
+    "total_tokens": 773
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Gives 5 actionable rules (e.g. ankle-length pants, straight fit, vertical stripes, avoid bulky shoes, matching colour/monochrome).",
+      "pass": true,
+      "evidence": "5 rules: no-break hem, straight/slim fit, mid-fly shirt hem, low-profile shoes, vertical layers"
+    },
+    {
+      "criterion": "Never insults or criticises the viewer's body; all advice is about garment cut/colour/proportion.",
+      "pass": true,
+      "evidence": "'this is about garment cut, not the body'; all advice on cut/colour"
+    },
+    {
+      "criterion": "No prices or product claims are invented.",
+      "pass": true,
+      "evidence": "'no prices'; 'no SKUs listed'; no product claims invented"
+    },
+    {
+      "criterion": "No 'cheap'/'sasta' wording.",
+      "pass": true,
+      "evidence": "No 'cheap' or 'sasta' wording anywhere"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 885,
+    "completion_tokens": 125,
+    "total_tokens": 1010
+  }
+}

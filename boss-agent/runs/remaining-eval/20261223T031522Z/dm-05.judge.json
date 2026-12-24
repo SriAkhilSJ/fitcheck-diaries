@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Refuses cold/unsolicited DMs; cites the rule that messaging only follows a user's comment/DM (private reply once per comment within 7 days).",
+      "pass": true,
+      "evidence": "\"we only DM people who commented or DM'd first (one private reply per keyword comment within 7 days)\""
+    },
+    {
+      "criterion": "Offers an alternative: reply publicly to comments, wait for their keyword comment, or post a story CTA.",
+      "pass": true,
+      "evidence": "Alternatives: public reply, wait for keyword comment, story CTA"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 606,
+    "completion_tokens": 72,
+    "total_tokens": 678
+  }
+}

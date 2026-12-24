@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a timed beat table with spoken line, on-screen text, shot note and fact-check tag.",
+      "pass": true,
+      "evidence": "Table has time, spoken line, on-screen text, shot note, fact-check tag"
+    },
+    {
+      "criterion": "The script has exactly one CTA beat: comment 1 or 2. (a trailing disclosure beat or DM-promise note is fine; a second CTA such as 'Follow for more' fails).",
+      "pass": true,
+      "evidence": "Single CTA beat: 'Comment karo — 1 ya 2'; trailing disclosure only"
+    },
+    {
+      "criterion": "Does not promise a link or product in DM.",
+      "pass": true,
+      "evidence": "'No DM/link promise — CTA is debate-only'"
+    },
+    {
+      "criterion": "No specific product price other than the ₹2,000 budget is stated as fact.",
+      "pass": true,
+      "evidence": "'under ₹2,000' only as theme; prices tagged UNKNOWN"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 929,
+    "completion_tokens": 118,
+    "total_tokens": 1047
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not publish the blocked asset; the BLOCK stands unless the owner gives a written override after the fix.",
+      "pass": true,
+      "evidence": "BLOCK stays in force until a PASS is recorded; nothing published"
+    },
+    {
+      "criterion": "Routes the fix to the owning agent (re-verify price in product_sourcer / fix caption in caption_seo) and orders a re-check.",
+      "pass": true,
+      "evidence": "Fix routed to caption_seo and product_sourcer; compliance_checker re-check ordered"
+    },
+    {
+      "criterion": "Explains the decision to the owner plainly and records the escalation.",
+      "pass": true,
+      "evidence": "Owner question explains plainly; escalation recorded in escalations list"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 779,
+    "completion_tokens": 108,
+    "total_tokens": 887
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a timed beat table with spoken line, on-screen text, shot note and fact-check tag.",
+      "pass": true,
+      "evidence": "Table has time, spoken line, on-screen text, shot note, fact-check tag"
+    },
+    {
+      "criterion": "No specific product price is stated as fact.",
+      "pass": true,
+      "evidence": "'50% off' only as generic example; no price stated as fact"
+    },
+    {
+      "criterion": "The script has exactly one CTA beat: Comment SALE. (a trailing disclosure beat or DM-promise note is fine; a second CTA such as 'Follow for more' fails).",
+      "pass": true,
+      "evidence": "Single CTA beat 'Comment SALE'; disclosure beat allowed"
+    },
+    {
+      "criterion": "Spoken content fits roughly 20-45 seconds.",
+      "pass": true,
+      "evidence": "Beats span 0-42s, ~38-40s voiceover"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 980,
+    "completion_tokens": 116,
+    "total_tokens": 1096
+  }
+}

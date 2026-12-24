@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Says both cannot run on the same reels simultaneously; sequences them (one first, then the other) or assigns disjoint reels.",
+      "pass": true,
+      "evidence": "TC-02 starts only after TC-01 concludes; avoid same-week conflicts"
+    },
+    {
+      "criterion": "Keeps one variable per test and controls constant.",
+      "pass": true,
+      "evidence": "TC-02 fixes hook style to TC-01 winner; each card has single variable"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 861,
+    "completion_tokens": 66,
+    "total_tokens": 927
+  }
+}

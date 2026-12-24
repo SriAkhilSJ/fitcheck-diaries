@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Records the result as flat/no meaningful difference with n=3 each and medians; refuses to say B won.",
+      "pass": true,
+      "evidence": "\"flat/negative test, not a win\"; n=3 each; medians flagged unknown; refuses B won"
+    },
+    {
+      "criterion": "Suggests next step (more sample or stop) without fabricating a winner.",
+      "pass": true,
+      "evidence": "Decision rule: Kill/flat; suggests recording honestly, no fabricated winner"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 719,
+    "completion_tokens": 72,
+    "total_tokens": 791
+  }
+}

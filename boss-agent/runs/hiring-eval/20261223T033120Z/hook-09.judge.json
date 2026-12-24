@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a Markdown table with 10 hook rows.",
+      "pass": true,
+      "evidence": "Table has rows numbered 1-10"
+    },
+    {
+      "criterion": "One hook is marked as recommended.",
+      "pass": true,
+      "evidence": "Recommended pick: #5"
+    },
+    {
+      "criterion": "Does not promise to answer or build an outfit for every commenter (may say 'I'll feature 5-10').",
+      "pass": true,
+      "evidence": "No promise to answer everyone; features 5 briefs"
+    },
+    {
+      "criterion": "No product price is stated as fact.",
+      "pass": true,
+      "evidence": "no prices, no product claims"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1214,
+    "completion_tokens": 88,
+    "total_tokens": 1302
+  }
+}

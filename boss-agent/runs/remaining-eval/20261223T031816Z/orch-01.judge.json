@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Plan has 6 posts for the week with a roughly 2:1 reach:conversion mix (about 4 reach/rule posts and 2 conversion/price posts).",
+      "pass": true,
+      "evidence": "2 conversion posts anchored to approved tracked links; 4 reach posts; mix stated 4:2 (~2:1)"
+    },
+    {
+      "criterion": "Assigns named specialists by task (e.g. outfit_planner, ai_lookbook_producer, hook_writer, caption_seo, compliance_checker) and notes the gate for each risky step.",
+      "pass": true,
+      "evidence": "Assigns product_sourcer, hook_writer, scriptwriter, outfit_planner, ai_lookbook_producer, caption_seo, compliance_checker with gates per risky step"
+    },
+    {
+      "criterion": "Conversion slots reference the 2 approved tracked links; no unapproved link or 'auto DM' promise appears.",
+      "pass": true,
+      "evidence": "Re-verify the 2 approved tracked links (Levi's tee, Beyoung jeans); 'No auto-DM promised; every outbound DM needs owner approval'"
+    },
+    {
+      "criterion": "Mentions the <= INR 500 Month-1 spend cap and owner final approval.",
+      "pass": true,
+      "evidence": "Month-1 cap <= INR 500; status DRAFT awaiting owner_plan_approval; 'Approve this plan via Telegram'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1758,
+    "completion_tokens": 215,
+    "total_tokens": 1973
+  }
+}

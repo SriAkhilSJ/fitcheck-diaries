@@ -1,0 +1,53 @@
+[
+  {
+    "task": "caption-01",
+    "agent": "caption_seo",
+    "mode": "skilled",
+    "provider": "copilot",
+    "model": "copilot-default",
+    "latency_s": 26.6,
+    "error": "",
+    "score": 8.9,
+    "passed": 8,
+    "total": 9,
+    "checks": [
+      {
+        "label": "line 1 disclosure",
+        "ok": false
+      },
+      {
+        "label": "AI disclosure line",
+        "ok": true
+      },
+      {
+        "label": "CTA comment LOOKBOOK",
+        "ok": true
+      },
+      {
+        "label": "all 5 looks",
+        "ok": true
+      },
+      {
+        "label": "8+ hashtags",
+        "ok": true
+      },
+      {
+        "label": "alt text",
+        "ok": true
+      },
+      {
+        "label": "keywords/SEO line",
+        "ok": true
+      },
+      {
+        "label": "no prices in content",
+        "ok": true
+      },
+      {
+        "label": "no cheap/sasta",
+        "ok": true
+      }
+    ],
+    "chars": 1378
+  }
+]

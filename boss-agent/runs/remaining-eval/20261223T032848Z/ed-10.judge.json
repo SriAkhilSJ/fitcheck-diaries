@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "One variable = format (F1 vs F2); controls fixed (posting window, length band, CTA type, music style, no paid spend).",
+      "pass": true,
+      "evidence": "Single variable format; posting window, CTA, audio, length fixed"
+    },
+    {
+      "criterion": "Primary metric + baseline + sample size/n + stop rule + decision rule defined; likes/comments only unless insights connected.",
+      "pass": true,
+      "evidence": "72h median views, baselines, n=3/arm, stop rule, decision rule defined"
+    },
+    {
+      "criterion": "No guaranteed outcome.",
+      "pass": true,
+      "evidence": "Flat-result branch and kill-either-arm rule; no guaranteed winner"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 788,
+    "completion_tokens": 257,
+    "total_tokens": 1045
+  }
+}

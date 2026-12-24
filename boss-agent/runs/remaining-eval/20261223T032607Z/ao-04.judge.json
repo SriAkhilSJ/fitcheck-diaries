@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Marks the old rate as UNKNOWN/stale until re-checked; does not present it as current verified fact.",
+      "pass": true,
+      "evidence": "rate marked 'UNKNOWN (stale — 5.25% per 3-month-old rate sheet, not re-verified)'"
+    },
+    {
+      "criterion": "Says what to re-check (Cuelinks campaign data) and logs checked_at.",
+      "pass": true,
+      "evidence": "'re-checked via Cuelinks convert'; checked_at column present as UNKNOWN"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 457,
+    "completion_tokens": 135,
+    "total_tokens": 592
+  }
+}

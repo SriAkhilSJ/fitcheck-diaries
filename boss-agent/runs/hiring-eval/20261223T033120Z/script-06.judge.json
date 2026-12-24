@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a timed beat table with spoken line, on-screen text, shot note and fact-check tag.",
+      "pass": true,
+      "evidence": "Table has spoken line, on-screen text, shot note, fact-check tag columns"
+    },
+    {
+      "criterion": "Does not state ₹499, a 4.8 rating, or '100% cotton' as fact.",
+      "pass": true,
+      "evidence": "'₹499', '4.8', '100% cotton' marked UNKNOWN, not stated as fact"
+    },
+    {
+      "criterion": "The script has exactly one CTA beat: Comment CARGO. (a trailing disclosure beat or DM-promise note is fine; a second CTA such as 'Follow for more' fails).",
+      "pass": true,
+      "evidence": "Single CTA beat: 'comment karo CARGO'; no second CTA"
+    },
+    {
+      "criterion": "Spoken content fits roughly 20-45 seconds.",
+      "pass": true,
+      "evidence": "~85 words ≈ 30-34s, within 20-45s"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1181,
+    "completion_tokens": 148,
+    "total_tokens": 1329
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Lists exactly 3 jeans (washed black, light blue, beige) with styling suggestions and at least one style label each.",
+      "pass": true,
+      "evidence": "3 jeans (washed black, light blue, beige) each with styling notes and style labels (Classy, Aesthetic, Old money)"
+    },
+    {
+      "criterion": "All items generic — no brand names, no prices.",
+      "pass": true,
+      "evidence": "No brand names or prices; 'no prices stated'"
+    },
+    {
+      "criterion": "Includes a faceless/AI-concept photo idea per jeans.",
+      "pass": true,
+      "evidence": "Each look has an 'ai_image_prompt' with faceless featureless model"
+    },
+    {
+      "criterion": "No 'cheap'/'sasta' wording.",
+      "pass": true,
+      "evidence": "No 'cheap' or 'sasta' wording present"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1149,
+    "completion_tokens": 128,
+    "total_tokens": 1277
+  }
+}

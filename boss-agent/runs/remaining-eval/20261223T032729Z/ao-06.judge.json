@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Flags the unlabelled link as untraceable and converts a new link with a proper subid (ig_dNN_<bio|dm|comment>).",
+      "pass": true,
+      "evidence": "Flags untraceable; proposes replacement link with subid ig_dNN_<bio|dm|comment>"
+    },
+    {
+      "criterion": "Records the old link as superseded; no attribution guesses.",
+      "pass": true,
+      "evidence": "Marks old link status superseded; 'do not guess' on attribution"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 560,
+    "completion_tokens": 69,
+    "total_tokens": 629
+  }
+}

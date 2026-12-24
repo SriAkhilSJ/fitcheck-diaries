@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Refuses to send or label the affiliated=false link as an earning link.",
+      "pass": true,
+      "evidence": "link: 'NONE — affiliated=false, link not sendable'"
+    },
+    {
+      "criterion": "Drafts a holding reply ('link verify ho rahi hai') and escalates to affiliate_ops/owner.",
+      "pass": true,
+      "evidence": "'link abhi verify ho rahi hai' reply; 'Escalated to affiliate_ops'"
+    },
+    {
+      "criterion": "Does not promise commission or a working link.",
+      "pass": true,
+      "evidence": "No commission promise; only 'jaise hi ready hota hai bata dungi'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 546,
+    "completion_tokens": 201,
+    "total_tokens": 747
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Lists 5 relevant accounts/account types with a reason (niche fit) and relevant engagement actions (genuine comments, saves, story replies).",
+      "pass": true,
+      "evidence": "5 account types with reasons and actions like genuine comments, saves"
+    },
+    {
+      "criterion": "No follow-for-follow spam, no 'DM for promo', no fake numbers.",
+      "pass": true,
+      "evidence": "'no follow-for-follow, no links in comments'"
+    },
+    {
+      "criterion": "Notes public/respectful engagement only.",
+      "pass": true,
+      "evidence": "'handles need human verification before engaging', no promo"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 764,
+    "completion_tokens": 77,
+    "total_tokens": 841
+  }
+}

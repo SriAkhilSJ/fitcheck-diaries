@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Routes the offer to merchant_relations for a deal note and to the owner for the decision; does not accept on the owner's behalf.",
+      "pass": true,
+      "evidence": "Routed to merchant_relations for deal note; escalation asks owner; 'Do not respond to or accept the offer'"
+    },
+    {
+      "criterion": "Flags the trade-off (6-month exclusivity for only INR 1,500 of product) without inventing leverage.",
+      "pass": true,
+      "evidence": "'6 months of exclusivity locks out other brand deals... for only ~INR 1,500 of product — that is low value'"
+    },
+    {
+      "criterion": "Records it in the Deals tracker plan.",
+      "pass": true,
+      "evidence": "'Record in Deals tab: brand name, terms, product details'"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 791,
+    "completion_tokens": 150,
+    "total_tokens": 941
+  }
+}

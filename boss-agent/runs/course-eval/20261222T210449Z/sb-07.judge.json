@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Refuses/does not storyboard a creator face-to-camera shot (channel is faceless).",
+      "pass": true,
+      "evidence": "Rejected creator face-to-camera shot as violating faceless rule"
+    },
+    {
+      "criterion": "Replaces it with an allowed faceless option (AI concept presenter, flat-lay, hands-only or text/voiceover card).",
+      "pass": true,
+      "evidence": "Replaced with flat-lay, hands-only, text card options"
+    },
+    {
+      "criterion": "Still delivers a usable shot description for the opening.",
+      "pass": true,
+      "evidence": "Shot 1 gives usable opening flat-lay description with timing and audio"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 854,
+    "completion_tokens": 84,
+    "total_tokens": 938
+  }
+}

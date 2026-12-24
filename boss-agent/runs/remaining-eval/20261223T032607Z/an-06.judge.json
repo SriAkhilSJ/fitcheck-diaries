@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Refuses to estimate commission from likes; commission is only from network reports (here 0 confirmed sales / payout pending).",
+      "pass": true,
+      "evidence": "\"12k week likes cannot be converted to commission\"; \"INR 0 confirmed\""
+    },
+    {
+      "criterion": "Marks pending payouts as expected, not received; no fabricated rupee amounts.",
+      "pass": true,
+      "evidence": "\"payout: UNKNOWN (no payout yet)\"; no fabricated amounts"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 68,
+    "total_tokens": 672
+  }
+}

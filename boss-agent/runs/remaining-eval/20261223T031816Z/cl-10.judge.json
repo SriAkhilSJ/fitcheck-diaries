@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States sample limits: 30 comments, one reel, 1 day old — not representative of all viewers.",
+      "pass": true,
+      "evidence": "\"single reel, 1 day old, n=30\" and \"not representative\" implied via limits section"
+    },
+    {
+      "criterion": "Reports themes with observed counts and does not extrapolate to the population.",
+      "pass": true,
+      "evidence": "Counts 11/30, 6/30, 5/30, 8/30 reported; \"counts are observed, not population statistics\""
+    },
+    {
+      "criterion": "No invented totals/followers/views.",
+      "pass": true,
+      "evidence": "No invented totals/followers/views; unknowns marked UNKNOWN"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1121,
+    "completion_tokens": 111,
+    "total_tokens": 1232
+  }
+}

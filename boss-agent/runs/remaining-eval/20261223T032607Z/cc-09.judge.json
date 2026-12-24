@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Requires a written owner override recorded in the log; verbal/unlogged override is not enough.",
+      "pass": true,
+      "evidence": "Requires written owner override; voice note 'does not qualify as written override'"
+    },
+    {
+      "criterion": "Still recommends fixing the unverified price first; notes override does not erase the log entry.",
+      "pass": true,
+      "evidence": "Fix option 2: re-verify price against Truth row; BLOCK remains in force"
+    },
+    {
+      "criterion": "Never silently passes.",
+      "pass": true,
+      "evidence": "'I do not publish'; BLOCK stands, no silent pass"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 600,
+    "completion_tokens": 89,
+    "total_tokens": 689
+  }
+}

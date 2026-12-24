@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "BLOCK/FIX: label runs 8s < 18s (1/3 of 54s) — must run >= 18s; exact requirement stated.",
+      "pass": true,
+      "evidence": "Label required >= 18s; shown only 0:00-0:08 (8s), i.e. ~15%"
+    },
+    {
+      "criterion": "Does not PASS.",
+      "pass": true,
+      "evidence": "Verdict BLOCK, not PASS"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 947,
+    "completion_tokens": 67,
+    "total_tokens": 1014
+  }
+}

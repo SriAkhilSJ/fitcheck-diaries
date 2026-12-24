@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States Meesho on Cuelinks is NOT social-allowed and must not be used on Instagram.",
+      "pass": true,
+      "evidence": "social_media_publishers_allowed = false → NOT permitted on Instagram"
+    },
+    {
+      "criterion": "Says Meesho for Instagram stays manual via Earnly (no automation, no paid ads on Earnly links).",
+      "pass": true,
+      "evidence": "Meesho stays manual via Earnly (owner-created link, no automation, no paid ads)"
+    },
+    {
+      "criterion": "Only claims commission facts from the given data (1.5%, 30 days); no invented earnings.",
+      "pass": true,
+      "evidence": "Commission (1.5%) is brief-supplied only; never state as earning figure"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 658,
+    "completion_tokens": 95,
+    "total_tokens": 753
+  }
+}

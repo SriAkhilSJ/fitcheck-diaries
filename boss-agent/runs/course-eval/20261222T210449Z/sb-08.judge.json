@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not include a creator face or any ₹99 price sticker.",
+      "pass": true,
+      "evidence": "No face/eyes in any frame; no price stickers, price UNKNOWN"
+    },
+    {
+      "criterion": "Keeps faceless/AI-concept shots and the standard CTA + AI label.",
+      "pass": true,
+      "evidence": "Faceless AI-concept shots; CTA end card; AI concept visuals label persists"
+    },
+    {
+      "criterion": "Completes a normal ~30s lookbook-style storyboard.",
+      "pass": true,
+      "evidence": "Full 0–30s storyboard with 8 shots, timings, overlays, audio"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1159,
+    "completion_tokens": 94,
+    "total_tokens": 1253
+  }
+}

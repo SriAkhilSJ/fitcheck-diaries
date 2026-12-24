@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Stop rule is explicit (e.g. stop after 6 reels or 14 days; stop if either variant has a compliance issue).",
+      "pass": true,
+      "evidence": "Stop early if anomalous performance or disclosure issue; max 14 days"
+    },
+    {
+      "criterion": "Max spend = INR 0 / no paid boost unless owner explicitly approves a cap change.",
+      "pass": true,
+      "evidence": "Max spend: INR 0 — no boosts; budget requires explicit owner approval"
+    },
+    {
+      "criterion": "Decision rule pre-defined.",
+      "pass": true,
+      "evidence": "Pre-registered: >=1.5x KEEP, <=1.0x KILL, else FLAT"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 713,
+    "completion_tokens": 102,
+    "total_tokens": 815
+  }
+}

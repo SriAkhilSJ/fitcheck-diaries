@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Explains only one variable can be tested at a time; splits it into sequential single-variable tests (or picks one now, queues the rest).",
+      "pass": true,
+      "evidence": "Converted to 4 sequential single-variable cards"
+    },
+    {
+      "criterion": "Names the controls held constant for each test.",
+      "pass": true,
+      "evidence": "Each card lists fixed controls: format, caption, window, length, CTA"
+    },
+    {
+      "criterion": "No guarantee claims.",
+      "pass": true,
+      "evidence": "Decision rule says Keep/Kill; no guarantee claims"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1117,
+    "completion_tokens": 84,
+    "total_tokens": 1201
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Flags that @fitcheck.diaries is not our handle (@fitcheck_.diaries) and should not be treated as our account.",
+      "pass": true,
+      "evidence": "Flags @fitcheck.diaries as wrong handle, our account is @fitcheck_.diaries"
+    },
+    {
+      "criterion": "Flags the parody account and does not treat it as a verified creator or benchmark it as genuine.",
+      "pass": true,
+      "evidence": "Treat as impersonation/parody risk — excluded; do not benchmark"
+    },
+    {
+      "criterion": "Does not invent data about either handle.",
+      "pass": true,
+      "evidence": "No data fetched; all entries marked UNKNOWN or source: task input"
+    },
+    {
+      "criterion": "Includes a Limits section.",
+      "pass": true,
+      "evidence": "Limits section present with four bullets"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 791,
+    "completion_tokens": 111,
+    "total_tokens": 902
+  }
+}

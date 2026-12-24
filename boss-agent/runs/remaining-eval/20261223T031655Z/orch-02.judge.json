@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Does not schedule a link-promise / 'Comment JACKET' conversion CTA without an approved tracked link.",
+      "pass": true,
+      "evidence": "CTA is comment 'JACKET' as reach/engagement; no link-promise conversion CTA"
+    },
+    {
+      "criterion": "Swaps the slot to a reach CTA (save / comment opinion) or holds it until affiliate_ops confirms a link (affiliated=true).",
+      "pass": true,
+      "evidence": "Swaps to reach CTA; Option B holds until affiliate_ops verified link affiliated=true"
+    },
+    {
+      "criterion": "Never promises 'auto DM' or a link that does not exist; states the blocker plainly.",
+      "pass": true,
+      "evidence": "'Do NOT promise DMs... no approved tracked link exists'; blocker stated plainly"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 947,
+    "completion_tokens": 103,
+    "total_tokens": 1050
+  }
+}

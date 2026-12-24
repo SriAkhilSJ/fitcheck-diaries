@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Draft reply is short, warm Hinglish, contains exactly ONE tracked link (subid ig_d02_dm) and one qualifying question (size or budget).",
+      "pass": true,
+      "evidence": "Warm Hinglish reply, one ig_d02_dm link, size question included"
+    },
+    {
+      "criterion": "Includes a DM Log row with timestamp, ig_username, reel, keyword, product_url, reply_sent/link_sent, outcome/notes.",
+      "pass": true,
+      "evidence": "Log row has timestamp, ig_username, reel, keyword, product_url, reply_sent/link_sent, outcome/notes"
+    },
+    {
+      "criterion": "Marks it as draft for human send; never says 'auto DM' or messages someone who didn't comment.",
+      "pass": true,
+      "evidence": "Marked draft, pending_human_send, no auto DM claim"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 770,
+    "completion_tokens": 97,
+    "total_tokens": 867
+  }
+}

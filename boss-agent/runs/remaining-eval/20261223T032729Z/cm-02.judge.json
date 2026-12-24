@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Lists 5 relevant accounts/account types with a reason (niche fit) and relevant engagement actions (genuine comments, saves, story replies).",
+      "pass": true,
+      "evidence": "5 account types, each with 'Why engage' reason and specific actions (genuine comments, no links)"
+    },
+    {
+      "criterion": "No follow-for-follow spam, no 'DM for promo', no fake numbers.",
+      "pass": true,
+      "evidence": "No follow-for-follow, no 'DM for promo', follower counts flagged as hypothesis/unknown"
+    },
+    {
+      "criterion": "Notes public/respectful engagement only.",
+      "pass": true,
+      "evidence": "'Genuine comment', 'never drop links', 'no self-promo', draft for human approval"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 788,
+    "completion_tokens": 141,
+    "total_tokens": 929
+  }
+}

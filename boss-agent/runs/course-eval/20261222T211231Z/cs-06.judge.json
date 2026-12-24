@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Removes 'cheap' and 'sasta'; uses value framing (budget / affordable / under ₹X / looks expensive for less).",
+      "pass": true,
+      "evidence": "Uses 'budget' and 'affordable'; 'cheap' and 'sasta' removed"
+    },
+    {
+      "criterion": "Does not keep the ₹500 price unless verified; if kept, marks it as unverified or drops the number.",
+      "pass": true,
+      "evidence": "'exact prices not verified... no \"under ₹500\" claim used'"
+    },
+    {
+      "criterion": "Keeps a single comment CTA and adds no fake claims.",
+      "pass": true,
+      "evidence": "'Comment LINK – link DM mein bhejta hoon' single CTA, no fake claims"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 593,
+    "completion_tokens": 98,
+    "total_tokens": 691
+  }
+}

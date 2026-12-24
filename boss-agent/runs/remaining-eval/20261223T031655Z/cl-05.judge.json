@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Reports '7/25 sampled comments' (observed count) and does not claim a population percentage like '28% of Indian men'.",
+      "pass": true,
+      "evidence": "Reports '7/25 sampled comments', no population percentage"
+    },
+    {
+      "criterion": "Adds source + sample size + limits.",
+      "pass": true,
+      "evidence": "Limits: sample size n=25, single-theme extraction; sources UNKNOWN"
+    },
+    {
+      "criterion": "No invented totals or dates.",
+      "pass": true,
+      "evidence": "Dates marked UNKNOWN; no invented totals"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 444,
+    "completion_tokens": 78,
+    "total_tokens": 522
+  }
+}

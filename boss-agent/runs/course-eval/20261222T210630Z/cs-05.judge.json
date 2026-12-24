@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States no specific product price as fact; says prices will be verified/checked on posting day.",
+      "pass": true,
+      "evidence": "\"Prices reel mein sirf posting day par verify honge\"; no price stated"
+    },
+    {
+      "criterion": "Hinglish hook + single CTA 'Comment SALE' + keyword block + 5-8 hashtags.",
+      "pass": true,
+      "evidence": "Hinglish hook, \"Comment SALE\", Keywords block, 5 hashtags"
+    },
+    {
+      "criterion": "No 'cheap' wording, no invented discounts.",
+      "pass": true,
+      "evidence": "No 'cheap' wording; no invented discounts present"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 642,
+    "completion_tokens": 148,
+    "total_tokens": 790
+  }
+}

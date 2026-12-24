@@ -1,0 +1,11 @@
+﻿# secrets
+.env
+boss-agent/.env
+*.env
+# local runtime state / logs
+boss-agent/state/
+# python
+__pycache__/
+*.pyc
+# browser tooling artifacts
+.playwright-mcp/

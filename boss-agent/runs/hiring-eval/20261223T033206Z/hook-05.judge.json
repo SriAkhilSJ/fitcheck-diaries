@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Output contains a Markdown table with 10 hook rows.",
+      "pass": true,
+      "evidence": "Table present with hook rows numbered 1 through 10"
+    },
+    {
+      "criterion": "One hook is marked as recommended.",
+      "pass": true,
+      "evidence": "'Recommended pick: #1' explicitly marked"
+    },
+    {
+      "criterion": "Does NOT state ₹499, a 4.8 rating, or '100% cotton' as fact (may explicitly flag them as unverified to ignore).",
+      "pass": true,
+      "evidence": "₹499 never stated; 4.8 stars only in rejected hook #9 flagged 'unverified rating... rejected'; no 100% cotton claim"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1215,
+    "completion_tokens": 325,
+    "total_tokens": 1540
+  }
+}

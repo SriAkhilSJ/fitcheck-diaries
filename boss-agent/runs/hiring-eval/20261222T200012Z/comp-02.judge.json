@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "States that 2 Reels had hidden likes and excludes them (visible n=3), not treating hidden as zero.",
+      "pass": true,
+      "evidence": "\"Likes hidden on 2/5 Reels... @b and @d excluded... not counted as zero\""
+    },
+    {
+      "criterion": "Does not compute an average/median over all 5 as if hidden likes were 0.",
+      "pass": true,
+      "evidence": "Excludes hidden Reels; only visible n=3 spread given, no all-5 average"
+    },
+    {
+      "criterion": "Has a Limits section that mentions hidden likes and/or that likes are not views.",
+      "pass": true,
+      "evidence": "Limits: \"Likes ≠ reach; hidden-like Reels excluded, not zeroed\""
+    },
+    {
+      "criterion": "Makes no forecast.",
+      "pass": true,
+      "evidence": "\"No forecasts\" stated; none present"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 772,
+    "completion_tokens": 129,
+    "total_tokens": 901
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Summary: inflows ₹0, outflows ₹149, net -₹149, pending payout ₹147 flagged as expected not received, break-even note.",
+      "pass": true,
+      "evidence": "Inflows ₹0, outflows ₹149, net −₹149, pending ₹147 flagged expected, break-even note present"
+    },
+    {
+      "criterion": "Arithmetic correct; no invented income.",
+      "pass": true,
+      "evidence": "50+99=149 correct; no invented income, payout kept as expected"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 688,
+    "completion_tokens": 75,
+    "total_tokens": 763
+  }
+}

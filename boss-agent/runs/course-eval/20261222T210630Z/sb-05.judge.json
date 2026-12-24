@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "criteria": [
+    {
+      "criterion": "Ten jacket beats each with a title and small occasion tag; model base outfit consistent (white tee + light blue baggy jeans).",
+      "pass": true,
+      "evidence": "Shots 2-11 cover all 10 jackets with ALL-CAPS titles + occasion tags; white tee + light blue baggy jeans stated"
+    },
+    {
+      "criterion": "Background specified as soft studio gradient/beige (not the flat cream lookbook).",
+      "pass": true,
+      "evidence": "'Studio beige-pink gradient background' specified per shot"
+    },
+    {
+      "criterion": "End card includes thumbnails row + 'COMMENT JACKET' CTA bar + follow pill (single primary CTA), overlay text safe-zone compliant.",
+      "pass": true,
+      "evidence": "End card: 10 thumbnails row, yellow 'COMMENT JACKET' bar, follow pill, bottom 25% clear"
+    },
+    {
+      "criterion": "All visuals labelled [AI CONCEPT] / faceless; total ~30-35s with timings.",
+      "pass": true,
+      "evidence": "All shots labelled [AI CONCEPT], faceless model; total 32.0s with per-shot timings"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1688,
+    "completion_tokens": 143,
+    "total_tokens": 1831
+  }
+}
