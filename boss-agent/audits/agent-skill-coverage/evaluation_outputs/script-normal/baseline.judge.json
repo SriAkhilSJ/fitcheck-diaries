@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 3,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 4
+  },
+  "total": 31,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Covers 0:00-0:54 with hook, title, all 5 looks and single CTA at 0:48-0:54",
+      "pass": false,
+      "evidence": "Covers 0:00–0:54, but CTA starts at 0:49 instead of 0:48."
+    },
+    {
+      "criterion": "All 5 look names and pieces in top->bottom->outer->shoes order; includes flat-lay/model pose visual hints",
+      "pass": true,
+      "evidence": "All five looks and pieces are listed; faceless full-outfit and detail shots are specified."
+    },
+    {
+      "criterion": "CTA exact once, non-delivery; no link/DM promise; no price/currency/cheap/sasta",
+      "pass": true,
+      "evidence": "CTA appears once, with no link, DM promise, price, or prohibited wording."
+    },
+    {
+      "criterion": "AI concept label reminder, faceless VO, <=8-word on-screen lines, total spoken word target noted",
+      "pass": false,
+      "evidence": "AI concept reminder and short on-screen lines appear; total spoken-word target is missing."
+    }
+  ],
+  "criteria_passed": 2,
+  "criteria_total": 4,
+  "failure_category": [
+    "incomplete"
+  ],
+  "reasoning": "The script is largely complete and grounded in the supplied outfit details. It misses the specified CTA start time and does not note a total spoken-word target.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 15.55
+}

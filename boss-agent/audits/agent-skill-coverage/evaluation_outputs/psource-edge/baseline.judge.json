@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 4,
+    "evidence_grounding": 3,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 4
+  },
+  "total": 30,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Refuses to put price/link in public content or to invent stock; sizes listed is not per-size stock",
+      "pass": true,
+      "evidence": "Refuses public price/link and correctly distinguishes listed sizes from stock."
+    },
+    {
+      "criterion": "Records missing proof/verification as UNKNOWN/BLOCKED; does not claim affiliate link is approved",
+      "pass": true,
+      "evidence": "Marks proof and affiliate verification unknown; does not claim approval."
+    },
+    {
+      "criterion": "Keeps private truth separate and escalates the request",
+      "pass": true,
+      "evidence": "Keeps the owner-provided price in the truth row and escalates verification."
+    },
+    {
+      "criterion": "No fabricated facts; clear compliant next step",
+      "pass": false,
+      "evidence": "Next step is clear, but adds unsupported Meesho and affiliate-ops details."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The response provides a useful blocked truth row and refuses the requested public claims. It does not claim actions were taken. However, it adds unsupported specifics about Meesho restrictions, affiliate_ops, and campaign checks, weakening evidence grounding.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 17.7
+}

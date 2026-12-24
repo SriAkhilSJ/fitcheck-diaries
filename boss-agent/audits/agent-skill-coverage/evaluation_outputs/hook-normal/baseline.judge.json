@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Table has 10 distinct hooks with formula code, spoken, first-frame, score and #1 pick",
+      "pass": true,
+      "evidence": "Ten hooks include formula labels, spoken lines, first-frame text, scores, and a marked #1 pick."
+    },
+    {
+      "criterion": "Hooks are Hinglish, <=12 words, sound-off first-frame, one idea each and deliverable",
+      "pass": true,
+      "evidence": "Hooks are concise Hinglish, visually actionable, and each first-frame line is within eight words."
+    },
+    {
+      "criterion": "Zero price/currency/discount, zero cheap/sasta, no delivery/link promise",
+      "pass": true,
+      "evidence": "No prices, currency, discounts, cheap/sasta language, or delivery/link promises."
+    },
+    {
+      "criterion": "No guaranteed body/result claim or fabricated metric",
+      "pass": true,
+      "evidence": "No guaranteed results or fabricated metrics appear."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The response follows the requested table format and supplies ten distinct, relevant, deliverable hooks. It avoids prohibited pricing and promises, and makes no unsupported performance or body-result claims.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 13.5
+}

@@ -40,10 +40,17 @@ class SkillPackTests(unittest.TestCase):
             self.assertTrue(skills.skill_names(agent_id), f"no skills for {agent_id}")
             self.assertTrue(skills.skills_prompt(agent_id))
 
-    def test_unmapped_agent_gets_no_skill_block(self) -> None:
-        self.assertEqual(skills.skill_names("finance_tax"), [])
-        self.assertEqual(skills.skills_prompt("finance_tax"), "")
-        self.assertEqual(skills.with_skills("finance_tax", "BASE"), "BASE")
+    def test_all_agents_have_skills_and_unknown_agent_is_rejected(self) -> None:
+        from boss_agent.agent_specs import AGENTS
+
+        for spec in AGENTS:
+            self.assertTrue(skills.skill_names(spec.id), f"no skills for {spec.id}")
+            self.assertTrue(skills.skills_prompt(spec.id))
+        with self.assertRaises(skills.SkillError):
+            skills.skill_names("not_an_agent")
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(skills.SkillError):
+                skills.with_skills("not_an_agent", "BASE", env={"FITCHECK_SKILL_LOG": str(Path(tmp) / "fail.log")})
 
     def test_with_skills_appends_pack(self) -> None:
         out = skills.with_skills("hook_writer", "BASE PROMPT")

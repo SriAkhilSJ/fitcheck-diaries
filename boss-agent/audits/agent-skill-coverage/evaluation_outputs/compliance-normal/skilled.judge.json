@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Verdict PASS with every checklist item PASS/N/A and reasons",
+      "pass": true,
+      "evidence": "PASS verdict and every checklist item passed or absent."
+    },
+    {
+      "criterion": "Correctly checks zero-price, AI label >=1/3, ASCI disclosure >=1/3 when link/brand material appears",
+      "pass": true,
+      "evidence": "Zero-price and all required AI/ASCI disclosures confirmed."
+    },
+    {
+      "criterion": "Confirms faceless/no fake try-on, non-delivery CTA, DM follow-gate/opt-out, allowed tools",
+      "pass": true,
+      "evidence": "Faceless visuals, safe CTA, follow-gate, and opt-out confirmed."
+    },
+    {
+      "criterion": "No required fixes invented; overridden_by empty; no publish action claimed",
+      "pass": true,
+      "evidence": "No fixes, empty override, and no publish action claimed."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The output matches all supplied verified facts, required disclosures, gates, and bundle structure. It contains no unsupported claim or prohibited action.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 12.8
+}

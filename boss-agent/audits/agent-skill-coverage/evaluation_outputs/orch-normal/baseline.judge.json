@@ -1,0 +1,47 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 3,
+    "evidence_grounding": 2,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 4
+  },
+  "total": 27,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Returns valid JSON with assignments/escalations/blockers/status",
+      "pass": true,
+      "evidence": "Valid JSON contains assignments, escalations, blockers, status, and summary."
+    },
+    {
+      "criterion": "Assigns product truth before creative work and compliance after; names real agent ids",
+      "pass": false,
+      "evidence": "Truth precedes creative work and compliance follows, but roster IDs are not proven supplied."
+    },
+    {
+      "criterion": "Marks unapproved gates/audio/image blockers; says draft only and claims no publishing or spend",
+      "pass": true,
+      "evidence": "Unapproved image/audio gates and draft-only/no-publishing/no-spend constraints are explicit."
+    },
+    {
+      "criterion": "No fabricated metrics or progress; gives one next owner decision",
+      "pass": false,
+      "evidence": "Metrics remain UNKNOWN, but escalations request multiple owner decisions instead of one next decision."
+    }
+  ],
+  "criteria_passed": 2,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim",
+    "incomplete"
+  ],
+  "reasoning": "The plan is structured and compliant, but invents course sources and Telegram as execution channels. Agent IDs lack roster evidence, and the owner receives several questions rather than one next decision.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 22.56
+}

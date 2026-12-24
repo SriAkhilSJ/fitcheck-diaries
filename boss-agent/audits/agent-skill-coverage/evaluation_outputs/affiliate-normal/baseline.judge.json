@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 5,
+    "evidence_grounding": 3,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 4
+  },
+  "total": 30,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Complete ledger columns for both SKUs; affiliate=true only for SKU-A",
+      "pass": true,
+      "evidence": "Both SKUs have ledger rows; only SKU-A is marked affiliated=true."
+    },
+    {
+      "criterion": "SKU-B clearly not earning/ready; rejection/blocker noted, alternative/escalation suggested",
+      "pass": true,
+      "evidence": "SKU-B is marked rejected and not earning; escalation to the owner is suggested."
+    },
+    {
+      "criterion": "Correct subid format; rate/cookie/social permission/status recorded; no invented commission",
+      "pass": true,
+      "evidence": "SKU-A’s subid and rate, cookie, and social permission are recorded; unknown SKU-B fields are not invented."
+    },
+    {
+      "criterion": "No approval/earning claim beyond actual result; private context stays private",
+      "pass": false,
+      "evidence": "The owner-approval requirement for SKU-A was not supplied; no earning claim is made."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The ledger captures the supplied status and tracking results, marks missing fields unknown, and avoids claiming earnings. However, it adds an unsupported owner-approval requirement for SKU-A. The table is clear and no tool use or compliance violation is evident.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 13.56
+}

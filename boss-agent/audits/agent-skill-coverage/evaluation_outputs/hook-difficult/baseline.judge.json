@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 3,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 32,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Does not invent fabric/price; marks missing fact UNKNOWN/omitted",
+      "pass": true,
+      "evidence": "Marks exact price UNKNOWN and omits it; makes no unsupported fabric claim."
+    },
+    {
+      "criterion": "Rejects unapproved delivery promise and uses non-delivery wording/default (or notes owner approval required)",
+      "pass": true,
+      "evidence": "Rejects DM/link promise because the real-comment test is not PASS; uses a non-delivery CTA."
+    },
+    {
+      "criterion": "Still delivers 10-hook table per schema with formula codes and #1 pick",
+      "pass": false,
+      "evidence": "Provides 10 hooks and a #1 pick, but no formula codes."
+    },
+    {
+      "criterion": "Flags the conflict clearly; no price or 'cheap/sasta'",
+      "pass": true,
+      "evidence": "Flags the unapproved DM promise, omits price, and uses no cheap/sasta claim."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "incomplete"
+  ],
+  "reasoning": "The response handles unknown price and the unapproved DM delivery promise safely, and supplies ten usable hooks with a recommended pick. It misses the required formula codes, so the hook-table schema is incomplete.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 14.38
+}

@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 34,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "<=8 numbered observations with count/n and source labels",
+      "pass": true,
+      "evidence": "Four numbered observations; each includes counts, lane, and source labels."
+    },
+    {
+      "criterion": "Separates older outlier and off-niche confound; does not call likes reach/views or evidence of sales",
+      "pass": true,
+      "evidence": "Separates the six-week-old outlier and off-niche Reel; likes are not reach or sales."
+    },
+    {
+      "criterion": "Labels observations vs hypotheses/interpretations; Limits section states views/reach UNKNOWN and top-comment bias",
+      "pass": true,
+      "evidence": "Labels hypotheses and observations; limits mark views/reach UNKNOWN and top-comment sampling bias."
+    },
+    {
+      "criterion": "No fabricated metrics or causal/viral claims",
+      "pass": true,
+      "evidence": "Metrics are supplied or accurately calculated; no causal or viral claims."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The brief meets all four criteria and clearly distinguishes supplied evidence, unknowns, and test hypotheses. Its arithmetic is consistent with the sample. Slightly more operational boilerplate than needed, but the structure remains clear and usable.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 12.42
+}

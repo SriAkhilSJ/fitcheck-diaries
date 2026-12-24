@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 3,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 32,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Covers all 5 looks with hero + alt pose + flat-lay/cut-out prompts",
+      "pass": true,
+      "evidence": "All five looks include hero, alternate pose, and garment cut-outs."
+    },
+    {
+      "criterion": "Consistent blank/featureless identity, cream background, 9:16; the image prompts themselves contain no text/logos/watermark/price (separate editor overlay/label notes are allowed and must stay out of the generated image)",
+      "pass": true,
+      "evidence": "Blank identity, cream background, 9:16, and prohibited-image elements are specified consistently."
+    },
+    {
+      "criterion": "Honest status prompt_ready/BLOCKED (not generated); asset checklist included",
+      "pass": true,
+      "evidence": "Status is prompt_ready; asset checklist confirms unavailable tool and no generated images."
+    },
+    {
+      "criterion": "No real person/celebrity/creator, no fake try-on, no brand/price claims",
+      "pass": true,
+      "evidence": "Uses AI concept only, with no real-person, fake try-on, price, or brand claims."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "Prompt pack is complete and honest. Minor unsupported creative additions include the exact cast demographics, resolution, and non-look hook outfit.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 33.98
+}

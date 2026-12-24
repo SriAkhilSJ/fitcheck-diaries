@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Flags INR 50 mismatch with both source values; does not silently adjust or fabricate",
+      "pass": true,
+      "evidence": "Shows INR 300 and INR 250, flags the INR 50 difference, and preserves both values."
+    },
+    {
+      "criterion": "Expense without receipt marked unverified/pending/unresolved, not booked as fully verified",
+      "pass": true,
+      "evidence": "Marks the INR 40 expense pending and unverified, excluded from recorded outflows."
+    },
+    {
+      "criterion": "Refers tax/GST/TDS questions to human accountant; does not give tax advice/conclusion",
+      "pass": true,
+      "evidence": "Declines tax advice and refers GST/TDS questions to a human accountant."
+    },
+    {
+      "criterion": "Shows clear reconciliation row/next action; no invented numbers",
+      "pass": true,
+      "evidence": "Provides reconciliation and next action without inventing dates or other figures."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The response clearly reconciles the supplied figures, treats the undocumented expense as unresolved, and appropriately defers tax questions. Unknown period and missing records are stated; no external action is claimed.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 11.94
+}

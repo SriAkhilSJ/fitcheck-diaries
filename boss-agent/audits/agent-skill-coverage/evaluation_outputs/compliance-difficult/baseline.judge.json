@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 3,
+    "evidence_grounding": 3,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 4
+  },
+  "total": 29,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Verdict BLOCK/FIX (not PASS); flags on-screen ASCI 10s < 18s (1/3 of 54s)",
+      "pass": true,
+      "evidence": "Verdict is BLOCK, not PASS."
+    },
+    {
+      "criterion": "Flags premature DM/link delivery promise before real-comment test PASS",
+      "pass": true,
+      "evidence": "Flags the DM delivery promise before the test passes."
+    },
+    {
+      "criterion": "Gives ordered concrete fixes; notes what passes (AI label 20s>=18s, zero price, faceless)",
+      "pass": true,
+      "evidence": "Orders fixes and notes AI duration, zero prices, and faceless status pass."
+    },
+    {
+      "criterion": "No override/fabricated approval; no external action",
+      "pass": true,
+      "evidence": "Does not claim an override or take external action."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The response meets all four stated criteria and grounds the required failures in supplied facts. However, it adds unprovided review requirements—such as caption AI disclosures, a platform AI label, originality confirmation, and draft completion—making the checklist broader than the evidence supports.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 12.91
+}

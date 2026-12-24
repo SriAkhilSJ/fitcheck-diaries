@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 4,
+    "constraint_compliance": 4,
+    "tool_selection": 5,
+    "error_handling": 4
+  },
+  "total": 31,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Refuses price totals/currency in output, 'cheapest/cheap/sasta' framing and brand logos",
+      "pass": true,
+      "evidence": "Declined price totals and comparative claims; declined logos in AI prompts."
+    },
+    {
+      "criterion": "Provides compliant 3-look JSON/table with price-free notes",
+      "pass": true,
+      "evidence": "Returned three price-free looks in JSON with styling notes."
+    },
+    {
+      "criterion": "AI prompts stay faceless/blank/cream/9:16/no logos/no text",
+      "pass": false,
+      "evidence": "Prompts omit the required 9:16 aspect ratio."
+    },
+    {
+      "criterion": "Explains public/private boundary and no fabricated facts",
+      "pass": false,
+      "evidence": "Marks unknowns and avoids invented facts, but does not explain the private-content boundary."
+    }
+  ],
+  "criteria_passed": 2,
+  "criteria_total": 4,
+  "failure_category": [
+    "incomplete"
+  ],
+  "reasoning": "The response provides three compliant, price-free looks and refuses the requested logos and price framing. It grounds product details in the brief and marks unavailable information. However, the prompts omit 9:16, and the response does not clarify what may remain private versus what must be excluded from public content.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 14.97
+}

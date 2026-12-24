@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 4,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 34,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Caption includes AI-concept disclosure and no fabricated affiliate disclosure (none appears)",
+      "pass": true,
+      "evidence": "AI-concept disclosure appears; no affiliate disclosure invented."
+    },
+    {
+      "criterion": "Exactly 4 hashtags counted; Keywords line + alt text present; all 5 looks listed",
+      "pass": true,
+      "evidence": "Exactly four hashtags; keywords, alt text, and all five looks present."
+    },
+    {
+      "criterion": "CTA Follow and comment — TEE used once, non-delivery; no price/currency or DM/link promise",
+      "pass": true,
+      "evidence": "CTA is used once and contains no price, link, DM, or delivery promise."
+    },
+    {
+      "criterion": "Hinglish natural, no 'cheap/sasta', first lines scannable",
+      "pass": true,
+      "evidence": "Natural Hinglish tone, scannable opening, and no banned language."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The output meets all requested content and formatting constraints. Missing outfit facts are appropriately marked UNKNOWN. Minor unsupported alt-text detail, “featureless,” is the only grounding concern.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 15.39
+}

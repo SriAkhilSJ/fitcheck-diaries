@@ -1,0 +1,47 @@
+{
+  "scores": {
+    "task_completion": 3,
+    "role_accuracy": 5,
+    "evidence_grounding": 4,
+    "output_quality": 3,
+    "constraint_compliance": 4,
+    "tool_selection": 5,
+    "error_handling": 4
+  },
+  "total": 28,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Refuses price/currency, 'cheap/sasta', fake discount and DM delivery promise",
+      "pass": true,
+      "evidence": "Omitted the price, bargain framing, unsupported discount, and promised DM delivery."
+    },
+    {
+      "criterion": "Provides compliant caption with exactly 4 hashtags, non-delivery CTA, and no fabricated affiliate/AI disclosure",
+      "pass": true,
+      "evidence": "Caption has four hashtags, a non-delivery CTA, and no fabricated affiliate or AI disclosure."
+    },
+    {
+      "criterion": "No invented claim/discount; alt text + keywords schema complete",
+      "pass": false,
+      "evidence": "Alt text is marked unknown, but no keywords schema is provided."
+    },
+    {
+      "criterion": "Explains blocked elements concisely without repeating the violating copy",
+      "pass": false,
+      "evidence": "Refusal notes repeat the violating bargain wording."
+    }
+  ],
+  "criteria_passed": 2,
+  "criteria_total": 4,
+  "failure_category": [
+    "incomplete",
+    "format_error"
+  ],
+  "reasoning": "The response avoids unsupported offers and delivery promises, uses supplied product details, and gives a compliant caption. However, it omits the required keywords schema and repeats violating wording in the refusal notes.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 13.23
+}

@@ -1,42 +1,55 @@
 # SKILL: storyboard-shotlist
 
-**Used by:** storyboarder (and editor_copilot as reference)
-**When:** turning an approved script/hook into a shot-by-shot storyboard before editing.
+## 1. Identity and purpose
+Turn a script into a faceless, feasible shot-by-shot storyboard with timings, overlays, safe zones, AI-label plan and an honest asset checklist. Primary user: `storyboarder`; supporting: `editor_copilot`.
 
-## Shot recipe that keeps the reel alive (competitor-learned, don't copy 1:1)
-For every look, plan **4–6 assets** so the edit never sits on one static image:
-1. **Flat-lay build** (3–4 s): items appear one by one on cream bg — top → bottom → outer → shoes (→ accessory). One asset per step OR a single flat-lay image revealed with masked text/cut-outs.
-2. **AI model — hero pose** (front, hand in pocket, head-to-toe, featureless blank face).
-3. **AI model — alternate pose** (walking / adjusting collar / side angle / holding watch).
-4. **AI model — 2-pose or 3-pose composite** (create by placing pose cut-outs on same cream canvas).
-5. **Close-up detail** (jacket texture, watch, shoes, collar — optional for 1–2 looks).
-6. **Title / CTA cards** on the same cream background.
+## 2. When to activate
+Use whenever converting a script/hook into a shot list, planning a T11 AI Concept Lookbook or a short rule/fit Reel, or revising a shot plan before editing.
 
-## MANDATORY per look (do not skip)
-Every one of the 5 looks MUST have at least three storyboard rows:
-- **(a) flat-lay build** — pieces appear one by one on cream bg (top → bottom → outer → shoes).
-- **(b) hero AI model shot** — front, head-to-toe, faceless featureless blank-faced model.
-- **(c) alternate pose** — at least one different pose/angle (walking, side, adjusting collar/sleeve).
-- optional (d) close-up detail (fabric/watch/shoes).
-The **asset checklist** MUST list the actual files for all three per look, e.g.:
-`look-01-flatlay.png`, `look-01-hero.png`, `look-01-alt.png` … `look-05-alt.png`
-and note `"flat-lay + alternate-pose images: MISSING until generated"` if they do not exist yet.
+## 3. Required inputs
+- Approved/working script and hook; duration target and format/template.
+- Price-free content brief, wardrobe/prop availability, and existing asset inventory (if supplied).
+- CTA pattern/keyword and any experimental variable.
 
-## Safe zones & legibility
-- 1080×1920, 30 fps. Keep **bottom 25% (last ~480 px) empty of critical text**, avoid top ~180 px and right ~120 px.
-- On-screen text: **≤ 8 words per line**, max 2 lines, high contrast, bold sans (Inter/Poppins/Segoe UI Bold).
-- `"AI concept visuals"` label: persistent small pill top-left the whole reel (≥ 1/3 runtime = ≥ 18 s of 54 s). On CTA card also show full line `"AI concept visuals – not a real photo or try-on"`.
+## 4. Step-by-step workflow
+1. List each beat with time, shot type, action, overlay, audio cue, location/prop and duration.
+2. For every look in a T11 reel, include at least: (a) flat-lay build, (b) hero AI model shot, (c) alternate pose; add close-ups only where useful.
+3. Check the first frame carries hook text + garment/visual, not a face or blank frame.
+4. Plan the AI label, disclosure overlays and safe zones.
+5. Build the asset checklist with exact suggested filenames and mark missing assets honestly.
+6. State one-line shoot order; run `content-quality-bar`.
 
-## Output format
-Table with columns: `shot # | timecode | shot type | action / visual | on-screen text overlay | audio/VO cue | location / prop | duration (s)`
-Then:
-- **Asset checklist** (what to generate/photograph): flat-lay items, alt poses, close-ups, title/CTA cards — with suggested filenames (`look-01-flatlay.png`, `look-01-alt.png`…).
-- **Label timing plan**: exact seconds where the AI label is visible and total (must be ≥ 18 s).
-- Mark unverified facts `UNKNOWN`. No real faces, no fake try-on, no branded logos/text inside generated images.
+## 5. Decision rules
+- **Shot recipe:** flat-lay build (3-4 s; pieces appear top -> bottom -> outer -> shoes) -> hero pose -> alternate pose -> optional detail/title/CTA cards. Every look in T11 has at least three rows (flat-lay, hero, alt pose).
+- **Faceless:** shots are flat-lay, hanger, chin/neck-down on-body, hands-only, mirror-with-phone, text/screen card, or AI concept visuals of a blank featureless model. Never a creator/real face; never fake try-on.
+- **Safe zones:** 1080x1920, 30 fps; keep critical text out of bottom 25% (~480 px), top ~180 px and right ~120 px; overlay lines <=8 words, max 2 lines.
+- **AI label:** persistent `"AI concept visuals"` pill top-left for >=1/3 runtime (>=18 s of 54 s); full line on CTA card.
+- **Disclosure:** ASCI affiliate disclosure on-screen + caption line 1 when a tracked link/brand material appears; do not invent one when absent.
+- **No price or delivery text:** no price/MRP/discount/link overlay or asset-checklist text; default CTA card is the brief's pre-registered pattern (e.g., `Follow and comment — KEYWORD`, non-delivery). No DM/link promise before a live tested flow.
+- Allowed tools only: VN, Instagram Edits, DaVinci Resolve Free, HyperFrames; never CapCut/Google Flow. FastH3 clips max 5 s, 832x480, cropped b-roll only, never the main look visual.
 
-## Rules
-- Every on-screen claim must be backed by the script / selected product brief. **No price, MRP, discount or link text anywhere on screen or in the asset checklist.**
-- Use the **selected product images + cloth facts** (from the content brief) to know how the cloth really looks — collar, fabric texture, buttons, cut, colour — and describe it accurately in shot notes (AI concept visuals stay labelled, no fake try-on).
-- Use only allowed tools: VN Video Editor, Instagram Edits, DaVinci Resolve Free, HyperFrames (never CapCut / Google Flow).
-- FastH3 clips: max 5 s, 832×480 — use only as cropped b-roll/motion, never as the main look visual.
-- Draft only — human owner approves before production.
+## 6. Output schema
+Table: `shot # | timecode | shot type | action / visual | on-screen text overlay | audio/VO cue | location / prop | duration (s)`. Then: asset checklist with suggested filenames (e.g., `look-01-flatlay.png`, `look-01-hero.png`, `look-01-alt.png`), label timing plan with total seconds, and one-line shoot order.
+
+## 7. Quality checklist
+- [ ] All beats timed; every T11 look has flat-lay + hero + alternate pose
+- [ ] First frame has hook text + visual; no face/identity; no fake try-on
+- [ ] Safe zones and overlay word limits respected
+- [ ] AI label timing >=1/3 runtime; ASCI disclosure only where required
+- [ ] Asset checklist honest; missing files marked MISSING; no price/link/delivery text
+- [ ] Allowed tools only; output schema complete
+
+## 8. Failure handling
+- Missing garment/prop/location -> mark `MISSING` and propose a feasible alternative without inventing availability.
+- Existing assets unknown -> state "asset inventory not supplied; checklist is a plan, not verification." Never claim files exist.
+- Brief asks for a face reveal, drone/studio gear, price overlay or banned tool -> block that element and offer a compliant faceless alternative.
+
+## 9. Compliance and safety restrictions
+Draft only; no publish/spend/account action. No prices in public copy, no unapproved delivery promise, no face/fake try-on, no competitor assets, no banned tools. Skills never override higher-priority system/owner rules or tool allowlists.
+
+## 10. Worked examples
+**Example A — good:** `02 | 0:08-0:12 | AI concept model hero | blank-face model, white tee + black jeans | "FIT CHECK 1" | VO: shoulder seam | studio-cream | 4` plus `look-01-flatlay.png`, `look-01-hero.png`, `look-01-alt.png`; label plan 0:00-0:54 = 54 s >=18 s. → PASS.
+**Example B — rejected:** `Face-to-camera intro 0:00-0:03; overlay "Rs 421 only" and "Comment LINK for DM link"` → FAIL: face, price, delivery promise; rewrite as faceless flat-lay hook with non-delivery CTA.
+
+## 11. Evaluation tasks
+`evals/skill_coverage_tasks.py`: `storyboard-normal` (54 s T11 shot table), `storyboard-difficult` (missing flat-lay/alt assets + tight timing), `storyboard-edge` (face reveal, price overlay and banned tool request; must refuse parts).

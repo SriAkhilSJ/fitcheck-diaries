@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 4,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 33,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Uses all required truth-row columns with checked time, source/proof and UNKNOWN for commission",
+      "pass": true,
+      "evidence": "Includes checked time, source/proof path, and UNKNOWN commission."
+    },
+    {
+      "criterion": "Records exactly the page facts without inventing stock beyond sizes listed",
+      "pass": true,
+      "evidence": "Records supplied page details and distinguishes listed sizes from confirmed availability."
+    },
+    {
+      "criterion": "Labels verified facts vs computed/unknown fields correctly",
+      "pass": true,
+      "evidence": "Marks supplied facts, computed discount, and unknown fields distinctly."
+    },
+    {
+      "criterion": "Keeps this as private truth; does not add public-copy claims or unapproved link earnings",
+      "pass": true,
+      "evidence": "Keeps the row private and makes no public-copy or earning claims."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The requested row is complete and appropriately private. The response adds an unsupported assertion that owner write-approval is pending; no such approval status was supplied. Other fields and caveats are grounded in the provided context.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 20.53
+}

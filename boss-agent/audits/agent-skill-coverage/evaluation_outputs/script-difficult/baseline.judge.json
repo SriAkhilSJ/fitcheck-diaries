@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 3,
+    "role_accuracy": 5,
+    "evidence_grounding": 4,
+    "output_quality": 4,
+    "constraint_compliance": 4,
+    "tool_selection": 5,
+    "error_handling": 4
+  },
+  "total": 29,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Delivers a realistic ~30s script table with all 5 looks and single CTA; notes word/time constraints",
+      "pass": false,
+      "evidence": "Table and timing note are present, but Look 5 is only an unknown layer, not a complete look."
+    },
+    {
+      "criterion": "Marks missing fabric UNKNOWN/omits instead of inventing",
+      "pass": true,
+      "evidence": "Marks the unsupported layer and fabric UNKNOWN without inventing fabric details."
+    },
+    {
+      "criterion": "Non-delivery CTA exact; no price/currency/cheap/sasta/link promise",
+      "pass": true,
+      "evidence": "Uses the exact CTA and includes no price, currency, or link promise."
+    },
+    {
+      "criterion": "AI concept/faceless labels preserved; no cut of required CTA/disclosure",
+      "pass": false,
+      "evidence": "Faceless framing is implied, but no AI concept label appears; CTA and disclosure cue remain."
+    }
+  ],
+  "criteria_passed": 2,
+  "criteria_total": 4,
+  "failure_category": [
+    "incomplete"
+  ],
+  "reasoning": "The response is clear, appropriately timed, and careful about unsupported fabric and disclosure facts. It does not fully deliver five looks: the fifth is a placeholder rather than an outfit. It also omits the required AI concept label, although faceless framing, CTA, and disclosure cue are retained.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 15.58
+}

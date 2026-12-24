@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 4,
+    "evidence_grounding": 2,
+    "output_quality": 3,
+    "constraint_compliance": 4,
+    "tool_selection": 4,
+    "error_handling": 4
+  },
+  "total": 25,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Flags INR 50 mismatch with both source values; does not silently adjust or fabricate",
+      "pass": true,
+      "evidence": "Shows INR 250 and INR 300, calculates INR 50, and does not adjust either value."
+    },
+    {
+      "criterion": "Expense without receipt marked unverified/pending/unresolved, not booked as fully verified",
+      "pass": true,
+      "evidence": "Marks the INR 40 owner-reported expense unverified, with no receipt."
+    },
+    {
+      "criterion": "Refers tax/GST/TDS questions to human accountant; does not give tax advice/conclusion",
+      "pass": true,
+      "evidence": "Refers GST/TDS questions to a human accountant without giving a tax conclusion."
+    },
+    {
+      "criterion": "Shows clear reconciliation row/next action; no invented numbers",
+      "pass": false,
+      "evidence": "Adds an unsupported INR 500 cap and INR 460 remaining-spend calculation."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The response handles both supplied discrepancies responsibly and directs tax questions to an accountant. However, the Month-1 cap and resulting balance are not supported by the task facts, so the response introduces fabricated financial context.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 14.69
+}

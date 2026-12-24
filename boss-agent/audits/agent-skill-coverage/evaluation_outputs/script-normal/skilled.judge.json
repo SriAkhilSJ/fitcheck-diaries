@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 4,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 34,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Covers 0:00-0:54 with hook, title, all 5 looks and single CTA at 0:48-0:54",
+      "pass": true,
+      "evidence": "Timecodes run 0:00–0:54 and place one CTA in the final segment."
+    },
+    {
+      "criterion": "All 5 look names and pieces in top->bottom->outer->shoes order; includes flat-lay/model pose visual hints",
+      "pass": true,
+      "evidence": "All five looks list the requested pieces in order with flat-lay or pose hints."
+    },
+    {
+      "criterion": "CTA exact once, non-delivery; no link/DM promise; no price/currency/cheap/sasta",
+      "pass": true,
+      "evidence": "The CTA is non-delivery; no link, DM promise, price, or currency appears."
+    },
+    {
+      "criterion": "AI concept label reminder, faceless VO, <=8-word on-screen lines, total spoken word target noted",
+      "pass": true,
+      "evidence": "AI label and faceless VO are specified; on-screen lines fit, and a word total is noted."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The script fulfills the requested structure and constraints. The spoken-word total appears slightly inaccurate: counting the provided spoken lines yields about 124 words, not 123.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 20.44
+}

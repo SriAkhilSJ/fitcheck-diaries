@@ -252,7 +252,7 @@ TOOL_DESCRIPTIONS: dict[str, str] = {
     "verify_price": "Look up a garment in the verified truth list (args: {query}). Unknown → found=false.",
     "list_selected_products": "Ids of products the owner selected via /pick.",
     "image_tool_status": "Current status of OpenCode/Copilot image generation tools.",
-    "skills_list": "Skill packs mapped to content agents.",
+    "skills_list": "Skill packs mapped to all 19 agents (orchestrator capability discovery).",
     "cuelinks_search_campaigns": "Search Cuelinks campaigns (args: {query, social_only, limit}). Read-only.",
     "cuelinks_convert_link": "Convert a product URL to a tracked Cuelinks link (args: {url, subid}). Check result.affiliated.",
     "instagram_status": "Instagram account + publishing quota (read-only).",
@@ -326,7 +326,10 @@ def _tool_image_tool_status(args: dict[str, Any], env: dict[str, str]) -> Any:
 def _tool_skills_list(args: dict[str, Any], env: dict[str, str]) -> Any:
     from . import skills
 
-    return {agent: skills.skill_names(agent) for agent in skills.AGENT_SKILLS}
+    return {
+        "agents": skills.available_skills_summary(),
+        "errors": skills.validate_registry(),
+    }
 
 
 def _tool_cuelinks_search(args: dict[str, Any], env: dict[str, str]) -> Any:

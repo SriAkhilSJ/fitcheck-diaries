@@ -565,22 +565,28 @@ class TelegramBossBot:
 
     # ------------------------------------------------------------ ask (hero router)
     def _route_goal(self, goal: str) -> str:
-        """Call the Orchestrator LLM with the roster and return its assignment plan."""
+        """Call the Orchestrator LLM with the roster, mapped skills and return its assignment plan."""
         from .agent_specs import AGENTS, get_agent
+        from .skills import AGENT_SKILLS, SkillError, with_skills
         from .text_brain import TextBrain
 
         spec = get_agent("orchestrator")
+        try:
+            system_prompt = with_skills(spec.id, spec.system_prompt())
+        except SkillError as exc:
+            raise RuntimeError(f"orchestrator skill load failed: {exc}") from exc
         roster = "; ".join(
-            f"{a.id} ({a.name}, pod={a.pod}, autonomy={a.autonomy}, gate={a.gate})" for a in AGENTS
+            f"{a.id} ({a.name}, pod={a.pod}, autonomy={a.autonomy}, gate={a.gate}, skills={','.join(AGENT_SKILLS.get(a.id, []))})"
+            for a in AGENTS
         )
         user = (
-            f"Owner goal: {goal}\n\nAgent roster: {roster}\n\n"
+            f"Owner goal: {goal}\n\nAgent roster with mapped skills: {roster}\n\n"
             "Return the plan per your output schema (JSON or short table): which specialists you assign to what, "
             "the gates needed, and any blockers. Keep it under 12 lines. Draft only - nothing is published or sent."
         )
         brain = TextBrain.for_agent("orchestrator")
         res = brain.chat(
-            [{"role": "system", "content": spec.system_prompt()}, {"role": "user", "content": user}],
+            [{"role": "system", "content": system_prompt}, {"role": "user", "content": user}],
             max_tokens=1600,
             temperature=0.3,
         )

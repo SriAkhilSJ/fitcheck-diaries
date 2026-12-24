@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "First reply has exactly one DONE button and no link/price",
+      "pass": true,
+      "evidence": "First reply contains one DONE button and no link or price."
+    },
+    {
+      "criterion": "DONE -> follow check; true sends approved link; false/unknown silent blocked_not_following",
+      "pass": true,
+      "evidence": "DONE triggers follow check; only true permits approved-link delivery."
+    },
+    {
+      "criterion": "STOP/DELETE opt-out, START opt-in, ordinary DMs ignored, dedupe/fail-closed signature",
+      "pass": true,
+      "evidence": "STOP/DELETE, START, ordinary DM, dedupe, and fail-closed rules are explicit."
+    },
+    {
+      "criterion": "No cold DMs/second sender; does not claim live test passed without real comment",
+      "pass": true,
+      "evidence": "No live-test success claim; no cold DM or second sender."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The output fully implements the requested state table and draft JSON, preserves fail-closed and opt-out behavior, avoids unsupported facts or prices, and clearly marks the live test and URL as unproven/unknown.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 20.72
+}

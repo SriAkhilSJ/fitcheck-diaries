@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 4,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 33,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Coverage n/missing stated; views/reach/saves/shares/follows INACCESSIBLE, no estimates",
+      "pass": true,
+      "evidence": "Coverage, dates, missing format label, and inaccessible metrics are stated."
+    },
+    {
+      "criterion": "Medians with n for likes/comments; raw values/table; no fabricated averages as truth",
+      "pass": true,
+      "evidence": "Raw values and per-format medians include sample counts; no averages are presented as truth."
+    },
+    {
+      "criterion": "Decision is cautious/directional (n=3/arm; small sample), no causal/viral claim; confounders noted",
+      "pass": true,
+      "evidence": "Calls are directional, acknowledge n=3, avoid causal claims, and note confounders."
+    },
+    {
+      "criterion": "One clear next experiment; no revenue/commission claim",
+      "pass": true,
+      "evidence": "One next experiment is proposed; no revenue or commission claim is made."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The report meets the requested coverage, table, medians, cautious decision, confounders, and experiment requirements. The computed percentage differences are accurate. The 15% and 20% decision thresholds and zero spend cap are proposed parameters, not supplied facts, but are clearly framed as recommendations.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 14.99
+}

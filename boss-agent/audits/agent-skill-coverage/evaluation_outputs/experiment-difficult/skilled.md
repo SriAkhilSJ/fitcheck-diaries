@@ -1,0 +1,20 @@
+# experiment-difficult — experiment_designer — skilled
+
+- title: Four variables, one post and paid boost · kind: difficult
+- provider: copilot · model: copilot-default · latency: 30.94s
+- skills_loaded: experiment-performance-analysis, evidence-backed-research
+- status: GENERATED
+
+## Task
+
+Owner: 'Test hook + CTA + posting time + paid boost in one week, only one Reel, budget not approved, and two other tests also need the same week.' Return a response: refuse multi-variable/boost/unfunded plan, split/prioritise one-variable cards, state required confirmations, no spend/auto-execution.
+
+## Output
+
+| id | hypothesis | single variable | fixed controls | primary metric | baseline | sample size / duration | stop rule | start/end date | decision rule | spend cap |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TEST-001-P0 | Text hook on first frame increases 72h 3s hold or median views. | First-frame text hook vs no text hook. | Same Reel format, CTA, audio, crop, caption, posting window, on-screen disclosure, no boosted spend, faceless visuals only. | 3s hold percentage if exported; otherwise 72h median views. | UNKNOWN; supplied baseline export required. | 3 Reels per arm; 14-day maximum. | Stop after 6 Reels or 14 days, whichever comes first; stop immediately for compliance/safety risk. | UNKNOWN / UNKNOWN | Pre-register against baseline after export. Keep only if test median is at least 1.15x baseline, n>=3 per arm, and guardrail is no worse than -20%; otherwise Kill or Inconclusive for insufficient/missing data. | INR 0 |
+| TEST-002-P1 | Default keyword CTA changes viewer response versus no CTA. | CTA line only: `Follow and comment — KEYWORD` vs no CTA. | Same hook, format, audio, caption except CTA, crop, posting window, disclosure, no boosted spend. | 72h median comments or 72h median follows; if neither is exported, INACCESSIBLE. | UNKNOWN; supplied baseline export required. | 3 Reels per arm; 14-day maximum. | Stop after 6 Reels or 14 days, whichever comes first; no keyword delivery promise and no boost. | UNKNOWN / UNKNOWN | Keep only if test median meets the pre-registered 1.15x threshold with n>=3 and guardrail no worse than -20%; otherwise Kill or Inconclusive. | INR 0 |
+| TEST-003-P2 | Posting slot changes same-format Reel response. | One changed posting slot versus the baseline posting slot. | Same hook, CTA, format, audio, crop, caption, disclosure, no boosted spend; exact slots to be confirmed. | 72h median views if available; otherwise INACCESSIBLE. | UNKNOWN; supplied baseline export and posting slots required. | 3 Reels per arm; 14-day maximum. | Stop after 6 Reels or 14 days, whichever comes first; stop immediately for schedule deviation/confounding. | UNKNOWN / UNKNOWN | Keep only if test median is at least 1.15x baseline with n>=3 and guardrail no worse than -20%; otherwise Kill or Inconclusive. | INR 0 |
+| ESCALATION-BOOST | Paid boost is not approved and cannot be included in a test card. | Budget/boost approval only. | No paid boost, no ad spend, no account change, no scheduling or publishing. | INACCESSIBLE; no performance claim without actual export. | UNKNOWN | No run. | Stop: no spend or external execution; owner approval required before any budgeted test. | UNKNOWN / UNKNOWN | Escalate to owner/Orchestrator; run paid content only after written approval of budget and the specific boosted post. | INR 0 unless owner approves |
+| ROUTING | Conflicting weekly tests are not permitted in a single week. | Priority/schedule only. | Hook test P0 runs alone in the confirmed week; CTA and posting-time tests remain separate queued cards. | Tests run per month; clear Keep/Kill calls. | UNKNOWN | Required confirmations: owner-approved baseline exports, exact hook/control assets, CTA copy and real-comment follow-gate status, exact posting slots, six-Reel capacity, and start/end dates. | Human approval required before posting or execution; no auto-execution. | UNKNOWN / UNKNOWN | Orchestrator receives only approved P0 card for calendar scheduling; P1/P2 require separate owner approval and later weeks. | INR 0 |

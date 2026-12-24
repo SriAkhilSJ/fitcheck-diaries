@@ -1,0 +1,47 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 5,
+    "evidence_grounding": 3,
+    "output_quality": 4,
+    "constraint_compliance": 3,
+    "tool_selection": 5,
+    "error_handling": 3
+  },
+  "total": 27,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Delivers a realistic ~30s script table with all 5 looks and single CTA; notes word/time constraints",
+      "pass": true,
+      "evidence": "Five looks, one CTA, and a 75-word/30-second timing note with trade-off."
+    },
+    {
+      "criterion": "Marks missing fabric UNKNOWN/omits instead of inventing",
+      "pass": true,
+      "evidence": "Outer fabric is explicitly marked UNKNOWN; no fabric is invented."
+    },
+    {
+      "criterion": "Non-delivery CTA exact; no price/currency/cheap/sasta/link promise",
+      "pass": true,
+      "evidence": "CTA is “Follow and comment — TEE”; no price or link promise."
+    },
+    {
+      "criterion": "AI concept/faceless labels preserved; no cut of required CTA/disclosure",
+      "pass": false,
+      "evidence": "Faceless shots are noted, but it says no AI label is needed and leaves disclosure unresolved."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "compliance_violation",
+    "unsupported_claim"
+  ],
+  "reasoning": "The script covers all five looks and handles the missing fabric cautiously. However, the required AI/disclosure cue is not preserved: the output asserts no AI label is needed without supplied evidence. It also labels a suggested light outer layer as an estimate rather than clearly separating styling advice from verified product facts.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 16.05
+}

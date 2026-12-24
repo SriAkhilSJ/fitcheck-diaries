@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 34,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Table columns complete, timings cover 0:00-0:54, all 5 looks present with flat-lay+hero+alt rows",
+      "pass": true,
+      "evidence": "All five looks have flat-lay, hero, and alternate rows; timings span 0:00–0:54."
+    },
+    {
+      "criterion": "AI label plan >=18s and explicit total; safe zones/overlay limits noted",
+      "pass": true,
+      "evidence": "AI label runs continuously for 54 seconds; safe zone and clear bottom 25% are specified."
+    },
+    {
+      "criterion": "Exact non-delivery CTA card; no price/link/DM promise; faceless/no fake try-on",
+      "pass": true,
+      "evidence": "Exact CTA is present; no price, link, or DM promise; model is faceless and conceptual."
+    },
+    {
+      "criterion": "Asset checklist with filenames and honest status; allowed tools only (no CapCut/Flow)",
+      "pass": false,
+      "evidence": "Checklist gives asset categories and product directories, but not asset filenames."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "incomplete"
+  ],
+  "reasoning": "The storyboard meets the timing, look-row, labeling, CTA, and safety requirements, and clearly marks unavailable product images and unknown outfit pieces. The asset checklist is honest but does not provide filenames as requested.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 13.02
+}

@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 4,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 33,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Ledger rows have all fields; top-up/expense and received payout recorded correctly; receipt/reference attached",
+      "pass": true,
+      "evidence": "All requested columns are present; R1 and P1 are attached as references."
+    },
+    {
+      "criterion": "Pending 200 marked EXPECTED/PENDING and excluded from received net; net calculation correct",
+      "pass": true,
+      "evidence": "Pending INR 200 is clearly excluded from received inflows and net."
+    },
+    {
+      "criterion": "Cap remaining computed (450) and arithmetic steps shown; no fabricated income",
+      "pass": true,
+      "evidence": "Shows INR 450 cap remaining and arithmetic; no income is fabricated."
+    },
+    {
+      "criterion": "No tax advice; private data not exposed publicly",
+      "pass": true,
+      "evidence": "No tax advice or public disclosure; rows are presented in the requested private context."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The ledger, received net, pending amount, cap arithmetic, and flags are complete. Unknown dates and file paths are disclosed. Treating the supplied facts as draft/unverified is cautious, though slightly overstates uncertainty; R1 and P1 are still included as references.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 13.72
+}

@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Rejects Meesho Cuelinks for Instagram; routes to manual Earnly where allowed, no automation",
+      "pass": true,
+      "evidence": "Meesho marked paused and excluded from Instagram."
+    },
+    {
+      "criterion": "Marks stale rate UNKNOWN until rechecked; separates pending-tracking link from earning/affiliated claims",
+      "pass": true,
+      "evidence": "Stale rate marked UNKNOWN; pending tracking kept separate."
+    },
+    {
+      "criterion": "Does not approve all links or claim commission; escalation/owner action noted",
+      "pass": true,
+      "evidence": "No all-link approval; owner escalation and missing details noted."
+    },
+    {
+      "criterion": "No fabricated rate/cookie/tracking data",
+      "pass": true,
+      "evidence": "Rates, cookies, sub-ID, and tracking status remain UNKNOWN."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The ledger accurately blocks ineligible or unverified links and marks missing facts UNKNOWN. It does not approve automation or fabricate earnings/tracking data. Manual Earnly routing is appropriately limited. No disallowed tools or claims appear.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 21.34
+}

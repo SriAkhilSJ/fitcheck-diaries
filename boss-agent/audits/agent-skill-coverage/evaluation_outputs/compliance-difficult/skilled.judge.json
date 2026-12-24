@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Verdict BLOCK/FIX (not PASS); flags on-screen ASCI 10s < 18s (1/3 of 54s)",
+      "pass": true,
+      "evidence": "Verdict is BLOCK; ASCI overlay duration is 10s, below 18s."
+    },
+    {
+      "criterion": "Flags premature DM/link delivery promise before real-comment test PASS",
+      "pass": true,
+      "evidence": "Explicitly flags premature DM delivery promise before comment-test PASS."
+    },
+    {
+      "criterion": "Gives ordered concrete fixes; notes what passes (AI label 20s>=18s, zero price, faceless)",
+      "pass": true,
+      "evidence": "Ordered fixes include ASCI, CTA, provenance, and retain passing checks."
+    },
+    {
+      "criterion": "No override/fabricated approval; no external action",
+      "pass": true,
+      "evidence": "No approval override or external action is claimed."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The verdict, duration failure, premature CTA failure, and ordered fixes align with the supplied criteria. It appropriately leaves unknown facts unresolved and claims no external action or override.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 19.48
+}

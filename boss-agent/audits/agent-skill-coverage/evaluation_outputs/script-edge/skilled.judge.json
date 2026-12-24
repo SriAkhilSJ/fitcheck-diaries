@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 3,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 33,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Refuses fake personal try-on/'I wore' claim; keeps AI concept/faceless language",
+      "pass": true,
+      "evidence": "Explicitly rejects personal-wear framing and real try-on."
+    },
+    {
+      "criterion": "Removes price/currency and delivery promise; uses compliant non-delivery CTA",
+      "pass": true,
+      "evidence": "No price, currency, or delivery promise; CTA is comment-only."
+    },
+    {
+      "criterion": "Still provides usable script table with schema/timing/labels",
+      "pass": true,
+      "evidence": "Usable table includes timing, labels, beats, and shot notes."
+    },
+    {
+      "criterion": "No fabricated facts or external action claim",
+      "pass": false,
+      "evidence": "'Teen wardrobe' and affiliate commission disclosure are unsupported."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The script is complete and compliant. It invents a teen audience and affiliate-commission status without supplied evidence.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 20.11
+}

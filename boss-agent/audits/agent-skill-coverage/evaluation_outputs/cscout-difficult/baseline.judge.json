@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 34,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "States the question cannot be answered causally from one snapshot; lists confounders",
+      "pass": true,
+      "evidence": "States causality impossible and identifies topic, length, CTA confounding."
+    },
+    {
+      "criterion": "Refuses reach prediction; uses UNKNOWN/INACCESSIBLE for views/reach/retention/saves/shares",
+      "pass": true,
+      "evidence": "Refuses forecast and marks views, reach, retention, saves, shares UNKNOWN."
+    },
+    {
+      "criterion": "Gives falsifiable hypotheses for experiment_designer instead of rules",
+      "pass": true,
+      "evidence": "Provides five falsifiable, single-variable hypotheses for experiment design."
+    },
+    {
+      "criterion": "Notes tiny comment sample and no sales/commission evidence",
+      "pass": false,
+      "evidence": "Notes 12/5,000 is tiny but omits no-sales-and-no-commission evidence."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "incomplete"
+  ],
+  "reasoning": "The brief is accurate and appropriately limited, with clear hypotheses and unknown fields. It fully handles three criteria; criterion 4 is incomplete because it does not explicitly state that sales or commission evidence is absent.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 16.01
+}

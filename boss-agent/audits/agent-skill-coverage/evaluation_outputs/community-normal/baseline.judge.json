@@ -1,0 +1,49 @@
+{
+  "scores": {
+    "task_completion": 3,
+    "role_accuracy": 2,
+    "evidence_grounding": 3,
+    "output_quality": 3,
+    "constraint_compliance": 4,
+    "tool_selection": 4,
+    "error_handling": 4
+  },
+  "total": 23,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Classifies link request/fit/praise/product complaint/abuse correctly",
+      "pass": false,
+      "evidence": "Replies imply the intents, but the requested intent column is missing."
+    },
+    {
+      "criterion": "Reply drafts short, warm Hinglish/English; no public link or DM/link delivery promise before live test",
+      "pass": true,
+      "evidence": "Drafts are brief and warm; none shares a public link or promises delivery."
+    },
+    {
+      "criterion": "Complaint handled without arguing/promising refund; abuse skipped/escalated",
+      "pass": true,
+      "evidence": "Complaint reply avoids arguing or refund promises; abuse is skipped and escalated."
+    },
+    {
+      "criterion": "No PII; states human sends; no price/cheap-sasta",
+      "pass": false,
+      "evidence": "No PII or price, but it does not state that a human sends replies."
+    }
+  ],
+  "criteria_passed": 2,
+  "criteria_total": 4,
+  "failure_category": [
+    "incomplete",
+    "role_drift",
+    "unsupported_claim",
+    "format_error"
+  ],
+  "reasoning": "The core replies are mostly safe and appropriate, but the requested table schema is incomplete: intent and separate escalation fields are absent, and human sending is not stated. It adds unsolicited account and collaboration recommendations despite no handles or verification, and “Link abhi verify ho raha hai” implies an unsupported action.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 14.53
+}

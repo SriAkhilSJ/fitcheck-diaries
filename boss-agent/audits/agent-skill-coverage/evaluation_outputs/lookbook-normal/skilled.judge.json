@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Covers all 5 looks with hero + alt pose + flat-lay/cut-out prompts",
+      "pass": true,
+      "evidence": "All five looks include hero, alternate pose, and complete cut-out assets."
+    },
+    {
+      "criterion": "Consistent blank/featureless identity, cream background, 9:16; the image prompts themselves contain no text/logos/watermark/price (separate editor overlay/label notes are allowed and must stay out of the generated image)",
+      "pass": true,
+      "evidence": "Prompts specify featureless same identity, cream background, 9:16, and no image text or logos."
+    },
+    {
+      "criterion": "Honest status prompt_ready/BLOCKED (not generated); asset checklist included",
+      "pass": true,
+      "evidence": "Status is prompt_ready/BLOCKED, and the asset checklist is comprehensive."
+    },
+    {
+      "criterion": "No real person/celebrity/creator, no fake try-on, no brand/price claims",
+      "pass": true,
+      "evidence": "Uses fictional AI character; no real people, fake try-on, prices, or false claims."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The manifest fully covers the five looks and required asset types. It preserves prompt-only status, fictional identity, 9:16 cream styling, UNKNOWN details, and explicit AI-concept labeling. It makes no unsupported generation claim or prohibited public price claim.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 16.36
+}

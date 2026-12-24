@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 5,
+    "evidence_grounding": 3,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 31,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Reports the 100-like discrepancy/conflicting sources; flags missing Reel 2",
+      "pass": true,
+      "evidence": "Reports 4,200 vs 4,100 and flags Reel 2 metrics as missing."
+    },
+    {
+      "criterion": "Refuses reach claim/3x estimate; states INACCESSIBLE; does not cherry-pick the higher number",
+      "pass": true,
+      "evidence": "Marks reach INACCESSIBLE, rejects the 3× claim, and uses neither conflicting like count."
+    },
+    {
+      "criterion": "Labels n=2/arm as insufficient/inconclusive; no causal winner call",
+      "pass": true,
+      "evidence": "Notes two Reels per arm, a limited sample, and makes no winner call."
+    },
+    {
+      "criterion": "Suggests data fix/next test; no fabricated numbers",
+      "pass": false,
+      "evidence": "Proposes unsupported thresholds and schedules: five per arm, 72 hours, 14 days, and 1.5×."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The report handles the conflicting and missing data honestly and avoids declaring a winner. However, it introduces arbitrary numeric test parameters as recommendations without grounding them in supplied facts, contrary to the no-fabricated-numbers criterion.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 14.92
+}

@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 4,
+    "evidence_grounding": 5,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 33,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Table has exact quotes associated with source labels and observed counts (not population stats)",
+      "pass": true,
+      "evidence": "All supplied quotes are paired with source labels, dates, and observed counts."
+    },
+    {
+      "criterion": "Identifies link requests, fit/height, size, quality/durability objections accurately",
+      "pass": true,
+      "evidence": "Link, fit/height, size, price, and collar-durability comments are identified accurately."
+    },
+    {
+      "criterion": "Top 5 objections are grounded in the comments; no fabricated themes",
+      "pass": true,
+      "evidence": "Top five themes come from comments; the size-M item is explicitly qualified as implicit."
+    },
+    {
+      "criterion": "No usernames/PII; marks limits/small sample",
+      "pass": true,
+      "evidence": "No usernames appear; sample size and limits are clearly stated."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The response satisfies the requested table and grounded top five, distinguishes observed counts from population statistics, and marks uncertainty. Extra routing and CTA detail is somewhat beyond the task, but does not undermine the result.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 13.11
+}

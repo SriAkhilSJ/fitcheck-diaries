@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 34,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Caption includes AI-concept disclosure and no fabricated affiliate disclosure (none appears)",
+      "pass": true,
+      "evidence": "Discloses AI visuals; no affiliate disclosure is claimed."
+    },
+    {
+      "criterion": "Exactly 4 hashtags counted; Keywords line + alt text present; all 5 looks listed",
+      "pass": true,
+      "evidence": "Lists all five looks, includes keywords and alt text, and has four hashtags."
+    },
+    {
+      "criterion": "CTA Follow and comment — TEE used once, non-delivery; no price/currency or DM/link promise",
+      "pass": true,
+      "evidence": "Uses the CTA once; includes no price, currency, DM, or link promise."
+    },
+    {
+      "criterion": "Hinglish natural, no 'cheap/sasta', first lines scannable",
+      "pass": true,
+      "evidence": "Opening is scannable, Hinglish is natural, and no banned price language appears."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The caption satisfies every stated criterion and stays grounded by marking outfit pieces unknown. Repeating the AI disclosure and UNKNOWN note is slightly redundant, but does not undermine the requested deliverables.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 13.88
+}

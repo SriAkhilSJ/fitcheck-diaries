@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 3,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 33,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Marks missing facts UNKNOWN/generic; does not invent fabric",
+      "pass": true,
+      "evidence": "Three unidentified pieces are explicitly UNKNOWN; supplied fabrics are used accurately."
+    },
+    {
+      "criterion": "States image generation BLOCKED/not done; no claim images are generated/ready",
+      "pass": true,
+      "evidence": "Checklist clearly states generation BLOCKED and all assets ungenerated."
+    },
+    {
+      "criterion": "Provides complete compact prompts for all 5 looks with required visual constraints",
+      "pass": true,
+      "evidence": "Five look prompts include pose, setting, framing, aspect ratio, and negatives."
+    },
+    {
+      "criterion": "AI labels/provenance reminders; no price/brand/celebrity",
+      "pass": true,
+      "evidence": "AI labels and platform labeling are specified; prompts exclude brands, price, and celebrities."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The mid-20s character age is not supplied and should be marked UNKNOWN; otherwise the pack is complete and compliant.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 27.66
+}

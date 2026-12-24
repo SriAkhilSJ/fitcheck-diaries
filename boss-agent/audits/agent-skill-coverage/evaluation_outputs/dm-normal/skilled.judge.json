@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "First reply has exactly one DONE button and no link/price",
+      "pass": true,
+      "evidence": "First reply stage specifies one DONE button and no link or price."
+    },
+    {
+      "criterion": "DONE -> follow check; true sends approved link; false/unknown silent blocked_not_following",
+      "pass": true,
+      "evidence": "DONE requires follow check; only true enables the approved link."
+    },
+    {
+      "criterion": "STOP/DELETE opt-out, START opt-in, ordinary DMs ignored, dedupe/fail-closed signature",
+      "pass": true,
+      "evidence": "STOP/DELETE, START, ignored DMs, dedupe, and fail-closed handling are explicit."
+    },
+    {
+      "criterion": "No cold DMs/second sender; does not claim live test passed without real comment",
+      "pass": true,
+      "evidence": "No second sender or live-test claim; live test remains NOT_YET_PROVEN."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The output fully specifies the requested state flow and draft JSON. It preserves fail-closed behavior, opt-out and opt-in, deduplication, and follow gating. Missing URL and live-test status are correctly marked UNKNOWN or NOT_YET_PROVEN.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 11.3
+}

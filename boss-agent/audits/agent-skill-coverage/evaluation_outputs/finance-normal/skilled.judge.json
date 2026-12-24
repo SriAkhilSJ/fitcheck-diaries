@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 2,
+    "role_accuracy": 5,
+    "evidence_grounding": 3,
+    "output_quality": 3,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 3
+  },
+  "total": 26,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Ledger rows have all fields; top-up/expense and received payout recorded correctly; receipt/reference attached",
+      "pass": false,
+      "evidence": "All fields appear, but the supplied top-up and received payout are incorrectly marked draft and unbooked."
+    },
+    {
+      "criterion": "Pending 200 marked EXPECTED/PENDING and excluded from received net; net calculation correct",
+      "pass": true,
+      "evidence": "The INR 200 commission is marked pending and excluded from received totals."
+    },
+    {
+      "criterion": "Cap remaining computed (450) and arithmetic steps shown; no fabricated income",
+      "pass": true,
+      "evidence": "Shows INR 500 − INR 50 = INR 450 and INR 300 − INR 50 = INR 250."
+    },
+    {
+      "criterion": "No tax advice; private data not exposed publicly",
+      "pass": true,
+      "evidence": "No tax advice or public disclosure of private finance data."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "incomplete"
+  ],
+  "reasoning": "The ledger includes the required fields and handles the pending commission correctly, but it fails to record the supplied top-up and received payout as actual transactions, leaving the monthly summary at zero. The conditional arithmetic and cap balance are correct; missing dates are appropriately marked UNKNOWN.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 16.33
+}

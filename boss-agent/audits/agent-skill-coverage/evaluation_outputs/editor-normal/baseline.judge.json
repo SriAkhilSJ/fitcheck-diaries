@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 33,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "V1/V2/A1/A2 EDL table with correct timing and export settings (1080x1920, 30fps, H.264/MP4)",
+      "pass": false,
+      "evidence": "Timing, tracks, dimensions, and frame rate are provided; H.264/MP4 is omitted."
+    },
+    {
+      "criterion": "AI label >=18s with times; ASCI on-screen + caption line 1 timing >=1/3 runtime; no price overlays",
+      "pass": true,
+      "evidence": "Both disclosures run 54 seconds on-screen and in caption line 1; no prices appear."
+    },
+    {
+      "criterion": "Safe zones respected; single non-delivery CTA; faceless/no fake try-on",
+      "pass": true,
+      "evidence": "Overlays are assigned to the upper-middle safe zone; CTA is non-delivery; visuals are faceless and labeled not a try-on."
+    },
+    {
+      "criterion": "Missing flat-lay/alt-pose assets listed honestly; allowed tools only, no CapCut/Flow",
+      "pass": true,
+      "evidence": "Missing flat-lay/alt-pose assets and unknown details are disclosed; no CapCut or Flow is named."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "incomplete"
+  ],
+  "reasoning": "The EDL is well-structured and grounded in supplied facts, with appropriate disclosure duration, safe-zone guidance, CTA, and missing-assets checklist. It does not specify the required H.264 codec or MP4 container, so criterion 1 is incomplete.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 17.62
+}

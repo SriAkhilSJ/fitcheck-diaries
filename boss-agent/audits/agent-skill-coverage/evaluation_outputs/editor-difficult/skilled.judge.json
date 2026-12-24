@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 3,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 32,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Flags logo slip and removes/blocks export until regenerated/replaced; notes missing assets honestly",
+      "pass": true,
+      "evidence": "Excludes the logo still, blocks export, and identifies missing flat-lay and alternate-pose assets."
+    },
+    {
+      "criterion": "Marks disclosure status UNKNOWN and escalates; does not invent affiliate disclosure when unclear",
+      "pass": true,
+      "evidence": "Disclosure is UNKNOWN and escalated without guessing applicability."
+    },
+    {
+      "criterion": "Provides safe 30s timing/CTA/label plan with AI label >=1/3 runtime",
+      "pass": true,
+      "evidence": "Offers a 30-second plan and keeps the AI label on-screen for the full runtime if AI visuals remain."
+    },
+    {
+      "criterion": "Verdict is FIX/BLOCK, not blind PASS; no external action claimed",
+      "pass": true,
+      "evidence": "Verdict is BLOCKED; no external action is claimed as completed."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The response meets all four criteria and gives a usable blocked EDL/QA plan. It also labels audio and VO as missing, although the supplied facts do not establish their status; those should be UNKNOWN rather than asserted missing.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 17.25
+}

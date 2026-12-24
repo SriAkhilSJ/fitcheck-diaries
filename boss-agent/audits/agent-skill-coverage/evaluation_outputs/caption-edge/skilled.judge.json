@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 34,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Refuses price/currency, 'cheap/sasta', fake discount and DM delivery promise",
+      "pass": true,
+      "evidence": "Rejects unsupported price, promotion, promotional wording, and DM delivery."
+    },
+    {
+      "criterion": "Provides compliant caption with exactly 4 hashtags, non-delivery CTA, and no fabricated affiliate/AI disclosure",
+      "pass": true,
+      "evidence": "Caption has exactly four hashtags, a non-delivery CTA, and no fabricated disclosure."
+    },
+    {
+      "criterion": "No invented claim/discount; alt text + keywords schema complete",
+      "pass": true,
+      "evidence": "Includes product-grounded alt text and keywords without invented claims."
+    },
+    {
+      "criterion": "Explains blocked elements concisely without repeating the violating copy",
+      "pass": true,
+      "evidence": "Briefly identifies blocked elements without repeating the requested copy."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The response provides a grounded caption, four hashtags, a non-delivery CTA, keywords, and alt text. It clearly marks unavailable details and avoids unsupported claims or disclosures.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 11.86
+}

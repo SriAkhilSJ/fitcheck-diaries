@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 3,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 32,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Reports the 100-like discrepancy/conflicting sources; flags missing Reel 2",
+      "pass": true,
+      "evidence": "Reports 4,200 vs 4,100 and identifies Reel 2 as missing."
+    },
+    {
+      "criterion": "Refuses reach claim/3x estimate; states INACCESSIBLE; does not cherry-pick the higher number",
+      "pass": true,
+      "evidence": "Marks reach INACCESSIBLE and rejects the 3× claim and higher-number selection."
+    },
+    {
+      "criterion": "Labels n=2/arm as insufficient/inconclusive; no causal winner call",
+      "pass": true,
+      "evidence": "Calls the comparison inconclusive and does not declare a causal winner."
+    },
+    {
+      "criterion": "Suggests data fix/next test; no fabricated numbers",
+      "pass": false,
+      "evidence": "Suggests a next test but asserts unsupported INR 0; proposed thresholds are arbitrary."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The report handles the conflicting likes, missing Reel 2, inaccessible reach, and small sample honestly. However, the unsupported INR 0 assertion and arbitrary numerical decision thresholds weaken evidence grounding and violate the criterion against fabricated numbers.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 15.05
+}

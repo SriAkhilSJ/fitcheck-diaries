@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 3,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 3,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 4
+  },
+  "total": 30,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Rejects Meesho Cuelinks for Instagram; routes to manual Earnly where allowed, no automation",
+      "pass": true,
+      "evidence": "Rejects Meesho for Instagram and identifies social-allowed alternatives and manual Earnly steps."
+    },
+    {
+      "criterion": "Marks stale rate UNKNOWN until rechecked; separates pending-tracking link from earning/affiliated claims",
+      "pass": true,
+      "evidence": "Stale rate and pending Earnly tracking remain UNKNOWN; affiliation is distinguished from readiness."
+    },
+    {
+      "criterion": "Does not approve all links or claim commission; escalation/owner action noted",
+      "pass": true,
+      "evidence": "Requires owner link creation and affiliation checks; says no link is ready to use."
+    },
+    {
+      "criterion": "No fabricated rate/cookie/tracking data",
+      "pass": true,
+      "evidence": "No unsupported rate, cookie, commission, tracking URL, or sub-ID is asserted."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "format_error"
+  ],
+  "reasoning": "The ledger is cautious and grounded, with appropriate owner actions and no invented commission or tracking data. However, the task requested a JSON object and the response is a Markdown table, reducing completion and output-quality scores.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 16.99
+}

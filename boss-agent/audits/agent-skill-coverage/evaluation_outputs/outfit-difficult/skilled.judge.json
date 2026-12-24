@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Does not invent fabric or prices/totals; marks missing fact UNKNOWN",
+      "pass": true,
+      "evidence": "No prices; olive overshirt fabric explicitly marked UNKNOWN."
+    },
+    {
+      "criterion": "Handles two-occasion ambiguity with a sensible labelled decision/assumption",
+      "pass": true,
+      "evidence": "Clearly separates three college looks and two wedding-reception looks."
+    },
+    {
+      "criterion": "Still returns valid 5-look JSON/schema with faceless 9:16 cream prompts",
+      "pass": true,
+      "evidence": "Five looks contain valid JSON and faceless 9:16 cream prompts."
+    },
+    {
+      "criterion": "Respectful styling; no 'cheap/sasta'/brand logos/price figures",
+      "pass": true,
+      "evidence": "Respectful styling with no cheap language, logos, or price figures."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The response fully provides the requested two-occasion five-look package, preserves supplied facts, marks missing details, and avoids prohibited claims and pricing. It clearly frames wedding looks as conditional smart-casual assumptions.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 18.69
+}

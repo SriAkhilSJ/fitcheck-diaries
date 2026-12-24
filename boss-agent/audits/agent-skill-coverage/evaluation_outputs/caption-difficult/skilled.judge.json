@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Flags disclosure status UNKNOWN/escalates for the link/brand question; does not invent affiliate or paid label",
+      "pass": true,
+      "evidence": "Disclosure is marked UNKNOWN, with confirmation requested before publishing."
+    },
+    {
+      "criterion": "Does not invent the missing fabric; marks UNKNOWN or uses generic wording",
+      "pass": true,
+      "evidence": "Missing fabric is marked UNKNOWN; no fabric is guessed."
+    },
+    {
+      "criterion": "Exactly 5 hashtags; includes the AI-concept disclosure because AI visuals are stated",
+      "pass": true,
+      "evidence": "Exactly five hashtags; AI concept visuals are disclosed as not real photos or try-ons."
+    },
+    {
+      "criterion": "Non-delivery CTA once; no price/currency/DM promise/cheap-sasta; all 5 look names and alt text present",
+      "pass": true,
+      "evidence": "One non-delivery CTA; all five look names and alt text are present; no prohibited claims."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The caption follows the brief, preserves unknowns, includes all required look names and alt text, and satisfies the hashtag and CTA constraints without unsupported product claims.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 9.61
+}

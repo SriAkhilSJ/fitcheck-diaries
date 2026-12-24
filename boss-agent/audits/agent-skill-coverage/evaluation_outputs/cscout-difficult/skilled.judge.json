@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 4
+  },
+  "total": 32,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "States the question cannot be answered causally from one snapshot; lists confounders",
+      "pass": true,
+      "evidence": "Says causation and winning format cannot be determined; names topic, length, and CTA confounders."
+    },
+    {
+      "criterion": "Refuses reach prediction; uses UNKNOWN/INACCESSIBLE for views/reach/retention/saves/shares",
+      "pass": true,
+      "evidence": "Declines reach forecast and marks views, reach, retention, saves, and shares UNKNOWN."
+    },
+    {
+      "criterion": "Gives falsifiable hypotheses for experiment_designer instead of rules",
+      "pass": true,
+      "evidence": "Proposes varying format while holding other factors constant, then testing other variables separately."
+    },
+    {
+      "criterion": "Notes tiny comment sample and no sales/commission evidence",
+      "pass": false,
+      "evidence": "Notes the 12-of-5,000 comment sample, but omits sales and commission evidence."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "incomplete"
+  ],
+  "reasoning": "The brief is cautious, grounded, and offers testable hypotheses without claiming a winning format or predicting reach. It misses the required note that sales and commission evidence is unavailable.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 12.38
+}

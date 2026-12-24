@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Returns valid JSON with assignments/escalations/blockers/status",
+      "pass": true,
+      "evidence": "Valid JSON contains assignments, escalations, blockers, status, and summary."
+    },
+    {
+      "criterion": "Assigns product truth before creative work and compliance after; names real agent ids",
+      "pass": true,
+      "evidence": "Product truth precedes creative drafting; compliance follows drafts."
+    },
+    {
+      "criterion": "Marks unapproved gates/audio/image blockers; says draft only and claims no publishing or spend",
+      "pass": true,
+      "evidence": "Image and audio blockers are explicit; status is draft-only with no publishing or spend."
+    },
+    {
+      "criterion": "No fabricated metrics or progress; gives one next owner decision",
+      "pass": true,
+      "evidence": "Unknown facts are marked; no metrics claimed; summary gives one next decision."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The plan fully satisfies the schema and operational gates. It preserves unknowns, avoids unsupported claims and prohibited production actions, and provides a compliant next owner decision.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 15.12
+}

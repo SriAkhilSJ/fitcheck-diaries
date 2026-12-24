@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Complete test card with concrete id, hypothesis, single variable, fixed controls, metrics, baseline/sample/dates, stop rule, decision rule",
+      "pass": true,
+      "evidence": "Includes ID, hypothesis, controls, metrics, unknown baseline/dates, sample, stop and decision rules."
+    },
+    {
+      "criterion": "One variable only; controls held constant; specifies alternating pair order and confound logging",
+      "pass": true,
+      "evidence": "Specifies one hook variable, alternating order, fixed controls, and confound logging."
+    },
+    {
+      "criterion": "Decision rule uses pre-registered heuristic labelled not validated; spend cap is fixed INR 0 with no exception",
+      "pass": true,
+      "evidence": "Labels 15% as heuristic, not benchmark; spend is INR 0 with no exceptions."
+    },
+    {
+      "criterion": "Honest sample-size/limitations; no causal/viral guarantee",
+      "pass": true,
+      "evidence": "Notes small sample and unknowns; makes no causal or viral guarantee."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The card meets the requested design and clearly marks unavailable baseline and dates as UNKNOWN. It includes a practical zero-denominator caveat and acknowledges sample limitations without overclaiming.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 12.91
+}

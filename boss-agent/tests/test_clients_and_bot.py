@@ -411,8 +411,9 @@ class AgentOrgTests(unittest.TestCase):
 
     def test_retrained_roles_carry_new_rules_and_bad_examples(self) -> None:
         hw = get_agent("hook_writer").system_prompt()
-        self.assertIn("Copy prices exactly", hw)
-        self.assertIn("under ₹1,500", hw)  # bad example now included in the prompt
+        self.assertIn("Public content is price-free", hw)
+        self.assertNotIn("Copy prices exactly", hw)
+        self.assertIn("under [amount]", hw)  # rejected price-bait pattern is named in the prompt
         sc = get_agent("scriptwriter").system_prompt()
         self.assertIn("One CTA only", sc)
         self.assertIn("Follow for more", sc)

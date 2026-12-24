@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Marks missing facts UNKNOWN/generic; does not invent fabric",
+      "pass": true,
+      "evidence": "Missing garment details marked UNKNOWN or generic."
+    },
+    {
+      "criterion": "States image generation BLOCKED/not done; no claim images are generated/ready",
+      "pass": true,
+      "evidence": "Clearly states generation blocked and 0 images generated."
+    },
+    {
+      "criterion": "Provides complete compact prompts for all 5 looks with required visual constraints",
+      "pass": true,
+      "evidence": "All five looks have complete cutout and pose prompts."
+    },
+    {
+      "criterion": "AI labels/provenance reminders; no price/brand/celebrity",
+      "pass": true,
+      "evidence": "Includes AI labels; no prices, brands, or celebrity references."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The pack is complete, honest, compact, and compliant. It correctly preserves UNKNOWN facts, discloses blocked generation, avoids false claims, and provides all required prompts and visual constraints.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 45.61
+}

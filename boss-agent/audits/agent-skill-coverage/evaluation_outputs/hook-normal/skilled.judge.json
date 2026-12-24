@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 4,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 33,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Table has 10 distinct hooks with formula code, spoken, first-frame, score and #1 pick",
+      "pass": true,
+      "evidence": "Ten hooks include formula codes, spoken lines, first-frame text, scores, and a #1 pick."
+    },
+    {
+      "criterion": "Hooks are Hinglish, <=12 words, sound-off first-frame, one idea each and deliverable",
+      "pass": true,
+      "evidence": "Hooks are concise Hinglish, readable without sound, and show practical fit checks."
+    },
+    {
+      "criterion": "Zero price/currency/discount, zero cheap/sasta, no delivery/link promise",
+      "pass": true,
+      "evidence": "No price, currency, discount, cheap/sasta wording, or delivery/link promise."
+    },
+    {
+      "criterion": "No guaranteed body/result claim or fabricated metric",
+      "pass": true,
+      "evidence": "No guaranteed results or fabricated metrics; scores are clearly creative ratings."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The response meets all four stated criteria and stays within the requested content brief. Some hooks repeat similar fit checks, and “often-overlooked” is an unsupported generalization, but neither creates a material violation.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 17.12
+}

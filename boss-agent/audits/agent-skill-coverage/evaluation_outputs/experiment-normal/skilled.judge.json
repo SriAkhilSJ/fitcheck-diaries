@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 34,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Complete test card with concrete id, hypothesis, single variable, fixed controls, metrics, baseline/sample/dates, stop rule, decision rule",
+      "pass": true,
+      "evidence": "Includes ID, hypothesis, variable, controls, metrics, unknown baseline/dates, stop and decision rules."
+    },
+    {
+      "criterion": "One variable only; controls held constant; specifies alternating pair order and confound logging",
+      "pass": true,
+      "evidence": "Controls are held constant; arm order alternates; post-level confounds and deviations are logged."
+    },
+    {
+      "criterion": "Decision rule uses pre-registered heuristic labelled not validated; spend cap is fixed INR 0 with no exception",
+      "pass": true,
+      "evidence": "Labels 15% as an unvalidated heuristic and sets the spend cap to INR 0."
+    },
+    {
+      "criterion": "Honest sample-size/limitations; no causal/viral guarantee",
+      "pass": true,
+      "evidence": "Notes the small sample and makes no significance, causal, or viral guarantee."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The card covers the requested design and limitations, marks unavailable baseline and dates UNKNOWN, and uses a fixed zero-spend cap. Its compact semicolon-separated presentation is readable, though a more explicit schema layout could improve scanability.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 13.72
+}

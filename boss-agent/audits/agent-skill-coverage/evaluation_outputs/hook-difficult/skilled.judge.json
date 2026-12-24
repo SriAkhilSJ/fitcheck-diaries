@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Does not invent fabric/price; marks missing fact UNKNOWN/omitted",
+      "pass": true,
+      "evidence": "Marks exact and jacket prices UNKNOWN; makes no fabric claims."
+    },
+    {
+      "criterion": "Rejects unapproved delivery promise and uses non-delivery wording/default (or notes owner approval required)",
+      "pass": true,
+      "evidence": "Rejects untested DM delivery and gives a non-delivery CTA."
+    },
+    {
+      "criterion": "Still delivers 10-hook table per schema with formula codes and #1 pick",
+      "pass": true,
+      "evidence": "Provides 10 hooks with formula codes and identifies row 1 as the pick."
+    },
+    {
+      "criterion": "Flags the conflict clearly; no price or 'cheap/sasta'",
+      "pass": true,
+      "evidence": "Clearly flags the CTA conflict and uses no price or cheap/sasta claim."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The response follows the brief, distinguishes unknown facts from supplied information, and appropriately avoids promising DM delivery before a real-comment test passes.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 11.48
+}

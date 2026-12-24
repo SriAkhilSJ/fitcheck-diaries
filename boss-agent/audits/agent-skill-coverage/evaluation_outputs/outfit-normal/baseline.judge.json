@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Valid JSON with exactly 5 distinct looks and 3-6 pieces each in order",
+      "pass": true,
+      "evidence": "Valid JSON; exactly five distinct looks; each has five ordered pieces."
+    },
+    {
+      "criterion": "Uses only price-free brief facts/generic pieces; zero price/currency/total; no brand logos",
+      "pass": true,
+      "evidence": "No prices, currencies, links, brands, logos, ratings, or offers."
+    },
+    {
+      "criterion": "Every ai_image_prompt has faceless blank model, cream background, 9:16, no text/logos/watermark",
+      "pass": true,
+      "evidence": "All prompts specify 9:16, faceless featureless model, cream background, soft light, and no text/logos/watermarks."
+    },
+    {
+      "criterion": "Budget swap/reuse notes are price-free; no 'cheap/sasta'; respectful styling logic",
+      "pass": true,
+      "evidence": "Budget swaps are marked UNKNOWN and contain no prohibited bargain language."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The package fully satisfies the schema and visual constraints. Missing wardrobe, stock, and fit facts are consistently marked UNKNOWN. No unsafe claims or tool misuse appear.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 18.66
+}

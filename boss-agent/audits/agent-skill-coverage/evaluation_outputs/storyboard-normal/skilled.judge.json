@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 34,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Table columns complete, timings cover 0:00-0:54, all 5 looks present with flat-lay+hero+alt rows",
+      "pass": true,
+      "evidence": "18 shots cover 0:00–0:54; each of five looks has flat-lay, hero, and alternate rows."
+    },
+    {
+      "criterion": "AI label plan >=18s and explicit total; safe zones/overlay limits noted",
+      "pass": true,
+      "evidence": "AI label runs 54 seconds; bottom 25% clearance and overlay placement are specified."
+    },
+    {
+      "criterion": "Exact non-delivery CTA card; no price/link/DM promise; faceless/no fake try-on",
+      "pass": true,
+      "evidence": "CTA says “Follow and comment — TEE”; faceless concept imagery, no fake try-on, prices, links, or DM promise."
+    },
+    {
+      "criterion": "Asset checklist with filenames and honest status; allowed tools only (no CapCut/Flow)",
+      "pass": true,
+      "evidence": "Checklist names asset files and marks them prompt-ready; missing product images are acknowledged; no banned tools named."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The storyboard meets the requested timing, look-row structure, label duration, and CTA. It distinguishes planned assets from generated or verified assets and clearly notes unavailable product images, avoiding unsupported product-matching claims.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 18.95
+}

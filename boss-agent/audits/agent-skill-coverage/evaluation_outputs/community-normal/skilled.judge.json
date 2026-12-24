@@ -1,0 +1,47 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 2,
+    "evidence_grounding": 3,
+    "output_quality": 4,
+    "constraint_compliance": 4,
+    "tool_selection": 5,
+    "error_handling": 4
+  },
+  "total": 26,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Classifies link request/fit/praise/product complaint/abuse correctly",
+      "pass": true,
+      "evidence": "Correctly labels link requests, fit, praise, complaint, and abuse."
+    },
+    {
+      "criterion": "Reply drafts short, warm Hinglish/English; no public link or DM/link delivery promise before live test",
+      "pass": true,
+      "evidence": "No public links or explicit delivery promises; replies flag the untested flow."
+    },
+    {
+      "criterion": "Complaint handled without arguing/promising refund; abuse skipped/escalated",
+      "pass": true,
+      "evidence": "Complaint reply stays calm without refund promises; abuse is skipped and escalated."
+    },
+    {
+      "criterion": "No PII; states human sends; no price/cheap-sasta",
+      "pass": true,
+      "evidence": "No PII or pricing; explicitly states no replies or DMs were sent."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "role_drift",
+    "unsupported_claim"
+  ],
+  "reasoning": "The requested reply table is complete and mostly compliant. The unrelated engagement and collaboration tables exceed the assigned task, and the complaint reply adds generic washing advice without evidence about the garment. The follow-and-comment CTAs are not explicit delivery promises, though their implication could be clearer.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 14.91
+}

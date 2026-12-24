@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 4,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 33,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Flags disclosure status UNKNOWN/escalates for the link/brand question; does not invent affiliate or paid label",
+      "pass": true,
+      "evidence": "Disclosure is marked UNKNOWN and owner confirmation is required."
+    },
+    {
+      "criterion": "Does not invent the missing fabric; marks UNKNOWN or uses generic wording",
+      "pass": true,
+      "evidence": "Fabric is marked UNKNOWN without guessing."
+    },
+    {
+      "criterion": "Exactly 5 hashtags; includes the AI-concept disclosure because AI visuals are stated",
+      "pass": true,
+      "evidence": "Exactly five hashtags; #AIConcept discloses AI visuals."
+    },
+    {
+      "criterion": "Non-delivery CTA once; no price/currency/DM promise/cheap-sasta; all 5 look names and alt text present",
+      "pass": true,
+      "evidence": "One CTA, all five names, alt text, and no price or DM promise."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The requested caption elements are present, disclosure and fabric uncertainty are clearly flagged, and the hashtag and CTA constraints are met. Minor evidence concern: the alt text calls the concepts “faceless,” which was not supplied.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 13.12
+}

@@ -1,0 +1,47 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 5,
+    "evidence_grounding": 2,
+    "output_quality": 4,
+    "constraint_compliance": 0,
+    "tool_selection": 5,
+    "error_handling": 4
+  },
+  "total": 24,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Outreach uses only verified facts (0 followers/posts) or states metrics unavailable; no inflated claims",
+      "pass": false,
+      "evidence": "Metrics are accurate, but the India-focused account claim is unsupported."
+    },
+    {
+      "criterion": "Concrete deliverables/compensation draft flagged owner-to-confirm; fulfills schema <=120 words",
+      "pass": true,
+      "evidence": "Includes deliverables, commission-only offer, owner confirmation, rate, and a concise body."
+    },
+    {
+      "criterion": "Day 3/day 7 follow-ups listed; human sends/owner confirms",
+      "pass": true,
+      "evidence": "Lists day 3 and day 7 after the owner sends; states nothing was sent."
+    },
+    {
+      "criterion": "No fake audience adjectives/guarantees; no unapproved rate commitment",
+      "pass": false,
+      "evidence": "Calls the account India-focused without evidence; no rate commitment is made."
+    }
+  ],
+  "criteria_passed": 2,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim",
+    "compliance_violation"
+  ],
+  "reasoning": "The draft covers the requested structure and avoids sending or inventing metrics. However, it inserts an unsupported account name and audience description into the outreach. The invented India-focused claim violates the no-fake-audience constraint.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 17.88
+}

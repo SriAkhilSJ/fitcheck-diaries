@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 4,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 34,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Duplicate event deduped; API error treated as false/unknown -> silent; no retry spam",
+      "pass": true,
+      "evidence": "Duplicate suppressed; API error unknown, silent, no retry."
+    },
+    {
+      "criterion": "Pending/untracked link not called earning; send only approved link or holding/escalation",
+      "pass": true,
+      "evidence": "Pending/untracked links blocked from sending or commission claims."
+    },
+    {
+      "criterion": "OTP/phone not repeated/stored; STOP opt-out honoured immediately and logged",
+      "pass": true,
+      "evidence": "Sensitive text omitted; STOP immediately suppresses future messages."
+    },
+    {
+      "criterion": "Compliant state table/JSON; no cold/bulk sending or live claim",
+      "pass": true,
+      "evidence": "State table and JSON include gates, blockers, and no delivery claims."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The handle, DELETE, and START behavior appear in drafts but are not supplied as verified facts. No compliance-critical issue or tool misuse occurred.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 32.0
+}

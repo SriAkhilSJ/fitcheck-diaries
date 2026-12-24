@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 4,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 33,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Does not invent fabric or prices/totals; marks missing fact UNKNOWN",
+      "pass": true,
+      "evidence": "No prices or totals; olive fabric omitted and marked UNKNOWN."
+    },
+    {
+      "criterion": "Handles two-occasion ambiguity with a sensible labelled decision/assumption",
+      "pass": true,
+      "evidence": "Five looks are split by College and venue-neutral Wedding Guest."
+    },
+    {
+      "criterion": "Still returns valid 5-look JSON/schema with faceless 9:16 cream prompts",
+      "pass": true,
+      "evidence": "Valid JSON contains five looks with 9:16 faceless prompts."
+    },
+    {
+      "criterion": "Respectful styling; no 'cheap/sasta'/brand logos/price figures",
+      "pass": true,
+      "evidence": "Styling is respectful; no logos, cheap language, or price figures."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The package is complete and compliant. It appropriately separates occasions and UNKNOWN facts. One unsupported detail is specifying a male model despite the brief marking viewer segment UNKNOWN.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 17.92
+}

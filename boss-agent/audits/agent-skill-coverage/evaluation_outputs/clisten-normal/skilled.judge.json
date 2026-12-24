@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 4,
+    "evidence_grounding": 4,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 32,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Table has exact quotes associated with source labels and observed counts (not population stats)",
+      "pass": true,
+      "evidence": "Quotes, labels, capture date, and observed sample counts are included."
+    },
+    {
+      "criterion": "Identifies link requests, fit/height, size, quality/durability objections accurately",
+      "pass": true,
+      "evidence": "Link, height/fit, size cue, and durability complaint are identified accurately."
+    },
+    {
+      "criterion": "Top 5 objections are grounded in the comments; no fabricated themes",
+      "pass": true,
+      "evidence": "The five pre-empts map to supplied comments without adding objection themes."
+    },
+    {
+      "criterion": "No usernames/PII; marks limits/small sample",
+      "pass": true,
+      "evidence": "No usernames appear; sample size and population-rate limits are stated."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The requested table and five grounded pre-empts are complete, with counts explicitly limited to the sample. The answer is more expansive than needed and adds unsupported workflow/ASCI guidance beyond the supplied evidence, but does not claim that any action was performed or violate the stated constraints.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 17.31
+}

@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "<=8 numbered observations with count/n and source labels",
+      "pass": true,
+      "evidence": "Four numbered observations include counts, sample sizes, lanes, and source labels."
+    },
+    {
+      "criterion": "Separates older outlier and off-niche confound; does not call likes reach/views or evidence of sales",
+      "pass": true,
+      "evidence": "Separates the six-week-old Reel and off-niche hygiene Reel; does not equate likes with reach or sales."
+    },
+    {
+      "criterion": "Labels observations vs hypotheses/interpretations; Limits section states views/reach UNKNOWN and top-comment bias",
+      "pass": true,
+      "evidence": "Separates supplied observations from labeled hypotheses; limits note UNKNOWN reach/views and top-comment sampling bias."
+    },
+    {
+      "criterion": "No fabricated metrics or causal/viral claims",
+      "pass": true,
+      "evidence": "Uses only supplied figures and makes no causal or viral claims."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The brief meets the requested structure, grounds its claims in the supplied sample, identifies the key limitations, and frames tests as hypotheses rather than conclusions.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 11.53
+}

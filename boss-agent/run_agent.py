@@ -24,7 +24,7 @@ if str(HERE) not in sys.path:
 from boss_agent.agent_specs import AGENTS, get_agent  # noqa: E402
 from boss_agent.agent_tools import inject_tools  # noqa: E402
 from boss_agent.env import load_env  # noqa: E402
-from boss_agent.skills import skill_names, with_skills  # noqa: E402
+from boss_agent.skills import SkillError, skill_names, with_skills  # noqa: E402
 from boss_agent.text_brain import TextBrain, TextBrainError  # noqa: E402
 from boss_agent.tool_loop import run_with_tools  # noqa: E402
 from boss_agent.velona import log_usage  # noqa: E402
@@ -89,7 +89,12 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Unknown agent: {args.agent}. Use --list.", file=sys.stderr)
         return 2
 
-    system_prompt = with_skills(spec.id, spec.system_prompt())
+    env = load_env()
+    try:
+        system_prompt = with_skills(spec.id, spec.system_prompt(), env=env)
+    except SkillError as exc:
+        print(f"Skill load error for {spec.id}: {exc}", file=sys.stderr)
+        return 2
     context = _read_context(args.context)
     user_content = args.task.strip() or "(see context files)"
     if context:
@@ -109,7 +114,6 @@ def main(argv: list[str] | None = None) -> int:
         print(user_content[:1200])
         return 0
 
-    env = load_env()
     tool_trace: list[dict] = []
     try:
         brain = TextBrain.for_agent(spec.id, env)

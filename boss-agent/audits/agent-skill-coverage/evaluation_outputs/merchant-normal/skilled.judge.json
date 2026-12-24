@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 3,
+    "output_quality": 5,
+    "constraint_compliance": 3,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 31,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Outreach uses only verified facts (0 followers/posts) or states metrics unavailable; no inflated claims",
+      "pass": false,
+      "evidence": "Adds unsupported account positioning and calls the account new."
+    },
+    {
+      "criterion": "Concrete deliverables/compensation draft flagged owner-to-confirm; fulfills schema <=120 words",
+      "pass": true,
+      "evidence": "Includes subject, concise body, deliverables, and commission terms flagged for confirmation."
+    },
+    {
+      "criterion": "Day 3/day 7 follow-ups listed; human sends/owner confirms",
+      "pass": true,
+      "evidence": "Lists Day 3 and Day 7 follow-ups after the owner sends."
+    },
+    {
+      "criterion": "No fake audience adjectives/guarantees; no unapproved rate commitment",
+      "pass": true,
+      "evidence": "No audience guarantees or unapproved paid rate; commission terms remain unknown."
+    }
+  ],
+  "criteria_passed": 3,
+  "criteria_total": 4,
+  "failure_category": [
+    "unsupported_claim"
+  ],
+  "reasoning": "The draft and tracker fulfill the requested schema and avoid sending or inventing metrics. However, the account’s India-focused menswear positioning, newness, and FitCheck Diaries identity were not supplied or verified.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 13.8
+}

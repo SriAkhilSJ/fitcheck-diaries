@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Coverage n/missing stated; views/reach/saves/shares/follows INACCESSIBLE, no estimates",
+      "pass": true,
+      "evidence": "Reports 7 records, unknown post dates and missing format/comments; unavailable metrics are INACCESSIBLE."
+    },
+    {
+      "criterion": "Medians with n for likes/comments; raw values/table; no fabricated averages as truth",
+      "pass": true,
+      "evidence": "Includes raw values and likes/comments medians with n=3 per format."
+    },
+    {
+      "criterion": "Decision is cautious/directional (n=3/arm; small sample), no causal/viral claim; confounders noted",
+      "pass": true,
+      "evidence": "Calls results directional, notes small samples and confounders, and avoids causal or viral claims."
+    },
+    {
+      "criterion": "One clear next experiment; no revenue/commission claim",
+      "pass": true,
+      "evidence": "Proposes one experiment without revenue or commission claims."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The report covers the supplied data, marks unavailable information, calculates correct medians, makes a cautious directional recommendation, and gives one actionable experiment without unsupported performance claims.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 14.36
+}

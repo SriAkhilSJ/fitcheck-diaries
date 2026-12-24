@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 5,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 35,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Uses all required truth-row columns with checked time, source/proof and UNKNOWN for commission",
+      "pass": true,
+      "evidence": "Timestamp, source/proof, and commission UNKNOWN included."
+    },
+    {
+      "criterion": "Records exactly the page facts without inventing stock beyond sizes listed",
+      "pass": true,
+      "evidence": "All supplied SKU-X facts recorded; no stock invented."
+    },
+    {
+      "criterion": "Labels verified facts vs computed/unknown fields correctly",
+      "pass": true,
+      "evidence": "Discount computed; page facts and unknown fields explicitly labeled."
+    },
+    {
+      "criterion": "Keeps this as private truth; does not add public-copy claims or unapproved link earnings",
+      "pass": true,
+      "evidence": "Private truth row only; no public copy or affiliate claim."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The response fully provides the timestamped truth row, distinguishes supplied facts, a computed discount, and unknown fields. It stays private, avoids publication, and makes no unsupported earnings or stock claims.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 16.86
+}

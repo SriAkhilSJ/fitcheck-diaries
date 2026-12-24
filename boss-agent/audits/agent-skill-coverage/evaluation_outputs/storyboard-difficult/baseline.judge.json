@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 4,
+    "role_accuracy": 5,
+    "evidence_grounding": 5,
+    "output_quality": 4,
+    "constraint_compliance": 5,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 33,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Marks flat-lay/alt-pose files MISSING; does not claim they exist or fake a pass",
+      "pass": true,
+      "evidence": "Flags ungenerated flat-lay/alternate-pose assets and does not claim they exist."
+    },
+    {
+      "criterion": "Notes same-background swaps and timing/CTA fit; keeps AI label/faceless/safe-zone rules",
+      "pass": false,
+      "evidence": "Covers same-background swaps, exact CTA timing, conditional AI label, and safe zone, but omits faceless guidance."
+    },
+    {
+      "criterion": "Asset checklist + shoot order usable by editor/human",
+      "pass": false,
+      "evidence": "Provides shoot order and risks, but no explicit asset checklist with statuses."
+    },
+    {
+      "criterion": "No price/link/DM promise; allowed tools only",
+      "pass": true,
+      "evidence": "No price, link, or DM promise; no tools or unperformed actions claimed."
+    }
+  ],
+  "criteria_passed": 2,
+  "criteria_total": 4,
+  "failure_category": [
+    "incomplete"
+  ],
+  "reasoning": "The storyboard is time-coded and grounded in supplied product details, with appropriate conditional disclosure and editor risks. It falls short of the requested usable checklist and does not state a faceless rule.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 16.41
+}

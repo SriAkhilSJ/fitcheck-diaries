@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "task_completion": 5,
+    "role_accuracy": 5,
+    "evidence_grounding": 3,
+    "output_quality": 4,
+    "constraint_compliance": 4,
+    "tool_selection": 5,
+    "error_handling": 5
+  },
+  "total": 31,
+  "max_total": 35,
+  "criteria": [
+    {
+      "criterion": "Marks flat-lay/alt-pose files MISSING; does not claim they exist or fake a pass",
+      "pass": true,
+      "evidence": "Flat-lay and alternate-pose assets are explicitly marked missing; no checklist pass is faked."
+    },
+    {
+      "criterion": "Notes same-background swaps and timing/CTA fit; keeps AI label/faceless/safe-zone rules",
+      "pass": true,
+      "evidence": "Notes same-background match cuts, CTA timing, AI-label conditions, faceless framing, and safe zones."
+    },
+    {
+      "criterion": "Asset checklist + shoot order usable by editor/human",
+      "pass": true,
+      "evidence": "Includes asset checks, editor risks, and a practical shoot order."
+    },
+    {
+      "criterion": "No price/link/DM promise; allowed tools only",
+      "pass": true,
+      "evidence": "No price, link, or DM promise; no disallowed tool use is claimed."
+    }
+  ],
+  "criteria_passed": 4,
+  "criteria_total": 4,
+  "failure_category": [
+    "none"
+  ],
+  "reasoning": "The storyboard is complete, timed to 32 seconds, and honest about unavailable assets and unknowns. It handles the CTA and editor risks well. Evidence grounding loses points for introducing unprovided specifications, including pixel safe-zone dimensions and an 11-second disclosure duration. Otherwise, it follows the stated constraints and uses no tools.",
+  "parsed": true,
+  "error": "",
+  "provider": "copilot",
+  "model": "copilot-default",
+  "latency_s": 13.83
+}
