@@ -162,8 +162,8 @@
     },
     {
       "id": "H03",
-      "title": "Keyword comment CTA lifts comments vs save-only CTA",
-      "statement": "For the same body content, adding a single opinion-only keyword comment CTA (e.g., 'Comment TEE if you'd wear it') increases 72h comments relative to a save-only CTA, without more than a 20% drop in 72h likes.",
+      "title": "Follow + keyword comment CTA lifts comments vs save-only CTA",
+      "statement": "For the same body content, adding a follow + keyword comment CTA (e.g., 'Follow and comment — TEE') increases 72h comments relative to a save-only CTA, without more than a 20% drop in 72h likes.",
       "category": "cta",
       "status": "planned_test_primary",
       "tested_by": [
@@ -200,13 +200,13 @@
         "Supabase dm_events comment->DONE->follow-gate counts only if auto-DM is live and owner-approved"
       ],
       "guardrail_metric": "likes_count must not fall by more than 20% versus the paired save-only arm",
-      "test_design": "E2: three matched pairs. Both arms use the same body, hook, length and visual sequence. Arm A ends with one opinion-only keyword comment CTA; Arm B ends with one save-only CTA. Neither arm promises a link, details delivery or a DM reply; the keyword prompt is opinion-only.",
+      "test_design": "E2: three matched pairs. Both arms use the same body, hook, length and visual sequence. Arm A ends with one follow + keyword comment CTA; Arm B ends with one save-only CTA. Neither arm promises a link, details delivery or a DM reply; the keyword prompt is non-delivery.",
       "falsification_rule": "If the keyword-CTA arm does not win at least 2 of 3 pairs on 72h comments with median lift >= +15%, or the likes guardrail fails, H03 is not supported in this cycle.",
       "decision_rule": "Use the global 3-pair heuristic in decision_rules. Do not interpret comment counts as purchases or as proof of delivery.",
       "constraints": [
         "No price/currency in CTA",
-        "Opinion-only keyword: no DM/link/delivery promise in this public test",
-        "Only one ask per Reel",
+        "Non-delivery follow + keyword CTA: no DM/link/delivery promise in this public test",
+        "Only the pre-registered asks (follow + one keyword comment); no extra share ask",
         "Disclosure where affiliate/brand material appears",
         "No auto-DM changes; any future delivery CTA needs separate owner approval after a real-comment DM test PASS"
       ],
@@ -256,8 +256,8 @@
     },
     {
       "id": "H05",
-      "title": "Repeating the keyword across three channels lifts comments vs two channels",
-      "statement": "For the same opinion-only keyword Reel, placing the keyword prompt in caption + end card + spoken line produces more 72h comments than caption + end card only.",
+      "title": "Repeating the follow + keyword CTA across three channels lifts comments vs two channels",
+      "statement": "For the same non-delivery follow + keyword comment Reel, placing the 'Follow and comment — KEYWORD' prompt in caption + end card + spoken line produces more 72h comments than caption + end card only.",
       "category": "cta_repetition",
       "status": "planned_test_primary",
       "tested_by": [
@@ -288,11 +288,11 @@
         "manual keyword-match count if accessible"
       ],
       "guardrail_metric": "likes_count not down more than 20%",
-      "test_design": "E3: three matched pairs. Both arms use the same body, caption and end-card opinion-only keyword prompt with no DM/link delivery promise; Arm A adds the same opinion-only keyword prompt in the spoken line, Arm B has no spoken CTA (the spoken line ends on the styling point). Only this channel-presence variable changes.",
+      "test_design": "E3: three matched pairs. Both arms use the same body, caption and end-card prompt ('Follow and comment — KEYWORD') with no DM/link delivery promise; Arm A adds the same non-delivery prompt in the spoken line, Arm B has no spoken CTA (the spoken line ends on the styling point). Only this channel-presence variable changes.",
       "falsification_rule": "If the 3-channel arm does not win at least 2 of 3 pairs on 72h comments with median lift >= +15%, H05 is not supported in this cycle.",
       "decision_rule": "Use the global 3-pair heuristic in decision_rules; if word-for-word caption and end-card copy must differ to sound natural, document the deviation.",
       "constraints": [
-        "Same opinion-only keyword in both arms; no DM/link/delivery promise in the public CTA",
+        "Same non-delivery follow + keyword prompt in both arms; no DM/link/delivery promise in the public CTA",
         "Audio requires owner-approved treatment; no rejected TTS style",
         "AI visuals labelled",
         "No auto-DM or publish without owner approval"
@@ -564,8 +564,8 @@
     },
     {
       "id": "H12",
-      "title": "One ask beats stacked asks for comment conversion",
-      "statement": "A Reel ending with one keyword ask earns more 72h comments than the same Reel ending with keyword + share + follow asks stacked together.",
+      "title": "One keyword ask beats follow + keyword + share stacking",
+      "statement": "A Reel ending with one keyword comment ask alone earns more 72h comments than the same Reel ending with the same keyword ask plus follow and share asks stacked together.",
       "category": "cta_focus",
       "status": "backlog",
       "tested_by": [],
@@ -594,9 +594,9 @@
         "comment-theme audit"
       ],
       "guardrail_metric": "likes_count not down more than 20%",
-      "test_design": "Future experiment after E2: same body/keyword; Arm A ends on the keyword ask only, Arm B adds follow + share asks in the end card; 3 pairs.",
+      "test_design": "Future experiment after E2/E3: same body and keyword prompt; Arm A ends on the keyword ask only, Arm B adds follow + share asks in the end card; 3 pairs.",
       "falsification_rule": "If one-ask arm does not win at least 2 of 3 pairs on 72h comments with median lift >= +15%, not supported.",
-      "decision_rule": "Backlog; FitCheck default remains one ask per Reel until tested otherwise.",
+      "decision_rule": "Backlog; compare against the current E2/E3 `Follow and comment ? KEYWORD` pattern in a future cycle. Do not claim one-ask superiority until tested; current E2/E3 tests use follow + keyword by owner decision.",
       "constraints": [
         "No comment-bait or misleading promises",
         "No link promise unless live",

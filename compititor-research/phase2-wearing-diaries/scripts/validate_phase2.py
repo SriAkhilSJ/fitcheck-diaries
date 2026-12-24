@@ -263,8 +263,8 @@ for r in exp_rows:
                     fail(f"day {r.get('day')} public-copy field {fld}: price/currency pattern matched: {pat.pattern}")
             if SLUR_RE.search(val):
                 fail(f"day {r.get('day')} public-copy field {fld}: forbidden budget slur matched")
-            # Current 30-day slate is pre-DM-test: E2/E3 public wording must be opinion-only,
-            # with no DM/link/delivery implication.
+            # Current 30-day slate is pre-DM-test: E2/E3 public wording is the non-delivery
+            # follow+keyword CTA, with no DM/link/delivery implication.
             if r.get("experiment_id") in {"E2", "E3"} and DELIVERY_IMPLICATION_RE.search(val):
                 fail(f"day {r.get('day')} public-copy field {fld}: E2/E3 wording implies DM/link/delivery before real-comment DM test PASS")
         if r.get("status") != "PLANNED_NOT_AUTHORIZED":
