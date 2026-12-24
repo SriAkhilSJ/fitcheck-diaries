@@ -1,0 +1,810 @@
+{
+  "schema_version": "0.4",
+  "source": {
+    "input": "https://www.instagram.com/reel/Dg7P0xqTlDx/",
+    "kind": "url",
+    "media_path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\media.mp4"
+  },
+  "metadata": {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/Dg7P0xqTlDx/",
+    "id": "Dg7P0xqTlDx",
+    "title": "Video by wearing.diaries",
+    "uploader": "< ThreadToTrend >",
+    "channel": "wearing.diaries",
+    "duration": 23.034,
+    "upload_date": "2026-12-14",
+    "view_count": null,
+    "like_count": 8822,
+    "comment_count": 174,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "description": "Jeans ke 10 fit, kaunsa IN aur kaunsa OUT? 👖\n\n❌ OUT: Skinny, Slim\n✅ IN: Regular, Straight, Relaxed, Baggy, Wide Leg, Boot Cut, Cargo, Carpenter\n\nAb tight jeans ka zamana gaya. Aajkal thoda loose fit hi chal raha hai 🔥\n\njeans fit guide for men, types of jeans for men, men's jeans fits, baggy jeans for men, wide leg jeans men, straight fit jeans, relaxed fit jeans, cargo jeans men, carpenter jeans, bootcut jeans men, skinny jeans out of trend, trending jeans 2026, jeans trend India, kaunsi jeans pehne, jeans kaise choose kare, men's fashion tips Hindi, jeans in or out.\n\n#JeansFit #MensJeans #BaggyJeans #WideLegJeans #StraightFit \n\nSave kar lo, agli baar jeans lene se pehle kaam aayega ✅\nFollow @wearing.diaries for daily outfit ideas"
+  },
+  "has_speech": true,
+  "transcript": {
+    "source": "whisper",
+    "language": "hi",
+    "language_probability": 0.884,
+    "languages": [
+      {
+        "code": "hi",
+        "share": 0.579
+      },
+      {
+        "code": "en",
+        "share": 0.304
+      },
+      {
+        "code": "ta",
+        "share": 0.117
+      }
+    ],
+    "mixed_language": true,
+    "track": null,
+    "model": "base",
+    "device": "cpu",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.76,
+        "text": "جینس کے فٹ, any out, skinny, out, slim, out",
+        "class": "speech",
+        "confidence": 0.473,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.573,
+        "speaker": null,
+        "words": [{"start": 0.0, "end": 0.48, "text": "جینس", "probability": 0.372}, {"start": 0.48, "end": 0.58, "text": "کے", "probability": 0.768}, {"start": 0.58, "end": 0.84, "text": "فٹ,", "probability": 0.663}, {"start": 1.2, "end": 1.38, "text": "any", "probability": 0.566}, {"start": 1.38, "end": 1.74, "text": "out,", "probability": 0.869}, {"start": 2.24, "end": 2.6, "text": "skinny,", "probability": 0.962}, {"start": 3.12, "end": 3.26, "text": "out,", "probability": 0.947}, {"start": 3.82, "end": 4.0, "text": "slim,", "probability": 0.987}, {"start": 4.52, "end": 4.76, "text": "out", "probability": 0.99}]
+      },
+      {
+        "start": 4.76,
+        "end": 5.98,
+        "text": "اب جو چل رہے",
+        "class": "speech",
+        "confidence": 0.473,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.573,
+        "speaker": null,
+        "words": [{"start": 4.76, "end": 5.44, "text": "اب", "probability": 0.011}, {"start": 5.44, "end": 5.56, "text": "جو", "probability": 0.719}, {"start": 5.56, "end": 5.76, "text": "چل", "probability": 0.745}, {"start": 5.76, "end": 5.98, "text": "رہے", "probability": 0.76}]
+      },
+      {
+        "start": 6.27,
+        "end": 17.63,
+        "text": "Regular N, straight N, relaxed N, baggy N, wide leg N, boot cut N, cargo N, carpenter N,",
+        "class": "speech",
+        "confidence": 0.473,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.715,
+        "speaker": null,
+        "words": [{"start": 6.27, "end": 6.79, "text": "Regular", "probability": 0.386}, {"start": 6.79, "end": 7.39, "text": "N,", "probability": 0.407}, {"start": 7.87, "end": 8.15, "text": "straight", "probability": 0.269}, {"start": 8.15, "end": 8.81, "text": "N,", "probability": 0.803}, {"start": 9.31, "end": 9.73, "text": "relaxed", "probability": 0.963}, {"start": 9.73, "end": 10.37, "text": "N,", "probability": 0.943}, {"start": 10.91, "end": 11.21, "text": "baggy", "probability": 0.893}, {"start": 11.21, "end": 11.73, "text": "N,", "probability": 0.971}, {"start": 12.31, "end": 12.43, "text": "wide", "probability": 0.92}, {"start": 12.43, "end": 12.67, "text": "leg", "probability": 0.977}, {"start": 12.67, "end": 13.29, "text": "N,", "probability": 0.872}, {"start": 13.85, "end": 13.99, "text": "boot", "probability": 0.97}, {"start": 13.99, "end": 14.21, "text": "cut", "probability": 0.887}, {"start": 14.21, "end": 14.83, "text": "N,", "probability": 0.968}, {"start": 15.29, "end": 15.53, "text": "cargo", "probability": 0.985}, {"start": 15.53, "end": 16.15, "text": "N,", "probability": 0.979}, {"start": 16.65, "end": 17.01, "text": "carpenter", "probability": 0.938}, {"start": 17.01, "end": 17.63, "text": "N,", "probability": 0.971}]
+      },
+      {
+        "start": 18.37,
+        "end": 20.05,
+        "text": "மہرہ فیوڑت کون سا کومنٹ کرو",
+        "class": "speech",
+        "confidence": 0.473,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.46,
+        "speaker": null,
+        "words": [{"start": 18.37, "end": 18.59, "text": "மہرہ", "probability": 0.267}, {"start": 18.59, "end": 18.89, "text": "فیوڑت", "probability": 0.572}, {"start": 18.89, "end": 19.01, "text": "کون", "probability": 0.769}, {"start": 19.01, "end": 19.19, "text": "سا", "probability": 0.501}, {"start": 19.19, "end": 19.89, "text": "کومنٹ", "probability": 0.417}, {"start": 19.89, "end": 20.05, "text": "کرو", "probability": 0.851}]
+      },
+      {
+        "start": 20.05,
+        "end": 21.87,
+        "text": "فالو کرو ویرنگ دائریز",
+        "class": "speech",
+        "confidence": 0.473,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.46,
+        "speaker": null,
+        "words": [{"start": 20.05, "end": 20.71, "text": "فالو", "probability": 0.412}, {"start": 20.71, "end": 20.97, "text": "کرو", "probability": 0.959}, {"start": 20.97, "end": 21.41, "text": "ویرنگ", "probability": 0.583}, {"start": 21.41, "end": 21.87, "text": "دائریز", "probability": 0.651}]
+      }
+    ]
+  },
+  "audio": {
+    "has_audio": true,
+    "ratios": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 23.06,
+        "class": "speech",
+        "confidence": 0.473
+      }
+    ]
+  },
+  "frames": {
+    "dir": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames",
+    "items": [
+      {
+        "t": 0.1,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_001_00000.100s.jpg",
+        "reason": "start",
+        "scene_score": null
+      },
+      {
+        "t": 0.66,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_002_00000.660s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 1.219,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_003_00001.219s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 2.337,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_004_00002.337s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 2.897,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_005_00002.897s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 3.456,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_006_00003.456s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 4.016,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_007_00004.016s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 4.575,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_008_00004.575s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 5.135,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_009_00005.135s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 5.694,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_010_00005.694s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 6.253,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_011_00006.253s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 6.812,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_012_00006.812s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 7.372,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_013_00007.372s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 7.931,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_014_00007.931s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 8.491,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_015_00008.491s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 9.05,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_016_00009.050s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 9.61,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_017_00009.610s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 10.169,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_018_00010.169s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 10.729,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_019_00010.729s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 11.288,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_020_00011.288s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 11.848,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_021_00011.848s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 12.407,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_022_00012.407s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 12.966,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_023_00012.966s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 13.525,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_024_00013.525s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 14.084,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_025_00014.084s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 14.643,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_026_00014.643s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 15.203,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_027_00015.203s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 15.762,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_028_00015.762s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 16.322,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_029_00016.322s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 16.881,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_030_00016.881s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 17.441,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_031_00017.441s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 18.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_032_00018.000s.jpg",
+        "reason": "opening_end",
+        "scene_score": null
+      },
+      {
+        "t": 18.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_033_00018.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2082
+      },
+      {
+        "t": 18.848,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_034_00018.848s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 19.446,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_035_00019.446s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 20.044,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_036_00020.044s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 20.642,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_037_00020.642s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 21.24,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_038_00021.240s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 21.838,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_039_00021.838s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 22.436,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_040_00022.436s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      }
+    ]
+  },
+  "ocr": {
+    "engine": "rapidocr/PP-OCRv5 eslav (Latin+Cyrillic)",
+    "device": "cpu",
+    "items": [
+      {
+        "start": 0.1,
+        "end": 1.22,
+        "text": "JEANS FITS",
+        "confidence": 0.989,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.03,
+          0.1,
+          0.39,
+          0.15
+        ]
+      },
+      {
+        "start": 1.22,
+        "end": 1.22,
+        "text": "IN ya OuT?",
+        "confidence": 0.871,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.03,
+          0.16,
+          0.31,
+          0.21
+        ]
+      },
+      {
+        "start": 2.34,
+        "end": 11.85,
+        "text": "SKINNY SLIM REGULAR STRAIGHT RELAXED BAGGY",
+        "confidence": 0.993,
+        "frames": 12,
+        "parts": 6,
+        "box": [
+          0.03,
+          0.1,
+          0.38,
+          0.16
+        ]
+      },
+      {
+        "start": 3.46,
+        "end": 3.46,
+        "text": "XOUT",
+        "confidence": 0.819,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.17,
+          0.23,
+          0.2
+        ]
+      },
+      {
+        "start": 5.69,
+        "end": 6.25,
+        "text": "AB TREND",
+        "confidence": 0.968,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.1,
+          0.38,
+          0.16
+        ]
+      },
+      {
+        "start": 5.69,
+        "end": 6.25,
+        "text": "MEIN",
+        "confidence": 0.991,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.15,
+          0.22,
+          0.2
+        ]
+      },
+      {
+        "start": 7.37,
+        "end": 7.37,
+        "text": "VIN",
+        "confidence": 0.876,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.07,
+          0.17,
+          0.19,
+          0.2
+        ]
+      },
+      {
+        "start": 9.05,
+        "end": 9.05,
+        "text": "VIN",
+        "confidence": 0.942,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.07,
+          0.17,
+          0.19,
+          0.2
+        ]
+      },
+      {
+        "start": 10.17,
+        "end": 10.17,
+        "text": "NI",
+        "confidence": 0.897,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.07,
+          0.18,
+          0.13,
+          0.2
+        ]
+      },
+      {
+        "start": 11.85,
+        "end": 11.85,
+        "text": "VIN",
+        "confidence": 0.91,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.07,
+          0.17,
+          0.19,
+          0.2
+        ]
+      },
+      {
+        "start": 12.41,
+        "end": 16.32,
+        "text": "WIDE LEG BOOT CUT CARGO",
+        "confidence": 0.981,
+        "frames": 6,
+        "parts": 3,
+        "box": [
+          0.04,
+          0.1,
+          0.39,
+          0.16
+        ]
+      },
+      {
+        "start": 13.53,
+        "end": 14.64,
+        "text": "VIN",
+        "confidence": 0.965,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.09,
+          0.17,
+          0.17,
+          0.2
+        ]
+      },
+      {
+        "start": 16.32,
+        "end": 17.44,
+        "text": "VIN",
+        "confidence": 0.91,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.07,
+          0.17,
+          0.18,
+          0.2
+        ]
+      },
+      {
+        "start": 16.88,
+        "end": 22.44,
+        "text": "CARPENTER",
+        "confidence": 0.994,
+        "frames": 10,
+        "parts": 1,
+        "box": [
+          0.55,
+          0.57,
+          0.76,
+          0.6
+        ]
+      },
+      {
+        "start": 18.25,
+        "end": 22.44,
+        "text": "TUMHARA FAVOURITE?",
+        "confidence": 0.994,
+        "frames": 8,
+        "parts": 1,
+        "box": [
+          0.13,
+          0.13,
+          0.87,
+          0.18
+        ]
+      },
+      {
+        "start": 18.25,
+        "end": 22.44,
+        "text": "REGULAR",
+        "confidence": 0.993,
+        "frames": 8,
+        "parts": 1,
+        "box": [
+          0.08,
+          0.48,
+          0.2,
+          0.5
+        ]
+      },
+      {
+        "start": 18.25,
+        "end": 22.44,
+        "text": "STRAIGHT",
+        "confidence": 0.995,
+        "frames": 8,
+        "parts": 1,
+        "box": [
+          0.31,
+          0.48,
+          0.45,
+          0.5
+        ]
+      },
+      {
+        "start": 18.85,
+        "end": 22.44,
+        "text": "RELAXED",
+        "confidence": 0.994,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.55,
+          0.48,
+          0.67,
+          0.5
+        ]
+      },
+      {
+        "start": 18.85,
+        "end": 22.44,
+        "text": "BAGGY",
+        "confidence": 0.995,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.8,
+          0.48,
+          0.89,
+          0.5
+        ]
+      },
+      {
+        "start": 18.85,
+        "end": 22.44,
+        "text": "WIDE LEG",
+        "confidence": 0.968,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.08,
+          0.77,
+          0.2,
+          0.79
+        ]
+      },
+      {
+        "start": 18.85,
+        "end": 22.44,
+        "text": "BOOT CUT",
+        "confidence": 0.973,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.31,
+          0.77,
+          0.45,
+          0.79
+        ]
+      },
+      {
+        "start": 18.85,
+        "end": 22.44,
+        "text": "CARGO",
+        "confidence": 0.997,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.56,
+          0.77,
+          0.65,
+          0.79
+        ]
+      },
+      {
+        "start": 20.04,
+        "end": 20.04,
+        "text": "COMMENT KARO",
+        "confidence": 0.995,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.24,
+          0.87,
+          0.68,
+          0.9
+        ]
+      },
+      {
+        "start": 20.64,
+        "end": 22.44,
+        "text": "FOLLOW Wearing Diaries",
+        "confidence": 0.991,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.19,
+          0.87,
+          0.81,
+          0.9
+        ]
+      }
+    ]
+  },
+  "reel": {
+    "duration": 23.034,
+    "hook": {
+      "first_frame": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg7P0xqTlDx\\watchreel\\frames\\frame_001_00000.100s.jpg",
+      "first_frame_text": [
+        "JEANS FITS"
+      ],
+      "speech_starts": 0.0,
+      "first_cut": 18.25
+    },
+    "cuts": [
+      18.25
+    ],
+    "cuts_per_10s": 0.43,
+    "speech_words": 41,
+    "words_per_minute": 112.5,
+    "on_screen_text_share": 1.0,
+    "caption_fragments": 9,
+    "word_captions": true,
+    "loop_similarity": 0.064,
+    "loops": false,
+    "pauses": {
+      "count": 23,
+      "total": 8.55,
+      "longest": {
+        "start": 1.76,
+        "end": 2.5
+      },
+      "by_length": {
+        "0.3-0.7": 22,
+        "0.7-1.5": 1,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "loudness": {
+      "integrated_lufs": -14.1,
+      "range_lu": 3.6,
+      "true_peak_dbfs": -1.0
+    },
+    "mentions": [
+      {
+        "kind": "hashtag",
+        "value": "#JeansFit",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#MensJeans",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#BaggyJeans",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#WideLegJeans",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#StraightFit",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "account",
+        "value": "@wearing.diaries",
+        "source": "description",
+        "t": null
+      }
+    ]
+  },
+  "speakers": null,
+  "timings": {
+    "fetch": 4.08,
+    "audio": 0.33,
+    "speech": 17.34,
+    "frames": 7.53,
+    "ocr": 27.94,
+    "reel": 0.56,
+    "total": 57.86
+  },
+  "warnings": [],
+  "tool": {
+    "name": "watchreel",
+    "version": "0.8.1"
+  },
+  "generated_at": "2026-12-24T09:10:25+00:00"
+}

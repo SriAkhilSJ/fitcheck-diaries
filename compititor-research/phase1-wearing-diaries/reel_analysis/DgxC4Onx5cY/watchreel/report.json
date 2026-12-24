@@ -1,0 +1,1941 @@
+{
+  "schema_version": "0.4",
+  "source": {
+    "input": "https://www.instagram.com/reel/DgxC4Onx5cY/",
+    "kind": "url",
+    "media_path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\media.mp4"
+  },
+  "metadata": {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DgxC4Onx5cY/",
+    "id": "DgxC4Onx5cY",
+    "title": "Video by wearing.diaries",
+    "uploader": "< ThreadToTrend >",
+    "channel": "wearing.diaries",
+    "duration": 70.635,
+    "upload_date": "2026-12-10",
+    "view_count": null,
+    "like_count": 1589,
+    "comment_count": 30,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "description": "New Year party mein kya pehnoge? 🎉 Ye rahe 5 looks, save kar lo, 31 December ko kaam aayenge 🔖\n\n1️⃣ House party: Maroon knit polo + black trousers + white sneakers\n2️⃣ Club night: Black satin shirt + black trousers + Chelsea boots + silver chain\n3️⃣ Rooftop party: Cream turtleneck + charcoal overcoat + black jeans + Chelsea boots\n4️⃣ Family dinner ya office party: Navy blazer + white t-shirt + grey trousers + brown loafers\n5️⃣ Show stopper: Bottle green velvet blazer + black turtleneck + black trousers + black loafers 🤩\n\nnew year party outfit for men, 31 december party mein kya pehne, new year outfit ideas men India, house party outfit men, club outfit men, rooftop party outfit, office party outfit men, velvet blazer outfit men, black satin shirt outfit, navy blazer with t-shirt, overcoat with turtleneck, men's winter party wear, men's styling tips.\n\nTip: kapde 31 ko nahi, aaj hi pehen kar dekho, taaki fitting theek karane ka time mile ✂️\n\n#newyearoutfit #mensfashion #partyoutfit #outfitideas #mensstyle\n\nFollow Wearing Diaries for daily styling tips ✨"
+  },
+  "has_speech": true,
+  "transcript": {
+    "source": "whisper",
+    "language": "hi",
+    "language_probability": 0.86,
+    "languages": [
+      {
+        "code": "hi",
+        "share": 0.735
+      },
+      {
+        "code": "en",
+        "share": 0.237
+      },
+      {
+        "code": "ar",
+        "share": 0.029
+      }
+    ],
+    "mixed_language": true,
+    "track": null,
+    "model": "base",
+    "device": "cpu",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.52,
+        "text": "ایک 30 ھ کے رات, photos サプ کی کچھے گی",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.395,
+        "speaker": null,
+        "words": [{"start": 0.0, "end": 0.24, "text": "ایک", "probability": 0.483}, {"start": 0.24, "end": 0.42, "text": "30", "probability": 0.575}, {"start": 0.42, "end": 0.8, "text": "ھ", "probability": 0.073}, {"start": 0.8, "end": 0.92, "text": "کے", "probability": 0.09}, {"start": 0.92, "end": 1.16, "text": "رات,", "probability": 0.411}, {"start": 1.4, "end": 1.6, "text": "photos", "probability": 0.071}, {"start": 1.6, "end": 1.96, "text": "サプ", "probability": 0.199}, {"start": 1.96, "end": 2.1, "text": "کی", "probability": 0.319}, {"start": 2.1, "end": 2.44, "text": "کچھے", "probability": 0.457}, {"start": 2.44, "end": 2.52, "text": "گی", "probability": 0.57}]
+      },
+      {
+        "start": 2.52,
+        "end": 4.52,
+        "text": "اور وہ photos ھ کے سال دیکھیں گی",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.395,
+        "speaker": null,
+        "words": [{"start": 2.52, "end": 2.76, "text": "اور", "probability": 0.902}, {"start": 2.76, "end": 2.88, "text": "وہ", "probability": 0.993}, {"start": 2.88, "end": 3.22, "text": "photos", "probability": 0.399}, {"start": 3.22, "end": 3.52, "text": "ھ", "probability": 0.538}, {"start": 3.52, "end": 3.74, "text": "کے", "probability": 0.225}, {"start": 3.74, "end": 4.14, "text": "سال", "probability": 0.562}, {"start": 4.14, "end": 4.46, "text": "دیکھیں", "probability": 0.526}, {"start": 4.46, "end": 4.52, "text": "گی", "probability": 0.953}]
+      },
+      {
+        "start": 4.52,
+        "end": 6.96,
+        "text": "تو اسبار وہی پرانی چیکشٹ مطمہیں لینہ",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.395,
+        "speaker": null,
+        "words": [{"start": 4.52, "end": 4.72, "text": "تو", "probability": 0.685}, {"start": 4.72, "end": 5.2, "text": "اسبار", "probability": 0.375}, {"start": 5.2, "end": 5.62, "text": "وہی", "probability": 0.826}, {"start": 5.62, "end": 6.02, "text": "پرانی", "probability": 0.805}, {"start": 6.02, "end": 6.4, "text": "چیکشٹ", "probability": 0.413}, {"start": 6.4, "end": 6.74, "text": "مطمہیں", "probability": 0.236}, {"start": 6.74, "end": 6.96, "text": "لینہ", "probability": 0.439}]
+      },
+      {
+        "start": 6.96,
+        "end": 9.1,
+        "text": "houch party ho club ho or rooftop",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.395,
+        "speaker": null,
+        "words": [{"start": 6.96, "end": 7.34, "text": "houch", "probability": 0.028}, {"start": 7.34, "end": 7.6, "text": "party", "probability": 0.775}, {"start": 7.6, "end": 7.82, "text": "ho", "probability": 0.543}, {"start": 7.82, "end": 8.22, "text": "club", "probability": 0.67}, {"start": 8.22, "end": 8.46, "text": "ho", "probability": 0.927}, {"start": 8.46, "end": 8.72, "text": "or", "probability": 0.342}, {"start": 8.72, "end": 9.1, "text": "rooftop", "probability": 0.8}]
+      },
+      {
+        "start": 9.1,
+        "end": 10.98,
+        "text": "یہ رہے نو your کے 5 LOOKS",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.395,
+        "speaker": null,
+        "words": [{"start": 9.1, "end": 9.46, "text": "یہ", "probability": 0.695}, {"start": 9.46, "end": 9.72, "text": "رہے", "probability": 0.88}, {"start": 9.72, "end": 9.94, "text": "نو", "probability": 0.371}, {"start": 9.94, "end": 10.06, "text": "your", "probability": 0.162}, {"start": 10.06, "end": 10.24, "text": "کے", "probability": 0.179}, {"start": 10.24, "end": 10.5, "text": "5", "probability": 0.774}, {"start": 10.5, "end": 10.98, "text": "LOOKS", "probability": 0.502}]
+      },
+      {
+        "start": 10.98,
+        "end": 14.2,
+        "text": "اور number 5 پہینہ تو DJ سے زادہ لوگ کمیں دیکھیں گے",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.395,
+        "speaker": null,
+        "words": [{"start": 10.98, "end": 11.18, "text": "اور", "probability": 0.836}, {"start": 11.18, "end": 11.32, "text": "number", "probability": 0.141}, {"start": 11.32, "end": 11.76, "text": "5", "probability": 0.966}, {"start": 11.76, "end": 12.18, "text": "پہینہ", "probability": 0.649}, {"start": 12.18, "end": 12.38, "text": "تو", "probability": 0.874}, {"start": 12.38, "end": 12.7, "text": "DJ", "probability": 0.861}, {"start": 12.7, "end": 12.92, "text": "سے", "probability": 0.559}, {"start": 12.92, "end": 13.16, "text": "زادہ", "probability": 0.599}, {"start": 13.16, "end": 13.38, "text": "لوگ", "probability": 0.899}, {"start": 13.38, "end": 13.66, "text": "کمیں", "probability": 0.613}, {"start": 13.66, "end": 13.94, "text": "دیکھیں", "probability": 0.832}, {"start": 13.94, "end": 14.2, "text": "گے", "probability": 0.921}]
+      },
+      {
+        "start": 14.2,
+        "end": 14.78,
+        "text": "LOOK 1",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.395,
+        "speaker": null,
+        "words": [{"start": 14.2, "end": 14.46, "text": "LOOK", "probability": 0.127}, {"start": 14.46, "end": 14.78, "text": "1", "probability": 0.591}]
+      },
+      {
+        "start": 14.93,
+        "end": 18.09,
+        "text": "house party, maroon nitpolo, black trousers or white sn...",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.57,
+        "speaker": null,
+        "words": [{"start": 14.93, "end": 15.29, "text": "house", "probability": 0.219}, {"start": 15.29, "end": 15.61, "text": "party,", "probability": 0.856}, {"start": 15.79, "end": 16.09, "text": "maroon", "probability": 0.856}, {"start": 16.09, "end": 16.57, "text": "nitpolo,", "probability": 0.646}, {"start": 16.81, "end": 16.95, "text": "black", "probability": 0.956}, {"start": 16.95, "end": 17.31, "text": "trousers", "probability": 0.987}, {"start": 17.31, "end": 17.71, "text": "or", "probability": 0.485}, {"start": 17.71, "end": 17.93, "text": "white", "probability": 0.649}, {"start": 17.93, "end": 18.09, "text": "sn...", "probability": 0.363}]
+      },
+      {
+        "start": 18.11,
+        "end": 20.05,
+        "text": "گھر کے انبھر جاکیٹ ہوتا رہی جاتی ہیں",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.504,
+        "speaker": null,
+        "words": [{"start": 18.11, "end": 18.81, "text": "گھر", "probability": 0.714}, {"start": 18.81, "end": 18.89, "text": "کے", "probability": 0.639}, {"start": 18.89, "end": 19.11, "text": "انبھر", "probability": 0.489}, {"start": 19.11, "end": 19.37, "text": "جاکیٹ", "probability": 0.649}, {"start": 19.37, "end": 19.59, "text": "ہوتا", "probability": 0.492}, {"start": 19.59, "end": 19.67, "text": "رہی", "probability": 0.693}, {"start": 19.67, "end": 19.91, "text": "جاتی", "probability": 0.649}, {"start": 19.91, "end": 20.05, "text": "ہیں", "probability": 0.645}]
+      },
+      {
+        "start": 20.05,
+        "end": 21.99,
+        "text": "اسلی اصلی لوگ انڈر والا ہونا چاہی",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.504,
+        "speaker": null,
+        "words": [{"start": 20.05, "end": 20.41, "text": "اسلی", "probability": 0.41}, {"start": 20.41, "end": 20.79, "text": "اصلی", "probability": 0.606}, {"start": 20.79, "end": 20.99, "text": "لوگ", "probability": 0.572}, {"start": 20.99, "end": 21.37, "text": "انڈر", "probability": 0.551}, {"start": 21.37, "end": 21.57, "text": "والا", "probability": 0.473}, {"start": 21.57, "end": 21.75, "text": "ہونا", "probability": 0.541}, {"start": 21.75, "end": 21.99, "text": "چاہی", "probability": 0.883}]
+      },
+      {
+        "start": 21.99,
+        "end": 22.71,
+        "text": "لک دو",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.504,
+        "speaker": null,
+        "words": [{"start": 21.99, "end": 22.45, "text": "لک", "probability": 0.106}, {"start": 22.45, "end": 22.71, "text": "دو", "probability": 0.724}]
+      },
+      {
+        "start": 22.71,
+        "end": 23.39,
+        "text": "فلب نائٹ",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.504,
+        "speaker": null,
+        "words": [{"start": 22.71, "end": 23.09, "text": "فلب", "probability": 0.291}, {"start": 23.09, "end": 23.39, "text": "نائٹ", "probability": 0.493}]
+      },
+      {
+        "start": 23.41,
+        "end": 26.31,
+        "text": "Black satin shirt, black trousers, or black Chelsea boots.",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.604,
+        "speaker": null,
+        "words": [{"start": 23.41, "end": 23.73, "text": "Black", "probability": 0.763}, {"start": 23.73, "end": 24.09, "text": "satin", "probability": 0.679}, {"start": 24.09, "end": 24.31, "text": "shirt,", "probability": 0.99}, {"start": 24.57, "end": 24.69, "text": "black", "probability": 0.764}, {"start": 24.69, "end": 25.05, "text": "trousers,", "probability": 0.993}, {"start": 25.37, "end": 25.45, "text": "or", "probability": 0.963}, {"start": 25.45, "end": 25.67, "text": "black", "probability": 0.914}, {"start": 25.67, "end": 25.91, "text": "Chelsea", "probability": 0.989}, {"start": 25.91, "end": 26.31, "text": "boots.", "probability": 0.922}]
+      },
+      {
+        "start": 26.51,
+        "end": 27.45,
+        "text": "Some really sequin shirt.",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.604,
+        "speaker": null,
+        "words": [{"start": 26.51, "end": 26.65, "text": "Some", "probability": 0.599}, {"start": 26.65, "end": 26.87, "text": "really", "probability": 0.105}, {"start": 26.87, "end": 27.25, "text": "sequin", "probability": 0.633}, {"start": 27.25, "end": 27.45, "text": "shirt.", "probability": 0.968}]
+      },
+      {
+        "start": 27.65,
+        "end": 29.99,
+        "text": "بالکل نہیں, Satin ki hul ki shine hi kaffi hai",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.368,
+        "speaker": null,
+        "words": [{"start": 27.65, "end": 28.09, "text": "بالکل", "probability": 0.458}, {"start": 28.09, "end": 28.23, "text": "نہیں,", "probability": 0.974}, {"start": 28.39, "end": 28.79, "text": "Satin", "probability": 0.533}, {"start": 28.79, "end": 28.91, "text": "ki", "probability": 0.49}, {"start": 28.91, "end": 29.17, "text": "hul", "probability": 0.4}, {"start": 29.17, "end": 29.27, "text": "ki", "probability": 0.973}, {"start": 29.27, "end": 29.49, "text": "shine", "probability": 0.153}, {"start": 29.49, "end": 29.65, "text": "hi", "probability": 0.371}, {"start": 29.65, "end": 29.93, "text": "kaffi", "probability": 0.563}, {"start": 29.93, "end": 29.99, "text": "hai", "probability": 0.376}]
+      },
+      {
+        "start": 29.99,
+        "end": 31.55,
+        "text": "Bhasik Patli Silver Chain Adkar",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.368,
+        "speaker": null,
+        "words": [{"start": 29.99, "end": 30.39, "text": "Bhasik", "probability": 0.17}, {"start": 30.39, "end": 30.71, "text": "Patli", "probability": 0.459}, {"start": 30.71, "end": 31.03, "text": "Silver", "probability": 0.22}, {"start": 31.03, "end": 31.23, "text": "Chain", "probability": 0.397}, {"start": 31.23, "end": 31.55, "text": "Adkar", "probability": 0.364}]
+      },
+      {
+        "start": 31.74,
+        "end": 35.76,
+        "text": "Look 3, rooftop party, cream turtle neck, upper charcoal overcoat, black",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.573,
+        "speaker": null,
+        "words": [{"start": 31.74, "end": 32.04, "text": "Look", "probability": 0.416}, {"start": 32.04, "end": 32.36, "text": "3,", "probability": 0.315}, {"start": 32.64, "end": 32.86, "text": "rooftop", "probability": 0.67}, {"start": 32.86, "end": 33.28, "text": "party,", "probability": 0.968}, {"start": 33.48, "end": 33.68, "text": "cream", "probability": 0.872}, {"start": 33.68, "end": 33.9, "text": "turtle", "probability": 0.693}, {"start": 33.9, "end": 34.18, "text": "neck,", "probability": 0.79}, {"start": 34.34, "end": 34.5, "text": "upper", "probability": 0.43}, {"start": 34.5, "end": 34.88, "text": "charcoal", "probability": 0.934}, {"start": 34.88, "end": 35.38, "text": "overcoat,", "probability": 0.747}, {"start": 35.68, "end": 35.76, "text": "black", "probability": 0.884}]
+      },
+      {
+        "start": 35.84,
+        "end": 36.72,
+        "text": "Jains or Chelsea",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.48,
+        "speaker": null,
+        "words": [{"start": 35.84, "end": 36.16, "text": "Jains", "probability": 0.272}, {"start": 36.16, "end": 36.4, "text": "or", "probability": 0.425}, {"start": 36.4, "end": 36.72, "text": "Chelsea", "probability": 0.89}]
+      },
+      {
+        "start": 36.86,
+        "end": 39.56,
+        "text": "because it doesn't look like a stylish style.",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.599,
+        "speaker": null,
+        "words": [{"start": 36.86, "end": 37.32, "text": "because", "probability": 0.136}, {"start": 37.32, "end": 37.52, "text": "it", "probability": 0.204}, {"start": 37.52, "end": 38.68, "text": "doesn't", "probability": 0.603}, {"start": 38.68, "end": 38.68, "text": "look", "probability": 0.295}, {"start": 38.68, "end": 38.68, "text": "like", "probability": 0.438}, {"start": 38.68, "end": 38.88, "text": "a", "probability": 0.366}, {"start": 38.88, "end": 39.14, "text": "stylish", "probability": 0.032}, {"start": 39.14, "end": 39.56, "text": "style.", "probability": 0.253}]
+      },
+      {
+        "start": 39.86,
+        "end": 42.12,
+        "text": "Look char, family dinner or office party.",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.599,
+        "speaker": null,
+        "words": [{"start": 39.86, "end": 40.2, "text": "Look", "probability": 0.766}, {"start": 40.2, "end": 40.5, "text": "char,", "probability": 0.074}, {"start": 40.7, "end": 41.0, "text": "family", "probability": 0.961}, {"start": 41.0, "end": 41.22, "text": "dinner", "probability": 0.971}, {"start": 41.22, "end": 41.54, "text": "or", "probability": 0.691}, {"start": 41.54, "end": 41.78, "text": "office", "probability": 0.951}, {"start": 41.78, "end": 42.12, "text": "party.", "probability": 0.994}]
+      },
+      {
+        "start": 42.28,
+        "end": 44.08,
+        "text": "Navy Blazer, under plain white t-shirt,",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.599,
+        "speaker": null,
+        "words": [{"start": 42.28, "end": 42.48, "text": "Navy", "probability": 0.973}, {"start": 42.48, "end": 42.86, "text": "Blazer,", "probability": 0.73}, {"start": 43.04, "end": 43.2, "text": "under", "probability": 0.405}, {"start": 43.2, "end": 43.48, "text": "plain", "probability": 0.792}, {"start": 43.48, "end": 43.72, "text": "white", "probability": 0.981}, {"start": 43.72, "end": 43.9, "text": "t", "probability": 0.568}, {"start": 43.9, "end": 44.08, "text": "-shirt,", "probability": 0.921}]
+      },
+      {
+        "start": 44.44,
+        "end": 46.0,
+        "text": "great trousers, or brown loafers.",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.599,
+        "speaker": null,
+        "words": [{"start": 44.44, "end": 44.52, "text": "great", "probability": 0.824}, {"start": 44.52, "end": 44.84, "text": "trousers,", "probability": 0.996}, {"start": 45.18, "end": 45.22, "text": "or", "probability": 0.756}, {"start": 45.22, "end": 45.48, "text": "brown", "probability": 0.894}, {"start": 45.48, "end": 46.0, "text": "loafers.", "probability": 0.979}]
+      },
+      {
+        "start": 46.18,
+        "end": 47.8,
+        "text": "Not as a formal, not as casual.",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.599,
+        "speaker": null,
+        "words": [{"start": 46.18, "end": 46.26, "text": "Not", "probability": 0.32}, {"start": 46.26, "end": 46.38, "text": "as", "probability": 0.846}, {"start": 46.38, "end": 46.46, "text": "a", "probability": 0.271}, {"start": 46.46, "end": 46.8, "text": "formal,", "probability": 0.939}, {"start": 47.08, "end": 47.24, "text": "not", "probability": 0.757}, {"start": 47.24, "end": 47.38, "text": "as", "probability": 0.791}, {"start": 47.38, "end": 47.8, "text": "casual.", "probability": 0.917}]
+      },
+      {
+        "start": 48.03,
+        "end": 49.47,
+        "text": "And now look number 5.",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.379,
+        "speaker": null,
+        "words": [{"start": 48.03, "end": 48.27, "text": "And", "probability": 0.054}, {"start": 48.27, "end": 48.43, "text": "now", "probability": 0.834}, {"start": 48.43, "end": 48.83, "text": "look", "probability": 0.447}, {"start": 48.83, "end": 49.11, "text": "number", "probability": 0.837}, {"start": 49.11, "end": 49.47, "text": "5.", "probability": 0.728}]
+      },
+      {
+        "start": 49.93,
+        "end": 54.65,
+        "text": "Show stopper, bottle green velvet blazer, black turtleneck, black trousers, or black loafers.",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.623,
+        "speaker": null,
+        "words": [{"start": 49.93, "end": 50.05, "text": "Show", "probability": 0.17}, {"start": 50.05, "end": 50.47, "text": "stopper,", "probability": 0.626}, {"start": 50.63, "end": 50.87, "text": "bottle", "probability": 0.764}, {"start": 50.87, "end": 51.09, "text": "green", "probability": 0.811}, {"start": 51.09, "end": 51.41, "text": "velvet", "probability": 0.976}, {"start": 51.41, "end": 51.83, "text": "blazer,", "probability": 0.924}, {"start": 52.07, "end": 52.25, "text": "black", "probability": 0.964}, {"start": 52.25, "end": 52.81, "text": "turtleneck,", "probability": 0.833}, {"start": 52.95, "end": 53.11, "text": "black", "probability": 0.969}, {"start": 53.11, "end": 53.47, "text": "trousers,", "probability": 0.992}, {"start": 53.83, "end": 53.87, "text": "or", "probability": 0.962}, {"start": 53.87, "end": 54.11, "text": "black", "probability": 0.973}, {"start": 54.11, "end": 54.65, "text": "loafers.", "probability": 0.988}]
+      },
+      {
+        "start": 54.81,
+        "end": 55.27,
+        "text": "Roll simple.",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.623,
+        "speaker": null,
+        "words": [{"start": 54.81, "end": 54.93, "text": "Roll", "probability": 0.494}, {"start": 54.93, "end": 55.27, "text": "simple.", "probability": 0.942}]
+      },
+      {
+        "start": 55.55,
+        "end": 57.67,
+        "text": "گلیزر بھولے گا باکی سب چھپ رہیں گے",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.572,
+        "speaker": null,
+        "words": [{"start": 55.55, "end": 55.95, "text": "گلیزر", "probability": 0.48}, {"start": 55.95, "end": 56.19, "text": "بھولے", "probability": 0.608}, {"start": 56.19, "end": 56.31, "text": "گا", "probability": 0.804}, {"start": 56.31, "end": 56.83, "text": "باکی", "probability": 0.592}, {"start": 56.83, "end": 57.11, "text": "سب", "probability": 0.681}, {"start": 57.11, "end": 57.31, "text": "چھپ", "probability": 0.576}, {"start": 57.31, "end": 57.51, "text": "رہیں", "probability": 0.66}, {"start": 57.51, "end": 57.67, "text": "گے", "probability": 0.986}]
+      },
+      {
+        "start": 57.67,
+        "end": 58.37,
+        "text": "آخری ٹیپ",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.572,
+        "speaker": null,
+        "words": [{"start": 57.67, "end": 58.17, "text": "آخری", "probability": 0.772}, {"start": 58.17, "end": 58.37, "text": "ٹیپ", "probability": 0.541}]
+      },
+      {
+        "start": 58.37,
+        "end": 59.43,
+        "text": "قپڑے ایک ٹیس کو نہیں",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.572,
+        "speaker": null,
+        "words": [{"start": 58.37, "end": 58.81, "text": "قپڑے", "probability": 0.584}, {"start": 58.81, "end": 58.97, "text": "ایک", "probability": 0.58}, {"start": 58.97, "end": 59.23, "text": "ٹیس", "probability": 0.814}, {"start": 59.23, "end": 59.31, "text": "کو", "probability": 0.858}, {"start": 59.31, "end": 59.43, "text": "نہیں", "probability": 0.992}]
+      },
+      {
+        "start": 59.43,
+        "end": 60.63,
+        "text": "آجی پہن کر دیکھو",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.572,
+        "speaker": null,
+        "words": [{"start": 59.43, "end": 60.05, "text": "آجی", "probability": 0.494}, {"start": 60.05, "end": 60.23, "text": "پہن", "probability": 0.702}, {"start": 60.23, "end": 60.31, "text": "کر", "probability": 0.941}, {"start": 60.31, "end": 60.63, "text": "دیکھو", "probability": 0.799}]
+      },
+      {
+        "start": 60.63,
+        "end": 62.35,
+        "text": "تاکی فیٹنگ ٹیک کرانے کا ٹائم میں لے",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.572,
+        "speaker": null,
+        "words": [{"start": 60.63, "end": 60.99, "text": "تاکی", "probability": 0.521}, {"start": 60.99, "end": 61.35, "text": "فیٹنگ", "probability": 0.608}, {"start": 61.35, "end": 61.55, "text": "ٹیک", "probability": 0.5}, {"start": 61.55, "end": 61.77, "text": "کرانے", "probability": 0.82}, {"start": 61.77, "end": 61.89, "text": "کا", "probability": 0.487}, {"start": 61.89, "end": 62.17, "text": "ٹائم", "probability": 0.625}, {"start": 62.17, "end": 62.29, "text": "میں", "probability": 0.562}, {"start": 62.29, "end": 62.35, "text": "لے", "probability": 0.38}]
+      },
+      {
+        "start": 62.35,
+        "end": 64.09,
+        "text": "کمیں میں بتاو کون سالگ پہنوں گے",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.572,
+        "speaker": null,
+        "words": [{"start": 62.35, "end": 62.75, "text": "کمیں", "probability": 0.406}, {"start": 62.75, "end": 62.87, "text": "میں", "probability": 0.165}, {"start": 62.87, "end": 63.13, "text": "بتاو", "probability": 0.449}, {"start": 63.13, "end": 63.45, "text": "کون", "probability": 0.468}, {"start": 63.45, "end": 63.69, "text": "سالگ", "probability": 0.553}, {"start": 63.69, "end": 63.97, "text": "پہنوں", "probability": 0.785}, {"start": 63.97, "end": 64.09, "text": "گے", "probability": 0.918}]
+      },
+      {
+        "start": 64.09,
+        "end": 64.79,
+        "text": "ایک سپ آچ",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.572,
+        "speaker": null,
+        "words": [{"start": 64.09, "end": 64.39, "text": "ایک", "probability": 0.85}, {"start": 64.39, "end": 64.55, "text": "سپ", "probability": 0.579}, {"start": 64.55, "end": 64.79, "text": "آچ", "probability": 0.425}]
+      },
+      {
+        "start": 64.79,
+        "end": 66.33,
+        "text": "پوڑی ریل اس دوست کو بھیجو",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.572,
+        "speaker": null,
+        "words": [{"start": 64.79, "end": 65.17, "text": "پوڑی", "probability": 0.537}, {"start": 65.17, "end": 65.45, "text": "ریل", "probability": 0.799}, {"start": 65.45, "end": 65.65, "text": "اس", "probability": 0.6}, {"start": 65.65, "end": 65.91, "text": "دوست", "probability": 0.688}, {"start": 65.91, "end": 66.01, "text": "کو", "probability": 0.906}, {"start": 66.01, "end": 66.33, "text": "بھیجو", "probability": 0.723}]
+      },
+      {
+        "start": 66.33,
+        "end": 68.23,
+        "text": "جو ہر سال وہیچ ایک شکشٹ پہنٹا ہے",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.572,
+        "speaker": null,
+        "words": [{"start": 66.33, "end": 66.59, "text": "جو", "probability": 0.921}, {"start": 66.59, "end": 66.89, "text": "ہر", "probability": 0.847}, {"start": 66.89, "end": 67.17, "text": "سال", "probability": 0.874}, {"start": 67.17, "end": 67.57, "text": "وہیچ", "probability": 0.446}, {"start": 67.57, "end": 67.59, "text": "ایک", "probability": 0.542}, {"start": 67.59, "end": 67.79, "text": "شکشٹ", "probability": 0.596}, {"start": 67.79, "end": 68.09, "text": "پہنٹا", "probability": 0.808}, {"start": 68.09, "end": 68.23, "text": "ہے", "probability": 0.945}]
+      },
+      {
+        "start": 68.23,
+        "end": 68.89,
+        "text": "فالو کرو",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.572,
+        "speaker": null,
+        "words": [{"start": 68.23, "end": 68.65, "text": "فالو", "probability": 0.535}, {"start": 68.65, "end": 68.89, "text": "کرو", "probability": 0.736}]
+      },
+      {
+        "start": 68.89,
+        "end": 69.83,
+        "text": "ویرنگ دائریز",
+        "class": "speech",
+        "confidence": 0.875,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.572,
+        "speaker": null,
+        "words": [{"start": 68.89, "end": 69.39, "text": "ویرنگ", "probability": 0.492}, {"start": 69.39, "end": 69.83, "text": "دائریز", "probability": 0.825}]
+      }
+    ]
+  },
+  "audio": {
+    "has_audio": true,
+    "ratios": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 70.66,
+        "class": "speech",
+        "confidence": 0.875
+      }
+    ]
+  },
+  "frames": {
+    "dir": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames",
+    "items": [
+      {
+        "t": 0.1,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_001_00000.100s.jpg",
+        "reason": "start",
+        "scene_score": null
+      },
+      {
+        "t": 1.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_002_00001.000s.jpg",
+        "reason": "opening_end",
+        "scene_score": null
+      },
+      {
+        "t": 1.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_003_00001.250s.jpg",
+        "reason": "scene",
+        "scene_score": 1.0
+      },
+      {
+        "t": 2.875,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_004_00002.875s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 4.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_005_00004.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.9761
+      },
+      {
+        "t": 7.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_006_00007.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.5535
+      },
+      {
+        "t": 9.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_007_00009.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.5692
+      },
+      {
+        "t": 11.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_008_00011.000s.jpg",
+        "reason": "scene",
+        "scene_score": 1.0
+      },
+      {
+        "t": 12.6,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_009_00012.600s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 14.2,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_010_00014.200s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2639
+      },
+      {
+        "t": 16.35,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_011_00016.350s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 18.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_012_00018.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3229
+      },
+      {
+        "t": 20.316,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_013_00020.316s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 22.133,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_014_00022.133s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2106
+      },
+      {
+        "t": 24.316,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_015_00024.316s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 26.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_016_00026.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2734
+      },
+      {
+        "t": 28.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_017_00028.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2747
+      },
+      {
+        "t": 30.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_018_00030.000s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 31.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_019_00031.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3928
+      },
+      {
+        "t": 34.375,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_020_00034.375s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 35.688,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_021_00035.688s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 37.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_022_00037.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.8326
+      },
+      {
+        "t": 38.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_023_00038.500s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 40.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_024_00040.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3847
+      },
+      {
+        "t": 41.562,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_025_00041.562s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 43.125,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_026_00043.125s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 44.688,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_027_00044.688s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 46.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_028_00046.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2667
+      },
+      {
+        "t": 48.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_029_00048.000s.jpg",
+        "reason": "scene",
+        "scene_score": 1.0
+      },
+      {
+        "t": 49.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_030_00049.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3429
+      },
+      {
+        "t": 52.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_031_00052.250s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 54.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_032_00054.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3062
+      },
+      {
+        "t": 56.242,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_033_00056.242s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 57.733,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_034_00057.733s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2928
+      },
+      {
+        "t": 59.242,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_035_00059.242s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 60.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_036_00060.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2785
+      },
+      {
+        "t": 62.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_037_00062.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.9631
+      },
+      {
+        "t": 64.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_038_00064.750s.jpg",
+        "reason": "scene",
+        "scene_score": 1.0
+      },
+      {
+        "t": 66.525,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_039_00066.525s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 68.3,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_040_00068.300s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2041
+      }
+    ]
+  },
+  "ocr": {
+    "engine": "rapidocr/PP-OCRv5 eslav (Latin+Cyrillic)",
+    "device": "cpu",
+    "items": [
+      {
+        "start": 0.1,
+        "end": 1.25,
+        "text": "31 DECEMBER",
+        "confidence": 0.98,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.08,
+          0.07,
+          0.92,
+          0.18
+        ]
+      },
+      {
+        "start": 0.1,
+        "end": 1.25,
+        "text": "11:59 PM",
+        "confidence": 0.956,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.43,
+          0.22,
+          0.6,
+          0.25
+        ]
+      },
+      {
+        "start": 2.88,
+        "end": 2.88,
+        "text": "PHOTO SABKI KHICHEGI",
+        "confidence": 0.971,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.09,
+          0.14,
+          0.83,
+          0.17
+        ]
+      },
+      {
+        "start": 2.88,
+        "end": 2.88,
+        "text": "Happy New Year",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.28,
+          0.69,
+          0.77,
+          0.75
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "POORE SAAL DIKHEGI",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.1,
+          0.14,
+          0.81,
+          0.17
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "JAN",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.28,
+          0.16,
+          0.31
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "JUL",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.84,
+          0.28,
+          0.94,
+          0.31
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "FEB",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.36,
+          0.15,
+          0.38
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "AUG",
+        "confidence": 0.996,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.84,
+          0.35,
+          0.95,
+          0.39
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "MAR",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.43,
+          0.16,
+          0.46
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "SEP",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.85,
+          0.43,
+          0.94,
+          0.46
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "APR",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.51,
+          0.16,
+          0.54
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "OCT",
+        "confidence": 0.936,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.84,
+          0.51,
+          0.95,
+          0.54
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "MAY",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.59,
+          0.16,
+          0.62
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "NOV",
+        "confidence": 0.984,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.84,
+          0.59,
+          0.95,
+          0.62
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "Year",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.68,
+          0.75,
+          0.72
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "DEC",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.84,
+          0.67,
+          0.95,
+          0.7
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.5,
+        "text": "New",
+        "confidence": 0.996,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.49,
+          0.69,
+          0.62,
+          0.73
+        ]
+      },
+      {
+        "start": 9.25,
+        "end": 9.25,
+        "text": "YE RAHE",
+        "confidence": 0.993,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.32,
+          0.13,
+          0.68,
+          0.17
+        ]
+      },
+      {
+        "start": 12.6,
+        "end": 12.6,
+        "text": "DJ SE ZYADA",
+        "confidence": 0.961,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.29,
+          0.73,
+          0.64,
+          0.76
+        ]
+      },
+      {
+        "start": 12.6,
+        "end": 14.2,
+        "text": "NUMBER 5",
+        "confidence": 0.974,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.14,
+          0.07,
+          0.8,
+          0.2
+        ]
+      },
+      {
+        "start": 16.35,
+        "end": 18.5,
+        "text": "MAROON POLO",
+        "confidence": 0.993,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.08,
+          0.35,
+          0.3,
+          0.37
+        ]
+      },
+      {
+        "start": 16.35,
+        "end": 22.13,
+        "text": "01 HOUSE",
+        "confidence": 0.993,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.07,
+          0.51,
+          0.15
+        ]
+      },
+      {
+        "start": 16.35,
+        "end": 22.13,
+        "text": "PARTY",
+        "confidence": 0.999,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.29,
+          0.11,
+          0.5,
+          0.14
+        ]
+      },
+      {
+        "start": 18.5,
+        "end": 18.5,
+        "text": "WHITE SNEAKERS",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.75,
+          0.32,
+          0.77
+        ]
+      },
+      {
+        "start": 18.5,
+        "end": 18.5,
+        "text": "BLACK TROUSERS",
+        "confidence": 0.992,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.55,
+          0.32,
+          0.57
+        ]
+      },
+      {
+        "start": 20.32,
+        "end": 20.32,
+        "text": "ASLI LOOK",
+        "confidence": 0.982,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.29,
+          0.68,
+          0.71,
+          0.72
+        ]
+      },
+      {
+        "start": 22.13,
+        "end": 22.13,
+        "text": "ASLIL",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.3,
+          0.68,
+          0.53,
+          0.72
+        ]
+      },
+      {
+        "start": 22.13,
+        "end": 22.13,
+        "text": "= andar v",
+        "confidence": 0.901,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.27,
+          0.75,
+          0.54,
+          0.78
+        ]
+      },
+      {
+        "start": 24.32,
+        "end": 26.5,
+        "text": "SATIN SHIRT",
+        "confidence": 0.99,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.07,
+          0.35,
+          0.26,
+          0.37
+        ]
+      },
+      {
+        "start": 24.32,
+        "end": 30.0,
+        "text": "02 CLUB",
+        "confidence": 0.999,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.07,
+          0.46,
+          0.15
+        ]
+      },
+      {
+        "start": 24.32,
+        "end": 30.0,
+        "text": "NIGHT",
+        "confidence": 0.996,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.29,
+          0.11,
+          0.5,
+          0.14
+        ]
+      },
+      {
+        "start": 26.5,
+        "end": 26.5,
+        "text": "BLACK TROUSERS",
+        "confidence": 0.994,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.03,
+          0.55,
+          0.29,
+          0.58
+        ]
+      },
+      {
+        "start": 26.5,
+        "end": 26.5,
+        "text": "CHELSEA BOOTS",
+        "confidence": 0.971,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.75,
+          0.3,
+          0.77
+        ]
+      },
+      {
+        "start": 28.25,
+        "end": 28.25,
+        "text": "BILKUL NAHI!",
+        "confidence": 0.923,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.7,
+          0.74,
+          0.82
+        ]
+      },
+      {
+        "start": 30.0,
+        "end": 30.0,
+        "text": "HALKI SHINE",
+        "confidence": 0.996,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.27,
+          0.68,
+          0.73,
+          0.72
+        ]
+      },
+      {
+        "start": 30.0,
+        "end": 30.0,
+        "text": "kaafi hai",
+        "confidence": 0.955,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.35,
+          0.74,
+          0.6,
+          0.78
+        ]
+      },
+      {
+        "start": 34.38,
+        "end": 37.0,
+        "text": "03 ROOFTOP",
+        "confidence": 0.997,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.07,
+          0.59,
+          0.15
+        ]
+      },
+      {
+        "start": 34.38,
+        "end": 37.0,
+        "text": "PARTY",
+        "confidence": 0.997,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.29,
+          0.11,
+          0.5,
+          0.15
+        ]
+      },
+      {
+        "start": 34.38,
+        "end": 37.0,
+        "text": "CREAM TURTLENECK",
+        "confidence": 0.996,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.32,
+          0.32,
+          0.34
+        ]
+      },
+      {
+        "start": 34.38,
+        "end": 37.0,
+        "text": "CHARCOAL OVERCOAT",
+        "confidence": 0.993,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.48,
+          0.33,
+          0.49
+        ]
+      },
+      {
+        "start": 35.69,
+        "end": 37.0,
+        "text": "BLACK JEANS",
+        "confidence": 0.962,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.11,
+          0.63,
+          0.31,
+          0.66
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 37.0,
+        "text": "CHELSEA BOOTS",
+        "confidence": 0.987,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.79,
+          0.31,
+          0.82
+        ]
+      },
+      {
+        "start": 38.5,
+        "end": 38.5,
+        "text": "BINA JACKET ROOFTOP PE...",
+        "confidence": 0.986,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.14,
+          0.14,
+          0.79,
+          0.17
+        ]
+      },
+      {
+        "start": 40.0,
+        "end": 40.0,
+        "text": "64",
+        "confidence": 0.921,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.0,
+          0.0,
+          0.41,
+          0.2
+        ]
+      },
+      {
+        "start": 41.56,
+        "end": 48.0,
+        "text": "04 FAMILY DINNER",
+        "confidence": 0.992,
+        "frames": 5,
+        "parts": 1,
+        "box": [
+          0.15,
+          0.08,
+          0.69,
+          0.13
+        ]
+      },
+      {
+        "start": 41.56,
+        "end": 48.0,
+        "text": "/ OFFICE PARTY",
+        "confidence": 0.943,
+        "frames": 5,
+        "parts": 1,
+        "box": [
+          0.29,
+          0.11,
+          0.69,
+          0.14
+        ]
+      },
+      {
+        "start": 43.12,
+        "end": 44.69,
+        "text": "04",
+        "confidence": 0.999,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.07,
+          0.27,
+          0.15
+        ]
+      },
+      {
+        "start": 43.12,
+        "end": 44.69,
+        "text": "NAVY BLAZER",
+        "confidence": 0.997,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.09,
+          0.32,
+          0.3,
+          0.34
+        ]
+      },
+      {
+        "start": 43.12,
+        "end": 44.69,
+        "text": "WHITE T-SHIRT",
+        "confidence": 0.987,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.09,
+          0.47,
+          0.32,
+          0.5
+        ]
+      },
+      {
+        "start": 44.69,
+        "end": 44.69,
+        "text": "GREY TROUSERS",
+        "confidence": 0.994,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.07,
+          0.64,
+          0.32,
+          0.66
+        ]
+      },
+      {
+        "start": 46.25,
+        "end": 46.25,
+        "text": "NA ZYADA FORMAL",
+        "confidence": 0.994,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.25,
+          0.68,
+          0.75,
+          0.7
+        ]
+      },
+      {
+        "start": 46.25,
+        "end": 48.0,
+        "text": "FORMAL",
+        "confidence": 0.999,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.12,
+          0.76,
+          0.29,
+          0.78
+        ]
+      },
+      {
+        "start": 46.25,
+        "end": 48.0,
+        "text": "CASUAL",
+        "confidence": 0.998,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.67,
+          0.76,
+          0.83,
+          0.78
+        ]
+      },
+      {
+        "start": 48.0,
+        "end": 48.0,
+        "text": "EKDUM PERFECT",
+        "confidence": 0.967,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.26,
+          0.68,
+          0.68,
+          0.71
+        ]
+      },
+      {
+        "start": 52.25,
+        "end": 54.75,
+        "text": "VELVET BLAZER",
+        "confidence": 0.994,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.31,
+          0.3,
+          0.33
+        ]
+      },
+      {
+        "start": 52.25,
+        "end": 54.75,
+        "text": "BLACK TURTLENECK",
+        "confidence": 0.994,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.48,
+          0.32,
+          0.49
+        ]
+      },
+      {
+        "start": 52.25,
+        "end": 57.73,
+        "text": "05 SHOW",
+        "confidence": 0.997,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.07,
+          0.48,
+          0.15
+        ]
+      },
+      {
+        "start": 52.25,
+        "end": 57.73,
+        "text": "STOPPER",
+        "confidence": 0.999,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.29,
+          0.11,
+          0.58,
+          0.14
+        ]
+      },
+      {
+        "start": 54.75,
+        "end": 54.75,
+        "text": "BLACK TROUSERS",
+        "confidence": 0.995,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.64,
+          0.32,
+          0.66
+        ]
+      },
+      {
+        "start": 54.75,
+        "end": 54.75,
+        "text": "BLACK LOAFERS",
+        "confidence": 0.995,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.07,
+          0.8,
+          0.31,
+          0.81
+        ]
+      },
+      {
+        "start": 56.24,
+        "end": 57.73,
+        "text": "BLAZER BOLEGA",
+        "confidence": 0.98,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.18,
+          0.68,
+          0.68,
+          0.71
+        ]
+      },
+      {
+        "start": 57.73,
+        "end": 57.73,
+        "text": "baaki sab chu",
+        "confidence": 0.957,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.25,
+          0.74,
+          0.62,
+          0.77
+        ]
+      },
+      {
+        "start": 59.24,
+        "end": 60.75,
+        "text": "AAKHRI TIP",
+        "confidence": 0.992,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.16,
+          0.12,
+          0.71,
+          0.16
+        ]
+      },
+      {
+        "start": 59.24,
+        "end": 60.75,
+        "text": "DEC",
+        "confidence": 0.998,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.1,
+          0.33,
+          0.24,
+          0.37
+        ]
+      },
+      {
+        "start": 59.24,
+        "end": 60.75,
+        "text": "31",
+        "confidence": 0.999,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.41,
+          0.35,
+          0.54
+        ]
+      },
+      {
+        "start": 59.24,
+        "end": 60.75,
+        "text": "31 KONAHI",
+        "confidence": 0.847,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.61,
+          0.32,
+          0.64
+        ]
+      },
+      {
+        "start": 60.75,
+        "end": 60.75,
+        "text": "TODAY",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.8,
+          0.33,
+          1.0,
+          0.37
+        ]
+      },
+      {
+        "start": 60.75,
+        "end": 60.75,
+        "text": "AA",
+        "confidence": 0.978,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.44,
+          1.0,
+          0.52
+        ]
+      },
+      {
+        "start": 60.75,
+        "end": 60.75,
+        "text": "AAJ HI TRY KA",
+        "confidence": 0.958,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.71,
+          0.61,
+          1.0,
+          0.64
+        ]
+      },
+      {
+        "start": 62.5,
+        "end": 64.75,
+        "text": "COMMENT KARO",
+        "confidence": 0.981,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.15,
+          0.13,
+          0.75,
+          0.17
+        ]
+      },
+      {
+        "start": 64.75,
+        "end": 64.75,
+        "text": "KAUNSA LOOK PEHNOGE?",
+        "confidence": 0.975,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.15,
+          0.21,
+          0.78,
+          0.23
+        ]
+      },
+      {
+        "start": 66.53,
+        "end": 66.53,
+        "text": "HAR SAAL...",
+        "confidence": 0.947,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.36,
+          0.68,
+          0.64,
+          0.71
+        ]
+      },
+      {
+        "start": 66.53,
+        "end": 68.3,
+        "text": "US DOST KO BHEJO",
+        "confidence": 0.97,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.07,
+          0.12,
+          0.79,
+          0.16
+        ]
+      },
+      {
+        "start": 68.3,
+        "end": 68.3,
+        "text": "CHECK HAR SAA",
+        "confidence": 0.971,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.25,
+          0.68,
+          0.59,
+          0.81
+        ]
+      },
+      {
+        "start": 68.3,
+        "end": 68.3,
+        "text": "WAHI",
+        "confidence": 0.99,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.01,
+          0.74,
+          0.27,
+          0.81
+        ]
+      }
+    ]
+  },
+  "reel": {
+    "duration": 70.635,
+    "hook": {
+      "first_frame": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgxC4Onx5cY\\watchreel\\frames\\frame_001_00000.100s.jpg",
+      "first_frame_text": [
+        "31 DECEMBER",
+        "11:59 PM"
+      ],
+      "speech_starts": 0.0,
+      "first_cut": 1.25
+    },
+    "cuts": [
+      1.25,
+      1.75,
+      4.5,
+      5.0,
+      6.25,
+      7.0,
+      8.0,
+      9.25,
+      10.25,
+      11.0,
+      14.25,
+      18.5,
+      22.25,
+      26.5,
+      28.25,
+      31.75,
+      37.0,
+      40.0,
+      46.25,
+      48.0,
+      49.75,
+      50.25,
+      54.75,
+      57.75,
+      60.75,
+      62.5,
+      64.75,
+      68.25
+    ],
+    "cuts_per_10s": 3.96,
+    "speech_words": 231,
+    "words_per_minute": 198.5,
+    "on_screen_text_share": 0.9,
+    "caption_fragments": 0,
+    "word_captions": false,
+    "loop_similarity": 0.104,
+    "loops": false,
+    "pauses": {
+      "count": 0,
+      "total": 0,
+      "longest": null,
+      "by_length": {
+        "0.3-0.7": 0,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "loudness": {
+      "integrated_lufs": -14.1,
+      "range_lu": 2.2,
+      "true_peak_dbfs": -0.9
+    },
+    "mentions": [
+      {
+        "kind": "hashtag",
+        "value": "#newyearoutfit",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#mensfashion",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#partyoutfit",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#outfitideas",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#mensstyle",
+        "source": "description",
+        "t": null
+      }
+    ]
+  },
+  "speakers": null,
+  "timings": {
+    "fetch": 5.59,
+    "audio": 0.61,
+    "speech": 81.45,
+    "frames": 10.41,
+    "ocr": 34.42,
+    "reel": 0.8,
+    "total": 133.34
+  },
+  "warnings": [],
+  "tool": {
+    "name": "watchreel",
+    "version": "0.8.1"
+  },
+  "generated_at": "2026-12-24T09:31:15+00:00"
+}

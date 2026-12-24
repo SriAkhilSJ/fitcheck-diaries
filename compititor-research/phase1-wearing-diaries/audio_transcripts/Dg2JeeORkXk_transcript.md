@@ -1,0 +1,113 @@
+# Transcript — Dg2JeeORkXk (https://www.instagram.com/reel/Dg2JeeORkXk/)
+
+- Captured: 2026-12-24 (UTC); engine WatchReel 0.8.1; ASR model: `base` on CPU
+- Language: `hi`; mixed_language: `True`; source: `whisper`
+- Audio class shares (WatchReel): {"speech": 0.978, "music": 0.022, "noise": 0.0, "silence": 0.0}
+- Loudness: {"integrated_lufs": -14.2, "range_lu": 1.8, "true_peak_dbfs": -1.5}
+- Raw timestamps: `transcript.srt` in audio_transcripts/Dg2JeeORkXk.srt; full evidence: reel_analysis/Dg2JeeORkXk/watchreel/report.json
+
+> ASR transcripts are machine output; misrecognition is possible (Hinglish/Hindi). `[SUSPECT]` = recognizer text flagged as likely non-speech. Do not treat as verbatim quotes.
+
+## Timestamped speech
+
+- `0:00.0–0:00.8` This New Year's World,
+- `0:01.1–0:02.1` this is the 5 out of 5 try.
+- `0:02.3–0:03.8` Number 8. House Party.
+- `0:04.0–0:04.5` Maroon House.
+- `0:04.5–0:06.2` zip, white t-shirt, black pants,
+- `0:06.5–0:08.4` ویٹس نیکہs, زب تھوڑی کھولی رکھنا
+- `0:08.4–0:10.4` پوری بند کی تو سکول کا سوڑٹر لگے گیا
+- `0:10.4–0:12.4` Number 2, Dinodate, Base Jack
+- `0:12.5–0:15.1` it, black t-shirt, black jeans or Chelsea boots.
+- `0:15.1–0:16.4` under dark uberline.
+- `0:16.5–0:18.1` نظر سیدھا جاکٹ پر جائے گی
+- `0:18.1–0:18.8` Number 3
+- `0:18.8–0:19.7` Roof Top Party
+- `0:19.7–0:20.3` Round 11
+- `0:20.3–0:22.2` the jacket, cream sweater, black jeans.
+- `0:22.4–0:23.1` or white sneakers
+- `0:23.1–0:24.1` full edder bhi chalega
+- `0:24.1–0:25.2` bhas matlina
+- `0:25.2–0:26.0` chankila nahi
+- `0:26.0–0:26.2` number
+- `0:26.4–0:30.7` Okay, family dinner, cream sweater, under white shirt, cream trousers and brown belt.
+- `0:31.0–0:32.4` Let's call it old money look.
+- `0:32.5–0:33.9` بس گریவی سے دور رہنا
+- `0:33.9–0:34.8` اور Number 5
+- `0:34.8–0:35.7` سب سے ہٹ کے
+- `0:35.7–0:40.9` club night white shirt black tie upper black half zip black jeans or black boots call
+- `0:41.0–0:42.8` اور شرٹ کا کنارہ بہار دیکھنا چاہیے
+- `0:42.8–0:43.9` اصلی سٹائل وہی ہے
+- `0:43.9–0:46.7` کمنٹ کرو کانس اوٹفٹ try کروگے ایک سے پاچھ
+- `0:46.7–0:48.3` اور یہ ریل اس دوست کو بھی جو
+- `0:48.3–0:49.9` جو ہر فٹو سے گروب ہو جاتا ہے
+- `0:49.9–0:51.5` فالو کرو ویارنگ دائریز
+
+## On-screen text (OCR, PP-OCRv5 eslav, draft — verify against frames)
+
+- `0:00.1–0:00.1` YE MAT PEHENNA
+- `0:00.1–0:01.0` HAPPY NEWYEAR
+- `0:01.0–0:01.0` CROP!
+- `0:01.0–0:01.0` IR
+- `0:02.4–0:02.4` 5 OUTFITS
+- `0:03.7–0:08.5` 01 HOUSE
+- `0:03.7–0:08.5` PARTY
+- `0:05.0–0:07.5` MAROON HALF-ZIP
+- `0:05.0–0:07.5` WHITE T-SHIRT
+- `0:06.2–0:07.5` BLACK PANTS
+- `0:07.5–0:07.5` WHITE SNEAKERS
+- `0:08.5–0:08.5` ZIP THO
+- `0:10.5–0:10.5` SCHOOL KA
+- `0:10.5–0:10.5` SWEATER!
+- `0:10.5–0:10.5` ABC
+- `0:10.5–0:10.5` HOMEWOR
+- `0:12.9–0:15.2` BEIGE JACKET
+- `0:12.9–0:15.2` BLACK T-SHIRT
+- `0:12.9–0:18.2` 02 DINNER
+- `0:12.9–0:18.2` DATE
+- `0:15.2–0:15.2` BLACK JEANS
+- `0:15.2–0:15.2` CHELSEA BOOTS
+- `0:18.2–0:18.2` NAZA
+- `0:19.5–0:22.1` 03 ROOFTOP
+- `0:19.5–0:22.1` PARTY
+- `0:20.8–0:22.1` LEATHER JACKET
+- `0:22.1–0:22.1` CREAM SWEATER
+- `0:22.1–0:22.1` BLACK JEANS
+- `0:23.3–0:23.3` 03
+- `0:23.3–0:23.3` LEATHER J/
+- `0:23.3–0:23.3` BL
+- `0:23.3–0:23.3` CREAM
+- `0:24.2–0:24.2` FAUX LEATHER
+- `0:24.2–0:24.2` BHI CHALEGA
+- `0:25.2–0:25.2` MATTE
+- `0:26.0–0:26.0` MATTE CHAMKEELA
+- `0:27.2–0:29.8` 04 FAMILY
+- `0:27.2–0:29.8` DINNER
+- `0:28.5–0:29.8` CREAM SWEATER
+- `0:28.5–0:29.8` WHITE SHIRT
+- `0:29.8–0:29.8` CREAM TROUSERS
+- `0:31.0–0:31.0` ISKO KEHTE HAIN...
+- `0:32.5–0:32.5` old Money
+- `0:35.8–0:35.8` SABSE HATKE
+- `0:35.8–0:35.8` NUMBER 5
+- `0:37.0–0:39.5` NIGHT
+- `0:37.0–0:40.8` 05 CLUB
+- `0:37.0–0:40.8` WHITE SHIRT
+- `0:38.2–0:40.8` BLACK TIE
+- `0:38.2–0:40.8` BLACK HALF-ZIP
+- `0:39.5–0:40.8` BLACK JEANS BLACK BOOTS
+- `0:40.8–0:40.8` NIC
+- `0:42.4–0:42.4` COLLAR
+- `0:42.4–0:42.4` BAHAR DIKHNA CHAHIYE
+- `0:42.4–0:42.4` SHIRT KA KINARA
+- `0:44.1–0:44.1` ASLI STYL
+- `0:45.4–0:46.7` COMMENT KARO
+- `0:45.4–0:46.7` KAUNSA OUTFIT?
+- `0:48.0–0:48.0` mera dost
+- `0:48.0–0:50.0` US DOST T KO BHEJO
+- `0:49.2–0:49.2` JO HAR PHOTO SE...
+- `0:49.2–0:50.0` CROP! •
+- `0:50.0–0:50.0` JO HAR
+- `0:51.3–0:51.3` AB BEECH MEIN
+- `0:51.3–0:51.3` HAPPY NEW YEAR
+- `0:51.3–0:51.3` FOLLOW Wearing Diaries

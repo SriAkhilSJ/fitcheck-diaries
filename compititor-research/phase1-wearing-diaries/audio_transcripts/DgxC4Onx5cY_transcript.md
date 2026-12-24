@@ -1,0 +1,128 @@
+# Transcript — DgxC4Onx5cY (https://www.instagram.com/reel/DgxC4Onx5cY/)
+
+- Captured: 2026-12-24 (UTC); engine WatchReel 0.8.1; ASR model: `base` on CPU
+- Language: `hi`; mixed_language: `True`; source: `whisper`
+- Audio class shares (WatchReel): {"speech": 1.0, "music": 0.0, "noise": 0.0, "silence": 0.0}
+- Loudness: {"integrated_lufs": -14.1, "range_lu": 2.2, "true_peak_dbfs": -0.9}
+- Raw timestamps: `transcript.srt` in audio_transcripts/DgxC4Onx5cY.srt; full evidence: reel_analysis/DgxC4Onx5cY/watchreel/report.json
+
+> ASR transcripts are machine output; misrecognition is possible (Hinglish/Hindi). `[SUSPECT]` = recognizer text flagged as likely non-speech. Do not treat as verbatim quotes.
+
+## Timestamped speech
+
+- `0:00.0–0:02.5` ایک 30 ھ کے رات, photos サプ کی کچھے گی
+- `0:02.5–0:04.5` اور وہ photos ھ کے سال دیکھیں گی
+- `0:04.5–0:07.0` تو اسبار وہی پرانی چیکشٹ مطمہیں لینہ
+- `0:07.0–0:09.1` houch party ho club ho or rooftop
+- `0:09.1–0:11.0` یہ رہے نو your کے 5 LOOKS
+- `0:11.0–0:14.2` اور number 5 پہینہ تو DJ سے زادہ لوگ کمیں دیکھیں گے
+- `0:14.2–0:14.8` LOOK 1
+- `0:14.9–0:18.1` house party, maroon nitpolo, black trousers or white sn...
+- `0:18.1–0:20.1` گھر کے انبھر جاکیٹ ہوتا رہی جاتی ہیں
+- `0:20.1–0:22.0` اسلی اصلی لوگ انڈر والا ہونا چاہی
+- `0:22.0–0:22.7` لک دو
+- `0:22.7–0:23.4` فلب نائٹ
+- `0:23.4–0:26.3` Black satin shirt, black trousers, or black Chelsea boots.
+- `0:26.5–0:27.4` Some really sequin shirt.
+- `0:27.6–0:30.0` بالکل نہیں, Satin ki hul ki shine hi kaffi hai
+- `0:30.0–0:31.6` Bhasik Patli Silver Chain Adkar
+- `0:31.7–0:35.8` Look 3, rooftop party, cream turtle neck, upper charcoal overcoat, black
+- `0:35.8–0:36.7` Jains or Chelsea
+- `0:36.9–0:39.6` because it doesn't look like a stylish style.
+- `0:39.9–0:42.1` Look char, family dinner or office party.
+- `0:42.3–0:44.1` Navy Blazer, under plain white t-shirt,
+- `0:44.4–0:46.0` great trousers, or brown loafers.
+- `0:46.2–0:47.8` Not as a formal, not as casual.
+- `0:48.0–0:49.5` And now look number 5.
+- `0:49.9–0:54.6` Show stopper, bottle green velvet blazer, black turtleneck, black trousers, or black loafers.
+- `0:54.8–0:55.3` Roll simple.
+- `0:55.5–0:57.7` گلیزر بھولے گا باکی سب چھپ رہیں گے
+- `0:57.7–0:58.4` آخری ٹیپ
+- `0:58.4–0:59.4` قپڑے ایک ٹیس کو نہیں
+- `0:59.4–1:00.6` آجی پہن کر دیکھو
+- `1:00.6–1:02.4` تاکی فیٹنگ ٹیک کرانے کا ٹائم میں لے
+- `1:02.4–1:04.1` کمیں میں بتاو کون سالگ پہنوں گے
+- `1:04.1–1:04.8` ایک سپ آچ
+- `1:04.8–1:06.3` پوڑی ریل اس دوست کو بھیجو
+- `1:06.3–1:08.2` جو ہر سال وہیچ ایک شکشٹ پہنٹا ہے
+- `1:08.2–1:08.9` فالو کرو
+- `1:08.9–1:09.8` ویرنگ دائریز
+
+## On-screen text (OCR, PP-OCRv5 eslav, draft — verify against frames)
+
+- `0:00.1–0:01.2` 31 DECEMBER
+- `0:00.1–0:01.2` 11:59 PM
+- `0:02.9–0:02.9` PHOTO SABKI KHICHEGI
+- `0:02.9–0:02.9` Happy New Year
+- `0:04.5–0:04.5` POORE SAAL DIKHEGI
+- `0:04.5–0:04.5` JAN
+- `0:04.5–0:04.5` JUL
+- `0:04.5–0:04.5` FEB
+- `0:04.5–0:04.5` AUG
+- `0:04.5–0:04.5` MAR
+- `0:04.5–0:04.5` SEP
+- `0:04.5–0:04.5` APR
+- `0:04.5–0:04.5` OCT
+- `0:04.5–0:04.5` MAY
+- `0:04.5–0:04.5` NOV
+- `0:04.5–0:04.5` Year
+- `0:04.5–0:04.5` DEC
+- `0:04.5–0:04.5` New
+- `0:09.2–0:09.2` YE RAHE
+- `0:12.6–0:12.6` DJ SE ZYADA
+- `0:12.6–0:14.2` NUMBER 5
+- `0:16.4–0:18.5` MAROON POLO
+- `0:16.4–0:22.1` 01 HOUSE
+- `0:16.4–0:22.1` PARTY
+- `0:18.5–0:18.5` WHITE SNEAKERS
+- `0:18.5–0:18.5` BLACK TROUSERS
+- `0:20.3–0:20.3` ASLI LOOK
+- `0:22.1–0:22.1` ASLIL
+- `0:22.1–0:22.1` = andar v
+- `0:24.3–0:26.5` SATIN SHIRT
+- `0:24.3–0:30.0` 02 CLUB
+- `0:24.3–0:30.0` NIGHT
+- `0:26.5–0:26.5` BLACK TROUSERS
+- `0:26.5–0:26.5` CHELSEA BOOTS
+- `0:28.2–0:28.2` BILKUL NAHI!
+- `0:30.0–0:30.0` HALKI SHINE
+- `0:30.0–0:30.0` kaafi hai
+- `0:34.4–0:37.0` 03 ROOFTOP
+- `0:34.4–0:37.0` PARTY
+- `0:34.4–0:37.0` CREAM TURTLENECK
+- `0:34.4–0:37.0` CHARCOAL OVERCOAT
+- `0:35.7–0:37.0` BLACK JEANS
+- `0:37.0–0:37.0` CHELSEA BOOTS
+- `0:38.5–0:38.5` BINA JACKET ROOFTOP PE...
+- `0:40.0–0:40.0` 64
+- `0:41.6–0:48.0` 04 FAMILY DINNER
+- `0:41.6–0:48.0` / OFFICE PARTY
+- `0:43.1–0:44.7` 04
+- `0:43.1–0:44.7` NAVY BLAZER
+- `0:43.1–0:44.7` WHITE T-SHIRT
+- `0:44.7–0:44.7` GREY TROUSERS
+- `0:46.2–0:46.2` NA ZYADA FORMAL
+- `0:46.2–0:48.0` FORMAL
+- `0:46.2–0:48.0` CASUAL
+- `0:48.0–0:48.0` EKDUM PERFECT
+- `0:52.2–0:54.8` VELVET BLAZER
+- `0:52.2–0:54.8` BLACK TURTLENECK
+- `0:52.2–0:57.7` 05 SHOW
+- `0:52.2–0:57.7` STOPPER
+- `0:54.8–0:54.8` BLACK TROUSERS
+- `0:54.8–0:54.8` BLACK LOAFERS
+- `0:56.2–0:57.7` BLAZER BOLEGA
+- `0:57.7–0:57.7` baaki sab chu
+- `0:59.2–1:00.8` AAKHRI TIP
+- `0:59.2–1:00.8` DEC
+- `0:59.2–1:00.8` 31
+- `0:59.2–1:00.8` 31 KONAHI
+- `1:00.8–1:00.8` TODAY
+- `1:00.8–1:00.8` AA
+- `1:00.8–1:00.8` AAJ HI TRY KA
+- `1:02.5–1:04.8` COMMENT KARO
+- `1:04.8–1:04.8` KAUNSA LOOK PEHNOGE?
+- `1:06.5–1:06.5` HAR SAAL...
+- `1:06.5–1:08.3` US DOST KO BHEJO
+- `1:08.3–1:08.3` CHECK HAR SAA
+- `1:08.3–1:08.3` WAHI

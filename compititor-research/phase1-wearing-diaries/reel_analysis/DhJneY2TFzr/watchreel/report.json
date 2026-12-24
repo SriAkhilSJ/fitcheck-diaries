@@ -1,0 +1,1217 @@
+{
+  "schema_version": "0.4",
+  "source": {
+    "input": "https://www.instagram.com/reel/DhJneY2TFzr/",
+    "kind": "url",
+    "media_path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\media.mp4"
+  },
+  "metadata": {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DhJneY2TFzr/",
+    "id": "DhJneY2TFzr",
+    "title": "Video by wearing.diaries",
+    "uploader": "< ThreadToTrend >",
+    "channel": "wearing.diaries",
+    "duration": 54.133,
+    "upload_date": "2026-12-20",
+    "view_count": null,
+    "like_count": 362,
+    "comment_count": 0,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "description": "Chehra roz dhote ho… lekin takiye ka cover? 🤔\nSach batao, kitne din ho gaye? 😬\n\nHar raat 8 ghante aapka chehra usi takiye par hota hai 😴\nZoom karke dekho to us par ye sab jama hota hai 🔍\n💦 Pasina + tel + dead skin\n💄 Boys: baal aur daadhi ka tel | Girls: bacha hua makeup\n🦠 Garmi + nami = bacteria ka ghar\n🕷️ Dust mites = allergy + chheenk\n🚫 Phir yahi sab pores band karta hai aur pimples aate hain\n\n✅ Normal skin: har 7 din mein cover badlo.\n✅ Oily skin, pimples ya baalon mein tel: har 2-3 din mein.\n💡 Hack: 1 cover ko palat ke use karo, 2 raatein chal jaayega.\n🛏️ Takiya khud 1-2 saal mein badal do.\n\npillow cover, takiye ka cover, takiya, pimples, acne, oily skin, pasina, dead skin, bacteria, dust mites, allergy, pores band, skincare, hair oil, makeup, clean skin, night routine.\n\n#skincare #pimples #acnetips #skincaretips #lookwelldiaries\n\n• pillow cover kitne din mein badle\n• pillow cover se pimples\n• takiye se pimples kyu aate hain\n• face wash ke baad bhi pimples\n• oily skin pimples ka karan"
+  },
+  "has_speech": true,
+  "transcript": {
+    "source": "whisper",
+    "language": "hi",
+    "language_probability": 0.913,
+    "languages": [
+      {
+        "code": "hi",
+        "share": 0.971
+      },
+      {
+        "code": "ur",
+        "share": 0.029
+      }
+    ],
+    "mixed_language": false,
+    "track": null,
+    "model": "base",
+    "device": "cpu",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.68,
+        "text": "چہرہ روز دھوتے ہو, پر جس تکیے پے روز 8 گھنٹے چہرہ رکھتے ہو,",
+        "class": "speech",
+        "confidence": 0.922,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 0.0, "end": 0.42, "text": "چہرہ", "probability": 0.655}, {"start": 0.42, "end": 0.78, "text": "روز", "probability": 0.819}, {"start": 0.78, "end": 1.06, "text": "دھوتے", "probability": 0.486}, {"start": 1.06, "end": 1.18, "text": "ہو,", "probability": 0.893}, {"start": 1.24, "end": 1.42, "text": "پر", "probability": 0.905}, {"start": 1.42, "end": 1.58, "text": "جس", "probability": 0.874}, {"start": 1.58, "end": 1.9, "text": "تکیے", "probability": 0.709}, {"start": 1.9, "end": 2.02, "text": "پے", "probability": 0.778}, {"start": 2.02, "end": 2.38, "text": "روز", "probability": 0.92}, {"start": 2.38, "end": 2.64, "text": "8", "probability": 0.75}, {"start": 2.64, "end": 3.0, "text": "گھنٹے", "probability": 0.643}, {"start": 3.0, "end": 3.3, "text": "چہرہ", "probability": 0.967}, {"start": 3.3, "end": 3.54, "text": "رکھتے", "probability": 0.884}, {"start": 3.54, "end": 3.68, "text": "ہو,", "probability": 0.986}]
+      },
+      {
+        "start": 3.82,
+        "end": 5.48,
+        "text": "اس کا کور آخری بار کبھ بڑھا تھا,",
+        "class": "speech",
+        "confidence": 0.922,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 3.82, "end": 3.96, "text": "اس", "probability": 0.617}, {"start": 3.96, "end": 4.08, "text": "کا", "probability": 0.989}, {"start": 4.08, "end": 4.28, "text": "کور", "probability": 0.307}, {"start": 4.28, "end": 4.8, "text": "آخری", "probability": 0.906}, {"start": 4.8, "end": 4.92, "text": "بار", "probability": 0.551}, {"start": 4.92, "end": 5.12, "text": "کبھ", "probability": 0.491}, {"start": 5.12, "end": 5.36, "text": "بڑھا", "probability": 0.536}, {"start": 5.36, "end": 5.48, "text": "تھا,", "probability": 0.987}]
+      },
+      {
+        "start": 5.58,
+        "end": 7.12,
+        "text": "سچ بطانا, کتھنے دن ہو گئے,",
+        "class": "speech",
+        "confidence": 0.922,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 5.58, "end": 5.86, "text": "سچ", "probability": 0.537}, {"start": 5.86, "end": 6.26, "text": "بطانا,", "probability": 0.502}, {"start": 6.44, "end": 6.72, "text": "کتھنے", "probability": 0.493}, {"start": 6.72, "end": 6.88, "text": "دن", "probability": 0.588}, {"start": 6.88, "end": 6.98, "text": "ہو", "probability": 0.749}, {"start": 6.98, "end": 7.12, "text": "گئے,", "probability": 0.717}]
+      },
+      {
+        "start": 7.26,
+        "end": 8.54,
+        "text": "اب زرہ زوم کر کے دیکھو,",
+        "class": "speech",
+        "confidence": 0.922,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 7.26, "end": 7.42, "text": "اب", "probability": 0.771}, {"start": 7.42, "end": 7.66, "text": "زرہ", "probability": 0.332}, {"start": 7.66, "end": 8.08, "text": "زوم", "probability": 0.457}, {"start": 8.08, "end": 8.2, "text": "کر", "probability": 0.965}, {"start": 8.2, "end": 8.32, "text": "کے", "probability": 0.424}, {"start": 8.32, "end": 8.54, "text": "دیکھو,", "probability": 0.781}]
+      },
+      {
+        "start": 8.64,
+        "end": 10.52,
+        "text": "رادھ بھر میں تکیے پے کیا جما ہوتا ہے,",
+        "class": "speech",
+        "confidence": 0.922,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 8.64, "end": 8.92, "text": "رادھ", "probability": 0.437}, {"start": 8.92, "end": 9.14, "text": "بھر", "probability": 0.741}, {"start": 9.14, "end": 9.24, "text": "میں", "probability": 0.992}, {"start": 9.24, "end": 9.62, "text": "تکیے", "probability": 0.98}, {"start": 9.62, "end": 9.72, "text": "پے", "probability": 0.924}, {"start": 9.72, "end": 10.0, "text": "کیا", "probability": 0.894}, {"start": 10.0, "end": 10.18, "text": "جما", "probability": 0.772}, {"start": 10.18, "end": 10.42, "text": "ہوتا", "probability": 0.918}, {"start": 10.42, "end": 10.52, "text": "ہے,", "probability": 0.978}]
+      },
+      {
+        "start": 10.6,
+        "end": 13.68,
+        "text": "پسینہ, چہرے کا ٹیل اور ہر رادھ جھڑھنے والی دیٹس کے,",
+        "class": "speech",
+        "confidence": 0.922,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 10.6, "end": 10.96, "text": "پسینہ,", "probability": 0.792}, {"start": 11.2, "end": 11.4, "text": "چہرے", "probability": 0.935}, {"start": 11.4, "end": 11.54, "text": "کا", "probability": 0.974}, {"start": 11.54, "end": 11.88, "text": "ٹیل", "probability": 0.722}, {"start": 11.88, "end": 12.12, "text": "اور", "probability": 0.876}, {"start": 12.12, "end": 12.42, "text": "ہر", "probability": 0.952}, {"start": 12.42, "end": 12.58, "text": "رادھ", "probability": 0.686}, {"start": 12.58, "end": 13.0, "text": "جھڑھنے", "probability": 0.675}, {"start": 13.0, "end": 13.24, "text": "والی", "probability": 0.797}, {"start": 13.24, "end": 13.56, "text": "دیٹس", "probability": 0.534}, {"start": 13.56, "end": 13.68, "text": "کے,", "probability": 0.772}]
+      },
+      {
+        "start": 14.0,
+        "end": 15.54,
+        "text": "اور ہاں, رادھ کی لارھ بھی,",
+        "class": "speech",
+        "confidence": 0.922,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 14.0, "end": 14.2, "text": "اور", "probability": 0.866}, {"start": 14.2, "end": 14.52, "text": "ہاں,", "probability": 0.649}, {"start": 14.54, "end": 14.84, "text": "رادھ", "probability": 0.967}, {"start": 14.84, "end": 15.0, "text": "کی", "probability": 0.942}, {"start": 15.0, "end": 15.32, "text": "لارھ", "probability": 0.545}, {"start": 15.32, "end": 15.54, "text": "بھی,", "probability": 0.904}]
+      },
+      {
+        "start": 15.72,
+        "end": 17.9,
+        "text": "اوپر سے لڑکوں کے بالوں اور داری کا ٹیل",
+        "class": "speech",
+        "confidence": 0.922,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 15.72, "end": 16.0, "text": "اوپر", "probability": 0.707}, {"start": 16.0, "end": 16.14, "text": "سے", "probability": 0.854}, {"start": 16.14, "end": 16.54, "text": "لڑکوں", "probability": 0.792}, {"start": 16.54, "end": 16.66, "text": "کے", "probability": 0.971}, {"start": 16.66, "end": 17.04, "text": "بالوں", "probability": 0.748}, {"start": 17.04, "end": 17.18, "text": "اور", "probability": 0.968}, {"start": 17.18, "end": 17.46, "text": "داری", "probability": 0.53}, {"start": 17.46, "end": 17.58, "text": "کا", "probability": 0.995}, {"start": 17.58, "end": 17.9, "text": "ٹیل", "probability": 0.99}]
+      },
+      {
+        "start": 17.9,
+        "end": 19.48,
+        "text": "اور لڑکیوں کا بچہ ہوا میکہ",
+        "class": "speech",
+        "confidence": 0.922,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 17.9, "end": 18.12, "text": "اور", "probability": 0.77}, {"start": 18.12, "end": 18.52, "text": "لڑکیوں", "probability": 0.745}, {"start": 18.52, "end": 18.66, "text": "کا", "probability": 0.976}, {"start": 18.66, "end": 19.0, "text": "بچہ", "probability": 0.804}, {"start": 19.0, "end": 19.16, "text": "ہوا", "probability": 0.77}, {"start": 19.16, "end": 19.48, "text": "میکہ", "probability": 0.589}]
+      },
+      {
+        "start": 19.48,
+        "end": 21.1,
+        "text": "گنام اور نمیوالی اس جگھا پے",
+        "class": "speech",
+        "confidence": 0.922,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 19.48, "end": 19.92, "text": "گنام", "probability": 0.48}, {"start": 19.92, "end": 20.04, "text": "اور", "probability": 0.504}, {"start": 20.04, "end": 20.5, "text": "نمیوالی", "probability": 0.81}, {"start": 20.5, "end": 20.62, "text": "اس", "probability": 0.083}, {"start": 20.62, "end": 20.86, "text": "جگھا", "probability": 0.731}, {"start": 20.86, "end": 21.1, "text": "پے", "probability": 0.643}]
+      },
+      {
+        "start": 21.1,
+        "end": 22.74,
+        "text": "بیکٹیریہ آرام سے بڑھتے ہیں",
+        "class": "speech",
+        "confidence": 0.922,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 21.1, "end": 21.8, "text": "بیکٹیریہ", "probability": 0.669}, {"start": 21.8, "end": 22.2, "text": "آرام", "probability": 0.728}, {"start": 22.2, "end": 22.38, "text": "سے", "probability": 0.986}, {"start": 22.38, "end": 22.68, "text": "بڑھتے", "probability": 0.899}, {"start": 22.68, "end": 22.74, "text": "ہیں", "probability": 0.976}]
+      },
+      {
+        "start": 22.74,
+        "end": 24.36,
+        "text": "اور اس دیٹسکیم کو کھانے آتے ہیں",
+        "class": "music",
+        "confidence": 0.401,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 22.74, "end": 22.88, "text": "اور", "probability": 0.918}, {"start": 22.88, "end": 23.04, "text": "اس", "probability": 0.354}, {"start": 23.04, "end": 23.48, "text": "دیٹسکیم", "probability": 0.54}, {"start": 23.48, "end": 23.6, "text": "کو", "probability": 0.949}, {"start": 23.6, "end": 23.92, "text": "کھانے", "probability": 0.808}, {"start": 23.92, "end": 24.18, "text": "آتے", "probability": 0.682}, {"start": 24.18, "end": 24.36, "text": "ہیں", "probability": 0.993}]
+      },
+      {
+        "start": 24.36,
+        "end": 25.14,
+        "text": "تست مائیٹس",
+        "class": "music",
+        "confidence": 0.619,
+        "suspect": true,
+        "suspect_reasons": [
+          "non_speech_audio"
+        ],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 24.36, "end": 24.7, "text": "تست", "probability": 0.326}, {"start": 24.7, "end": 25.14, "text": "مائیٹس", "probability": 0.579}]
+      },
+      {
+        "start": 25.14,
+        "end": 27.2,
+        "text": "جو آلوجی اور چین کی وجہ بن سکتے ہیں",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 25.14, "end": 25.32, "text": "جو", "probability": 0.663}, {"start": 25.32, "end": 25.76, "text": "آلوجی", "probability": 0.594}, {"start": 25.76, "end": 25.96, "text": "اور", "probability": 0.984}, {"start": 25.96, "end": 26.22, "text": "چین", "probability": 0.611}, {"start": 26.22, "end": 26.36, "text": "کی", "probability": 0.91}, {"start": 26.36, "end": 26.66, "text": "وجہ", "probability": 0.847}, {"start": 26.66, "end": 26.78, "text": "بن", "probability": 0.518}, {"start": 26.78, "end": 27.14, "text": "سکتے", "probability": 0.862}, {"start": 27.14, "end": 27.2, "text": "ہیں", "probability": 0.958}]
+      },
+      {
+        "start": 27.2,
+        "end": 28.02,
+        "text": "اور پھر بہی سب",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 27.2, "end": 27.38, "text": "اور", "probability": 0.976}, {"start": 27.38, "end": 27.66, "text": "پھر", "probability": 0.934}, {"start": 27.66, "end": 27.82, "text": "بہی", "probability": 0.663}, {"start": 27.82, "end": 28.02, "text": "سب", "probability": 0.37}]
+      },
+      {
+        "start": 28.02,
+        "end": 28.8,
+        "text": "روز رات",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 28.02, "end": 28.5, "text": "روز", "probability": 0.684}, {"start": 28.5, "end": 28.8, "text": "رات", "probability": 0.833}]
+      },
+      {
+        "start": 28.8,
+        "end": 30.0,
+        "text": "واپس آپ کے چہرے پے",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 28.8, "end": 29.32, "text": "واپس", "probability": 0.628}, {"start": 29.32, "end": 29.5, "text": "آپ", "probability": 0.898}, {"start": 29.5, "end": 29.6, "text": "کے", "probability": 0.894}, {"start": 29.6, "end": 29.84, "text": "چہرے", "probability": 0.833}, {"start": 29.84, "end": 30.0, "text": "پے", "probability": 0.766}]
+      },
+      {
+        "start": 30.0,
+        "end": 31.88,
+        "text": "ٹیل اور دیٹسکین پوز میں پھسکتے ہیں",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 30.0, "end": 30.3, "text": "ٹیل", "probability": 0.687}, {"start": 30.3, "end": 30.38, "text": "اور", "probability": 0.968}, {"start": 30.38, "end": 30.8, "text": "دیٹسکین", "probability": 0.898}, {"start": 30.8, "end": 31.16, "text": "پوز", "probability": 0.754}, {"start": 31.16, "end": 31.28, "text": "میں", "probability": 0.996}, {"start": 31.28, "end": 31.7, "text": "پھسکتے", "probability": 0.771}, {"start": 31.7, "end": 31.88, "text": "ہیں", "probability": 0.997}]
+      },
+      {
+        "start": 31.88,
+        "end": 33.12,
+        "text": "اور پیمپلز بڑ سکتے ہیں",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 31.88, "end": 32.02, "text": "اور", "probability": 0.994}, {"start": 32.02, "end": 32.54, "text": "پیمپلز", "probability": 0.696}, {"start": 32.54, "end": 32.72, "text": "بڑ", "probability": 0.935}, {"start": 32.72, "end": 33.04, "text": "سکتے", "probability": 0.823}, {"start": 33.04, "end": 33.12, "text": "ہیں", "probability": 0.971}]
+      },
+      {
+        "start": 33.12,
+        "end": 33.9,
+        "text": "تو روز سیمپل ہے",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 33.12, "end": 33.22, "text": "تو", "probability": 0.981}, {"start": 33.22, "end": 33.46, "text": "روز", "probability": 0.466}, {"start": 33.46, "end": 33.78, "text": "سیمپل", "probability": 0.804}, {"start": 33.78, "end": 33.9, "text": "ہے", "probability": 0.796}]
+      },
+      {
+        "start": 33.9,
+        "end": 34.5,
+        "text": "نومل سکین",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 33.9, "end": 34.28, "text": "نومل", "probability": 0.284}, {"start": 34.28, "end": 34.5, "text": "سکین", "probability": 0.793}]
+      },
+      {
+        "start": 34.5,
+        "end": 35.46,
+        "text": "ہفتے میں ایک بہت",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 34.5, "end": 34.94, "text": "ہفتے", "probability": 0.737}, {"start": 34.94, "end": 35.02, "text": "میں", "probability": 0.87}, {"start": 35.02, "end": 35.3, "text": "ایک", "probability": 0.921}, {"start": 35.3, "end": 35.46, "text": "بہت", "probability": 0.546}]
+      },
+      {
+        "start": 35.46,
+        "end": 44.4,
+        "text": "",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": null,
+        "speaker": null,
+        "words": null
+      },
+      {
+        "start": 44.4,
+        "end": 44.88,
+        "text": "اویلسکین",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.66,
+        "speaker": null,
+        "words": [{"start": 44.4, "end": 44.88, "text": "اویلسکین", "probability": 0.604}]
+      },
+      {
+        "start": 44.88,
+        "end": 48.06,
+        "text": "بدلدو اندر بھی یہی سب جما ہوتا ہے اب ست سچ کومنٹ کرو",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.534,
+        "speaker": null,
+        "words": [{"start": 44.88, "end": 45.32, "text": "بدلدو", "probability": 0.363}, {"start": 45.32, "end": 45.74, "text": "اندر", "probability": 0.499}, {"start": 45.74, "end": 45.9, "text": "بھی", "probability": 0.906}, {"start": 45.9, "end": 46.18, "text": "یہی", "probability": 0.859}, {"start": 46.18, "end": 46.34, "text": "سب", "probability": 0.44}, {"start": 46.34, "end": 46.5, "text": "جما", "probability": 0.753}, {"start": 46.5, "end": 46.78, "text": "ہوتا", "probability": 0.773}, {"start": 46.78, "end": 46.94, "text": "ہے", "probability": 0.903}, {"start": 46.94, "end": 47.1, "text": "اب", "probability": 0.76}, {"start": 47.1, "end": 47.42, "text": "ست", "probability": 0.566}, {"start": 47.42, "end": 47.62, "text": "سچ", "probability": 0.653}, {"start": 47.62, "end": 47.9, "text": "کومنٹ", "probability": 0.436}, {"start": 47.9, "end": 48.06, "text": "کرو", "probability": 0.672}]
+      },
+      {
+        "start": 48.06,
+        "end": 49.42,
+        "text": "آپ کتنے دن میں کور بدلتے ہیں",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.534,
+        "speaker": null,
+        "words": [{"start": 48.06, "end": 48.28, "text": "آپ", "probability": 0.603}, {"start": 48.28, "end": 48.62, "text": "کتنے", "probability": 0.555}, {"start": 48.62, "end": 48.7, "text": "دن", "probability": 0.623}, {"start": 48.7, "end": 48.82, "text": "میں", "probability": 0.976}, {"start": 48.82, "end": 48.98, "text": "کور", "probability": 0.337}, {"start": 48.98, "end": 49.38, "text": "بدلتے", "probability": 0.859}, {"start": 49.38, "end": 49.42, "text": "ہیں", "probability": 0.084}]
+      },
+      {
+        "start": 49.42,
+        "end": 51.08,
+        "text": "تین ساتھ یا یادی نہیں",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.534,
+        "speaker": null,
+        "words": [{"start": 49.42, "end": 49.72, "text": "تین", "probability": 0.561}, {"start": 49.72, "end": 50.4, "text": "ساتھ", "probability": 0.424}, {"start": 50.4, "end": 50.6, "text": "یا", "probability": 0.808}, {"start": 50.6, "end": 50.92, "text": "یادی", "probability": 0.857}, {"start": 50.92, "end": 51.08, "text": "نہیں", "probability": 0.966}]
+      },
+      {
+        "start": 51.08,
+        "end": 53.66,
+        "text": "ایسی ٹپس کے لئے لکوال دائریس کو فالو کرو",
+        "class": "speech",
+        "confidence": 0.902,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.534,
+        "speaker": null,
+        "words": [{"start": 51.08, "end": 51.78, "text": "ایسی", "probability": 0.837}, {"start": 51.78, "end": 51.96, "text": "ٹپس", "probability": 0.558}, {"start": 51.96, "end": 52.06, "text": "کے", "probability": 0.818}, {"start": 52.06, "end": 52.32, "text": "لئے", "probability": 0.818}, {"start": 52.32, "end": 52.72, "text": "لکوال", "probability": 0.529}, {"start": 52.72, "end": 53.08, "text": "دائریس", "probability": 0.63}, {"start": 53.08, "end": 53.18, "text": "کو", "probability": 0.969}, {"start": 53.18, "end": 53.44, "text": "فالو", "probability": 0.674}, {"start": 53.44, "end": 53.66, "text": "کرو", "probability": 0.881}]
+      }
+    ]
+  },
+  "audio": {
+    "has_audio": true,
+    "ratios": {
+      "speech": 0.972,
+      "music": 0.028,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 23.5,
+        "class": "speech",
+        "confidence": 0.922
+      },
+      {
+        "start": 23.5,
+        "end": 25.0,
+        "class": "music",
+        "confidence": 0.755
+      },
+      {
+        "start": 25.0,
+        "end": 54.12,
+        "class": "speech",
+        "confidence": 0.902
+      }
+    ]
+  },
+  "frames": {
+    "dir": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames",
+    "items": [
+      {
+        "t": 0.1,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_001_00000.100s.jpg",
+        "reason": "start",
+        "scene_score": null
+      },
+      {
+        "t": 1.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_002_00001.000s.jpg",
+        "reason": "opening_end",
+        "scene_score": null
+      },
+      {
+        "t": 1.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_003_00001.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.785
+      },
+      {
+        "t": 2.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_004_00002.500s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 3.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_005_00003.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4889
+      },
+      {
+        "t": 5.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_006_00005.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2752
+      },
+      {
+        "t": 7.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_007_00007.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4535
+      },
+      {
+        "t": 8.312,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_008_00008.312s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 9.375,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_009_00009.375s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 10.438,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_010_00010.438s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 11.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_011_00011.500s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 12.562,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_012_00012.562s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 13.625,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_013_00013.625s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 14.688,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_014_00014.688s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 15.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_015_00015.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3564
+      },
+      {
+        "t": 17.625,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_016_00017.625s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 18.562,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_017_00018.562s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 19.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_018_00019.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2674
+      },
+      {
+        "t": 21.125,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_019_00021.125s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 22.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_020_00022.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2471
+      },
+      {
+        "t": 23.875,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_021_00023.875s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 25.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_022_00025.000s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 26.125,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_023_00026.125s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 27.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_024_00027.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2782
+      },
+      {
+        "t": 28.688,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_025_00028.688s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 30.125,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_026_00030.125s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 31.562,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_027_00031.562s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 33.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_028_00033.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4223
+      },
+      {
+        "t": 34.438,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_029_00034.438s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 35.875,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_030_00035.875s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 37.312,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_031_00037.312s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 38.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_032_00038.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2065
+      },
+      {
+        "t": 40.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_033_00040.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.332
+      },
+      {
+        "t": 41.875,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_034_00041.875s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 43.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_035_00043.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2858
+      },
+      {
+        "t": 45.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_036_00045.250s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 47.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_037_00047.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4341
+      },
+      {
+        "t": 48.784,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_038_00048.784s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 50.567,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_039_00050.567s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 52.35,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_040_00052.350s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      }
+    ]
+  },
+  "ocr": {
+    "engine": "rapidocr/PP-OCRv5 eslav (Latin+Cyrillic)",
+    "device": "cpu",
+    "items": [
+      {
+        "start": 0.1,
+        "end": 1.25,
+        "text": "chehra roz",
+        "confidence": 0.993,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.2,
+          0.4,
+          0.81,
+          0.48
+        ]
+      },
+      {
+        "start": 1.0,
+        "end": 1.25,
+        "text": "dhote ho...",
+        "confidence": 0.954,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.12,
+          0.47,
+          0.71,
+          0.55
+        ]
+      },
+      {
+        "start": 2.5,
+        "end": 3.75,
+        "text": "8 GHANTE",
+        "confidence": 0.986,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.34,
+          0.48,
+          0.6,
+          0.51
+        ]
+      },
+      {
+        "start": 5.5,
+        "end": 5.5,
+        "text": "COVER KAB BADLA THA?",
+        "confidence": 0.976,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.18,
+          0.74,
+          0.77,
+          0.77
+        ]
+      },
+      {
+        "start": 7.25,
+        "end": 7.25,
+        "text": "SACHBATAO...",
+        "confidence": 0.966,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.31,
+          0.1,
+          0.69,
+          0.14
+        ]
+      },
+      {
+        "start": 7.25,
+        "end": 7.25,
+        "text": "KITNE DIN HO GAYE?",
+        "confidence": 0.984,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.16,
+          0.82,
+          0.23
+        ]
+      },
+      {
+        "start": 8.31,
+        "end": 14.69,
+        "text": "ZOOM KARKE DEKHO",
+        "confidence": 0.995,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.01,
+          0.09,
+          0.85,
+          0.16
+        ]
+      },
+      {
+        "start": 11.5,
+        "end": 15.75,
+        "text": "PASINA",
+        "confidence": 0.996,
+        "frames": 5,
+        "parts": 1,
+        "box": [
+          0.2,
+          0.68,
+          0.38,
+          0.71
+        ]
+      },
+      {
+        "start": 12.56,
+        "end": 15.75,
+        "text": "TEL",
+        "confidence": 0.998,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.64,
+          0.68,
+          0.72,
+          0.7
+        ]
+      },
+      {
+        "start": 13.62,
+        "end": 15.75,
+        "text": "DEAD SKIN",
+        "confidence": 0.971,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.14,
+          0.75,
+          0.38,
+          0.77
+        ]
+      },
+      {
+        "start": 15.75,
+        "end": 15.75,
+        "text": "yy",
+        "confidence": 0.808,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.71,
+          0.71,
+          0.82,
+          0.74
+        ]
+      },
+      {
+        "start": 15.75,
+        "end": 15.75,
+        "text": "LAAR",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.61,
+          0.75,
+          0.73,
+          0.77
+        ]
+      },
+      {
+        "start": 17.62,
+        "end": 19.5,
+        "text": "BOYS: BAAL + DAADHI KA TEL",
+        "confidence": 0.971,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.21,
+          0.44,
+          0.76,
+          0.46
+        ]
+      },
+      {
+        "start": 18.56,
+        "end": 19.5,
+        "text": "GIRLS: BACHA HUA MAKEUP",
+        "confidence": 0.99,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.23,
+          0.54,
+          0.75,
+          0.56
+        ]
+      },
+      {
+        "start": 21.12,
+        "end": 21.12,
+        "text": "GARAM + NAMI",
+        "confidence": 0.967,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.31,
+          0.11,
+          0.64,
+          0.14
+        ]
+      },
+      {
+        "start": 22.75,
+        "end": 22.75,
+        "text": "BACTERIA GARAM + NAMI",
+        "confidence": 0.965,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.11,
+          0.12,
+          0.7,
+          0.27
+        ]
+      },
+      {
+        "start": 25.0,
+        "end": 26.12,
+        "text": "DUST MITES",
+        "confidence": 0.995,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.1,
+          0.1,
+          0.74,
+          0.2
+        ]
+      },
+      {
+        "start": 26.12,
+        "end": 26.12,
+        "text": "ALLERGY + CHHEENK",
+        "confidence": 0.973,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.26,
+          0.8,
+          0.7,
+          0.82
+        ]
+      },
+      {
+        "start": 31.56,
+        "end": 33.0,
+        "text": "PORES BAND",
+        "confidence": 0.991,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.33,
+          0.12,
+          0.62,
+          0.15
+        ]
+      },
+      {
+        "start": 33.0,
+        "end": 33.0,
+        "text": "IMPLES",
+        "confidence": 0.914,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.14,
+          0.73,
+          0.68,
+          0.86
+        ]
+      },
+      {
+        "start": 34.44,
+        "end": 38.75,
+        "text": "HAR 7 DIN NORMAL SKIN",
+        "confidence": 0.973,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.23,
+          0.08,
+          0.65,
+          0.17
+        ]
+      },
+      {
+        "start": 34.44,
+        "end": 38.75,
+        "text": "July",
+        "confidence": 0.998,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.67,
+          0.11,
+          0.74,
+          0.14
+        ]
+      },
+      {
+        "start": 35.88,
+        "end": 38.75,
+        "text": "OILY SKIN • PIMPLES • BAALON MEIN TEL",
+        "confidence": 0.949,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.14,
+          0.25,
+          0.86,
+          0.29
+        ]
+      },
+      {
+        "start": 40.25,
+        "end": 43.5,
+        "text": "HACK",
+        "confidence": 0.997,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.41,
+          0.06,
+          0.56,
+          0.09
+        ]
+      },
+      {
+        "start": 41.88,
+        "end": 43.5,
+        "text": "1COVER = 2 RAATEIN",
+        "confidence": 0.985,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.25,
+          0.76,
+          0.74,
+          0.79
+        ]
+      },
+      {
+        "start": 43.5,
+        "end": 43.5,
+        "text": "BEECH MEIN PALAT DO",
+        "confidence": 0.954,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.21,
+          0.82,
+          0.78,
+          0.85
+        ]
+      },
+      {
+        "start": 45.25,
+        "end": 47.0,
+        "text": "TAKIYA: 1-2 SAAL MEIN BADLO",
+        "confidence": 0.994,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.08,
+          0.06,
+          0.92,
+          0.11
+        ]
+      },
+      {
+        "start": 45.25,
+        "end": 47.0,
+        "text": "PURANA",
+        "confidence": 0.999,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.12,
+          0.64,
+          0.31,
+          0.66
+        ]
+      },
+      {
+        "start": 45.25,
+        "end": 47.0,
+        "text": "NAYA",
+        "confidence": 0.997,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.65,
+          0.64,
+          0.8,
+          0.66
+        ]
+      },
+      {
+        "start": 48.78,
+        "end": 50.57,
+        "text": "COMMENT KARO",
+        "confidence": 0.971,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.28,
+          0.79,
+          0.68,
+          0.82
+        ]
+      },
+      {
+        "start": 48.78,
+        "end": 52.35,
+        "text": "KITNE DIN MEIN BADALTE HO?",
+        "confidence": 0.991,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.15,
+          0.11,
+          0.8,
+          0.13
+        ]
+      },
+      {
+        "start": 52.35,
+        "end": 52.35,
+        "text": "FOLLOW LookWell Diaries",
+        "confidence": 0.981,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.17,
+          0.8,
+          0.77,
+          0.83
+        ]
+      }
+    ]
+  },
+  "reel": {
+    "duration": 54.133,
+    "hook": {
+      "first_frame": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DhJneY2TFzr\\watchreel\\frames\\frame_001_00000.100s.jpg",
+      "first_frame_text": [
+        "chehra roz"
+      ],
+      "speech_starts": 0.0,
+      "first_cut": 1.25
+    },
+    "cuts": [
+      1.25,
+      3.75,
+      5.5,
+      7.25,
+      15.75,
+      19.5,
+      22.75,
+      27.25,
+      30.0,
+      33.0,
+      38.75,
+      40.25,
+      43.5,
+      47.0
+    ],
+    "cuts_per_10s": 2.59,
+    "speech_words": 163,
+    "words_per_minute": 182.3,
+    "on_screen_text_share": 0.9,
+    "caption_fragments": 0,
+    "word_captions": false,
+    "loop_similarity": 0.081,
+    "loops": false,
+    "pauses": {
+      "count": 1,
+      "total": 1.24,
+      "longest": {
+        "start": 23.78,
+        "end": 25.02
+      },
+      "by_length": {
+        "0.3-0.7": 0,
+        "0.7-1.5": 1,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "loudness": {
+      "integrated_lufs": -14.1,
+      "range_lu": 2.5,
+      "true_peak_dbfs": -0.9
+    },
+    "mentions": [
+      {
+        "kind": "hashtag",
+        "value": "#skincare",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#pimples",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#acnetips",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#skincaretips",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#lookwelldiaries",
+        "source": "description",
+        "t": null
+      }
+    ]
+  },
+  "speakers": null,
+  "timings": {
+    "fetch": 3.48,
+    "audio": 0.48,
+    "speech": 33.61,
+    "frames": 8.76,
+    "ocr": 32.81,
+    "reel": 0.66,
+    "total": 79.89
+  },
+  "warnings": [
+    "speech not transcribed at 35.5–44.4 s (9 s in all): the audio there sounds like speech, but the recognizer returned no text for it; the transcript is incomplete"
+  ],
+  "tool": {
+    "name": "watchreel",
+    "version": "0.8.1"
+  },
+  "generated_at": "2026-12-24T09:29:01+00:00"
+}

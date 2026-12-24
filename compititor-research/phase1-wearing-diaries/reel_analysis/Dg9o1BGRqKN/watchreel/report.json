@@ -1,0 +1,2930 @@
+{
+  "schema_version": "0.4",
+  "source": {
+    "input": "https://www.instagram.com/reel/Dg9o1BGRqKN/",
+    "kind": "url",
+    "media_path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\media.mp4"
+  },
+  "metadata": {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/Dg9o1BGRqKN/",
+    "id": "Dg9o1BGRqKN",
+    "title": "Video by wearing.diaries",
+    "uploader": "< ThreadToTrend >",
+    "channel": "wearing.diaries",
+    "duration": 69.846,
+    "upload_date": "2026-12-15",
+    "view_count": null,
+    "like_count": 1469,
+    "comment_count": 59,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "description": "The right beard can completely transform your look! 🔥 Find the perfect beard style for your face shape.\n\n* Light Stubble – Oval, Square & Diamond\n\n* Short Boxed Beard – Round, Oval & Heart\n\n* Corporate Beard – Square, Oval & Heart\n\n* Italian Beard – Oval, Heart & Diamond\n\n* Goatee – Round & Square\n\n* Van Dyke – Round, Oval & Square\n\n* Balbo Beard – Round, Oval & Square\n\n💬 Comment your face shape to find your best beard style!\n\nBeard styles for men, best beard for face shape, beard styles for round face, beard styles for oval face, beard styles for square face, light stubble, short boxed beard, corporate beard, Italian beard, goatee, Van Dyke beard, Balbo beard, men's grooming, beard styling tips, men's appearance, face shape guide.\n\nBest Beard Styles According to Face Shape | Beard Styling Guide for Men | Which Beard Suits Your Face Shape | Men's Grooming Tips.\n\n#menbeard#beardtypes#manfashion #StyleTips #outfitideas"
+  },
+  "has_speech": true,
+  "transcript": {
+    "source": "whisper",
+    "language": "hi",
+    "language_probability": 0.884,
+    "languages": [
+      {
+        "code": "hi",
+        "share": 0.967
+      },
+      {
+        "code": "ur",
+        "share": 0.02
+      },
+      {
+        "code": "de",
+        "share": 0.013
+      }
+    ],
+    "mixed_language": false,
+    "track": null,
+    "model": "base",
+    "device": "cpu",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.04,
+        "text": "گلت بیرڈ آپ کا پورا لکھہ رہا کر سکتے ہیں",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 0.0, "end": 0.5, "text": "گلت", "probability": 0.316}, {"start": 0.5, "end": 0.86, "text": "بیرڈ", "probability": 0.482}, {"start": 0.86, "end": 1.0, "text": "آپ", "probability": 0.91}, {"start": 1.0, "end": 1.22, "text": "کا", "probability": 0.889}, {"start": 1.22, "end": 1.72, "text": "پورا", "probability": 0.794}, {"start": 1.72, "end": 2.22, "text": "لکھہ", "probability": 0.458}, {"start": 2.22, "end": 2.34, "text": "رہا", "probability": 0.611}, {"start": 2.34, "end": 2.52, "text": "کر", "probability": 0.745}, {"start": 2.52, "end": 2.86, "text": "سکتے", "probability": 0.764}, {"start": 2.86, "end": 3.04, "text": "ہیں", "probability": 0.884}]
+      },
+      {
+        "start": 3.04,
+        "end": 5.76,
+        "text": "دیکھو کون سی بیرڈ آپ کے فیس پر سوڑ کرے گی",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 3.04, "end": 3.58, "text": "دیکھو", "probability": 0.7}, {"start": 3.58, "end": 3.88, "text": "کون", "probability": 0.708}, {"start": 3.88, "end": 4.08, "text": "سی", "probability": 0.567}, {"start": 4.08, "end": 4.36, "text": "بیرڈ", "probability": 0.894}, {"start": 4.36, "end": 4.5, "text": "آپ", "probability": 0.992}, {"start": 4.5, "end": 4.64, "text": "کے", "probability": 0.896}, {"start": 4.64, "end": 4.92, "text": "فیس", "probability": 0.788}, {"start": 4.92, "end": 5.1, "text": "پر", "probability": 0.703}, {"start": 5.1, "end": 5.4, "text": "سوڑ", "probability": 0.646}, {"start": 5.4, "end": 5.62, "text": "کرے", "probability": 0.777}, {"start": 5.62, "end": 5.76, "text": "گی", "probability": 0.876}]
+      },
+      {
+        "start": 5.76,
+        "end": 8.04,
+        "text": "اس بیرڈ کو لائٹسٹبل کہتے ہیں",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 5.76, "end": 6.18, "text": "اس", "probability": 0.373}, {"start": 6.18, "end": 6.52, "text": "بیرڈ", "probability": 0.934}, {"start": 6.52, "end": 6.66, "text": "کو", "probability": 0.99}, {"start": 6.66, "end": 7.36, "text": "لائٹسٹبل", "probability": 0.47}, {"start": 7.36, "end": 7.76, "text": "کہتے", "probability": 0.812}, {"start": 7.76, "end": 8.04, "text": "ہیں", "probability": 0.998}]
+      },
+      {
+        "start": 8.04,
+        "end": 11.3,
+        "text": "یہ اول, سکوہر اور دیمانٹ فیس پر بڑھیا لکتے ہیں",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 8.04, "end": 8.24, "text": "یہ", "probability": 0.967}, {"start": 8.24, "end": 8.56, "text": "اول,", "probability": 0.391}, {"start": 9.0, "end": 9.34, "text": "سکوہر", "probability": 0.576}, {"start": 9.34, "end": 9.56, "text": "اور", "probability": 0.965}, {"start": 9.56, "end": 10.1, "text": "دیمانٹ", "probability": 0.475}, {"start": 10.1, "end": 10.24, "text": "فیس", "probability": 0.899}, {"start": 10.24, "end": 10.44, "text": "پر", "probability": 0.983}, {"start": 10.44, "end": 10.8, "text": "بڑھیا", "probability": 0.491}, {"start": 10.8, "end": 11.1, "text": "لکتے", "probability": 0.506}, {"start": 11.1, "end": 11.3, "text": "ہیں", "probability": 0.886}]
+      },
+      {
+        "start": 11.3,
+        "end": 13.08,
+        "text": "رہانٹ فیس پہلے اسے اووائٹ کریں",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 11.3, "end": 11.82, "text": "رہانٹ", "probability": 0.267}, {"start": 11.82, "end": 12.06, "text": "فیس", "probability": 0.984}, {"start": 12.06, "end": 12.3, "text": "پہلے", "probability": 0.617}, {"start": 12.3, "end": 12.52, "text": "اسے", "probability": 0.85}, {"start": 12.52, "end": 12.84, "text": "اووائٹ", "probability": 0.461}, {"start": 12.84, "end": 13.08, "text": "کریں", "probability": 0.96}]
+      },
+      {
+        "start": 13.08,
+        "end": 15.3,
+        "text": "کیوں کہ اسے فیس اور گول لکتا ہے",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 13.08, "end": 13.4, "text": "کیوں", "probability": 0.421}, {"start": 13.4, "end": 13.48, "text": "کہ", "probability": 0.388}, {"start": 13.48, "end": 13.76, "text": "اسے", "probability": 0.829}, {"start": 13.76, "end": 14.14, "text": "فیس", "probability": 0.962}, {"start": 14.14, "end": 14.46, "text": "اور", "probability": 0.821}, {"start": 14.46, "end": 14.76, "text": "گول", "probability": 0.669}, {"start": 14.76, "end": 15.08, "text": "لکتا", "probability": 0.823}, {"start": 15.08, "end": 15.3, "text": "ہے", "probability": 0.923}]
+      },
+      {
+        "start": 15.3,
+        "end": 17.42,
+        "text": "اسے شوٹ باکسٹ بیرڈ کہتے ہیں",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 15.3, "end": 15.8, "text": "اسے", "probability": 0.961}, {"start": 15.8, "end": 16.2, "text": "شوٹ", "probability": 0.528}, {"start": 16.2, "end": 16.6, "text": "باکسٹ", "probability": 0.648}, {"start": 16.6, "end": 16.82, "text": "بیرڈ", "probability": 0.932}, {"start": 16.82, "end": 17.18, "text": "کہتے", "probability": 0.91}, {"start": 17.18, "end": 17.42, "text": "ہیں", "probability": 0.996}]
+      },
+      {
+        "start": 17.42,
+        "end": 20.38,
+        "text": "یہ رہانٹ, اول اور ہات فیس پر پورفیکٹ ہے",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 17.42, "end": 17.62, "text": "یہ", "probability": 0.978}, {"start": 17.62, "end": 18.12, "text": "رہانٹ,", "probability": 0.9}, {"start": 18.32, "end": 18.54, "text": "اول", "probability": 0.778}, {"start": 18.54, "end": 18.88, "text": "اور", "probability": 0.717}, {"start": 18.88, "end": 19.2, "text": "ہات", "probability": 0.678}, {"start": 19.2, "end": 19.48, "text": "فیس", "probability": 0.837}, {"start": 19.48, "end": 19.68, "text": "پر", "probability": 0.984}, {"start": 19.68, "end": 20.28, "text": "پورفیکٹ", "probability": 0.662}, {"start": 20.28, "end": 20.38, "text": "ہے", "probability": 0.984}]
+      },
+      {
+        "start": 20.38,
+        "end": 22.22,
+        "text": "سکوہر فیس پہلے اسے نہ رکھیں",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.649,
+        "speaker": null,
+        "words": [{"start": 20.38, "end": 21.04, "text": "سکوہر", "probability": 0.801}, {"start": 21.04, "end": 21.28, "text": "فیس", "probability": 0.986}, {"start": 21.28, "end": 21.5, "text": "پہلے", "probability": 0.966}, {"start": 21.5, "end": 21.74, "text": "اسے", "probability": 0.968}, {"start": 21.74, "end": 21.9, "text": "نہ", "probability": 0.824}, {"start": 21.9, "end": 22.22, "text": "رکھیں", "probability": 0.912}]
+      },
+      {
+        "start": 22.22,
+        "end": 24.34,
+        "text": "کیونکہ اس سے face or boxی دکتا ہے",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.532,
+        "speaker": null,
+        "words": [{"start": 22.22, "end": 22.52, "text": "کیونکہ", "probability": 0.344}, {"start": 22.52, "end": 22.72, "text": "اس", "probability": 0.482}, {"start": 22.72, "end": 22.8, "text": "سے", "probability": 0.804}, {"start": 22.8, "end": 23.06, "text": "face", "probability": 0.421}, {"start": 23.06, "end": 23.44, "text": "or", "probability": 0.197}, {"start": 23.44, "end": 23.88, "text": "boxی", "probability": 0.866}, {"start": 23.88, "end": 24.12, "text": "دکتا", "probability": 0.593}, {"start": 24.12, "end": 24.34, "text": "ہے", "probability": 0.964}]
+      },
+      {
+        "start": 24.34,
+        "end": 25.86,
+        "text": "یہ ہے Copperhead Beared",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.532,
+        "speaker": null,
+        "words": [{"start": 24.34, "end": 24.82, "text": "یہ", "probability": 0.698}, {"start": 24.82, "end": 25.0, "text": "ہے", "probability": 0.852}, {"start": 25.0, "end": 25.6, "text": "Copperhead", "probability": 0.183}, {"start": 25.6, "end": 25.86, "text": "Beared", "probability": 0.194}]
+      },
+      {
+        "start": 25.86,
+        "end": 29.42,
+        "text": "Square, oval, or heart face ڈ پر یہ classy ڈ پیچھے",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.532,
+        "speaker": null,
+        "words": [{"start": 25.86, "end": 26.44, "text": "Square,", "probability": 0.468}, {"start": 26.84, "end": 27.06, "text": "oval,", "probability": 0.409}, {"start": 27.3, "end": 27.34, "text": "or", "probability": 0.322}, {"start": 27.34, "end": 27.58, "text": "heart", "probability": 0.459}, {"start": 27.58, "end": 27.86, "text": "face", "probability": 0.937}, {"start": 27.86, "end": 28.1, "text": "ڈ", "probability": 0.341}, {"start": 28.1, "end": 28.1, "text": "پر", "probability": 0.278}, {"start": 28.1, "end": 28.2, "text": "یہ", "probability": 0.964}, {"start": 28.2, "end": 28.58, "text": "classy", "probability": 0.02}, {"start": 28.58, "end": 28.76, "text": "ڈ", "probability": 0.716}, {"start": 28.76, "end": 29.42, "text": "پیچھے", "probability": 0.401}]
+      },
+      {
+        "start": 29.42,
+        "end": 30.88,
+        "text": "Long face ڈ پیچھے اسے avoid ڈ",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.532,
+        "speaker": null,
+        "words": [{"start": 29.42, "end": 29.52, "text": "Long", "probability": 0.006}, {"start": 29.52, "end": 29.86, "text": "face", "probability": 0.872}, {"start": 29.86, "end": 30.14, "text": "ڈ", "probability": 0.772}, {"start": 30.14, "end": 30.26, "text": "پیچھے", "probability": 0.907}, {"start": 30.26, "end": 30.4, "text": "اسے", "probability": 0.444}, {"start": 30.4, "end": 30.62, "text": "avoid", "probability": 0.359}, {"start": 30.62, "end": 30.88, "text": "ڈ", "probability": 0.789}]
+      },
+      {
+        "start": 30.88,
+        "end": 33.36,
+        "text": "کیونکہ اس سے face or lamba ڈ ڈ پیچھے",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.532,
+        "speaker": null,
+        "words": [{"start": 30.88, "end": 31.36, "text": "کیونکہ", "probability": 0.746}, {"start": 31.36, "end": 31.56, "text": "اس", "probability": 0.987}, {"start": 31.56, "end": 31.64, "text": "سے", "probability": 0.927}, {"start": 31.64, "end": 31.88, "text": "face", "probability": 0.998}, {"start": 31.88, "end": 32.26, "text": "or", "probability": 0.715}, {"start": 32.26, "end": 32.66, "text": "lamba", "probability": 0.444}, {"start": 32.66, "end": 32.72, "text": "ڈ", "probability": 0.8}, {"start": 32.72, "end": 32.94, "text": "ڈ", "probability": 0.646}, {"start": 32.94, "end": 33.36, "text": "پیچھے", "probability": 0.897}]
+      },
+      {
+        "start": 33.36,
+        "end": 35.56,
+        "text": "اس veered کو Italian veered ڈ پیچھے",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.532,
+        "speaker": null,
+        "words": [{"start": 33.36, "end": 33.54, "text": "اس", "probability": 0.974}, {"start": 33.54, "end": 33.84, "text": "veered", "probability": 0.398}, {"start": 33.84, "end": 34.02, "text": "کو", "probability": 0.675}, {"start": 34.02, "end": 34.48, "text": "Italian", "probability": 0.566}, {"start": 34.48, "end": 34.86, "text": "veered", "probability": 0.927}, {"start": 34.86, "end": 34.94, "text": "ڈ", "probability": 0.817}, {"start": 34.94, "end": 35.56, "text": "پیچھے", "probability": 0.819}]
+      },
+      {
+        "start": 35.56,
+        "end": 37.96,
+        "text": "یہ oval, heart, or diamond face ڈ پیچھے",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.532,
+        "speaker": null,
+        "words": [{"start": 35.56, "end": 35.66, "text": "یہ", "probability": 0.057}, {"start": 35.66, "end": 36.04, "text": "oval,", "probability": 0.731}, {"start": 36.3, "end": 36.6, "text": "heart,", "probability": 0.987}, {"start": 36.8, "end": 36.84, "text": "or", "probability": 0.959}, {"start": 36.84, "end": 37.1, "text": "diamond", "probability": 0.984}, {"start": 37.1, "end": 37.48, "text": "face", "probability": 0.99}, {"start": 37.48, "end": 37.72, "text": "ڈ", "probability": 0.98}, {"start": 37.72, "end": 37.96, "text": "پیچھے", "probability": 0.912}]
+      },
+      {
+        "start": 37.96,
+        "end": 40.4,
+        "text": "ROYAL ڈ پیچھے اسے نہ رکھیں",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.532,
+        "speaker": null,
+        "words": [{"start": 37.96, "end": 38.14, "text": "ROYAL", "probability": 0.427}, {"start": 38.14, "end": 38.24, "text": "ڈ", "probability": 0.896}, {"start": 38.24, "end": 39.5, "text": "پیچھے", "probability": 0.95}, {"start": 39.5, "end": 39.92, "text": "اسے", "probability": 0.431}, {"start": 39.92, "end": 40.06, "text": "نہ", "probability": 0.346}, {"start": 40.06, "end": 40.4, "text": "رکھیں", "probability": 0.877}]
+      },
+      {
+        "start": 40.4,
+        "end": 42.58,
+        "text": "کیونکہ اس سے face ڈ پیچھے بھاری ڈ پیچھے",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.532,
+        "speaker": null,
+        "words": [{"start": 40.4, "end": 40.8, "text": "کیونکہ", "probability": 0.966}, {"start": 40.8, "end": 41.0, "text": "اس", "probability": 0.988}, {"start": 41.0, "end": 41.1, "text": "سے", "probability": 0.923}, {"start": 41.1, "end": 41.36, "text": "face", "probability": 0.997}, {"start": 41.36, "end": 41.58, "text": "ڈ", "probability": 0.875}, {"start": 41.58, "end": 41.7, "text": "پیچھے", "probability": 0.872}, {"start": 41.7, "end": 41.82, "text": "بھاری", "probability": 0.706}, {"start": 41.82, "end": 41.96, "text": "ڈ", "probability": 0.839}, {"start": 41.96, "end": 42.58, "text": "پیچھے", "probability": 0.958}]
+      },
+      {
+        "start": 42.58,
+        "end": 43.96,
+        "text": "اسے goate ڈ پیچھے",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.532,
+        "speaker": null,
+        "words": [{"start": 42.58, "end": 42.82, "text": "اسے", "probability": 0.746}, {"start": 42.82, "end": 43.22, "text": "goate", "probability": 0.299}, {"start": 43.22, "end": 43.34, "text": "ڈ", "probability": 0.809}, {"start": 43.34, "end": 43.96, "text": "پیچھے", "probability": 0.963}]
+      },
+      {
+        "start": 43.96,
+        "end": 46.32,
+        "text": "ROUND OR Square Face ڈ پیچھے بڑیہ لکتی ہے",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.532,
+        "speaker": null,
+        "words": [{"start": 43.96, "end": 44.36, "text": "ROUND", "probability": 0.332}, {"start": 44.36, "end": 44.48, "text": "OR", "probability": 0.139}, {"start": 44.48, "end": 44.76, "text": "Square", "probability": 0.197}, {"start": 44.76, "end": 45.08, "text": "Face", "probability": 0.153}, {"start": 45.08, "end": 45.32, "text": "ڈ", "probability": 0.979}, {"start": 45.32, "end": 45.42, "text": "پیچھے", "probability": 0.966}, {"start": 45.42, "end": 45.86, "text": "بڑیہ", "probability": 0.536}, {"start": 45.86, "end": 46.16, "text": "لکتی", "probability": 0.417}, {"start": 46.16, "end": 46.32, "text": "ہے", "probability": 0.885}]
+      },
+      {
+        "start": 46.32,
+        "end": 47.84,
+        "text": "Long face Waale Isay avoid",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 46.32, "end": 46.84, "text": "Long", "probability": 0.211}, {"start": 46.84, "end": 47.1, "text": "face", "probability": 0.536}, {"start": 47.1, "end": 47.4, "text": "Waale", "probability": 0.182}, {"start": 47.4, "end": 47.6, "text": "Isay", "probability": 0.143}, {"start": 47.6, "end": 47.84, "text": "avoid", "probability": 0.268}]
+      },
+      {
+        "start": 47.84,
+        "end": 49.68,
+        "text": "This is Van Dyke",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 47.84, "end": 48.52, "text": "This", "probability": 0.025}, {"start": 48.52, "end": 48.88, "text": "is", "probability": 0.831}, {"start": 48.88, "end": 49.18, "text": "Van", "probability": 0.779}, {"start": 49.18, "end": 49.68, "text": "Dyke", "probability": 0.859}]
+      },
+      {
+        "start": 49.68,
+        "end": 51.7,
+        "text": "Round, oval and square face",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 49.68, "end": 50.26, "text": "Round,", "probability": 0.645}, {"start": 50.5, "end": 50.8, "text": "oval", "probability": 0.895}, {"start": 50.8, "end": 51.06, "text": "and", "probability": 0.528}, {"start": 51.06, "end": 51.38, "text": "square", "probability": 0.985}, {"start": 51.38, "end": 51.7, "text": "face", "probability": 0.983}]
+      },
+      {
+        "start": 51.7,
+        "end": 52.62,
+        "text": "This is a bold look",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 51.7, "end": 52.04, "text": "This", "probability": 0.224}, {"start": 52.04, "end": 52.06, "text": "is", "probability": 0.408}, {"start": 52.06, "end": 52.16, "text": "a", "probability": 0.244}, {"start": 52.16, "end": 52.44, "text": "bold", "probability": 0.758}, {"start": 52.44, "end": 52.62, "text": "look", "probability": 0.99}]
+      },
+      {
+        "start": 53.32,
+        "end": 54.86,
+        "text": "Hardly a diamond face Waale Isay",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 53.32, "end": 53.76, "text": "Hardly", "probability": 0.454}, {"start": 53.76, "end": 53.82, "text": "a", "probability": 0.306}, {"start": 53.82, "end": 54.08, "text": "diamond", "probability": 0.946}, {"start": 54.08, "end": 54.38, "text": "face", "probability": 0.979}, {"start": 54.38, "end": 54.68, "text": "Waale", "probability": 0.981}, {"start": 54.68, "end": 54.86, "text": "Isay", "probability": 0.872}]
+      },
+      {
+        "start": 54.86,
+        "end": 57.02,
+        "text": "Because it is chin and pointed",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 54.86, "end": 55.44, "text": "Because", "probability": 0.0}, {"start": 55.44, "end": 55.98, "text": "it", "probability": 0.206}, {"start": 55.98, "end": 56.14, "text": "is", "probability": 0.466}, {"start": 56.14, "end": 56.4, "text": "chin", "probability": 0.123}, {"start": 56.4, "end": 56.58, "text": "and", "probability": 0.599}, {"start": 56.58, "end": 57.02, "text": "pointed", "probability": 0.95}]
+      },
+      {
+        "start": 57.02,
+        "end": 58.94,
+        "text": "This beard is called Balbo",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 57.02, "end": 57.94, "text": "This", "probability": 0.537}, {"start": 57.94, "end": 58.26, "text": "beard", "probability": 0.902}, {"start": 58.26, "end": 58.44, "text": "is", "probability": 0.87}, {"start": 58.44, "end": 58.44, "text": "called", "probability": 0.685}, {"start": 58.44, "end": 58.94, "text": "Balbo", "probability": 0.738}]
+      },
+      {
+        "start": 58.94,
+        "end": 61.54,
+        "text": "Round, oval and square face",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 58.94, "end": 59.92, "text": "Round,", "probability": 0.6}, {"start": 60.36, "end": 60.5, "text": "oval", "probability": 0.999}, {"start": 60.5, "end": 60.84, "text": "and", "probability": 0.907}, {"start": 60.84, "end": 61.16, "text": "square", "probability": 0.995}, {"start": 61.16, "end": 61.54, "text": "face", "probability": 0.964}]
+      },
+      {
+        "start": 61.54,
+        "end": 62.74,
+        "text": "This is a stylish look",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 61.54, "end": 61.8, "text": "This", "probability": 0.348}, {"start": 61.8, "end": 61.82, "text": "is", "probability": 0.809}, {"start": 61.82, "end": 61.84, "text": "a", "probability": 0.247}, {"start": 61.84, "end": 62.18, "text": "stylish", "probability": 0.764}, {"start": 62.18, "end": 62.74, "text": "look", "probability": 0.507}]
+      },
+      {
+        "start": 62.74,
+        "end": 64.26,
+        "text": "Long face Waale Isay avoid",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 62.74, "end": 63.2, "text": "Long", "probability": 0.225}, {"start": 63.2, "end": 63.52, "text": "face", "probability": 0.994}, {"start": 63.52, "end": 63.82, "text": "Waale", "probability": 0.982}, {"start": 63.82, "end": 64.02, "text": "Isay", "probability": 0.909}, {"start": 64.02, "end": 64.26, "text": "avoid", "probability": 0.946}]
+      },
+      {
+        "start": 64.26,
+        "end": 66.2,
+        "text": "Which of your face shape is this?",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 64.26, "end": 64.64, "text": "Which", "probability": 0.057}, {"start": 64.64, "end": 64.64, "text": "of", "probability": 0.328}, {"start": 64.64, "end": 65.12, "text": "your", "probability": 0.766}, {"start": 65.12, "end": 65.38, "text": "face", "probability": 0.716}, {"start": 65.38, "end": 65.6, "text": "shape", "probability": 0.748}, {"start": 65.6, "end": 65.76, "text": "is", "probability": 0.686}, {"start": 65.76, "end": 66.2, "text": "this?", "probability": 0.833}]
+      },
+      {
+        "start": 66.2,
+        "end": 66.58,
+        "text": "Comment",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 66.2, "end": 66.58, "text": "Comment", "probability": 0.877}]
+      },
+      {
+        "start": 67.04,
+        "end": 69.08,
+        "text": "I will tell you this best beard",
+        "class": "speech",
+        "confidence": 0.815,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.619,
+        "speaker": null,
+        "words": [{"start": 67.04, "end": 67.34, "text": "I", "probability": 0.162}, {"start": 67.34, "end": 67.5, "text": "will", "probability": 0.845}, {"start": 67.5, "end": 67.64, "text": "tell", "probability": 0.856}, {"start": 67.64, "end": 68.1, "text": "you", "probability": 0.938}, {"start": 68.1, "end": 68.34, "text": "this", "probability": 0.233}, {"start": 68.34, "end": 68.68, "text": "best", "probability": 0.827}, {"start": 68.68, "end": 69.08, "text": "beard", "probability": 0.988}]
+      }
+    ]
+  },
+  "audio": {
+    "has_audio": true,
+    "ratios": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 69.87,
+        "class": "speech",
+        "confidence": 0.815
+      }
+    ]
+  },
+  "frames": {
+    "dir": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames",
+    "items": [
+      {
+        "t": 0.1,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_001_00000.100s.jpg",
+        "reason": "start",
+        "scene_score": null
+      },
+      {
+        "t": 1.675,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_002_00001.675s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 3.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_003_00003.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4403
+      },
+      {
+        "t": 6.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_004_00006.000s.jpg",
+        "reason": "brief",
+        "scene_score": 0.6663
+      },
+      {
+        "t": 8.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_005_00008.000s.jpg",
+        "reason": "scene",
+        "scene_score": 1.0
+      },
+      {
+        "t": 9.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_006_00009.750s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 11.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_007_00011.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4878
+      },
+      {
+        "t": 13.033,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_008_00013.033s.jpg",
+        "reason": "brief",
+        "scene_score": 0.293
+      },
+      {
+        "t": 15.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_009_00015.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.766
+      },
+      {
+        "t": 17.433,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_010_00017.433s.jpg",
+        "reason": "brief",
+        "scene_score": 0.3667
+      },
+      {
+        "t": 18.825,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_011_00018.825s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 20.216,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_012_00020.216s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 21.608,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_013_00021.608s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 23.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_014_00023.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.5266
+      },
+      {
+        "t": 24.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_015_00024.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.5694
+      },
+      {
+        "t": 26.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_016_00026.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.9477
+      },
+      {
+        "t": 27.666,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_017_00027.666s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 29.333,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_018_00029.333s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2754
+      },
+      {
+        "t": 31.333,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_019_00031.333s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 33.333,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_020_00033.333s.jpg",
+        "reason": "brief",
+        "scene_score": 0.3047
+      },
+      {
+        "t": 35.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_021_00035.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4292
+      },
+      {
+        "t": 37.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_022_00037.000s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 38.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_023_00038.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.7425
+      },
+      {
+        "t": 41.366,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_024_00041.366s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2607
+      },
+      {
+        "t": 42.533,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_025_00042.533s.jpg",
+        "reason": "brief",
+        "scene_score": 0.4347
+      },
+      {
+        "t": 44.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_026_00044.000s.jpg",
+        "reason": "brief",
+        "scene_score": 0.3034
+      },
+      {
+        "t": 46.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_027_00046.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3865
+      },
+      {
+        "t": 48.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_028_00048.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.6519
+      },
+      {
+        "t": 49.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_029_00049.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.8862
+      },
+      {
+        "t": 51.375,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_030_00051.375s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 53.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_031_00053.000s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 54.625,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_032_00054.625s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 56.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_033_00056.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.5619
+      },
+      {
+        "t": 57.9,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_034_00057.900s.jpg",
+        "reason": "brief",
+        "scene_score": 0.3689
+      },
+      {
+        "t": 59.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_035_00059.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.8678
+      },
+      {
+        "t": 61.375,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_036_00061.375s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 63.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_037_00063.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4239
+      },
+      {
+        "t": 64.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_038_00064.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.5261
+      },
+      {
+        "t": 67.2,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_039_00067.200s.jpg",
+        "reason": "brief",
+        "scene_score": 0.3761
+      },
+      {
+        "t": 69.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_040_00069.250s.jpg",
+        "reason": "scene",
+        "scene_score": 1.0
+      }
+    ]
+  },
+  "ocr": {
+    "engine": "rapidocr/PP-OCRv5 eslav (Latin+Cyrillic)",
+    "device": "cpu",
+    "items": [
+      {
+        "start": 0.1,
+        "end": 1.68,
+        "text": "Doesn't Look Good",
+        "confidence": 0.989,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.14,
+          0.5,
+          0.45,
+          0.53
+        ]
+      },
+      {
+        "start": 1.68,
+        "end": 1.68,
+        "text": "Looks Great",
+        "confidence": 0.979,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.72,
+          0.88,
+          0.75
+        ]
+      },
+      {
+        "start": 3.25,
+        "end": 3.25,
+        "text": "1. Clean Shaven",
+        "confidence": 0.976,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.34,
+          0.63,
+          0.66,
+          0.66
+        ]
+      },
+      {
+        "start": 8.0,
+        "end": 8.0,
+        "text": "No.1",
+        "confidence": 0.975,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.15,
+          0.18,
+          0.18
+        ]
+      },
+      {
+        "start": 8.0,
+        "end": 8.0,
+        "text": "Light Stubble",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.02,
+          0.19,
+          0.51,
+          0.24
+        ]
+      },
+      {
+        "start": 8.0,
+        "end": 8.0,
+        "text": "Side View",
+        "confidence": 0.968,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.21,
+          0.71,
+          0.35,
+          0.73
+        ]
+      },
+      {
+        "start": 8.0,
+        "end": 8.0,
+        "text": "Back/Neck View",
+        "confidence": 0.977,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.63,
+          0.71,
+          0.84,
+          0.73
+        ]
+      },
+      {
+        "start": 8.0,
+        "end": 8.0,
+        "text": "Best For",
+        "confidence": 0.986,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.78,
+          0.21,
+          0.81
+        ]
+      },
+      {
+        "start": 8.0,
+        "end": 8.0,
+        "text": "Face Shapes",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.81,
+          0.28,
+          0.84
+        ]
+      },
+      {
+        "start": 8.0,
+        "end": 8.0,
+        "text": "Oval",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.34,
+          0.81,
+          0.4,
+          0.83
+        ]
+      },
+      {
+        "start": 8.0,
+        "end": 8.0,
+        "text": "Square",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.46,
+          0.81,
+          0.54,
+          0.83
+        ]
+      },
+      {
+        "start": 8.0,
+        "end": 8.0,
+        "text": "Rectangle",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.58,
+          0.81,
+          0.68,
+          0.83
+        ]
+      },
+      {
+        "start": 8.0,
+        "end": 8.0,
+        "text": "Heart",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.81,
+          0.8,
+          0.83
+        ]
+      },
+      {
+        "start": 8.0,
+        "end": 8.0,
+        "text": "Diamond",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.86,
+          0.81,
+          0.95,
+          0.83
+        ]
+      },
+      {
+        "start": 9.75,
+        "end": 13.03,
+        "text": "Oval Face",
+        "confidence": 0.985,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.13,
+          0.35,
+          0.32,
+          0.38
+        ]
+      },
+      {
+        "start": 9.75,
+        "end": 13.03,
+        "text": "Square Face",
+        "confidence": 0.992,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.43,
+          0.36,
+          0.67,
+          0.39
+        ]
+      },
+      {
+        "start": 11.5,
+        "end": 11.5,
+        "text": "vO",
+        "confidence": 0.827,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.0,
+          0.22,
+          0.06,
+          0.24
+        ]
+      },
+      {
+        "start": 11.5,
+        "end": 11.5,
+        "text": "Round",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.85,
+          0.22,
+          1.0,
+          0.24
+        ]
+      },
+      {
+        "start": 11.5,
+        "end": 11.5,
+        "text": "Wr",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.93,
+          0.54,
+          1.0,
+          0.56
+        ]
+      },
+      {
+        "start": 11.5,
+        "end": 13.03,
+        "text": "Right",
+        "confidence": 0.998,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.21,
+          0.57,
+          0.34,
+          0.61
+        ]
+      },
+      {
+        "start": 11.5,
+        "end": 13.03,
+        "text": "Right",
+        "confidence": 0.999,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.54,
+          0.57,
+          0.68,
+          0.61
+        ]
+      },
+      {
+        "start": 11.5,
+        "end": 13.03,
+        "text": "Light Stubble Beard is I NOT ideal for a",
+        "confidence": 0.965,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.39,
+          0.74,
+          0.97,
+          0.77
+        ]
+      },
+      {
+        "start": 11.5,
+        "end": 13.03,
+        "text": "Reason: Round Face. It can make the face look",
+        "confidence": 0.989,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.11,
+          0.76,
+          0.98,
+          0.8
+        ]
+      },
+      {
+        "start": 11.5,
+        "end": 13.03,
+        "text": "more round and fuller.",
+        "confidence": 0.98,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.39,
+          0.79,
+          0.76,
+          0.82
+        ]
+      },
+      {
+        "start": 13.03,
+        "end": 15.5,
+        "text": "Wrong",
+        "confidence": 0.999,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.63,
+          0.63,
+          0.79,
+          0.67
+        ]
+      },
+      {
+        "start": 13.03,
+        "end": 20.22,
+        "text": "Round Face",
+        "confidence": 0.988,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.32,
+          0.5,
+          0.55,
+          0.53
+        ]
+      },
+      {
+        "start": 17.43,
+        "end": 17.43,
+        "text": "No.2",
+        "confidence": 0.946,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.28,
+          0.2,
+          0.31
+        ]
+      },
+      {
+        "start": 17.43,
+        "end": 17.43,
+        "text": "Short Boxed",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.02,
+          0.33,
+          0.46,
+          0.37
+        ]
+      },
+      {
+        "start": 17.43,
+        "end": 17.43,
+        "text": "Beard",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.1,
+          0.37,
+          0.38,
+          0.42
+        ]
+      },
+      {
+        "start": 17.43,
+        "end": 17.43,
+        "text": "Side View",
+        "confidence": 0.993,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.2,
+          0.84,
+          0.35,
+          0.86
+        ]
+      },
+      {
+        "start": 17.43,
+        "end": 17.43,
+        "text": "Back/Neck View",
+        "confidence": 0.98,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.84,
+          0.84,
+          0.86
+        ]
+      },
+      {
+        "start": 17.43,
+        "end": 17.43,
+        "text": "Best For",
+        "confidence": 0.986,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.91,
+          0.2,
+          0.94
+        ]
+      },
+      {
+        "start": 17.43,
+        "end": 17.43,
+        "text": "Face Shapes",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.94,
+          0.27,
+          0.97
+        ]
+      },
+      {
+        "start": 17.43,
+        "end": 17.43,
+        "text": "Oval",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.34,
+          0.95,
+          0.4,
+          0.96
+        ]
+      },
+      {
+        "start": 17.43,
+        "end": 17.43,
+        "text": "Square Rectangle",
+        "confidence": 0.994,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.46,
+          0.94,
+          0.68,
+          0.97
+        ]
+      },
+      {
+        "start": 17.43,
+        "end": 17.43,
+        "text": "Heart",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.94,
+          0.8,
+          0.96
+        ]
+      },
+      {
+        "start": 17.43,
+        "end": 17.43,
+        "text": "Diamond",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.86,
+          0.94,
+          0.95,
+          0.97
+        ]
+      },
+      {
+        "start": 18.82,
+        "end": 20.22,
+        "text": "Oval Face",
+        "confidence": 0.984,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.4,
+          0.56,
+          0.61,
+          0.59
+        ]
+      },
+      {
+        "start": 20.22,
+        "end": 20.22,
+        "text": "Heart Face",
+        "confidence": 0.991,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.55,
+          0.91,
+          0.57
+        ]
+      },
+      {
+        "start": 21.61,
+        "end": 24.5,
+        "text": "Wrong",
+        "confidence": 0.999,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.44,
+          0.71,
+          0.65,
+          0.75
+        ]
+      },
+      {
+        "start": 21.61,
+        "end": 27.67,
+        "text": "Square Face",
+        "confidence": 0.986,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.31,
+          0.51,
+          0.6,
+          0.55
+        ]
+      },
+      {
+        "start": 24.5,
+        "end": 24.5,
+        "text": "Short Boxed Beard is NOT",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.36,
+          0.74,
+          0.78,
+          0.76
+        ]
+      },
+      {
+        "start": 24.5,
+        "end": 24.5,
+        "text": "ideal for a Square Face.",
+        "confidence": 0.992,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.36,
+          0.76,
+          0.75,
+          0.79
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 26.0,
+        "text": "No.7",
+        "confidence": 0.964,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.15,
+          0.19,
+          0.18
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 26.0,
+        "text": "Corporate",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.03,
+          0.19,
+          0.47,
+          0.25
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 26.0,
+        "text": "Side View",
+        "confidence": 0.97,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.21,
+          0.71,
+          0.35,
+          0.73
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 26.0,
+        "text": "Back/Neck View",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.71,
+          0.84,
+          0.73
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 26.0,
+        "text": "Best For",
+        "confidence": 0.99,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.78,
+          0.2,
+          0.81
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 26.0,
+        "text": "Face Shapes",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.81,
+          0.28,
+          0.84
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 26.0,
+        "text": "Beard",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.09,
+          0.24,
+          0.41,
+          0.29
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 26.0,
+        "text": "Rectangle",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.58,
+          0.81,
+          0.68,
+          0.83
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 26.0,
+        "text": "Diamond",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.86,
+          0.82,
+          0.95,
+          0.83
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 26.0,
+        "text": "Oval",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.34,
+          0.82,
+          0.4,
+          0.83
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 26.0,
+        "text": "Square",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.45,
+          0.81,
+          0.54,
+          0.84
+        ]
+      },
+      {
+        "start": 26.0,
+        "end": 26.0,
+        "text": "Heart",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.81,
+          0.8,
+          0.83
+        ]
+      },
+      {
+        "start": 27.67,
+        "end": 27.67,
+        "text": "Looks Great",
+        "confidence": 0.984,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.22,
+          0.42,
+          0.37,
+          0.44
+        ]
+      },
+      {
+        "start": 27.67,
+        "end": 27.67,
+        "text": "Looks Great",
+        "confidence": 0.982,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.43,
+          0.79,
+          0.45
+        ]
+      },
+      {
+        "start": 27.67,
+        "end": 27.67,
+        "text": "Oval Face",
+        "confidence": 0.99,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.63,
+          0.33,
+          0.78,
+          0.35
+        ]
+      },
+      {
+        "start": 27.67,
+        "end": 27.67,
+        "text": "Looks Great",
+        "confidence": 0.975,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.43,
+          0.85,
+          0.6,
+          0.87
+        ]
+      },
+      {
+        "start": 27.67,
+        "end": 27.67,
+        "text": "Heart Face",
+        "confidence": 0.987,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.44,
+          0.74,
+          0.62,
+          0.76
+        ]
+      },
+      {
+        "start": 31.33,
+        "end": 31.33,
+        "text": "Corporate Beard",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.54,
+          0.28,
+          0.9,
+          0.31
+        ]
+      },
+      {
+        "start": 31.33,
+        "end": 31.33,
+        "text": "Wrong",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.66,
+          0.33,
+          0.88,
+          0.38
+        ]
+      },
+      {
+        "start": 31.33,
+        "end": 31.33,
+        "text": "for a",
+        "confidence": 0.988,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.65,
+          0.38,
+          0.79,
+          0.42
+        ]
+      },
+      {
+        "start": 31.33,
+        "end": 31.33,
+        "text": "Shape",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.51,
+          0.85,
+          0.54
+        ]
+      },
+      {
+        "start": 31.33,
+        "end": 31.33,
+        "text": "Reason:",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.57,
+          0.58,
+          0.79,
+          0.61
+        ]
+      },
+      {
+        "start": 31.33,
+        "end": 31.33,
+        "text": "It makes the face",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.56,
+          0.62,
+          0.88,
+          0.65
+        ]
+      },
+      {
+        "start": 31.33,
+        "end": 31.33,
+        "text": "look even longer",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.56,
+          0.64,
+          0.88,
+          0.68
+        ]
+      },
+      {
+        "start": 31.33,
+        "end": 31.33,
+        "text": "and more narrow.",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.56,
+          0.67,
+          0.9,
+          0.7
+        ]
+      },
+      {
+        "start": 31.33,
+        "end": 31.33,
+        "text": "Long Face",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.56,
+          0.41,
+          0.9,
+          0.46
+        ]
+      },
+      {
+        "start": 31.33,
+        "end": 31.33,
+        "text": "Long Face",
+        "confidence": 0.983,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.7,
+          0.49,
+          0.88,
+          0.52
+        ]
+      },
+      {
+        "start": 35.25,
+        "end": 35.25,
+        "text": "No.4",
+        "confidence": 0.975,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.15,
+          0.19,
+          0.18
+        ]
+      },
+      {
+        "start": 35.25,
+        "end": 35.25,
+        "text": "Side View",
+        "confidence": 0.953,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.21,
+          0.69,
+          0.35,
+          0.71
+        ]
+      },
+      {
+        "start": 35.25,
+        "end": 35.25,
+        "text": "Back/Neck View",
+        "confidence": 0.995,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.69,
+          0.84,
+          0.71
+        ]
+      },
+      {
+        "start": 35.25,
+        "end": 35.25,
+        "text": "Best For",
+        "confidence": 0.983,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.78,
+          0.21,
+          0.81
+        ]
+      },
+      {
+        "start": 35.25,
+        "end": 35.25,
+        "text": "Square",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.46,
+          0.81,
+          0.54,
+          0.83
+        ]
+      },
+      {
+        "start": 35.25,
+        "end": 35.25,
+        "text": "Rectangle",
+        "confidence": 0.984,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.58,
+          0.81,
+          0.68,
+          0.83
+        ]
+      },
+      {
+        "start": 35.25,
+        "end": 35.25,
+        "text": "Oval",
+        "confidence": 0.963,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.34,
+          0.81,
+          0.4,
+          0.83
+        ]
+      },
+      {
+        "start": 35.25,
+        "end": 35.25,
+        "text": "Heart",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.81,
+          0.8,
+          0.83
+        ]
+      },
+      {
+        "start": 35.25,
+        "end": 35.25,
+        "text": "Diamond",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.86,
+          0.81,
+          0.95,
+          0.83
+        ]
+      },
+      {
+        "start": 35.25,
+        "end": 38.75,
+        "text": "Italian Beard",
+        "confidence": 0.984,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.2,
+          0.19,
+          0.64,
+          0.24
+        ]
+      },
+      {
+        "start": 35.25,
+        "end": 38.75,
+        "text": "face shapes.",
+        "confidence": 0.99,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.3,
+          0.78,
+          0.51,
+          0.8
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "Looks",
+        "confidence": 1.0,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.22,
+          0.57,
+          0.3,
+          0.59
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "Looks",
+        "confidence": 1.0,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.56,
+          0.57,
+          0.64,
+          0.59
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "Looks",
+        "confidence": 1.0,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.88,
+          0.57,
+          0.97,
+          0.59
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "Great",
+        "confidence": 0.998,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.21,
+          0.59,
+          0.3,
+          0.61
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "Great",
+        "confidence": 0.998,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.55,
+          0.59,
+          0.63,
+          0.61
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "Great",
+        "confidence": 0.999,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.88,
+          0.59,
+          0.97,
+          0.61
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "About Italian Beard",
+        "confidence": 0.995,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.48,
+          0.65,
+          0.84,
+          0.68
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "A stylish beard with a defined",
+        "confidence": 0.976,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.43,
+          0.68,
+          0.89,
+          0.71
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "mustache and a pointed goatee.",
+        "confidence": 0.996,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.43,
+          0.7,
+          0.91,
+          0.73
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "It enhances the jawline and looks",
+        "confidence": 0.979,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.43,
+          0.72,
+          0.94,
+          0.75
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "great on Oval, Heart and Diamond",
+        "confidence": 0.982,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.43,
+          0.75,
+          0.95,
+          0.77
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "Oval Face",
+        "confidence": 0.995,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.08,
+          0.51,
+          0.27,
+          0.54
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "Heart Face",
+        "confidence": 0.975,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.41,
+          0.51,
+          0.6,
+          0.54
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.75,
+        "text": "Diamond Face",
+        "confidence": 0.987,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.72,
+          0.51,
+          0.96,
+          0.54
+        ]
+      },
+      {
+        "start": 41.37,
+        "end": 41.37,
+        "text": "Round Face",
+        "confidence": 0.99,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.34,
+          0.37,
+          0.66,
+          0.41
+        ]
+      },
+      {
+        "start": 41.37,
+        "end": 41.37,
+        "text": "Wrong",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.44,
+          0.42,
+          0.65,
+          0.47
+        ]
+      },
+      {
+        "start": 41.37,
+        "end": 41.37,
+        "text": "Itallan Beard is NOT",
+        "confidence": 0.956,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.38,
+          0.48,
+          0.71,
+          0.51
+        ]
+      },
+      {
+        "start": 41.37,
+        "end": 41.37,
+        "text": "ideal for a Round Face.",
+        "confidence": 0.992,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.38,
+          0.5,
+          0.75,
+          0.53
+        ]
+      },
+      {
+        "start": 44.0,
+        "end": 46.5,
+        "text": "Goatee Beard",
+        "confidence": 0.966,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.32,
+          0.48,
+          0.69,
+          0.52
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "Adds definition to",
+        "confidence": 0.973,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.31,
+          0.6,
+          0.47,
+          0.62
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "Enhances the",
+        "confidence": 0.987,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.7,
+          0.6,
+          0.83,
+          0.62
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "the jawline",
+        "confidence": 0.887,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.31,
+          0.61,
+          0.41,
+          0.63
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "strong jawline",
+        "confidence": 0.985,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.7,
+          0.61,
+          0.83,
+          0.63
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "Creates a",
+        "confidence": 0.981,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.31,
+          0.63,
+          0.4,
+          0.65
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "Adds a clean",
+        "confidence": 0.976,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.7,
+          0.63,
+          0.82,
+          0.65
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "slimmer look",
+        "confidence": 0.919,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.31,
+          0.64,
+          0.43,
+          0.66
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "and sharp look",
+        "confidence": 0.994,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.7,
+          0.64,
+          0.84,
+          0.66
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "Looks stylish",
+        "confidence": 0.994,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.31,
+          0.66,
+          0.43,
+          0.68
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "Gives a mature",
+        "confidence": 0.99,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.7,
+          0.66,
+          0.84,
+          0.68
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "and balanced",
+        "confidence": 0.966,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.31,
+          0.67,
+          0.44,
+          0.69
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "and stylish appearance",
+        "confidence": 0.986,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.7,
+          0.67,
+          0.91,
+          0.69
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "Round Face",
+        "confidence": 0.983,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.19,
+          0.56,
+          0.4,
+          0.59
+        ]
+      },
+      {
+        "start": 46.5,
+        "end": 46.5,
+        "text": "Square Face",
+        "confidence": 0.991,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.59,
+          0.56,
+          0.82,
+          0.59
+        ]
+      },
+      {
+        "start": 49.75,
+        "end": 49.75,
+        "text": "No.5",
+        "confidence": 0.948,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.15,
+          0.19,
+          0.18
+        ]
+      },
+      {
+        "start": 49.75,
+        "end": 49.75,
+        "text": "Beard",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.09,
+          0.24,
+          0.41,
+          0.3
+        ]
+      },
+      {
+        "start": 49.75,
+        "end": 49.75,
+        "text": "Side View",
+        "confidence": 0.994,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.21,
+          0.71,
+          0.35,
+          0.73
+        ]
+      },
+      {
+        "start": 49.75,
+        "end": 49.75,
+        "text": "Back/Neck View",
+        "confidence": 0.993,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.71,
+          0.84,
+          0.73
+        ]
+      },
+      {
+        "start": 49.75,
+        "end": 49.75,
+        "text": "Best For",
+        "confidence": 0.95,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.78,
+          0.2,
+          0.81
+        ]
+      },
+      {
+        "start": 49.75,
+        "end": 49.75,
+        "text": "Face Shapes",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.81,
+          0.28,
+          0.84
+        ]
+      },
+      {
+        "start": 49.75,
+        "end": 49.75,
+        "text": "Van Dyke",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.03,
+          0.19,
+          0.46,
+          0.25
+        ]
+      },
+      {
+        "start": 49.75,
+        "end": 49.75,
+        "text": "Rectangle",
+        "confidence": 0.977,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.58,
+          0.81,
+          0.68,
+          0.83
+        ]
+      },
+      {
+        "start": 49.75,
+        "end": 49.75,
+        "text": "Heart",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.81,
+          0.8,
+          0.83
+        ]
+      },
+      {
+        "start": 49.75,
+        "end": 49.75,
+        "text": "Diamond",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.85,
+          0.81,
+          0.95,
+          0.83
+        ]
+      },
+      {
+        "start": 49.75,
+        "end": 49.75,
+        "text": "Oval",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.34,
+          0.81,
+          0.4,
+          0.83
+        ]
+      },
+      {
+        "start": 49.75,
+        "end": 49.75,
+        "text": "Square",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.46,
+          0.81,
+          0.54,
+          0.83
+        ]
+      },
+      {
+        "start": 51.38,
+        "end": 53.0,
+        "text": "Round Face",
+        "confidence": 0.967,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.21,
+          0.31,
+          0.4,
+          0.33
+        ]
+      },
+      {
+        "start": 51.38,
+        "end": 53.0,
+        "text": "Oval Face",
+        "confidence": 0.973,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.31,
+          0.78,
+          0.34
+        ]
+      },
+      {
+        "start": 53.0,
+        "end": 53.0,
+        "text": "Square Face",
+        "confidence": 0.984,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.4,
+          0.76,
+          0.61,
+          0.78
+        ]
+      },
+      {
+        "start": 54.62,
+        "end": 56.25,
+        "text": "Heart Face",
+        "confidence": 0.991,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.18,
+          0.53,
+          0.37,
+          0.56
+        ]
+      },
+      {
+        "start": 54.62,
+        "end": 56.25,
+        "text": "Wrong",
+        "confidence": 0.952,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.24,
+          0.68,
+          0.37,
+          0.72
+        ]
+      },
+      {
+        "start": 54.62,
+        "end": 56.25,
+        "text": "Wrong",
+        "confidence": 0.999,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.7,
+          0.68,
+          0.83,
+          0.71
+        ]
+      },
+      {
+        "start": 54.62,
+        "end": 56.25,
+        "text": "Diamond Face",
+        "confidence": 0.98,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.61,
+          0.53,
+          0.85,
+          0.56
+        ]
+      },
+      {
+        "start": 57.9,
+        "end": 57.9,
+        "text": "No.6",
+        "confidence": 0.921,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.18,
+          0.19,
+          0.21
+        ]
+      },
+      {
+        "start": 57.9,
+        "end": 57.9,
+        "text": "Side View",
+        "confidence": 0.995,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.21,
+          0.74,
+          0.35,
+          0.76
+        ]
+      },
+      {
+        "start": 57.9,
+        "end": 57.9,
+        "text": "Back/Neck View",
+        "confidence": 0.989,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.62,
+          0.74,
+          0.84,
+          0.76
+        ]
+      },
+      {
+        "start": 57.9,
+        "end": 57.9,
+        "text": "Best For",
+        "confidence": 0.95,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.81,
+          0.2,
+          0.84
+        ]
+      },
+      {
+        "start": 57.9,
+        "end": 57.9,
+        "text": "Face Shapes",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.84,
+          0.27,
+          0.87
+        ]
+      },
+      {
+        "start": 57.9,
+        "end": 57.9,
+        "text": "Balbo",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.22,
+          0.4,
+          0.3
+        ]
+      },
+      {
+        "start": 57.9,
+        "end": 57.9,
+        "text": "Beard",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.07,
+          0.29,
+          0.42,
+          0.35
+        ]
+      },
+      {
+        "start": 57.9,
+        "end": 57.9,
+        "text": "Rectangle",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.58,
+          0.85,
+          0.68,
+          0.87
+        ]
+      },
+      {
+        "start": 57.9,
+        "end": 57.9,
+        "text": "Heart",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.85,
+          0.8,
+          0.86
+        ]
+      },
+      {
+        "start": 57.9,
+        "end": 57.9,
+        "text": "Diamond",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.86,
+          0.85,
+          0.95,
+          0.86
+        ]
+      },
+      {
+        "start": 57.9,
+        "end": 57.9,
+        "text": "Oval",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.34,
+          0.85,
+          0.4,
+          0.86
+        ]
+      },
+      {
+        "start": 57.9,
+        "end": 57.9,
+        "text": "Square",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.46,
+          0.85,
+          0.54,
+          0.86
+        ]
+      },
+      {
+        "start": 59.75,
+        "end": 63.0,
+        "text": "Looks Great",
+        "confidence": 0.98,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.25,
+          0.69,
+          0.43,
+          0.72
+        ]
+      },
+      {
+        "start": 59.75,
+        "end": 63.0,
+        "text": "Round Face Oval Face Square Face",
+        "confidence": 0.977,
+        "frames": 3,
+        "parts": 3,
+        "box": [
+          0.14,
+          0.55,
+          0.87,
+          0.58
+        ]
+      },
+      {
+        "start": 61.38,
+        "end": 61.38,
+        "text": "Looks Great",
+        "confidence": 0.993,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.71,
+          0.7,
+          0.88,
+          0.72
+        ]
+      },
+      {
+        "start": 61.38,
+        "end": 63.0,
+        "text": "Balbo Beard",
+        "confidence": 0.973,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.34,
+          0.27,
+          0.68,
+          0.31
+        ]
+      },
+      {
+        "start": 61.38,
+        "end": 63.0,
+        "text": "Looks Great",
+        "confidence": 0.995,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.57,
+          0.7,
+          0.75,
+          0.72
+        ]
+      }
+    ]
+  },
+  "reel": {
+    "duration": 69.846,
+    "hook": {
+      "first_frame": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\Dg9o1BGRqKN\\watchreel\\frames\\frame_001_00000.100s.jpg",
+      "first_frame_text": [
+        "Doesn't Look Good"
+      ],
+      "speech_starts": 0.0,
+      "first_cut": 0.25
+    },
+    "cuts": [
+      0.25,
+      1.25,
+      3.25,
+      6.0,
+      6.5,
+      8.0,
+      9.0,
+      11.5,
+      13.0,
+      14.25,
+      15.5,
+      17.5,
+      20.75,
+      23.0,
+      24.5,
+      25.0,
+      26.0,
+      29.25,
+      33.25,
+      35.25,
+      38.75,
+      39.25,
+      40.5,
+      41.25,
+      42.5,
+      43.75,
+      46.5,
+      48.5,
+      49.0,
+      49.75,
+      53.25,
+      56.25,
+      57.75,
+      59.75,
+      63.0,
+      64.75,
+      67.25,
+      68.5,
+      69.25
+    ],
+    "cuts_per_10s": 5.58,
+    "speech_words": 220,
+    "words_per_minute": 191.1,
+    "on_screen_text_share": 0.8,
+    "caption_fragments": 3,
+    "word_captions": false,
+    "loop_similarity": 0.13,
+    "loops": false,
+    "pauses": {
+      "count": 6,
+      "total": 2.21,
+      "longest": {
+        "start": 38.53,
+        "end": 38.98
+      },
+      "by_length": {
+        "0.3-0.7": 6,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "loudness": {
+      "integrated_lufs": -14.9,
+      "range_lu": 3.7,
+      "true_peak_dbfs": 2.3
+    },
+    "mentions": [
+      {
+        "kind": "hashtag",
+        "value": "#menbeard",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#StyleTips",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#outfitideas",
+        "source": "description",
+        "t": null
+      }
+    ]
+  },
+  "speakers": null,
+  "timings": {
+    "fetch": 3.92,
+    "audio": 0.58,
+    "speech": 56.86,
+    "frames": 9.44,
+    "ocr": 35.52,
+    "reel": 0.69,
+    "total": 107.05
+  },
+  "warnings": [],
+  "tool": {
+    "name": "watchreel",
+    "version": "0.8.1"
+  },
+  "generated_at": "2026-12-24T09:22:56+00:00"
+}

@@ -1,0 +1,1748 @@
+{
+  "schema_version": "0.4",
+  "source": {
+    "input": "https://www.instagram.com/reel/DgueIiyzJXj/",
+    "kind": "url",
+    "media_path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\media.mp4"
+  },
+  "metadata": {
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DgueIiyzJXj/",
+    "id": "DgueIiyzJXj",
+    "title": "Video by wearing.diaries",
+    "uploader": "< ThreadToTrend >",
+    "channel": "wearing.diaries",
+    "duration": 40.403,
+    "upload_date": "2026-12-09",
+    "view_count": null,
+    "like_count": 1236,
+    "comment_count": 23,
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "description": "हर outfit के लिए सही watch चुनो और अपने style को next level पर ले जाओ! ⌚🔥\n\n* ⌚ Driver Watch\n\n* 🕰️ Tonneau Watch\n\n* 🌙 Moonphase Watch\n\n* 🤵 Dress Watch\n\n* ⚙️ Chronograph Watch\n\n* 💀 Skeleton Watch\n\n* ✨ Minimalist Watch\n\n* 🛩️ Pilot / Aviator Watch\n\n* 🏃 Smart Watch\n\nMen's watches, watch styling, types of watches, men's fashion accessories, watch combinations, stylish watches for men, luxury watches, casual watch, formal watch, men's outfit ideas, fashion tips for men.\n\nTypes of watches for men, which watch to wear with which outfit, best watches for men, men's watch styling guide, stylish watches for different outfits.\n\n#watch#manwatches#style #manfashion #accesories"
+  },
+  "has_speech": true,
+  "transcript": {
+    "source": "whisper",
+    "language": "hi",
+    "language_probability": 0.855,
+    "languages": [
+      {
+        "code": "hi",
+        "share": 0.782
+      },
+      {
+        "code": "en",
+        "share": 0.104
+      },
+      {
+        "code": "pl",
+        "share": 0.073
+      },
+      {
+        "code": "ar",
+        "share": 0.041
+      }
+    ],
+    "mixed_language": false,
+    "track": null,
+    "model": "base",
+    "device": "cpu",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.38,
+        "text": "Get ahead, driver watch!",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.396,
+        "speaker": null,
+        "words": [{"start": 0.0, "end": 0.4, "text": "Get", "probability": 0.079}, {"start": 0.4, "end": 0.64, "text": "ahead,", "probability": 0.345}, {"start": 0.86, "end": 1.12, "text": "driver", "probability": 0.501}, {"start": 1.12, "end": 1.38, "text": "watch!", "probability": 0.763}]
+      },
+      {
+        "start": 1.76,
+        "end": 3.98,
+        "text": "اسے تم ان் சவی Outfits کے ساتھ வیر کروں",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.59,
+        "speaker": null,
+        "words": [{"start": 1.76, "end": 2.1, "text": "اسے", "probability": 0.732}, {"start": 2.1, "end": 2.2, "text": "تم", "probability": 0.183}, {"start": 2.2, "end": 2.54, "text": "ان்", "probability": 0.146}, {"start": 2.54, "end": 2.78, "text": "சவی", "probability": 0.471}, {"start": 2.78, "end": 3.06, "text": "Outfits", "probability": 0.53}, {"start": 3.06, "end": 3.26, "text": "کے", "probability": 0.55}, {"start": 3.26, "end": 3.46, "text": "ساتھ", "probability": 0.635}, {"start": 3.46, "end": 3.66, "text": "வیر", "probability": 0.496}, {"start": 3.66, "end": 3.98, "text": "کروں", "probability": 0.634}]
+      },
+      {
+        "start": 3.98,
+        "end": 5.82,
+        "text": "اور یہ ہے Tono Watch",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.59,
+        "speaker": null,
+        "words": [{"start": 3.98, "end": 4.44, "text": "اور", "probability": 0.228}, {"start": 4.44, "end": 4.76, "text": "یہ", "probability": 0.98}, {"start": 4.76, "end": 5.0, "text": "ہے", "probability": 0.867}, {"start": 5.0, "end": 5.44, "text": "Tono", "probability": 0.33}, {"start": 5.44, "end": 5.82, "text": "Watch", "probability": 0.652}]
+      },
+      {
+        "start": 5.82,
+        "end": 8.02,
+        "text": "اسے ان் சவی Outfits کے ساتھ پہنوں",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.59,
+        "speaker": null,
+        "words": [{"start": 5.82, "end": 6.52, "text": "اسے", "probability": 0.713}, {"start": 6.52, "end": 6.82, "text": "ان்", "probability": 0.618}, {"start": 6.82, "end": 7.04, "text": "சவی", "probability": 0.934}, {"start": 7.04, "end": 7.36, "text": "Outfits", "probability": 0.995}, {"start": 7.36, "end": 7.52, "text": "کے", "probability": 0.97}, {"start": 7.52, "end": 7.72, "text": "ساتھ", "probability": 0.978}, {"start": 7.72, "end": 8.02, "text": "پہنوں", "probability": 0.809}]
+      },
+      {
+        "start": 8.02,
+        "end": 10.52,
+        "text": "اور اسے کہتے ہیں Moon Face Watch",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.59,
+        "speaker": null,
+        "words": [{"start": 8.02, "end": 8.56, "text": "اور", "probability": 0.93}, {"start": 8.56, "end": 9.02, "text": "اسے", "probability": 0.989}, {"start": 9.02, "end": 9.34, "text": "کہتے", "probability": 0.898}, {"start": 9.34, "end": 9.5, "text": "ہیں", "probability": 0.992}, {"start": 9.5, "end": 9.86, "text": "Moon", "probability": 0.373}, {"start": 9.86, "end": 10.18, "text": "Face", "probability": 0.658}, {"start": 10.18, "end": 10.52, "text": "Watch", "probability": 0.941}]
+      },
+      {
+        "start": 10.52,
+        "end": 12.72,
+        "text": "اسے تم ان Outfits پر پہنسکتے ہو",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.59,
+        "speaker": null,
+        "words": [{"start": 10.52, "end": 11.14, "text": "اسے", "probability": 0.954}, {"start": 11.14, "end": 11.26, "text": "تم", "probability": 0.871}, {"start": 11.26, "end": 11.5, "text": "ان", "probability": 0.237}, {"start": 11.5, "end": 11.84, "text": "Outfits", "probability": 0.874}, {"start": 11.84, "end": 12.08, "text": "پر", "probability": 0.452}, {"start": 12.08, "end": 12.54, "text": "پہنسکتے", "probability": 0.732}, {"start": 12.54, "end": 12.72, "text": "ہو", "probability": 0.945}]
+      },
+      {
+        "start": 12.72,
+        "end": 14.76,
+        "text": "اور اس کا نان ہے Dress Watch",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.59,
+        "speaker": null,
+        "words": [{"start": 12.72, "end": 13.2, "text": "اور", "probability": 0.973}, {"start": 13.2, "end": 13.48, "text": "اس", "probability": 0.993}, {"start": 13.48, "end": 13.64, "text": "کا", "probability": 0.987}, {"start": 13.64, "end": 13.82, "text": "نان", "probability": 0.436}, {"start": 13.82, "end": 14.04, "text": "ہے", "probability": 0.247}, {"start": 14.04, "end": 14.44, "text": "Dress", "probability": 0.863}, {"start": 14.44, "end": 14.76, "text": "Watch", "probability": 0.869}]
+      },
+      {
+        "start": 14.76,
+        "end": 16.56,
+        "text": "اسے ان Outfits پر پہنوں",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.59,
+        "speaker": null,
+        "words": [{"start": 14.76, "end": 15.44, "text": "اسے", "probability": 0.983}, {"start": 15.44, "end": 15.64, "text": "ان", "probability": 0.81}, {"start": 15.64, "end": 15.98, "text": "Outfits", "probability": 0.972}, {"start": 15.98, "end": 16.22, "text": "پر", "probability": 0.752}, {"start": 16.22, "end": 16.56, "text": "پہنوں", "probability": 0.99}]
+      },
+      {
+        "start": 16.56,
+        "end": 17.84,
+        "text": "اور یہ ہے Kru...",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.59,
+        "speaker": null,
+        "words": [{"start": 16.56, "end": 17.04, "text": "اور", "probability": 0.953}, {"start": 17.04, "end": 17.34, "text": "یہ", "probability": 0.997}, {"start": 17.34, "end": 17.6, "text": "ہے", "probability": 0.986}, {"start": 17.6, "end": 17.84, "text": "Kru...", "probability": 0.241}]
+      },
+      {
+        "start": 17.87,
+        "end": 18.59,
+        "text": "Pronograflot.",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.357,
+        "speaker": null,
+        "words": [{"start": 17.87, "end": 18.59, "text": "Pronograflot.", "probability": 0.402}]
+      },
+      {
+        "start": 18.9,
+        "end": 20.96,
+        "text": "اس کو ان் சபھی Outfits پر بہیں سکتے ہو",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.565,
+        "speaker": null,
+        "words": [{"start": 18.9, "end": 19.14, "text": "اس", "probability": 0.772}, {"start": 19.14, "end": 19.28, "text": "کو", "probability": 0.953}, {"start": 19.28, "end": 19.56, "text": "ان்", "probability": 0.215}, {"start": 19.56, "end": 19.8, "text": "சபھی", "probability": 0.5}, {"start": 19.8, "end": 20.1, "text": "Outfits", "probability": 0.509}, {"start": 20.1, "end": 20.32, "text": "پر", "probability": 0.518}, {"start": 20.32, "end": 20.52, "text": "بہیں", "probability": 0.3}, {"start": 20.52, "end": 20.82, "text": "سکتے", "probability": 0.655}, {"start": 20.82, "end": 20.96, "text": "ہو", "probability": 0.954}]
+      },
+      {
+        "start": 20.96,
+        "end": 23.14,
+        "text": "اور ان் Style-ish Watchers کو کہتے ہیں",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.565,
+        "speaker": null,
+        "words": [{"start": 20.96, "end": 21.46, "text": "اور", "probability": 0.359}, {"start": 21.46, "end": 21.88, "text": "ان்", "probability": 0.476}, {"start": 21.88, "end": 22.0, "text": "Style", "probability": 0.118}, {"start": 22.0, "end": 22.22, "text": "-ish", "probability": 0.643}, {"start": 22.22, "end": 22.56, "text": "Watchers", "probability": 0.43}, {"start": 22.56, "end": 22.66, "text": "کو", "probability": 0.96}, {"start": 22.66, "end": 22.98, "text": "کہتے", "probability": 0.876}, {"start": 22.98, "end": 23.14, "text": "ہیں", "probability": 0.988}]
+      },
+      {
+        "start": 23.14,
+        "end": 24.08,
+        "text": "Skeleton Watch",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.565,
+        "speaker": null,
+        "words": [{"start": 23.14, "end": 23.72, "text": "Skeleton", "probability": 0.497}, {"start": 23.72, "end": 24.08, "text": "Watch", "probability": 0.81}]
+      },
+      {
+        "start": 24.08,
+        "end": 26.32,
+        "text": "اسے تم ان Outfits کے ساتھ வیر کرو",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.565,
+        "speaker": null,
+        "words": [{"start": 24.08, "end": 24.76, "text": "اسے", "probability": 0.574}, {"start": 24.76, "end": 24.88, "text": "تم", "probability": 0.203}, {"start": 24.88, "end": 25.12, "text": "ان", "probability": 0.641}, {"start": 25.12, "end": 25.46, "text": "Outfits", "probability": 0.892}, {"start": 25.46, "end": 25.64, "text": "کے", "probability": 0.586}, {"start": 25.64, "end": 25.86, "text": "ساتھ", "probability": 0.857}, {"start": 25.86, "end": 26.04, "text": "வیر", "probability": 0.569}, {"start": 26.04, "end": 26.32, "text": "کرو", "probability": 0.718}]
+      },
+      {
+        "start": 26.32,
+        "end": 27.38,
+        "text": "اور یہ ہے",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.565,
+        "speaker": null,
+        "words": [{"start": 26.32, "end": 26.82, "text": "اور", "probability": 0.765}, {"start": 26.82, "end": 27.14, "text": "یہ", "probability": 0.995}, {"start": 27.14, "end": 27.38, "text": "ہے", "probability": 0.905}]
+      },
+      {
+        "start": 27.38,
+        "end": 28.4,
+        "text": "Minimalist Watch",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.565,
+        "speaker": null,
+        "words": [{"start": 27.38, "end": 28.06, "text": "Minimalist", "probability": 0.7}, {"start": 28.06, "end": 28.4, "text": "Watch", "probability": 0.942}]
+      },
+      {
+        "start": 28.4,
+        "end": 30.94,
+        "text": "اسے ان் சபھی Outfits کے ساتھ بہیں سکتے ہو",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.565,
+        "speaker": null,
+        "words": [{"start": 28.4, "end": 29.0, "text": "اسے", "probability": 0.944}, {"start": 29.0, "end": 29.34, "text": "ان்", "probability": 0.926}, {"start": 29.34, "end": 29.64, "text": "சபھی", "probability": 0.908}, {"start": 29.64, "end": 29.94, "text": "Outfits", "probability": 0.993}, {"start": 29.94, "end": 30.1, "text": "کے", "probability": 0.91}, {"start": 30.1, "end": 30.32, "text": "ساتھ", "probability": 0.985}, {"start": 30.32, "end": 30.48, "text": "بہیں", "probability": 0.829}, {"start": 30.48, "end": 30.8, "text": "سکتے", "probability": 0.953}, {"start": 30.8, "end": 30.94, "text": "ہو", "probability": 0.997}]
+      },
+      {
+        "start": 30.94,
+        "end": 32.34,
+        "text": "اور اسے کہتے ہیں",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.565,
+        "speaker": null,
+        "words": [{"start": 30.94, "end": 31.44, "text": "اور", "probability": 0.967}, {"start": 31.44, "end": 31.86, "text": "اسے", "probability": 0.991}, {"start": 31.86, "end": 32.2, "text": "کہتے", "probability": 0.979}, {"start": 32.2, "end": 32.34, "text": "ہیں", "probability": 0.996}]
+      },
+      {
+        "start": 32.75,
+        "end": 38.37,
+        "text": "let's hear Aviator Watch, it's an outfit with a panel, and this is SmartWatch, it's",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.407,
+        "speaker": null,
+        "words": [{"start": 32.75, "end": 33.03, "text": "let's", "probability": 0.462}, {"start": 33.03, "end": 33.13, "text": "hear", "probability": 0.659}, {"start": 33.13, "end": 33.73, "text": "Aviator", "probability": 0.573}, {"start": 33.73, "end": 34.07, "text": "Watch,", "probability": 0.413}, {"start": 34.43, "end": 34.63, "text": "it's", "probability": 0.43}, {"start": 34.63, "end": 34.85, "text": "an", "probability": 0.32}, {"start": 34.85, "end": 35.15, "text": "outfit", "probability": 0.456}, {"start": 35.15, "end": 35.49, "text": "with", "probability": 0.663}, {"start": 35.49, "end": 35.69, "text": "a", "probability": 0.19}, {"start": 35.69, "end": 35.89, "text": "panel,", "probability": 0.431}, {"start": 36.31, "end": 36.43, "text": "and", "probability": 0.414}, {"start": 36.43, "end": 36.71, "text": "this", "probability": 0.608}, {"start": 36.71, "end": 36.93, "text": "is", "probability": 0.797}, {"start": 36.93, "end": 37.65, "text": "SmartWatch,", "probability": 0.515}, {"start": 38.15, "end": 38.37, "text": "it's", "probability": 0.84}]
+      },
+      {
+        "start": 38.37,
+        "end": 40.01,
+        "text": "a sports or gym-making panel.",
+        "class": "speech",
+        "confidence": 0.766,
+        "suspect": false,
+        "suspect_reasons": [],
+        "text_confidence": 0.407,
+        "speaker": null,
+        "words": [{"start": 38.37, "end": 38.71, "text": "a", "probability": 0.36}, {"start": 38.71, "end": 38.85, "text": "sports", "probability": 0.615}, {"start": 38.85, "end": 39.21, "text": "or", "probability": 0.383}, {"start": 39.21, "end": 39.51, "text": "gym", "probability": 0.908}, {"start": 39.51, "end": 39.69, "text": "-making", "probability": 0.175}, {"start": 39.69, "end": 40.01, "text": "panel.", "probability": 0.973}]
+      }
+    ]
+  },
+  "audio": {
+    "has_audio": true,
+    "ratios": {
+      "speech": 1.0,
+      "music": 0.0,
+      "noise": 0.0,
+      "silence": 0.0
+    },
+    "timeline": [
+      {
+        "start": 0.0,
+        "end": 40.43,
+        "class": "speech",
+        "confidence": 0.766
+      }
+    ]
+  },
+  "frames": {
+    "dir": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames",
+    "items": [
+      {
+        "t": 0.1,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_001_00000.100s.jpg",
+        "reason": "start",
+        "scene_score": null
+      },
+      {
+        "t": 1.175,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_002_00001.175s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 2.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_003_00002.250s.jpg",
+        "reason": "opening_end",
+        "scene_score": null
+      },
+      {
+        "t": 2.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_004_00002.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4037
+      },
+      {
+        "t": 4.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_005_00004.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4555
+      },
+      {
+        "t": 5.375,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_006_00005.375s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 6.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_007_00006.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.2127
+      },
+      {
+        "t": 7.625,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_008_00007.625s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 8.5,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_009_00008.500s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4104
+      },
+      {
+        "t": 9.312,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_010_00009.312s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 10.125,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_011_00010.125s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 10.938,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_012_00010.938s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 11.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_013_00011.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3109
+      },
+      {
+        "t": 13.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_014_00013.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.5135
+      },
+      {
+        "t": 13.938,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_015_00013.938s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 14.875,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_016_00014.875s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 15.812,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_017_00015.812s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 16.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_018_00016.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4093
+      },
+      {
+        "t": 17.875,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_019_00017.875s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 19.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_020_00019.000s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 20.125,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_021_00020.125s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 21.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_022_00021.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.488
+      },
+      {
+        "t": 22.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_023_00022.250s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 23.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_024_00023.250s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 24.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_025_00024.250s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 25.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_026_00025.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3608
+      },
+      {
+        "t": 26.75,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_027_00026.750s.jpg",
+        "reason": "scene",
+        "scene_score": 0.5105
+      },
+      {
+        "t": 27.562,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_028_00027.562s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 28.375,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_029_00028.375s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 29.188,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_030_00029.188s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 30.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_031_00030.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.3116
+      },
+      {
+        "t": 31.133,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_032_00031.133s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2027
+      },
+      {
+        "t": 32.016,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_033_00032.016s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 32.899,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_034_00032.899s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 33.782,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_035_00033.782s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 34.666,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_036_00034.666s.jpg",
+        "reason": "brief",
+        "scene_score": 0.2483
+      },
+      {
+        "t": 35.458,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_037_00035.458s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 36.25,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_038_00036.250s.jpg",
+        "reason": "scene",
+        "scene_score": 0.5743
+      },
+      {
+        "t": 37.625,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_039_00037.625s.jpg",
+        "reason": "interval",
+        "scene_score": null
+      },
+      {
+        "t": 39.0,
+        "path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_040_00039.000s.jpg",
+        "reason": "scene",
+        "scene_score": 0.4826
+      }
+    ]
+  },
+  "ocr": {
+    "engine": "rapidocr/PP-OCRv5 eslav (Latin+Cyrillic)",
+    "device": "cpu",
+    "items": [
+      {
+        "start": 1.18,
+        "end": 2.5,
+        "text": "Diver",
+        "confidence": 0.998,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.37,
+          0.69,
+          0.63,
+          0.75
+        ]
+      },
+      {
+        "start": 1.18,
+        "end": 7.62,
+        "text": "Watch",
+        "confidence": 0.997,
+        "frames": 7,
+        "parts": 1,
+        "box": [
+          0.39,
+          0.64,
+          0.6,
+          0.69
+        ]
+      },
+      {
+        "start": 4.0,
+        "end": 4.0,
+        "text": "Smart Casual",
+        "confidence": 0.995,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.12,
+          0.45,
+          0.32,
+          0.47
+        ]
+      },
+      {
+        "start": 4.0,
+        "end": 4.0,
+        "text": "Business Formal",
+        "confidence": 0.994,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.66,
+          0.45,
+          0.91,
+          0.47
+        ]
+      },
+      {
+        "start": 4.0,
+        "end": 4.0,
+        "text": "Chronograph",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.4,
+          0.57,
+          0.6,
+          0.6
+        ]
+      },
+      {
+        "start": 4.0,
+        "end": 4.0,
+        "text": "Casual",
+        "confidence": 0.999,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.16,
+          0.9,
+          0.27,
+          0.93
+        ]
+      },
+      {
+        "start": 4.0,
+        "end": 4.0,
+        "text": "Weekend / Outdoor",
+        "confidence": 0.969,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.65,
+          0.9,
+          0.94,
+          0.93
+        ]
+      },
+      {
+        "start": 5.38,
+        "end": 7.62,
+        "text": "Tonneau",
+        "confidence": 0.999,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.39,
+          0.51,
+          0.61,
+          0.55
+        ]
+      },
+      {
+        "start": 6.75,
+        "end": 7.62,
+        "text": "Resort /Vacation",
+        "confidence": 0.981,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.08,
+          0.26,
+          0.32,
+          0.28
+        ]
+      },
+      {
+        "start": 6.75,
+        "end": 7.62,
+        "text": "Modern Formal",
+        "confidence": 0.977,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.26,
+          0.93,
+          0.28
+        ]
+      },
+      {
+        "start": 6.75,
+        "end": 7.62,
+        "text": "Linen Shirt + Linen Pants",
+        "confidence": 0.964,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.08,
+          0.28,
+          0.32,
+          0.3
+        ]
+      },
+      {
+        "start": 6.75,
+        "end": 7.62,
+        "text": "Blazer + Turtleneck",
+        "confidence": 0.968,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.72,
+          0.28,
+          0.91,
+          0.3
+        ]
+      },
+      {
+        "start": 6.75,
+        "end": 7.62,
+        "text": "Outfit Combinations",
+        "confidence": 0.961,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.38,
+          0.49,
+          0.62,
+          0.51
+        ]
+      },
+      {
+        "start": 6.75,
+        "end": 7.62,
+        "text": "Streetwear",
+        "confidence": 0.994,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.15,
+          0.73,
+          0.29,
+          0.75
+        ]
+      },
+      {
+        "start": 6.75,
+        "end": 7.62,
+        "text": "Ethnic Fusion",
+        "confidence": 0.995,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.75,
+          0.73,
+          0.93,
+          0.75
+        ]
+      },
+      {
+        "start": 6.75,
+        "end": 7.62,
+        "text": "Hoodie + Cargo Pants",
+        "confidence": 0.97,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.08,
+          0.76,
+          0.31,
+          0.78
+        ]
+      },
+      {
+        "start": 6.75,
+        "end": 7.62,
+        "text": "Kurta Set + Shawl",
+        "confidence": 0.983,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.72,
+          0.76,
+          0.91,
+          0.78
+        ]
+      },
+      {
+        "start": 10.12,
+        "end": 13.0,
+        "text": "Moonphase",
+        "confidence": 0.999,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.34,
+          0.65,
+          0.66,
+          0.69
+        ]
+      },
+      {
+        "start": 10.12,
+        "end": 20.12,
+        "text": "Watch",
+        "confidence": 0.989,
+        "frames": 10,
+        "parts": 1,
+        "box": [
+          0.4,
+          0.65,
+          0.59,
+          0.69
+        ]
+      },
+      {
+        "start": 11.75,
+        "end": 13.0,
+        "text": "XII",
+        "confidence": 0.944,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.49,
+          0.41,
+          0.52,
+          0.42
+        ]
+      },
+      {
+        "start": 11.75,
+        "end": 13.0,
+        "text": "Business Casual",
+        "confidence": 0.992,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.11,
+          0.43,
+          0.32,
+          0.45
+        ]
+      },
+      {
+        "start": 11.75,
+        "end": 13.0,
+        "text": "Formal / Business",
+        "confidence": 0.953,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.43,
+          0.97,
+          0.45
+        ]
+      },
+      {
+        "start": 11.75,
+        "end": 13.0,
+        "text": "Blazer + Shirt + Chinos",
+        "confidence": 0.962,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.05,
+          0.46,
+          0.32,
+          0.48
+        ]
+      },
+      {
+        "start": 11.75,
+        "end": 13.0,
+        "text": "Three-Piece Suit",
+        "confidence": 0.981,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.46,
+          0.92,
+          0.48
+        ]
+      },
+      {
+        "start": 11.75,
+        "end": 13.0,
+        "text": "Outfit Combinations",
+        "confidence": 0.978,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.38,
+          0.67,
+          0.62,
+          0.69
+        ]
+      },
+      {
+        "start": 13.0,
+        "end": 13.0,
+        "text": "Smart Casual",
+        "confidence": 0.991,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.12,
+          0.9,
+          0.3,
+          0.92
+        ]
+      },
+      {
+        "start": 13.0,
+        "end": 13.0,
+        "text": "Winter Classic",
+        "confidence": 0.956,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.7,
+          0.9,
+          0.94,
+          0.93
+        ]
+      },
+      {
+        "start": 13.0,
+        "end": 13.0,
+        "text": "Turtleneck + Trousers",
+        "confidence": 0.974,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.06,
+          0.93,
+          0.32,
+          0.95
+        ]
+      },
+      {
+        "start": 13.0,
+        "end": 13.0,
+        "text": "Overcoat + Sweater + Scarf",
+        "confidence": 0.974,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.66,
+          0.93,
+          0.97,
+          0.95
+        ]
+      },
+      {
+        "start": 14.88,
+        "end": 14.88,
+        "text": "Dress",
+        "confidence": 0.997,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.38,
+          0.69,
+          0.63,
+          0.75
+        ]
+      },
+      {
+        "start": 15.81,
+        "end": 16.75,
+        "text": "Everyday Casual",
+        "confidence": 0.994,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.11,
+          0.24,
+          0.32,
+          0.27
+        ]
+      },
+      {
+        "start": 15.81,
+        "end": 16.75,
+        "text": "Smart Casual",
+        "confidence": 0.976,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.74,
+          0.25,
+          0.91,
+          0.26
+        ]
+      },
+      {
+        "start": 15.81,
+        "end": 16.75,
+        "text": "Shirt + Pleated Pants + Sneakers",
+        "confidence": 0.967,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.27,
+          0.35,
+          0.29
+        ]
+      },
+      {
+        "start": 15.81,
+        "end": 16.75,
+        "text": "Blazer + T-Shirt + Trousers",
+        "confidence": 0.98,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.66,
+          0.27,
+          0.94,
+          0.29
+        ]
+      },
+      {
+        "start": 15.81,
+        "end": 16.75,
+        "text": "Minimalist",
+        "confidence": 1.0,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.4,
+          0.41,
+          0.59,
+          0.44
+        ]
+      },
+      {
+        "start": 15.81,
+        "end": 16.75,
+        "text": "Outfit Combinations",
+        "confidence": 0.966,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.38,
+          0.48,
+          0.61,
+          0.49
+        ]
+      },
+      {
+        "start": 15.81,
+        "end": 16.75,
+        "text": "Modern Office",
+        "confidence": 0.939,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.12,
+          0.72,
+          0.31,
+          0.74
+        ]
+      },
+      {
+        "start": 15.81,
+        "end": 16.75,
+        "text": "Weekend Look",
+        "confidence": 0.988,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.71,
+          0.71,
+          0.93,
+          0.74
+        ]
+      },
+      {
+        "start": 15.81,
+        "end": 16.75,
+        "text": "Turtleneck + Trousers + Loafers",
+        "confidence": 0.977,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.03,
+          0.75,
+          0.35,
+          0.76
+        ]
+      },
+      {
+        "start": 15.81,
+        "end": 16.75,
+        "text": "Overshirt + T-Shirt + Jeans",
+        "confidence": 0.982,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.66,
+          0.75,
+          0.95,
+          0.76
+        ]
+      },
+      {
+        "start": 17.88,
+        "end": 20.12,
+        "text": "Chronograph",
+        "confidence": 0.998,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.29,
+          0.67,
+          0.7,
+          0.72
+        ]
+      },
+      {
+        "start": 20.12,
+        "end": 20.12,
+        "text": "Outdoor /Adventure",
+        "confidence": 0.969,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.11,
+          0.44,
+          0.35,
+          0.45
+        ]
+      },
+      {
+        "start": 20.12,
+        "end": 20.12,
+        "text": "Business Formal",
+        "confidence": 0.994,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.74,
+          0.44,
+          0.93,
+          0.45
+        ]
+      },
+      {
+        "start": 20.12,
+        "end": 20.12,
+        "text": "Utility Jacket + Cargo Pants + Boots",
+        "confidence": 0.964,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.46,
+          0.35,
+          0.48
+        ]
+      },
+      {
+        "start": 20.12,
+        "end": 20.12,
+        "text": "Three-Piece Suit + Tie + Dress Shoes",
+        "confidence": 0.984,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.65,
+          0.46,
+          0.97,
+          0.48
+        ]
+      },
+      {
+        "start": 20.12,
+        "end": 20.12,
+        "text": "Outfit Combinations",
+        "confidence": 0.977,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.39,
+          0.64,
+          0.62,
+          0.66
+        ]
+      },
+      {
+        "start": 20.12,
+        "end": 20.12,
+        "text": "Smart Casual",
+        "confidence": 0.995,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.14,
+          0.91,
+          0.32,
+          0.93
+        ]
+      },
+      {
+        "start": 20.12,
+        "end": 20.12,
+        "text": "Streetwear",
+        "confidence": 0.949,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.69,
+          0.91,
+          0.92,
+          0.93
+        ]
+      },
+      {
+        "start": 20.12,
+        "end": 20.12,
+        "text": "Suede Jacket + Polo + Chinos",
+        "confidence": 0.988,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.04,
+          0.94,
+          0.35,
+          0.95
+        ]
+      },
+      {
+        "start": 20.12,
+        "end": 20.12,
+        "text": "Hoodie + Cargo Joggers + Sneakers",
+        "confidence": 0.986,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.64,
+          0.94,
+          0.97,
+          0.95
+        ]
+      },
+      {
+        "start": 24.25,
+        "end": 25.25,
+        "text": "Skeleton",
+        "confidence": 0.996,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.37,
+          0.67,
+          0.65,
+          0.72
+        ]
+      },
+      {
+        "start": 24.25,
+        "end": 25.25,
+        "text": "Watch",
+        "confidence": 0.998,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.4,
+          0.72,
+          0.62,
+          0.76
+        ]
+      },
+      {
+        "start": 28.38,
+        "end": 29.19,
+        "text": "Minimalist",
+        "confidence": 0.964,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.3,
+          0.72,
+          0.68,
+          0.77
+        ]
+      },
+      {
+        "start": 28.38,
+        "end": 31.13,
+        "text": "Watch",
+        "confidence": 0.999,
+        "frames": 4,
+        "parts": 1,
+        "box": [
+          0.4,
+          0.71,
+          0.59,
+          0.75
+        ]
+      },
+      {
+        "start": 30.0,
+        "end": 31.13,
+        "text": "Black Tie",
+        "confidence": 0.983,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.16,
+          0.45,
+          0.29,
+          0.47
+        ]
+      },
+      {
+        "start": 30.0,
+        "end": 31.13,
+        "text": "Formal Business",
+        "confidence": 0.998,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.45,
+          0.94,
+          0.47
+        ]
+      },
+      {
+        "start": 30.0,
+        "end": 31.13,
+        "text": "Tuxedo + Bow Tie + Dress Shoes",
+        "confidence": 0.97,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.03,
+          0.48,
+          0.36,
+          0.5
+        ]
+      },
+      {
+        "start": 30.0,
+        "end": 31.13,
+        "text": "Suit + Tie + Oxford Shoes",
+        "confidence": 0.987,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.68,
+          0.48,
+          0.95,
+          0.5
+        ]
+      },
+      {
+        "start": 30.0,
+        "end": 31.13,
+        "text": "Dress",
+        "confidence": 1.0,
+        "frames": 2,
+        "parts": 1,
+        "box": [
+          0.43,
+          0.62,
+          0.57,
+          0.65
+        ]
+      },
+      {
+        "start": 31.13,
+        "end": 31.13,
+        "text": "Outfit Combinations",
+        "confidence": 0.984,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.38,
+          0.7,
+          0.62,
+          0.72
+        ]
+      },
+      {
+        "start": 31.13,
+        "end": 31.13,
+        "text": "Smart Elegant",
+        "confidence": 0.985,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.12,
+          0.94,
+          0.31,
+          0.96
+        ]
+      },
+      {
+        "start": 31.13,
+        "end": 31.13,
+        "text": "Evening Dinner",
+        "confidence": 0.993,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.73,
+          0.94,
+          0.93,
+          0.96
+        ]
+      },
+      {
+        "start": 31.13,
+        "end": 31.13,
+        "text": "Blazer + Shirt + Trousers + Loafers",
+        "confidence": 0.962,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.03,
+          0.97,
+          0.35,
+          0.98
+        ]
+      },
+      {
+        "start": 31.13,
+        "end": 31.13,
+        "text": "Turtleneck + Tailored Pants + Loafers",
+        "confidence": 0.982,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.65,
+          0.97,
+          0.98,
+          0.99
+        ]
+      },
+      {
+        "start": 32.02,
+        "end": 32.02,
+        "text": "I1",
+        "confidence": 0.826,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.58,
+          0.54,
+          0.6,
+          0.55
+        ]
+      },
+      {
+        "start": 32.9,
+        "end": 35.46,
+        "text": "Pilot / Aviator",
+        "confidence": 0.989,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.31,
+          0.68,
+          0.66,
+          0.73
+        ]
+      },
+      {
+        "start": 33.78,
+        "end": 37.62,
+        "text": "Watch",
+        "confidence": 0.999,
+        "frames": 3,
+        "parts": 1,
+        "box": [
+          0.39,
+          0.73,
+          0.6,
+          0.77
+        ]
+      },
+      {
+        "start": 35.46,
+        "end": 35.46,
+        "text": "Aviation Style",
+        "confidence": 0.998,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.14,
+          0.43,
+          0.32,
+          0.45
+        ]
+      },
+      {
+        "start": 35.46,
+        "end": 35.46,
+        "text": "Smart Casual",
+        "confidence": 0.996,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.75,
+          0.43,
+          0.93,
+          0.45
+        ]
+      },
+      {
+        "start": 35.46,
+        "end": 35.46,
+        "text": "Bomber Jacket + Cargo Pants + Boots",
+        "confidence": 0.981,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.03,
+          0.46,
+          0.36,
+          0.48
+        ]
+      },
+      {
+        "start": 35.46,
+        "end": 35.46,
+        "text": "Shirt + T-Shirt + Chinos + Sneakers",
+        "confidence": 0.971,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.65,
+          0.46,
+          0.97,
+          0.48
+        ]
+      },
+      {
+        "start": 35.46,
+        "end": 35.46,
+        "text": "Outfit Combinations",
+        "confidence": 0.977,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.39,
+          0.67,
+          0.62,
+          0.69
+        ]
+      },
+      {
+        "start": 35.46,
+        "end": 35.46,
+        "text": "Outdoor Explorer",
+        "confidence": 0.968,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.13,
+          0.92,
+          0.34,
+          0.94
+        ]
+      },
+      {
+        "start": 35.46,
+        "end": 35.46,
+        "text": "Travel Look",
+        "confidence": 0.991,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.77,
+          0.91,
+          0.92,
+          0.94
+        ]
+      },
+      {
+        "start": 35.46,
+        "end": 35.46,
+        "text": "Field Jacket + Scarf + Jeans + Boots",
+        "confidence": 0.986,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.03,
+          0.94,
+          0.36,
+          0.96
+        ]
+      },
+      {
+        "start": 35.46,
+        "end": 35.46,
+        "text": "Jacket + Knitwar + Cargo Pants + Sneakers",
+        "confidence": 0.969,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.63,
+          0.94,
+          0.98,
+          0.96
+        ]
+      },
+      {
+        "start": 37.62,
+        "end": 37.62,
+        "text": "Tue, 28",
+        "confidence": 0.956,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.45,
+          0.4,
+          0.48,
+          0.41
+        ]
+      },
+      {
+        "start": 37.62,
+        "end": 37.62,
+        "text": "Smart/digital",
+        "confidence": 0.989,
+        "frames": 1,
+        "parts": 1,
+        "box": [
+          0.24,
+          0.72,
+          0.75,
+          0.78
+        ]
+      }
+    ]
+  },
+  "reel": {
+    "duration": 40.403,
+    "hook": {
+      "first_frame": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\compititor-research\\phase1-wearing-diaries\\reel_analysis\\DgueIiyzJXj\\watchreel\\frames\\frame_001_00000.100s.jpg",
+      "first_frame_text": [],
+      "speech_starts": 0.0,
+      "first_cut": 2.5
+    },
+    "cuts": [
+      2.5,
+      4.0,
+      6.5,
+      8.5,
+      11.75,
+      13.0,
+      15.75,
+      16.75,
+      19.25,
+      21.25,
+      25.0,
+      25.5,
+      26.75,
+      30.0,
+      31.25,
+      34.5,
+      36.25,
+      38.75,
+      39.25
+    ],
+    "cuts_per_10s": 4.7,
+    "speech_words": 120,
+    "words_per_minute": 180.0,
+    "on_screen_text_share": 0.78,
+    "caption_fragments": 0,
+    "word_captions": false,
+    "loop_similarity": 0.076,
+    "loops": false,
+    "pauses": {
+      "count": 8,
+      "total": 3.23,
+      "longest": {
+        "start": 16.48,
+        "end": 16.96
+      },
+      "by_length": {
+        "0.3-0.7": 8,
+        "0.7-1.5": 0,
+        "1.5-3": 0,
+        "3+": 0
+      }
+    },
+    "loudness": {
+      "integrated_lufs": -14.8,
+      "range_lu": 3.5,
+      "true_peak_dbfs": 2.7
+    },
+    "mentions": [
+      {
+        "kind": "hashtag",
+        "value": "#watch",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#manfashion",
+        "source": "description",
+        "t": null
+      },
+      {
+        "kind": "hashtag",
+        "value": "#accesories",
+        "source": "description",
+        "t": null
+      }
+    ]
+  },
+  "speakers": null,
+  "timings": {
+    "fetch": 3.64,
+    "audio": 0.45,
+    "speech": 32.38,
+    "frames": 7.81,
+    "ocr": 36.11,
+    "reel": 0.51,
+    "total": 80.97
+  },
+  "warnings": [],
+  "tool": {
+    "name": "watchreel",
+    "version": "0.8.1"
+  },
+  "generated_at": "2026-12-24T09:17:47+00:00"
+}

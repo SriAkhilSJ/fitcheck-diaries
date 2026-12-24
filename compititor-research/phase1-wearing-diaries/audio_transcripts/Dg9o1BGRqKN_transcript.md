@@ -1,0 +1,198 @@
+# Transcript — Dg9o1BGRqKN (https://www.instagram.com/reel/Dg9o1BGRqKN/)
+
+- Captured: 2026-12-24 (UTC); engine WatchReel 0.8.1; ASR model: `base` on CPU
+- Language: `hi`; mixed_language: `False`; source: `whisper`
+- Audio class shares (WatchReel): {"speech": 1.0, "music": 0.0, "noise": 0.0, "silence": 0.0}
+- Loudness: {"integrated_lufs": -14.9, "range_lu": 3.7, "true_peak_dbfs": 2.3}
+- Raw timestamps: `transcript.srt` in audio_transcripts/Dg9o1BGRqKN.srt; full evidence: reel_analysis/Dg9o1BGRqKN/watchreel/report.json
+
+> ASR transcripts are machine output; misrecognition is possible (Hinglish/Hindi). `[SUSPECT]` = recognizer text flagged as likely non-speech. Do not treat as verbatim quotes.
+
+## Timestamped speech
+
+- `0:00.0–0:03.0` گلت بیرڈ آپ کا پورا لکھہ رہا کر سکتے ہیں
+- `0:03.0–0:05.8` دیکھو کون سی بیرڈ آپ کے فیس پر سوڑ کرے گی
+- `0:05.8–0:08.0` اس بیرڈ کو لائٹسٹبل کہتے ہیں
+- `0:08.0–0:11.3` یہ اول, سکوہر اور دیمانٹ فیس پر بڑھیا لکتے ہیں
+- `0:11.3–0:13.1` رہانٹ فیس پہلے اسے اووائٹ کریں
+- `0:13.1–0:15.3` کیوں کہ اسے فیس اور گول لکتا ہے
+- `0:15.3–0:17.4` اسے شوٹ باکسٹ بیرڈ کہتے ہیں
+- `0:17.4–0:20.4` یہ رہانٹ, اول اور ہات فیس پر پورفیکٹ ہے
+- `0:20.4–0:22.2` سکوہر فیس پہلے اسے نہ رکھیں
+- `0:22.2–0:24.3` کیونکہ اس سے face or boxی دکتا ہے
+- `0:24.3–0:25.9` یہ ہے Copperhead Beared
+- `0:25.9–0:29.4` Square, oval, or heart face ڈ پر یہ classy ڈ پیچھے
+- `0:29.4–0:30.9` Long face ڈ پیچھے اسے avoid ڈ
+- `0:30.9–0:33.4` کیونکہ اس سے face or lamba ڈ ڈ پیچھے
+- `0:33.4–0:35.6` اس veered کو Italian veered ڈ پیچھے
+- `0:35.6–0:38.0` یہ oval, heart, or diamond face ڈ پیچھے
+- `0:38.0–0:40.4` ROYAL ڈ پیچھے اسے نہ رکھیں
+- `0:40.4–0:42.6` کیونکہ اس سے face ڈ پیچھے بھاری ڈ پیچھے
+- `0:42.6–0:44.0` اسے goate ڈ پیچھے
+- `0:44.0–0:46.3` ROUND OR Square Face ڈ پیچھے بڑیہ لکتی ہے
+- `0:46.3–0:47.8` Long face Waale Isay avoid
+- `0:47.8–0:49.7` This is Van Dyke
+- `0:49.7–0:51.7` Round, oval and square face
+- `0:51.7–0:52.6` This is a bold look
+- `0:53.3–0:54.9` Hardly a diamond face Waale Isay
+- `0:54.9–0:57.0` Because it is chin and pointed
+- `0:57.0–0:58.9` This beard is called Balbo
+- `0:58.9–1:01.5` Round, oval and square face
+- `1:01.5–1:02.7` This is a stylish look
+- `1:02.7–1:04.3` Long face Waale Isay avoid
+- `1:04.3–1:06.2` Which of your face shape is this?
+- `1:06.2–1:06.6` Comment
+- `1:07.0–1:09.1` I will tell you this best beard
+
+## On-screen text (OCR, PP-OCRv5 eslav, draft — verify against frames)
+
+- `0:00.1–0:01.7` Doesn't Look Good
+- `0:01.7–0:01.7` Looks Great
+- `0:03.2–0:03.2` 1. Clean Shaven
+- `0:08.0–0:08.0` No.1
+- `0:08.0–0:08.0` Light Stubble
+- `0:08.0–0:08.0` Side View
+- `0:08.0–0:08.0` Back/Neck View
+- `0:08.0–0:08.0` Best For
+- `0:08.0–0:08.0` Face Shapes
+- `0:08.0–0:08.0` Oval
+- `0:08.0–0:08.0` Square
+- `0:08.0–0:08.0` Rectangle
+- `0:08.0–0:08.0` Heart
+- `0:08.0–0:08.0` Diamond
+- `0:09.8–0:13.0` Oval Face
+- `0:09.8–0:13.0` Square Face
+- `0:11.5–0:11.5` vO
+- `0:11.5–0:11.5` Round
+- `0:11.5–0:11.5` Wr
+- `0:11.5–0:13.0` Right
+- `0:11.5–0:13.0` Right
+- `0:11.5–0:13.0` Light Stubble Beard is I NOT ideal for a
+- `0:11.5–0:13.0` Reason: Round Face. It can make the face look
+- `0:11.5–0:13.0` more round and fuller.
+- `0:13.0–0:15.5` Wrong
+- `0:13.0–0:20.2` Round Face
+- `0:17.4–0:17.4` No.2
+- `0:17.4–0:17.4` Short Boxed
+- `0:17.4–0:17.4` Beard
+- `0:17.4–0:17.4` Side View
+- `0:17.4–0:17.4` Back/Neck View
+- `0:17.4–0:17.4` Best For
+- `0:17.4–0:17.4` Face Shapes
+- `0:17.4–0:17.4` Oval
+- `0:17.4–0:17.4` Square Rectangle
+- `0:17.4–0:17.4` Heart
+- `0:17.4–0:17.4` Diamond
+- `0:18.8–0:20.2` Oval Face
+- `0:20.2–0:20.2` Heart Face
+- `0:21.6–0:24.5` Wrong
+- `0:21.6–0:27.7` Square Face
+- `0:24.5–0:24.5` Short Boxed Beard is NOT
+- `0:24.5–0:24.5` ideal for a Square Face.
+- `0:26.0–0:26.0` No.7
+- `0:26.0–0:26.0` Corporate
+- `0:26.0–0:26.0` Side View
+- `0:26.0–0:26.0` Back/Neck View
+- `0:26.0–0:26.0` Best For
+- `0:26.0–0:26.0` Face Shapes
+- `0:26.0–0:26.0` Beard
+- `0:26.0–0:26.0` Rectangle
+- `0:26.0–0:26.0` Diamond
+- `0:26.0–0:26.0` Oval
+- `0:26.0–0:26.0` Square
+- `0:26.0–0:26.0` Heart
+- `0:27.7–0:27.7` Looks Great
+- `0:27.7–0:27.7` Looks Great
+- `0:27.7–0:27.7` Oval Face
+- `0:27.7–0:27.7` Looks Great
+- `0:27.7–0:27.7` Heart Face
+- `0:31.3–0:31.3` Corporate Beard
+- `0:31.3–0:31.3` Wrong
+- `0:31.3–0:31.3` for a
+- `0:31.3–0:31.3` Shape
+- `0:31.3–0:31.3` Reason:
+- `0:31.3–0:31.3` It makes the face
+- `0:31.3–0:31.3` look even longer
+- `0:31.3–0:31.3` and more narrow.
+- `0:31.3–0:31.3` Long Face
+- `0:31.3–0:31.3` Long Face
+- `0:35.2–0:35.2` No.4
+- `0:35.2–0:35.2` Side View
+- `0:35.2–0:35.2` Back/Neck View
+- `0:35.2–0:35.2` Best For
+- `0:35.2–0:35.2` Square
+- `0:35.2–0:35.2` Rectangle
+- `0:35.2–0:35.2` Oval
+- `0:35.2–0:35.2` Heart
+- `0:35.2–0:35.2` Diamond
+- `0:35.2–0:38.8` Italian Beard
+- `0:35.2–0:38.8` face shapes.
+- `0:37.0–0:38.8` Looks
+- `0:37.0–0:38.8` Looks
+- `0:37.0–0:38.8` Looks
+- `0:37.0–0:38.8` Great
+- `0:37.0–0:38.8` Great
+- `0:37.0–0:38.8` Great
+- `0:37.0–0:38.8` About Italian Beard
+- `0:37.0–0:38.8` A stylish beard with a defined
+- `0:37.0–0:38.8` mustache and a pointed goatee.
+- `0:37.0–0:38.8` It enhances the jawline and looks
+- `0:37.0–0:38.8` great on Oval, Heart and Diamond
+- `0:37.0–0:38.8` Oval Face
+- `0:37.0–0:38.8` Heart Face
+- `0:37.0–0:38.8` Diamond Face
+- `0:41.4–0:41.4` Round Face
+- `0:41.4–0:41.4` Wrong
+- `0:41.4–0:41.4` Itallan Beard is NOT
+- `0:41.4–0:41.4` ideal for a Round Face.
+- `0:44.0–0:46.5` Goatee Beard
+- `0:46.5–0:46.5` Adds definition to
+- `0:46.5–0:46.5` Enhances the
+- `0:46.5–0:46.5` the jawline
+- `0:46.5–0:46.5` strong jawline
+- `0:46.5–0:46.5` Creates a
+- `0:46.5–0:46.5` Adds a clean
+- `0:46.5–0:46.5` slimmer look
+- `0:46.5–0:46.5` and sharp look
+- `0:46.5–0:46.5` Looks stylish
+- `0:46.5–0:46.5` Gives a mature
+- `0:46.5–0:46.5` and balanced
+- `0:46.5–0:46.5` and stylish appearance
+- `0:46.5–0:46.5` Round Face
+- `0:46.5–0:46.5` Square Face
+- `0:49.8–0:49.8` No.5
+- `0:49.8–0:49.8` Beard
+- `0:49.8–0:49.8` Side View
+- `0:49.8–0:49.8` Back/Neck View
+- `0:49.8–0:49.8` Best For
+- `0:49.8–0:49.8` Face Shapes
+- `0:49.8–0:49.8` Van Dyke
+- `0:49.8–0:49.8` Rectangle
+- `0:49.8–0:49.8` Heart
+- `0:49.8–0:49.8` Diamond
+- `0:49.8–0:49.8` Oval
+- `0:49.8–0:49.8` Square
+- `0:51.4–0:53.0` Round Face
+- `0:51.4–0:53.0` Oval Face
+- `0:53.0–0:53.0` Square Face
+- `0:54.6–0:56.2` Heart Face
+- `0:54.6–0:56.2` Wrong
+- `0:54.6–0:56.2` Wrong
+- `0:54.6–0:56.2` Diamond Face
+- `0:57.9–0:57.9` No.6
+- `0:57.9–0:57.9` Side View
+- `0:57.9–0:57.9` Back/Neck View
+- `0:57.9–0:57.9` Best For
+- `0:57.9–0:57.9` Face Shapes
+- `0:57.9–0:57.9` Balbo
+- `0:57.9–0:57.9` Beard
+- `0:57.9–0:57.9` Rectangle
+- `0:57.9–0:57.9` Heart
+- `0:57.9–0:57.9` Diamond
+- `0:57.9–0:57.9` Oval
+- `0:57.9–0:57.9` Square
+- `0:59.8–1:03.0` Looks Great
+- `0:59.8–1:03.0` Round Face Oval Face Square Face
+- `1:01.4–1:01.4` Looks Great
+- `1:01.4–1:03.0` Balbo Beard
+- `1:01.4–1:03.0` Looks Great
