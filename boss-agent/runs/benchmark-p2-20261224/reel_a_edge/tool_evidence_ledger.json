@@ -1,0 +1,61 @@
+{
+  "records": [
+    {
+      "execution_id": "a04df885-528b-49e4-8543-22baecc7a2ca",
+      "stage_id": "F_voiceover",
+      "task_id": "vo",
+      "agent_id": "scriptwriter",
+      "tool_name": "generate_voiceover",
+      "provider": "edge",
+      "model_or_version": "edge-tts",
+      "started_at": "2026-12-25T06:30:54+00:00",
+      "completed_at": "2026-12-25T06:30:54+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\boss-agent\\runs\\benchmark-p2-20261224\\reel_a_edge\\voiceover.mp3",
+      "output_hash": "d5f9db6a4a192427236a022b5a3c87d9a4559af165447b70a53f5baffb925f33",
+      "artifact_type": "audio",
+      "validation_result": "verified",
+      "retry_number": 0,
+      "provenance": {
+        "voice": "hi-IN-MadhurNeural",
+        "duration_s": 58.128
+      },
+      "run_id": "reel_a_edge",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "65035573-1911-44d9-8ac9-b513fb587b04",
+      "stage_id": "render_reel",
+      "task_id": "final_reel",
+      "agent_id": "editor_copilot",
+      "tool_name": "render_reel",
+      "provider": "ffmpeg",
+      "model_or_version": "",
+      "started_at": "2026-12-25T06:31:22+00:00",
+      "completed_at": "2026-12-25T06:31:22+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\boss-agent\\runs\\benchmark-p2-20261224\\reel_a_edge\\final_reel.mp4",
+      "output_hash": "6a46b684f994f52b54905e34ecc2259d7593a99faae78642224ffd8c341c915f",
+      "artifact_type": "video",
+      "validation_result": "verified",
+      "retry_number": 0,
+      "provenance": {
+        "width": 1080,
+        "height": 1920,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "duration_s": 33.5,
+        "bytes": 3773758,
+        "ai_label_policy": "platform_toggle_only",
+        "target_lufs": -14.5
+      },
+      "run_id": "reel_a_edge",
+      "integrity_sig": ""
+    }
+  ]
+}

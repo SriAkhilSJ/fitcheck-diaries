@@ -1,0 +1,61 @@
+{
+  "records": [
+    {
+      "execution_id": "01a65ed8-e072-413b-a826-09812984397e",
+      "stage_id": "F_voiceover",
+      "task_id": "vo",
+      "agent_id": "scriptwriter",
+      "tool_name": "generate_voiceover",
+      "provider": "elevenlabs",
+      "model_or_version": "eleven_multilingual_v2",
+      "started_at": "2026-12-25T06:31:26+00:00",
+      "completed_at": "2026-12-25T06:31:26+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\boss-agent\\runs\\benchmark-p2-20261224\\reel_b_elevenlabs\\voiceover.mp3",
+      "output_hash": "70c9d127dc67baa9622518756e64154340955c76399aa1c4b9760e791ad89fa6",
+      "artifact_type": "audio",
+      "validation_result": "verified",
+      "retry_number": 0,
+      "provenance": {
+        "voice": "pNInz6obpgDQGcFmaJgB",
+        "duration_s": 57.539
+      },
+      "run_id": "reel_b_elevenlabs",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "7b9c0add-d166-4cdf-acdf-b3f90b3ca0d0",
+      "stage_id": "render_reel",
+      "task_id": "final_reel",
+      "agent_id": "editor_copilot",
+      "tool_name": "render_reel",
+      "provider": "ffmpeg",
+      "model_or_version": "",
+      "started_at": "2026-12-25T06:31:54+00:00",
+      "completed_at": "2026-12-25T06:31:54+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\boss-agent\\runs\\benchmark-p2-20261224\\reel_b_elevenlabs\\final_reel.mp4",
+      "output_hash": "b5b6293a5c4f59460a6536ea7a6ae54373946441b07b52e831728e1c96272230",
+      "artifact_type": "video",
+      "validation_result": "verified",
+      "retry_number": 0,
+      "provenance": {
+        "width": 1080,
+        "height": 1920,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "duration_s": 33.5,
+        "bytes": 3849346,
+        "ai_label_policy": "platform_toggle_only",
+        "target_lufs": -14.5
+      },
+      "run_id": "reel_b_elevenlabs",
+      "integrity_sig": ""
+    }
+  ]
+}

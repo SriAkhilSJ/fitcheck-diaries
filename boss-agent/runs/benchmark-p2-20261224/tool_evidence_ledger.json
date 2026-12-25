@@ -1,0 +1,247 @@
+{
+  "records": [
+    {
+      "execution_id": "9bf43019-9c49-4f69-b059-27389cc3802f",
+      "stage_id": "research_brief",
+      "task_id": "",
+      "agent_id": "hook_writer",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T06:29:21+00:00",
+      "completed_at": "2026-12-25T06:29:21+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "benchmark-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "6ded6281-b545-4ce7-a4d7-a1062a67625e",
+      "stage_id": "research_brief",
+      "task_id": "",
+      "agent_id": "scriptwriter",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T06:29:21+00:00",
+      "completed_at": "2026-12-25T06:29:21+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "benchmark-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "ca1a1565-fbc7-484d-922a-03727d2ebb18",
+      "stage_id": "research_brief",
+      "task_id": "",
+      "agent_id": "storyboarder",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T06:29:21+00:00",
+      "completed_at": "2026-12-25T06:29:21+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "benchmark-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "39565417-7fc8-4106-8aa1-2dbce695e4ad",
+      "stage_id": "research_brief",
+      "task_id": "",
+      "agent_id": "outfit_planner",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T06:29:21+00:00",
+      "completed_at": "2026-12-25T06:29:21+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "benchmark-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "d4af596f-38d0-4507-8aa4-9b9bad393b48",
+      "stage_id": "research_brief",
+      "task_id": "",
+      "agent_id": "ai_lookbook_producer",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T06:29:21+00:00",
+      "completed_at": "2026-12-25T06:29:21+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "benchmark-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "4c007185-ef48-40b5-82cd-899862799031",
+      "stage_id": "research_brief",
+      "task_id": "",
+      "agent_id": "editor_copilot",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T06:29:21+00:00",
+      "completed_at": "2026-12-25T06:29:21+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "benchmark-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "7d7ef97d-3da8-4728-b2da-8d983772ae93",
+      "stage_id": "research_brief",
+      "task_id": "",
+      "agent_id": "caption_seo",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T06:29:21+00:00",
+      "completed_at": "2026-12-25T06:29:21+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "benchmark-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "89668070-2181-4dc5-915a-4a4e73970a81",
+      "stage_id": "research_brief",
+      "task_id": "",
+      "agent_id": "experiment_designer",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T06:29:21+00:00",
+      "completed_at": "2026-12-25T06:29:21+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "benchmark-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "43246932-4cd5-4010-9a4a-3c1538c2ea92",
+      "stage_id": "research_brief",
+      "task_id": "",
+      "agent_id": "analyst",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T06:29:21+00:00",
+      "completed_at": "2026-12-25T06:29:21+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "benchmark-p2-20261224",
+      "integrity_sig": ""
+    }
+  ]
+}
