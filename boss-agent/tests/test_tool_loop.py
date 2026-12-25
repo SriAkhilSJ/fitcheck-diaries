@@ -66,7 +66,8 @@ class RegistryTests(unittest.TestCase):
         self.assertFalse(denied["ok"])
 
     def test_asset_inventory_rejects_path_outside_project(self) -> None:
-        res = agent_tools.run_tool("storyboarder", "asset_inventory", {"package_dir": r"C:\Windows"})
+        outside = str(ROOT.parent)
+        res = agent_tools.run_tool("storyboarder", "asset_inventory", {"package_dir": outside})
         self.assertFalse(res["ok"])
         self.assertIn("inside the boss-agent folder", res["error"])
 
