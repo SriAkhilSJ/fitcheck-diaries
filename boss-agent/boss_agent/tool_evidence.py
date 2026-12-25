@@ -330,11 +330,11 @@ def evidence_for_tool(
             continue
         if output_path and str(rec.get("output_path") or "") != str(output_path):
             continue
-        if stage_id and rec.get("stage_id") and rec.get("stage_id") != stage_id:
+        if stage_id and str(rec.get("stage_id") or "") != stage_id:
             continue
-        if task_id and rec.get("task_id") and rec.get("task_id") != task_id:
+        if task_id and str(rec.get("task_id") or "") != task_id:
             continue
-        if run_id and rec.get("run_id") and rec.get("run_id") != run_id:
+        if run_id and str(rec.get("run_id") or "") != run_id:
             continue
         matches.append(rec)
     return matches

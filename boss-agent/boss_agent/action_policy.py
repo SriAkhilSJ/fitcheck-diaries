@@ -211,11 +211,12 @@ def _load_revoked_ids(env: Mapping[str, str] | None = None) -> set[str]:
         return set()
     try:
         loaded = json.loads(store.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        return set()
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ExternalActionDenied(f"approval store corrupted or unreadable (fail closed): {exc}") from exc
+    if not isinstance(loaded, dict) or not isinstance(loaded.get("approvals"), list):
+        raise ExternalActionDenied("approval store has invalid schema (fail closed)")
     revoked: set[str] = set()
-    rows = loaded.get("approvals", []) if isinstance(loaded, dict) else []
-    for row in rows:
+    for row in loaded["approvals"]:
         if isinstance(row, dict) and row.get("revoked") is True and row.get("token_id"):
             revoked.add(str(row["token_id"]))
     return revoked
@@ -251,7 +252,11 @@ def verify_approval_token(
         return [f"approval must be granted_by='owner', got {data['granted_by']!r}"]
     if data.get("revoked") is True:
         return ["approval token has been revoked"]
-    if str(data["token_id"]) in _load_revoked_ids(env):
+    try:
+        revoked_ids = _load_revoked_ids(env)
+    except ExternalActionDenied as exc:
+        return [str(exc)]
+    if str(data["token_id"]) in revoked_ids:
         return ["approval token has been revoked in approval store"]
     if str(data["action"]) != action:
         return [f"approval action mismatch: token={data['action']!r} requested={action!r}"]

@@ -15,7 +15,7 @@ def require_legacy_draft_only(
     env: Mapping[str, str] | None = None,
 ) -> None:
     """Block legacy `_pipeline` runners from qualifying production runs."""
-    values = env or os.environ
+    values = os.environ if env is None else env
     qualify = str(values.get("FITCHECK_PRODUCTION_QUALIFY") or "").strip().lower()
     if qualify in {"1", "true", "yes", "on"}:
         raise LegacyBypassBlocked(

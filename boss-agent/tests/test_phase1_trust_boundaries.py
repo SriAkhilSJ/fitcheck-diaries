@@ -231,6 +231,63 @@ class RB2ContractCompletionTests(unittest.TestCase):
             self.assertEqual(res.status, FAILED)
             self.assertTrue(any("empty" in e.lower() for e in res.validation_errors))
 
+    def test_omitted_ok_status_cannot_bypass_tool_validation(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            vo = root / "voiceover.mp3"
+            vo.write_bytes(FAKE_MP3)
+            env = {"FITCHECK_RUN_DIR": str(root)}
+            record_execution(
+                stage_id="F_voiceover",
+                agent_id="a",
+                tool_name="generate_voiceover",
+                output_path=str(vo),
+                artifact_type="audio",
+                validation_result="ok",
+                env=env,
+            )
+            contract = StageContract(
+                id="F_voiceover",
+                title="VO",
+                outputs=(ArtifactSpec("vo", "voiceover.mp3", kind="audio", min_bytes=10),),
+                required_tools=("generate_voiceover",),
+            )
+            res = evaluate_stage(
+                contract,
+                root=root,
+                tool_evidence={"generate_voiceover": {"executed": True}},
+                env=env,
+            )
+            self.assertEqual(res.status, FAILED)
+            self.assertTrue(any("boolean ok" in e.lower() for e in res.validation_errors))
+
+    def test_corrupted_approval_store_fails_closed(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "owner_approvals.json").write_text("{broken", encoding="utf-8")
+            env = {"FITCHECK_RUN_DIR": str(root), "FITCHECK_OWNER_APPROVAL_SECRET": "owner-secret-xyz"}
+            tok = issue_owner_approval("publish", "reel.mp4:abc", env=env)
+            decision = check_external_action("publish", "reel.mp4:abc", approval_token=tok, env=env)
+            self.assertFalse(decision["allowed"])
+            self.assertTrue(any("corrupted" in e.lower() for e in decision["errors"]))
+
+    def test_publish_target_requires_content_hash_match(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            video = root / "reel.mp4"
+            video.write_bytes(FAKE_MP4)
+            env = {"FITCHECK_RUN_DIR": str(root), "FITCHECK_OWNER_APPROVAL_SECRET": "owner-secret-xyz"}
+            # Token issued for a different file with the same name must be rejected
+            tok = issue_owner_approval("publish", "reel.mp4:0000000000000000", env=env)
+            rel = {
+                "video_path": str(video),
+                "caption": "Fit check. AI concept visuals. Affiliate link — I may earn a commission.",
+                "compliance": "PASS",
+                "ai_generated": True,
+            }
+            with self.assertRaises(publisher.PublishError):
+                publisher.publish_release(rel, dry_run=False, root=root, env=env, approval_token=tok)
+
 
 class RB5ActionPolicyTests(unittest.TestCase):
     def setUp(self) -> None:

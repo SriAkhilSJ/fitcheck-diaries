@@ -164,6 +164,9 @@ def validate_tool_evidence(contract: StageContract, tool_evidence: Mapping[str, 
             continue
         if not ev.get("executed"):
             errors.append(f"required tool not executed: {tool}")
+        if "ok" not in ev or not isinstance(ev.get("ok"), bool):
+            errors.append(f"required tool missing boolean ok status: {tool}")
+            continue
         ev_status = str(ev.get("status") or "").strip().upper()
         if ev.get("ok") is True and ev_status in {"FAILED", "FAIL", "BLOCKED", "ERROR", "TIMEOUT"}:
             errors.append(f"contradictory tool status for {tool}: ok=True but status={ev_status}")
@@ -211,6 +214,9 @@ def validate_tool_evidence(contract: StageContract, tool_evidence: Mapping[str, 
                             errors.append(f"tool {tool} execution_id not found in ledger: {caller_exec_id}")
                         elif matched_by_id[0].get("success") is not True:
                             errors.append(f"tool {tool} execution_id did not succeed in ledger: {caller_exec_id}")
+                        else:
+                            for e in verify_evidence(matched_by_id[0], env=env or {}):
+                                errors.append(f"tool {tool} execution_id failed verification: {e}")
     return errors
 
 
@@ -263,12 +269,12 @@ def evaluate_stage(
     errors: list[str] = []
     required_outputs = [s for s in contract.outputs if s.required]
     # RB-2: Tool invocation alone CANNOT qualify production completion.
-    # A contract must have at least one required deliverable artifact (or independent QA).
-    if not required_outputs and not contract.requires_independent_qa:
+    # Every production contract must have at least one required deliverable output.
+    if not required_outputs:
         if contract.required_tools:
             errors.append("tool-only contract cannot qualify production completion; required deliverable output missing")
         else:
-            errors.append("contract has no verifiable required outputs/QA; empty contracts cannot mark complete")
+            errors.append("contract has no verifiable required outputs; empty contracts cannot mark complete")
     errors.extend(validate_context_has_requirements(context, contract.required_owner_requirements))
     errors.extend(validate_tool_evidence(contract, tool_evidence, root=root, env=env))
     errors.extend(validate_stage_artifacts(contract, root))
@@ -313,7 +319,8 @@ def evaluate_stage(
         # RB-7: validate structured QA provenance, criteria, run/stage correlation, and artifact hashes
         run_id = current_run_id(env or {})
         lp = ledger_path(env or {})
-        ledger_records = load_ledger(env or {}) if lp is not None else None
+        # Fail closed: if no ledger is configured, pass [] so execution_record lookup rejects unverified claims
+        ledger_records = load_ledger(env or {}) if lp is not None else []
         qa_errors = validate_structured_qa_result(
             qa,
             expected_run_id=run_id or None,

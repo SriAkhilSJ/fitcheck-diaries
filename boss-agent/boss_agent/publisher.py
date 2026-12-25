@@ -152,12 +152,15 @@ def publish_release(
         }
     values = env if env is not None else load_env()
     # RB-5: Central execution-layer owner approval check immediately before external side effects
+    import hashlib
     from .action_policy import ExternalActionDenied, require_external_action
 
+    video_sha256 = hashlib.sha256(video.read_bytes()).hexdigest()
+    publish_target = f"{video.name}:{video_sha256}"
     try:
         require_external_action(
             "publish",
-            video.name,
+            publish_target,
             agent_id="publisher",
             approval_token=approval_token,
             env=values,

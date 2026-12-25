@@ -78,11 +78,14 @@ class PublisherValidationTests(unittest.TestCase):
         self.assertEqual(res["caption_chars"], len(GOOD_CAPTION))
 
     def test_publish_calls_upload_container_and_publish(self) -> None:
+        import hashlib
         from boss_agent.action_policy import issue_owner_approval
 
         rel = self._load()
         env = {"FITCHECK_OWNER_APPROVAL_SECRET": "test-owner-secret"}
-        tok = issue_owner_approval("publish", Path(rel["video_path"]).name, env=env)
+        video_path = Path(rel["video_path"])
+        target = f"{video_path.name}:{hashlib.sha256(video_path.read_bytes()).hexdigest()}"
+        tok = issue_owner_approval("publish", target, env=env)
         fake_storage = mock.Mock()
         fake_storage.upload.return_value = {"public_url": "https://cdn.example/reel.mp4"}
         fake_client = mock.Mock()

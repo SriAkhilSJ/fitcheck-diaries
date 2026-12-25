@@ -332,8 +332,17 @@ def validate_structured_qa_result(
             matched = [r for r in ledger_records if str(r.get("execution_id") or "") == exec_rec_id]
             if not matched:
                 errors.append(f"QA execution_record not found in tool evidence ledger: {exec_rec_id}")
-            elif matched[0].get("success") is not True:
-                errors.append(f"QA execution_record did not succeed in ledger: {exec_rec_id}")
+            else:
+                rec = matched[0]
+                if rec.get("success") is not True:
+                    errors.append(f"QA execution_record did not succeed in ledger: {exec_rec_id}")
+                if expected_run_id and str(rec.get("run_id") or "") != expected_run_id:
+                    errors.append(f"QA execution_record run_id mismatch: ledger={rec.get('run_id')!r} expected={expected_run_id!r}")
+                if expected_stage_id and str(rec.get("stage_id") or "") != expected_stage_id:
+                    errors.append(f"QA execution_record stage_id mismatch: ledger={rec.get('stage_id')!r} expected={expected_stage_id!r}")
+                from .tool_evidence import verify_evidence
+                for ve in verify_evidence(rec):
+                    errors.append(f"QA execution_record failed verification: {ve}")
         if expected_run_id:
             qa_run_id = str(qa.get("run_id") or "").strip()
             if not qa_run_id:
@@ -342,7 +351,9 @@ def validate_structured_qa_result(
                 errors.append(f"QA run_id mismatch: got {qa_run_id!r}, expected {expected_run_id!r}")
         if expected_stage_id:
             qa_stage_id = str(qa.get("stage_id") or "").strip()
-            if qa_stage_id and qa_stage_id != expected_stage_id:
+            if not qa_stage_id:
+                errors.append(f"QA PASS missing stage_id (expected {expected_stage_id!r})")
+            elif qa_stage_id != expected_stage_id:
                 errors.append(f"QA stage_id mismatch: got {qa_stage_id!r}, expected {expected_stage_id!r}")
         if expected_artifact_hashes:
             qa_hashes = qa.get("artifact_hashes")

@@ -25,27 +25,15 @@ from .owner_requirements import validate_context_has_requirements
 from .tool_evidence import verify_evidence
 
 
-def _load_tool_ledger(root: Path) -> list[dict]:
+def _load_tool_ledger(root: Path, env: dict | None = None) -> list[dict]:
+    """Load raw ledger records without silently dropping invalid/failed entries."""
+    from .tool_evidence import load_ledger
+
+    resolved_env = dict(env or {"FITCHECK_RUN_DIR": str(root)})
     ledger = root / "tool_evidence_ledger.json"
     if not ledger.is_file():
         return []
-    try:
-        data = json.loads(ledger.read_text(encoding="utf-8"))
-        if isinstance(data, list):
-            records = data
-        elif isinstance(data, dict) and isinstance(data.get("records"), list):
-            records = data["records"]
-        else:
-            return []
-        verified = []
-        for rec in records:
-            errs = verify_evidence(rec)
-            if not errs:
-                verified.append(rec)
-        return verified
-    except (OSError, json.JSONDecodeError):
-        pass
-    return []
+    return load_ledger(resolved_env, strict=True)
 
 
 def _read_artifact_text(root: Path, name: str, max_chars: int = 300) -> str:
@@ -61,7 +49,14 @@ def _read_artifact_text(root: Path, name: str, max_chars: int = 300) -> str:
 def _build_stage_results(root: Path, stages: list[str]) -> dict:
     """Build stage results from the run directory using contract evaluation."""
     results = {}
-    ledger = _load_tool_ledger(root)
+    run_env = {"FITCHECK_RUN_DIR": str(root)}
+    from .tool_evidence import LedgerError
+    ledger_error = ""
+    try:
+        ledger = _load_tool_ledger(root, env=run_env)
+    except LedgerError as exc:
+        ledger = []
+        ledger_error = str(exc)
 
     # Build context from actual artifact evidence ONLY (not from requirements file)
     # This prevents the context check from being vacuously satisfied by the
@@ -111,15 +106,22 @@ def _build_stage_results(root: Path, stages: list[str]) -> dict:
         contract = get_contract(sid)
         tool_ev = {}
         for tool in contract.required_tools:
-            matching = [r for r in ledger if r.get("tool_name") == tool]
+            if ledger_error:
+                tool_ev[tool] = {"executed": False, "ok": False, "error": f"ledger corrupted: {ledger_error}"}
+                continue
+            matching = [
+                r for r in ledger
+                if r.get("tool_name") == tool and (not r.get("stage_id") or r.get("stage_id") == sid)
+            ]
             if matching:
                 last = matching[-1]
-                errs = verify_evidence(last)
+                errs = verify_evidence(last, env=run_env)
                 tool_ev[tool] = {
                     "executed": True,
                     "ok": last.get("success", False) and not errs,
                     "error": last.get("error", "") or ("; ".join(errs) if errs else ""),
                     "output_path": last.get("output_path", ""),
+                    "execution_id": last.get("execution_id", ""),
                 }
             else:
                 tool_ev[tool] = {"executed": False, "ok": False, "error": "no verified ledger entry"}
@@ -127,7 +129,12 @@ def _build_stage_results(root: Path, stages: list[str]) -> dict:
         if contract.requires_independent_qa:
             if structured_qa is not None:
                 from .owner_requirements import validate_structured_qa_result
-                qa_errors = validate_structured_qa_result(structured_qa)
+                qa_errors = validate_structured_qa_result(
+                    structured_qa,
+                    expected_run_id=root.name,
+                    expected_stage_id=sid,
+                    ledger_records=ledger,
+                )
                 if qa_errors:
                     qa = {**structured_qa, "status": "FAIL", "detail": "; ".join(qa_errors)}
                 else:
