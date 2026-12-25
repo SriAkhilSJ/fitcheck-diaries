@@ -162,20 +162,24 @@ def load_reels(env: Mapping[str, str] | None = None) -> list[ReelRecord]:
 
 
 def load_patterns(env: Mapping[str, str] | None = None) -> list[PatternRecord]:
+    """Load all observable patterns from observed_patterns.md (tables A–E + bullets F)."""
     path = phase1_dir(env) / "observed_patterns.md"
     if not path.is_file():
         return []
     patterns: list[PatternRecord] = []
     section = ""
     section_title = ""
+    f_index = 0
     section_re = re.compile(r"^##\s+([A-F])\.\s+(.+)$")
     row_re = re.compile(r"^\|\s*([A-F]\d+)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|$")
+    bullet_re = re.compile(r"^-\s+\*\*(.+?)(?::\*\*|\*\*)\s*(.+)$")
     for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
-        sm = section_re.match(line.strip())
+        stripped = line.strip()
+        sm = section_re.match(stripped)
         if sm:
             section, section_title = sm.group(1), sm.group(2).strip()
             continue
-        rm = row_re.match(line.strip())
+        rm = row_re.match(stripped)
         if rm:
             pid, pat, ev, lim = rm.group(1), rm.group(2), rm.group(3), rm.group(4)
             pat_clean = pat.replace("**", "").strip()
@@ -189,6 +193,31 @@ def load_patterns(env: Mapping[str, str] | None = None) -> list[PatternRecord]:
                     limits=lim.strip(),
                 )
             )
+            continue
+        # Parse Section F bullet observations (not formatted as a Markdown table)
+        if section == "F":
+            bm = bullet_re.match(stripped)
+            if bm:
+                f_index += 1
+                title_part, detail_part = bm.group(1).strip(), bm.group(2).strip()
+                upper_detail = detail_part.upper()
+                if "[INFERENCE]" in upper_detail:
+                    label = "SUPPORTED_INFERENCE"
+                elif "NOT OBSERVABLE" in upper_detail or "UNKNOWN" in upper_detail:
+                    label = "UNKNOWN"
+                else:
+                    label = "VERIFIED_OBSERVATION"
+                patterns.append(
+                    PatternRecord(
+                        pattern_id=f"F{f_index}",
+                        section="F",
+                        section_title=section_title,
+                        pattern=title_part,
+                        evidence=detail_part,
+                        limits="Account-level observation from logged-out visible window (Dec 9-24 UTC); 126 older own posts inaccessible.",
+                        label=label,
+                    )
+                )
     return patterns
 
 
@@ -235,30 +264,71 @@ def dataset_summary(env: Mapping[str, str] | None = None) -> dict[str, Any]:
     }
 
 
+ALLOWED_MEASUREMENT_SOURCES = frozenset({
+    "owner_supplied",
+    "instagram_insights_export",
+    "public_snapshot",
+    "manual_count",
+})
+
+
 def _append_loop_event(event: dict[str, Any], env: Mapping[str, str] | None = None) -> dict[str, Any]:
+    """Append one learning-loop record under a cross-process lock."""
+    from .action_policy import _cross_process_lock
+
     path = loop_store_path(env)
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("a", encoding="utf-8") as f:
-        f.write(json.dumps(event, ensure_ascii=False) + "\n")
+    line = json.dumps(event, ensure_ascii=False) + "\n"
+    with _cross_process_lock(path):
+        with path.open("a", encoding="utf-8") as f:
+            f.write(line)
+            f.flush()
+            os.fsync(f.fileno())
     return event
 
 
-def load_loop_events(env: Mapping[str, str] | None = None) -> list[dict[str, Any]]:
+def load_loop_events(
+    env: Mapping[str, str] | None = None,
+    *,
+    strict: bool = False,
+) -> list[dict[str, Any]]:
     path = loop_store_path(env)
     if not path.is_file():
         return []
     events: list[dict[str, Any]] = []
+    for idx, line in enumerate(path.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            obj = json.loads(line)
+        except json.JSONDecodeError as exc:
+            if strict:
+                raise ValueError(f"creative intel loop store corrupted at line {idx}: {exc}") from exc
+            continue
+        if isinstance(obj, dict):
+            events.append(obj)
+        elif strict:
+            raise ValueError(f"creative intel loop store invalid JSON object at line {idx}")
+    return events
+
+
+def count_corrupt_loop_lines(env: Mapping[str, str] | None = None) -> int:
+    path = loop_store_path(env)
+    if not path.is_file():
+        return 0
+    bad = 0
     for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
         line = line.strip()
         if not line:
             continue
         try:
             obj = json.loads(line)
-            if isinstance(obj, dict):
-                events.append(obj)
+            if not isinstance(obj, dict):
+                bad += 1
         except json.JSONDecodeError:
-            continue
-    return events
+            bad += 1
+    return bad
 
 
 def record_hypothesis(
@@ -286,6 +356,7 @@ def record_hypothesis(
         "hypothesis": hypothesis.strip(),
         "test_variable": test_variable.strip(),
         "label": "HYPOTHESIS",
+        "validation_status": "UNVALIDATED",
         "created_by": created_by,
         "created_at": _utc_now(),
     }
@@ -338,6 +409,28 @@ def record_production_outcome(
     notes: str = "",
     env: Mapping[str, str] | None = None,
 ) -> dict[str, Any]:
+    """Record a production outcome tied to a concept.
+
+    When claiming PRODUCED or COMPLETE, an existing non-empty artifact and a
+    verified Phase 1 tool-evidence ledger record are required (fail closed).
+    """
+    st = status.strip().upper()
+    if st in {"PRODUCED", "COMPLETE", "QUALIFIED"}:
+        if not artifact_path or not Path(artifact_path).is_file() or Path(artifact_path).stat().st_size == 0:
+            raise ValueError(f"production outcome {st} requires an existing non-empty artifact_path")
+        if not ledger_execution_id:
+            raise ValueError(f"production outcome {st} requires a Phase 1 ledger_execution_id")
+        from .tool_evidence import load_ledger, verify_evidence
+
+        records = load_ledger(env, strict=True)
+        matched = [r for r in records if str(r.get("execution_id") or "") == ledger_execution_id]
+        if not matched:
+            raise ValueError(f"ledger_execution_id not found in Phase 1 ledger: {ledger_execution_id}")
+        if matched[0].get("success") is not True:
+            raise ValueError(f"ledger_execution_id did not succeed: {ledger_execution_id}")
+        errs = verify_evidence(matched[0], env=env)
+        if errs:
+            raise ValueError(f"ledger_execution_id failed verification: {'; '.join(errs)}")
     event = {
         "event_id": str(uuid.uuid4()),
         "type": "production_outcome",
@@ -364,16 +457,25 @@ def record_performance_measurement(
     env: Mapping[str, str] | None = None,
 ) -> dict[str, Any]:
     """Record measured own-Reel performance (None = UNKNOWN; never fabricated)."""
+    src = source.strip().lower()
+    if src not in ALLOWED_MEASUREMENT_SOURCES:
+        raise ValueError(
+            f"disallowed measurement source {source!r}; expected one of {sorted(ALLOWED_MEASUREMENT_SOURCES)}"
+        )
+    for field_name, val in (("likes", likes), ("comments", comments), ("views", views), ("saves", saves)):
+        if val is not None and (not isinstance(val, int) or isinstance(val, bool) or val < 0):
+            raise ValueError(f"measurement {field_name} must be a non-negative integer or None, got {val!r}")
     event = {
         "event_id": str(uuid.uuid4()),
         "type": "performance_measurement",
+        "metric_owner": "fitcheck_diaries",
         "concept_id": concept_id.strip(),
         "window_hours": int(window_hours),
         "likes": likes,
         "comments": comments,
         "views": views if views is not None else "UNKNOWN",
         "saves": saves if saves is not None else "UNKNOWN",
-        "source": source.strip(),
+        "source": src,
         "conclusion": conclusion.strip(),
         "created_at": _utc_now(),
     }
@@ -383,7 +485,9 @@ def record_performance_measurement(
 def summarize_learnings(env: Mapping[str, str] | None = None) -> dict[str, Any]:
     events = load_loop_events(env)
     return {
+        "metric_owner": "fitcheck_diaries",
         "total_events": len(events),
+        "corrupt_lines": count_corrupt_loop_lines(env),
         "hypotheses": [e for e in events if e.get("type") == "hypothesis"],
         "concepts": [e for e in events if e.get("type") == "concept"],
         "production_outcomes": [e for e in events if e.get("type") == "production_outcome"],
@@ -434,22 +538,34 @@ def brief_for_agent(
         for r in topic_reels[:5]
     ]
     learnings = summarize_learnings(env)
+    dataset = dataset_summary(env)
+    loop_summary = {
+        "metric_owner": "fitcheck_diaries (OWN — never confused with competitor metrics)",
+        "hypotheses_count": len(learnings["hypotheses"]),
+        "concepts_count": len(learnings["concepts"]),
+        "measurements_count": len(learnings["measurements"]),
+        "corrupt_lines": learnings["corrupt_lines"],
+        "recent_hypotheses": learnings["hypotheses"][-3:],
+        "recent_measurements": learnings["measurements"][-3:],
+    }
     return {
         "agent_id": agent_id,
         "topic": topic,
-        "dataset": dataset_summary(env),
+        "dataset": dataset,
+        "competitor_evidence": {
+            "metric_owner": "@wearing.diaries (COMPETITOR — NOT FitCheck performance)",
+            "summary": dataset,
+            "patterns": selected_patterns,
+            "sample_reels": reel_refs,
+        },
+        "fitcheck_learning_loop": loop_summary,
         "relevant_sections": list(sections),
         "patterns": selected_patterns,
         "sample_reels": reel_refs,
-        "loop_learnings": {
-            "hypotheses_count": len(learnings["hypotheses"]),
-            "concepts_count": len(learnings["concepts"]),
-            "measurements_count": len(learnings["measurements"]),
-            "recent_hypotheses": learnings["hypotheses"][-3:],
-            "recent_measurements": learnings["measurements"][-3:],
-        },
+        "loop_learnings": loop_summary,
         "anti_copying_rule": (
             "Adapt structural patterns to original FitCheck concepts. Do NOT copy competitor stills, "
-            "captions, look names, or claims. Treat views/reach/saves/DM delivery/sales as UNKNOWN."
+            "captions, look names, or claims. Treat views/reach/saves/DM delivery/sales as UNKNOWN. "
+            "Stored learnings never bypass Phase 1 trust boundaries or owner approval gates."
         ),
     }
