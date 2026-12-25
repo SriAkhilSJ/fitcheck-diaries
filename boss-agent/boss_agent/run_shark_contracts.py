@@ -129,9 +129,9 @@ def _build_stage_results(root: Path, stages: list[str]) -> dict:
                 from .owner_requirements import validate_structured_qa_result
                 qa_errors = validate_structured_qa_result(structured_qa)
                 if qa_errors:
-                    qa = {"status": "FAIL", "detail": "; ".join(qa_errors)}
+                    qa = {**structured_qa, "status": "FAIL", "detail": "; ".join(qa_errors)}
                 else:
-                    qa = {"status": structured_qa.get("status", "UNKNOWN"), "score": structured_qa.get("score")}
+                    qa = dict(structured_qa)
             else:
                 audit_path = root / "evaluation" / "independent_shark_audit.md"
                 if audit_path.is_file():
@@ -142,8 +142,6 @@ def _build_stage_results(root: Path, stages: list[str]) -> dict:
         vo_claimed = sid in ("F_voiceover", "G_independent_audit", "H_handoff")
         vo_path = root / "voiceover.mp3"
         has_audio = vo_path.is_file() and vo_path.stat().st_size > 0
-        if sid == "G_independent_audit" and structured_qa is not None:
-            qa = {"status": structured_qa.get("status", "UNKNOWN"), "score": structured_qa.get("score")}
         result = run_stage_contract(
             sid,
             root=root,

@@ -417,10 +417,13 @@ def run_tool(
     args: dict[str, Any] | None = None,
     *,
     approvals: set[str] | list[str] | tuple[str, ...] | None = None,
+    approval_token: Any = None,
     env: dict[str, str] | None = None,
     stage_id: str = "",
     task_id: str = "",
     retry_number: int = 0,
+    delegated_from: str = "",
+    is_legacy: bool = False,
 ) -> dict[str, Any]:
     """Execute one allowlisted tool for an agent. Returns {"ok": bool, ...}.
 
@@ -459,15 +462,29 @@ def run_tool(
         )
         return {"ok": False, "tool": name, "error": err}
     gate = TOOL_GATES.get(name)
-    if gate and gate not in set(approvals or []):
-        err = f"tool '{name}' requires owner approval gate '{gate}'"
-        _log_tool_failure(agent_id, name, err, env)
-        record_execution(
-            stage_id=stage_id, task_id=task_id, agent_id=agent_id, tool_name=name,
-            provider="local", started_at=started_at, status="blocked", success=False,
-            error=err, retry_number=retry_number, provenance={"reason": "missing_approval", "gate": gate}, env=env,
+    if gate:
+        # RB-5: Central execution-layer policy check (non-forgeable, action- & target-scoped).
+        # Bare string sets in `approvals` are rejected; an owner-signed ApprovalToken is required.
+        from .action_policy import GATE_TO_ACTION, check_external_action
+
+        action = GATE_TO_ACTION.get(gate, "delegated_external_tool")
+        target = str((args or {}).get("path") or (args or {}).get("target") or (args or {}).get("url") or name)
+        decision = check_external_action(
+            action,
+            target,
+            agent_id=agent_id,
+            approval_token=approval_token,
+            env=env,
+            stage_id=stage_id,
+            task_id=task_id,
+            is_retry=retry_number > 0,
+            delegated_from=delegated_from,
+            is_legacy=is_legacy,
         )
-        return {"ok": False, "tool": name, "error": err}
+        if not decision["allowed"]:
+            err = f"tool '{name}' requires owner approval gate '{gate}': " + "; ".join(decision["errors"])
+            _log_tool_failure(agent_id, name, err, env)
+            return {"ok": False, "tool": name, "error": err}
     try:
         result = func(dict(args or {}), env or {})
     except Exception as exc:  # noqa: BLE001 - report tool errors back to the agent

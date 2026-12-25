@@ -16,6 +16,12 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageEnhance
 
 OUT = Path(__file__).resolve().parents[1]
+BOSS = OUT.parents[2]
+if str(BOSS) not in sys.path:
+    sys.path.insert(0, str(BOSS))
+from boss_agent.legacy_guard import require_legacy_draft_only  # noqa: E402
+
+require_legacy_draft_only("stage2-fashion-reel-20261224/_pipeline/render_stage2_reel.py")
 ASSETS = OUT / "assets"
 W, H = 1080, 1920
 FPS = 30

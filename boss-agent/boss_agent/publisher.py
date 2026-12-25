@@ -130,6 +130,7 @@ def publish_release(
     timeout_s: float = 600,
     interval_s: float = 5.0,
     on_status: Callable[[str, str], None] | None = None,
+    approval_token: Any = None,
 ) -> dict[str, Any]:
     """Validate, upload and publish one Reel. Returns a JSON-serialisable result."""
     root_res = Path(root).resolve()
@@ -150,6 +151,19 @@ def publish_release(
             "compliance": rel.get("compliance"),
         }
     values = env if env is not None else load_env()
+    # RB-5: Central execution-layer owner approval check immediately before external side effects
+    from .action_policy import ExternalActionDenied, require_external_action
+
+    try:
+        require_external_action(
+            "publish",
+            video.name,
+            agent_id="publisher",
+            approval_token=approval_token,
+            env=values,
+        )
+    except ExternalActionDenied as exc:
+        raise PublishError(f"publish blocked by owner approval policy: {exc}") from exc
     try:
         storage = SupabaseStorage.from_env(values)
         stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")

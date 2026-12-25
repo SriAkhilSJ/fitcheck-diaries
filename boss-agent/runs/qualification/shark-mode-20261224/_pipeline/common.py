@@ -17,6 +17,9 @@ from boss_agent.output_validation import validate_agent_output
 from boss_agent.skills import SkillError, skill_names, with_skills
 from boss_agent.text_brain import TextBrain, TextBrainError
 from boss_agent.agent_tools import run_tool
+from boss_agent.legacy_guard import require_legacy_draft_only
+
+require_legacy_draft_only("shark-mode-20261224/_pipeline/common.py")
 
 def now():
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -28,6 +31,8 @@ def _json_safe(v, limit=4500):
 def call(agent_id, label, task, *, context="", tools=None, max_tokens=2600, temperature=0.4):
     env=load_env()
     env["TEXT_PROVIDERS"]="copilot,opencode"
+    env.setdefault("FITCHECK_RUN_DIR", str(OUT))
+    require_legacy_draft_only("shark-mode-20261224/_pipeline/common.py", env=env)
     spec=get_agent(agent_id)
     rec={"agent_id":agent_id,"agent_name":spec.name,"label":label,"started_at":now(),"skills_loaded":skill_names(agent_id),"tool_calls":[],"status":"STARTED"}
     try:
@@ -38,7 +43,7 @@ def call(agent_id, label, task, *, context="", tools=None, max_tokens=2600, temp
     blocks=[]
     for item in tools or []:
         name,args=item[0],item[1]; lim=int(item[2]) if len(item)>2 else 4000
-        res=run_tool(agent_id,name,args,env=env)
+        res=run_tool(agent_id,name,args,env=env,is_legacy=True)
         rec["tool_calls"].append({"tool":name,"args":args,"ok":bool(res.get("ok")),"error":str(res.get("error",""))[:250]})
         if res.get("ok"):
             blocks.append(f"### RUNTIME TOOL `{name}` (ok=true)\n```json\n{_json_safe(res.get('result'),lim)}\n```")

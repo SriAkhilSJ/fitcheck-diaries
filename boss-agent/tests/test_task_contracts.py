@@ -195,13 +195,34 @@ class TaskContractTests(unittest.TestCase):
                 required_owner_requirements=("OR-001", "OR-004"),
                 requires_independent_qa=True,
             )
+            import hashlib
+            def _h(p: Path) -> str:
+                return hashlib.sha256(p.read_bytes()).hexdigest()
+            qa = {
+                "status": "PASS",
+                "score": 92,
+                "reviewer": "independent_auditor",
+                "run_id": root.name,
+                "stage_id": "final",
+                "artifact_hashes": {
+                    "script": _h(root / "script.md"),
+                    "vo": _h(root / "voiceover.mp3"),
+                    "reel": _h(root / "final_reel.mp4"),
+                },
+                "findings": [],
+                "evidence_ref": f"exec:{ev.execution_id}",
+                "validation_method": "automated_contract_check",
+                "criteria": [{"name": "all_artifacts_valid", "result": "PASS", "evidence": "hashes verified"}],
+                "execution_record": ev.execution_id,
+                "timestamp": "2026-12-24T00:00:00+00:00",
+            }
             res = evaluate_stage(
                 contract,
                 root=root,
                 agent_output="artifacts attached for review",
                 context="fashion reel motion voiceover audio real no static slideshow",
                 tool_evidence={"generate_voiceover": {"executed": True, "ok": True, "output_path": str(root / "voiceover.mp3"), "execution_id": ev.execution_id}},
-                independent_qa={"status": "PASS", "score": 92},
+                independent_qa=qa,
                 env={"FITCHECK_RUN_DIR": str(root)},
             )
             self.assertEqual(res.status, COMPLETE)

@@ -105,13 +105,26 @@ class RegistryTests(unittest.TestCase):
         self.assertEqual(fake.convert_link.call_args.kwargs["subid"], "r01_ig")
 
     def test_supabase_upload_requires_gate(self) -> None:
+        from boss_agent.action_policy import issue_owner_approval
+
         denied = agent_tools.run_tool("ai_lookbook_producer", "supabase_upload", {"path": "x.jpg"})
         self.assertFalse(denied["ok"])
         self.assertIn("media_generation", denied["error"])
+        # Bare string set cannot forge owner approval
+        forged = agent_tools.run_tool("ai_lookbook_producer", "supabase_upload", {"path": "x.jpg"}, approvals={"media_generation"})
+        self.assertFalse(forged["ok"])
+        env = {"FITCHECK_OWNER_APPROVAL_SECRET": "test-owner-secret"}
+        tok = issue_owner_approval("media_upload", "x.jpg", env=env)
         fake = mock.MagicMock()
         fake.upload.return_value = {"public_url": "https://cdn/x.jpg", "key": "ig-media/x.jpg"}
         with mock.patch("boss_agent.supabase_storage.SupabaseStorage.from_env", return_value=fake):
-            ok = agent_tools.run_tool("ai_lookbook_producer", "supabase_upload", {"path": "x.jpg"}, approvals={"media_generation"})
+            ok = agent_tools.run_tool(
+                "ai_lookbook_producer",
+                "supabase_upload",
+                {"path": "x.jpg"},
+                approval_token=tok,
+                env=env,
+            )
         self.assertTrue(ok["ok"])
         self.assertEqual(ok["result"]["public_url"], "https://cdn/x.jpg")
 

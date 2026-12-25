@@ -23,6 +23,9 @@ from boss_agent.output_validation import validate_agent_output  # noqa: E402
 from boss_agent.skills import SkillError, skill_names, with_skills  # noqa: E402
 from boss_agent.text_brain import TextBrain, TextBrainError  # noqa: E402
 from boss_agent.agent_tools import run_tool  # noqa: E402
+from boss_agent.legacy_guard import require_legacy_draft_only  # noqa: E402
+
+require_legacy_draft_only("reel-e2e-20261224T1627Z/_pipeline/common.py")
 
 
 def now_iso() -> str:
@@ -46,6 +49,8 @@ def call_agent(
     retry_on_validation: bool = True,
 ) -> dict[str, Any]:
     env = load_env()
+    env.setdefault("FITCHECK_RUN_DIR", str(OUT))
+    require_legacy_draft_only("reel-e2e-20261224T1627Z/_pipeline/common.py", env=env)
     forced_chain = ""
     if env.get("QUAL_FORCE_COPILOT", os.environ.get("QUAL_FORCE_COPILOT", "1")) == "1":
         forced_chain = "copilot,opencode"

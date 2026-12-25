@@ -278,8 +278,18 @@ def validate_character_asset_manifest(manifest: Mapping[str, Any], *, allow_lega
     return errors
 
 
-def validate_structured_qa_result(qa: Any) -> list[str]:
-    """Validate a structured QA result dict (not prose)."""
+def validate_structured_qa_result(
+    qa: Any,
+    *,
+    expected_run_id: str | None = None,
+    expected_stage_id: str | None = None,
+    expected_artifact_hashes: Mapping[str, str] | None = None,
+    producing_agent_id: str | None = None,
+    ledger_records: list[Mapping[str, Any]] | None = None,
+    trusted_reviewers: Iterable[str] | None = None,
+    mandatory_criteria: Iterable[str] | None = None,
+) -> list[str]:
+    """Validate a structured QA result dict with provenance and correlation (RB-7)."""
     errors: list[str] = []
     if not isinstance(qa, dict):
         return ["QA result must be a JSON object, not prose"]
@@ -293,9 +303,20 @@ def validate_structured_qa_result(qa: Any) -> list[str]:
                 errors.append(f"QA score out of range: {score}")
         except (TypeError, ValueError):
             errors.append(f"QA score is not numeric: {qa['score']!r}")
+    reviewer = qa.get("reviewer")
+    if reviewer is not None and not isinstance(reviewer, str):
+        errors.append("QA reviewer must be a string")
+    reviewer_str = reviewer.strip() if isinstance(reviewer, str) else ""
+
     if status == "PASS":
-        if not qa.get("reviewer"):
+        if not reviewer_str:
             errors.append("QA PASS requires reviewer field (reviewer provenance)")
+        if producing_agent_id and reviewer_str and reviewer_str == producing_agent_id:
+            errors.append(f"QA self-review rejected: reviewer '{reviewer_str}' matches producing agent")
+        if trusted_reviewers is not None:
+            allowed_reviewers = {str(r).strip() for r in trusted_reviewers if str(r).strip()}
+            if reviewer_str and reviewer_str not in allowed_reviewers:
+                errors.append(f"untrusted QA reviewer identity: {reviewer_str!r}")
         if not isinstance(qa.get("findings"), list):
             errors.append("QA PASS requires findings list (may be empty only with evidence)")
         if not qa.get("evidence_ref"):
@@ -304,14 +325,49 @@ def validate_structured_qa_result(qa: Any) -> list[str]:
             errors.append("QA PASS requires validation_method")
         if not qa.get("criteria"):
             errors.append("QA PASS requires criteria list (non-empty)")
-        if not qa.get("execution_record"):
+        exec_rec_id = str(qa.get("execution_record") or "").strip()
+        if not exec_rec_id:
             errors.append("QA PASS requires execution_record correlation")
+        elif ledger_records is not None:
+            matched = [r for r in ledger_records if str(r.get("execution_id") or "") == exec_rec_id]
+            if not matched:
+                errors.append(f"QA execution_record not found in tool evidence ledger: {exec_rec_id}")
+            elif matched[0].get("success") is not True:
+                errors.append(f"QA execution_record did not succeed in ledger: {exec_rec_id}")
+        if expected_run_id:
+            qa_run_id = str(qa.get("run_id") or "").strip()
+            if not qa_run_id:
+                errors.append(f"QA PASS missing run_id (expected {expected_run_id!r})")
+            elif qa_run_id != expected_run_id:
+                errors.append(f"QA run_id mismatch: got {qa_run_id!r}, expected {expected_run_id!r}")
+        if expected_stage_id:
+            qa_stage_id = str(qa.get("stage_id") or "").strip()
+            if qa_stage_id and qa_stage_id != expected_stage_id:
+                errors.append(f"QA stage_id mismatch: got {qa_stage_id!r}, expected {expected_stage_id!r}")
+        if expected_artifact_hashes:
+            qa_hashes = qa.get("artifact_hashes")
+            if not isinstance(qa_hashes, dict) or not qa_hashes:
+                # Fallback to single artifact_hash only if exactly one expected artifact
+                single_hash = str(qa.get("artifact_hash") or "").strip()
+                if len(expected_artifact_hashes) == 1 and single_hash:
+                    only_name, only_expected = next(iter(expected_artifact_hashes.items()))
+                    if single_hash != only_expected:
+                        errors.append(f"QA artifact_hash mismatch for {only_name}: got {single_hash}, expected {only_expected}")
+                else:
+                    errors.append("QA PASS missing artifact_hashes matching current stage artifacts")
+            else:
+                for name, expected_h in expected_artifact_hashes.items():
+                    got_h = str(qa_hashes.get(name) or "").strip()
+                    if not got_h:
+                        errors.append(f"QA PASS missing hash for artifact: {name}")
+                    elif got_h != expected_h:
+                        errors.append(f"QA artifact_hash mismatch for {name}: got {got_h}, expected {expected_h}")
     if status in {"FAIL", "BLOCKED"}:
         if not qa.get("findings"):
             errors.append(f"QA {status} requires findings list")
-        if not qa.get("reviewer"):
+        if not reviewer_str:
             errors.append(f"QA {status} requires reviewer field")
-    # Findings must be a list of strings if present
+    # Findings must be a list if present
     findings = qa.get("findings")
     if findings is not None and not isinstance(findings, list):
         errors.append("QA findings must be a list")
@@ -320,25 +376,29 @@ def validate_structured_qa_result(qa: Any) -> list[str]:
         if not isinstance(criteria, list) or not criteria:
             errors.append("QA criteria must be a non-empty list")
         else:
+            seen_names: set[str] = set()
             for i, c in enumerate(criteria):
                 if not isinstance(c, dict):
                     errors.append(f"QA criteria[{i}] must be an object")
                     continue
-                if not c.get("name"):
+                cname = str(c.get("name") or "").strip()
+                if not cname:
                     errors.append(f"QA criteria[{i}] missing name")
+                else:
+                    seen_names.add(cname)
                 if "result" not in c:
                     errors.append(f"QA criteria[{i}] missing result")
                 if not c.get("evidence"):
                     errors.append(f"QA criteria[{i}] missing evidence")
+            if status == "PASS" and mandatory_criteria is not None:
+                missing_crit = [str(mc) for mc in mandatory_criteria if str(mc) not in seen_names]
+                if missing_crit:
+                    errors.append(f"QA PASS missing mandatory criteria: {', '.join(missing_crit)}")
     if status == "PASS" and isinstance(criteria, list) and criteria:
         failed_criteria = [c for c in criteria if isinstance(c, dict) and str(c.get("result", "")).upper() not in ("PASS", "PASSED", "OK", "TRUE")]
         if failed_criteria:
             errors.append("QA PASS but some criteria did not pass")
-    # Reviewer must be a string if present
-    reviewer = qa.get("reviewer")
-    if reviewer is not None and not isinstance(reviewer, str):
-        errors.append("QA reviewer must be a string")
     # Timestamp required for audit trail
-    if "timestamp" not in qa:
+    if "timestamp" not in qa or not str(qa.get("timestamp") or "").strip():
         errors.append("QA result missing timestamp for audit trail")
     return errors

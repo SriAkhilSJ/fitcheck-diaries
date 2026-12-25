@@ -78,7 +78,11 @@ class PublisherValidationTests(unittest.TestCase):
         self.assertEqual(res["caption_chars"], len(GOOD_CAPTION))
 
     def test_publish_calls_upload_container_and_publish(self) -> None:
+        from boss_agent.action_policy import issue_owner_approval
+
         rel = self._load()
+        env = {"FITCHECK_OWNER_APPROVAL_SECRET": "test-owner-secret"}
+        tok = issue_owner_approval("publish", Path(rel["video_path"]).name, env=env)
         fake_storage = mock.Mock()
         fake_storage.upload.return_value = {"public_url": "https://cdn.example/reel.mp4"}
         fake_client = mock.Mock()
@@ -88,7 +92,7 @@ class PublisherValidationTests(unittest.TestCase):
         with mock.patch.object(publisher.SupabaseStorage, "from_env", return_value=fake_storage), mock.patch.object(
             publisher.InstagramClient, "from_env", return_value=fake_client
         ):
-            res = publisher.publish_release(rel, root=self.root, env={})
+            res = publisher.publish_release(rel, root=self.root, env=env, approval_token=tok)
         self.assertEqual(res["media_id"], "mid1")
         self.assertEqual(res["permalink"], "https://www.instagram.com/reel/abc/")
         fake_storage.upload.assert_called_once()

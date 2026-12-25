@@ -17,6 +17,7 @@ from .owner_requirements import (
     validate_no_fake_completion_claims,
     validate_no_fabricated_metrics,
     validate_no_unapproved_external_actions,
+    validate_structured_qa_result,
 )
 
 PLANNED = "PLANNED"
@@ -137,7 +138,25 @@ def validate_stage_artifacts(contract: StageContract, root: Path | str) -> list[
 
 
 def validate_tool_evidence(contract: StageContract, tool_evidence: Mapping[str, Any], *, root: Path | str | None = None, env: dict[str, str] | None = None) -> list[str]:
+    from .tool_evidence import (
+        LedgerError,
+        current_run_id,
+        evidence_for_tool,
+        ledger_path,
+        load_ledger,
+        verify_evidence,
+    )
+
     errors: list[str] = []
+    run_id = current_run_id(env or {})
+    lp = ledger_path(env or {})
+    if contract.required_tools and lp is not None:
+        try:
+            load_ledger(env or {}, strict=True)
+        except LedgerError as exc:
+            errors.append(f"tool evidence ledger unavailable/corrupted: {exc}")
+            return errors
+
     for tool in contract.required_tools:
         ev = tool_evidence.get(tool)
         if not isinstance(ev, Mapping):
@@ -145,6 +164,9 @@ def validate_tool_evidence(contract: StageContract, tool_evidence: Mapping[str, 
             continue
         if not ev.get("executed"):
             errors.append(f"required tool not executed: {tool}")
+        ev_status = str(ev.get("status") or "").strip().upper()
+        if ev.get("ok") is True and ev_status in {"FAILED", "FAIL", "BLOCKED", "ERROR", "TIMEOUT"}:
+            errors.append(f"contradictory tool status for {tool}: ok=True but status={ev_status}")
         if ev.get("ok") is False:
             errors.append(f"required tool failed: {tool}: {ev.get('error', 'unknown error')}")
         # success claims must have observable output
@@ -155,21 +177,58 @@ def validate_tool_evidence(contract: StageContract, tool_evidence: Mapping[str, 
                 errors.append(f"tool reported success but output missing/empty: {tool}: {output_path}")
         # Verify against tool evidence ledger (mandatory for success claims).
         # If no ledger is configured, tool success claims fail (fail closed).
-        from .tool_evidence import ledger_path, evidence_for_tool, verify_evidence
-        lp = ledger_path(env or {})
         if lp is None:
-            # No ledger configured: tool success claims are unverified
             if ev.get("ok") is True:
                 errors.append(f"required tool claims success but no ledger is configured: {tool}")
         else:
-            ledger_matches = evidence_for_tool(tool, env=env or {})
+            ledger_matches = evidence_for_tool(
+                tool,
+                stage_id=contract.id or None,
+                run_id=run_id or None,
+                env=env or {},
+            )
             if ev.get("ok") is True:
                 if not ledger_matches:
                     errors.append(f"required tool claims success but no verified ledger entry: {tool}")
-                for rec in ledger_matches:
-                    for e in verify_evidence(rec):
+                else:
+                    # Latest record for this tool must be a valid success (prevents stale-success masking newer failure)
+                    latest = ledger_matches[-1]
+                    if latest.get("success") is not True:
+                        errors.append(
+                            f"latest ledger record for {tool} did not succeed (status={latest.get('status')!r})"
+                        )
+                    elif output_path and str(latest.get("output_path") or "") != str(output_path):
+                        errors.append(
+                            f"latest ledger record for {tool} output_path mismatch: ledger={latest.get('output_path')!r} claimed={output_path!r}"
+                        )
+                    for e in verify_evidence(latest, env=env or {}):
                         errors.append(f"ledger verification failed for {tool}: {e}")
+                    # If caller provided an execution_id, it must match a verified ledger record
+                    caller_exec_id = str(ev.get("execution_id") or "").strip()
+                    if caller_exec_id:
+                        matched_by_id = [r for r in ledger_matches if str(r.get("execution_id") or "") == caller_exec_id]
+                        if not matched_by_id:
+                            errors.append(f"tool {tool} execution_id not found in ledger: {caller_exec_id}")
+                        elif matched_by_id[0].get("success") is not True:
+                            errors.append(f"tool {tool} execution_id did not succeed in ledger: {caller_exec_id}")
     return errors
+
+
+def _artifact_sha256_map(contract: StageContract, root: Path) -> dict[str, str]:
+    import hashlib
+
+    hashes: dict[str, str] = {}
+    for spec in contract.outputs:
+        if not spec.required or spec.kind == "dir":
+            continue
+        p = root / spec.path
+        if p.is_file() and p.stat().st_size > 0:
+            h = hashlib.sha256()
+            with p.open("rb") as f:
+                for chunk in iter(lambda: f.read(65536), b""):
+                    h.update(chunk)
+            hashes[spec.name] = h.hexdigest()
+    return hashes
 
 
 def evaluate_stage(
@@ -184,6 +243,9 @@ def evaluate_stage(
     character_manifest: Mapping[str, Any] | None = None,
     extra_validators: list[Callable[[], list[str]]] | None = None,
     env: dict[str, str] | None = None,
+    producing_agent_id: str | None = None,
+    trusted_reviewers: list[str] | tuple[str, ...] | set[str] | None = None,
+    mandatory_criteria: list[str] | tuple[str, ...] | None = None,
 ) -> StageResult:
     root = Path(root)
     tool_evidence = dict(tool_evidence or {})
@@ -200,12 +262,13 @@ def evaluate_stage(
 
     errors: list[str] = []
     required_outputs = [s for s in contract.outputs if s.required]
-    has_verifiable = bool(required_outputs) or bool(contract.required_tools) or bool(contract.requires_independent_qa)
-    if not has_verifiable:
-        errors.append("contract has no verifiable required outputs/tools/QA; required owner requirements alone cannot mark complete")
-    # Even if requirements exist, they must be backed by at least one artifact or QA
-    if contract.required_owner_requirements and not (required_outputs or contract.required_tools or contract.requires_independent_qa):
-        errors.append("owner requirements require backing artifacts/tools/QA; requirements alone are insufficient")
+    # RB-2: Tool invocation alone CANNOT qualify production completion.
+    # A contract must have at least one required deliverable artifact (or independent QA).
+    if not required_outputs and not contract.requires_independent_qa:
+        if contract.required_tools:
+            errors.append("tool-only contract cannot qualify production completion; required deliverable output missing")
+        else:
+            errors.append("contract has no verifiable required outputs/QA; empty contracts cannot mark complete")
     errors.extend(validate_context_has_requirements(context, contract.required_owner_requirements))
     errors.extend(validate_tool_evidence(contract, tool_evidence, root=root, env=env))
     errors.extend(validate_stage_artifacts(contract, root))
@@ -239,11 +302,32 @@ def evaluate_stage(
     if contract.required_owner_requirements:
         result.status = OWNER_REQUIREMENTS_SATISFIED
     if contract.requires_independent_qa:
+        from .tool_evidence import current_run_id, ledger_path, load_ledger
+
         qa_status = str(qa.get("status") or "").upper()
         if qa_status not in {"PASS", "PASSED", "COMPLETE"}:
             result.status = FAILED
             result.validation_errors.append("independent QA missing or not passed")
             result.detail = "independent QA missing or not passed"
+            return result
+        # RB-7: validate structured QA provenance, criteria, run/stage correlation, and artifact hashes
+        run_id = current_run_id(env or {})
+        lp = ledger_path(env or {})
+        ledger_records = load_ledger(env or {}) if lp is not None else None
+        qa_errors = validate_structured_qa_result(
+            qa,
+            expected_run_id=run_id or None,
+            expected_stage_id=contract.id or None,
+            expected_artifact_hashes=_artifact_sha256_map(contract, root) or None,
+            producing_agent_id=producing_agent_id,
+            ledger_records=ledger_records,
+            trusted_reviewers=trusted_reviewers,
+            mandatory_criteria=mandatory_criteria,
+        )
+        if qa_errors:
+            result.status = FAILED
+            result.validation_errors.extend(qa_errors)
+            result.detail = "; ".join(qa_errors[:3])
             return result
         result.status = QUALITY_INDEPENDENTLY_VERIFIED
     result.status = COMPLETE
