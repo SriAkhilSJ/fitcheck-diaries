@@ -145,24 +145,22 @@
     },
     {
       "id": "OR-008",
-      "title": "Face-visibility policy conflict must be resolved explicitly",
-      "owner_requirement": "Latest owner direction implies face-visible natural AI character for this R&D draft; repo faceless-channel rule still says no face. The conflict must not be silently resolved.",
+      "title": "Face-visibility and AI-label policy (owner-resolved 2026-12-24)",
+      "owner_requirement": "Owner decision (2026-12-24): (1) Character style is strictly faceless / blank featureless face matching @wearing.diaries. (2) AI disclosure uses Instagram's native platform 'AI content' toggle at publish time (is_ai_generated=true) — do NOT bake on-screen/caption 'AI concept visuals' text banners (Option B).",
       "source_refs": [
-        "User mission context",
-        "boss-agent/agents/11-ai_lookbook_producer.md",
-        "boss-agent/skills/ai-lookbook-visual-prompts/SKILL.md",
-        "boss-agent/runs/qualification/shark-mode-20261224/owner_handoff.md"
+        "Owner chat decision 2026-12-24: OR-008 = wearing.diaries (faceless)",
+        "Owner chat decision 2026-12-24: AI label Option B (platform toggle at publish time, no baked-in banner)"
       ],
       "failure": "Earlier prompts and skills hard-coded blank/featureless faceless models while owner requested natural non-oval face; Shark Mode docs drifted between both.",
       "severity": "high",
-      "required_behavior": "System records the conflict as an owner decision blocker when both rules apply; generation/qualification cannot pass until owner resolves policy in writing for the run.",
+      "required_behavior": "Use strictly faceless / blank featureless face AI character style (never real person/celebrity likeness). Keep is_ai_generated=true in release manifests so the platform AI toggle is set at publish time. Reject contradictory face-visible + faceless prompts.",
       "implementation": [
         "boss-agent/requirements/owner_requirements.json",
         "boss_agent/owner_requirements.py",
         "boss_agent/task_contracts.py"
       ],
       "test": "tests/test_owner_requirements.py::test_face_policy_conflict_blocks",
-      "status": "enforced_by_contract"
+      "status": "resolved_faceless_platform_label"
     }
   ]
 }
