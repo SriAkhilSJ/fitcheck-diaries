@@ -153,24 +153,22 @@ def validate_tool_evidence(contract: StageContract, tool_evidence: Mapping[str, 
             p = Path(str(output_path))
             if not p.exists() or (p.is_file() and p.stat().st_size == 0):
                 errors.append(f"tool reported success but output missing/empty: {tool}: {output_path}")
-        # Verify against tool evidence ledger when a ledger path is configured.
-        # If no ledger is configured (e.g., unit tests), skip ledger verification
-        # but still require output_path existence (checked above).
-        try:
-            from .tool_evidence import ledger_path, evidence_for_tool, verify_evidence
-            lp = ledger_path(env or {})
-            if lp is not None:
-                ledger_matches = evidence_for_tool(tool, env=env or {})
-                if ev.get("ok") is True:
-                    if not ledger_matches:
-                        errors.append(f"required tool claims success but no verified ledger entry: {tool}")
-                    for rec in ledger_matches:
-                        for e in verify_evidence(rec):
-                            errors.append(f"ledger verification failed for {tool}: {e}")
-        except Exception as exc:
-            # Ledger module error: record but don't crash
+        # Verify against tool evidence ledger (mandatory for success claims).
+        # If no ledger is configured, tool success claims fail (fail closed).
+        from .tool_evidence import ledger_path, evidence_for_tool, verify_evidence
+        lp = ledger_path(env or {})
+        if lp is None:
+            # No ledger configured: tool success claims are unverified
             if ev.get("ok") is True:
-                errors.append(f"tool evidence ledger error for {tool}: {type(exc).__name__}: {str(exc)[:100]}")
+                errors.append(f"required tool claims success but no ledger is configured: {tool}")
+        else:
+            ledger_matches = evidence_for_tool(tool, env=env or {})
+            if ev.get("ok") is True:
+                if not ledger_matches:
+                    errors.append(f"required tool claims success but no verified ledger entry: {tool}")
+                for rec in ledger_matches:
+                    for e in verify_evidence(rec):
+                        errors.append(f"ledger verification failed for {tool}: {e}")
     return errors
 
 

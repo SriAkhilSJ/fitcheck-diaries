@@ -168,8 +168,11 @@ class TaskContractTests(unittest.TestCase):
             self.assertNotEqual(first.status, COMPLETE)
             # recovery: actual file exists and tool evidence is now successful
             (root / "voiceover.mp3").write_bytes(b"ID3" + b"\x00" * 100)
+            from boss_agent.tool_evidence import record_execution
+            ev2 = record_execution(stage_id="voiceover", task_id="vo", agent_id="scriptwriter", tool_name="generate_voiceover", provider="local", status="success", success=True, output_path=str(root / "voiceover.mp3"), artifact_type="audio", validation_result="ok", retry_number=2, env={"FITCHECK_RUN_DIR": str(root)})
             second = evaluate_stage(contract, root=root, agent_output="voiceover generated after retry", context="voiceover audio real",
-                                    tool_evidence={"generate_voiceover": {"executed": True, "ok": True, "output_path": str(root / "voiceover.mp3"), "attempt": 2}})
+                                    tool_evidence={"generate_voiceover": {"executed": True, "ok": True, "output_path": str(root / "voiceover.mp3"), "execution_id": ev2.execution_id, "attempt": 2}},
+                                    env={"FITCHECK_RUN_DIR": str(root)})
             self.assertEqual(second.status, COMPLETE)
 
     def test_all_mandatory_artifacts_and_acceptance_criteria_pass_complete(self):
@@ -178,6 +181,8 @@ class TaskContractTests(unittest.TestCase):
             self._write(root, "script.md", "script")
             (root / "voiceover.mp3").write_bytes(b"ID3" + b"\x00" * 100)
             (root / "final_reel.mp4").write_bytes(b"\x00\x00\x00\x1cftypisom" + b"\x00" * 100)
+            from boss_agent.tool_evidence import record_execution
+            ev = record_execution(stage_id="final", task_id="vo", agent_id="scriptwriter", tool_name="generate_voiceover", provider="local", status="success", success=True, output_path=str(root / "voiceover.mp3"), artifact_type="audio", validation_result="ok", env={"FITCHECK_RUN_DIR": str(root)})
             contract = StageContract(
                 id="final",
                 title="Final",
@@ -195,8 +200,9 @@ class TaskContractTests(unittest.TestCase):
                 root=root,
                 agent_output="artifacts attached for review",
                 context="fashion reel motion voiceover audio real no static slideshow",
-                tool_evidence={"generate_voiceover": {"executed": True, "ok": True, "output_path": str(root / "voiceover.mp3")}},
+                tool_evidence={"generate_voiceover": {"executed": True, "ok": True, "output_path": str(root / "voiceover.mp3"), "execution_id": ev.execution_id}},
                 independent_qa={"status": "PASS", "score": 92},
+                env={"FITCHECK_RUN_DIR": str(root)},
             )
             self.assertEqual(res.status, COMPLETE)
 
