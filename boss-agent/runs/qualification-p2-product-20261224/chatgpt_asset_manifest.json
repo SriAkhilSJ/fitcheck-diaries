@@ -1,0 +1,20 @@
+{
+  "schema": "fitcheck_chatgpt_asset_manifest_v1",
+  "concept_id": "CON-P2-ESSENTIALS-3",
+  "mode": "OWNER_ASSISTED",
+  "source": "chatgpt_images_owner_assisted",
+  "api_integration": "NONE (manual owner generation in ChatGPT Images)",
+  "is_ai_generated": true,
+  "ai_label_policy": "platform_toggle_only",
+  "created_at": "2026-12-25T08:06:47+00:00",
+  "asset_count": 0,
+  "missing_scenes": [],
+  "errors": [
+    "image missing or empty: C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\boss-agent\\runs\\qualification-p2-product-20261224\\chatgpt_images\\scene_01_hook.png",
+    "image missing or empty: C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\boss-agent\\runs\\qualification-p2-product-20261224\\chatgpt_images\\scene_02_black_jeans.png",
+    "image missing or empty: C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\boss-agent\\runs\\qualification-p2-product-20261224\\chatgpt_images\\scene_03_white_polo.png",
+    "image missing or empty: C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\boss-agent\\runs\\qualification-p2-product-20261224\\chatgpt_images\\scene_04_white_tee_cta.png"
+  ],
+  "complete": false,
+  "assets": []
+}

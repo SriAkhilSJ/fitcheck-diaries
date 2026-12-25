@@ -13,7 +13,7 @@ Full-body AI concept Indian male model, mid-20s, mid/average build, neat wavy bl
 ```
 
 ## `scene_02_black_jeans.png` — FIT 1: BLACK JEANS
-- **Caption line:** Regular-fit black jeans: clean taper, easy pairing.
+- **Caption line:** Regular-fit black jeans: clean straight line, easy pairing.
 - **Aspect:** 9:16 (1080x1920)
 - **Prompt:**
 ```text
