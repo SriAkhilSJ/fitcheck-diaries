@@ -1,0 +1,247 @@
+{
+  "records": [
+    {
+      "execution_id": "bd82fd7e-72b0-4993-812c-669e7f426a93",
+      "stage_id": "research_synthesis",
+      "task_id": "competitor_scout",
+      "agent_id": "competitor_scout",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T07:13:00+00:00",
+      "completed_at": "2026-12-25T07:13:00+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "live-proof-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "c8f3065a-40b5-4770-a526-934cd8f213b6",
+      "stage_id": "hypothesis_and_challenge",
+      "task_id": "experiment_designer",
+      "agent_id": "experiment_designer",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T07:16:21+00:00",
+      "completed_at": "2026-12-25T07:16:21+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "live-proof-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "40933729-3d9a-4830-8861-4d3f27f789a5",
+      "stage_id": "hooks",
+      "task_id": "hook_writer",
+      "agent_id": "hook_writer",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T07:17:01+00:00",
+      "completed_at": "2026-12-25T07:17:01+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "live-proof-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "8144284a-75c0-406b-927e-df083317c840",
+      "stage_id": "outfit_plan",
+      "task_id": "outfit_planner",
+      "agent_id": "outfit_planner",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T07:17:24+00:00",
+      "completed_at": "2026-12-25T07:17:24+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "live-proof-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "bb6506dc-2585-4c31-ac9d-411aae1bfb52",
+      "stage_id": "script",
+      "task_id": "scriptwriter",
+      "agent_id": "scriptwriter",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T07:17:50+00:00",
+      "completed_at": "2026-12-25T07:17:50+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "live-proof-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "42c18256-e4ab-4b22-b580-8ff513f5e067",
+      "stage_id": "storyboard",
+      "task_id": "storyboarder",
+      "agent_id": "storyboarder",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T07:18:18+00:00",
+      "completed_at": "2026-12-25T07:18:18+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "live-proof-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "cf5911b1-ee02-46ac-9a85-f126044540c8",
+      "stage_id": "caption",
+      "task_id": "caption_seo",
+      "agent_id": "caption_seo",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T07:19:00+00:00",
+      "completed_at": "2026-12-25T07:19:00+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "live-proof-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "05cc3c45-b83e-424c-b639-04503924d270",
+      "stage_id": "critique",
+      "task_id": "analyst",
+      "agent_id": "analyst",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T07:19:16+00:00",
+      "completed_at": "2026-12-25T07:19:16+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "live-proof-p2-20261224",
+      "integrity_sig": ""
+    },
+    {
+      "execution_id": "d10e0de6-b224-480a-8fb2-d3380ffce015",
+      "stage_id": "task2_learning_proof",
+      "task_id": "",
+      "agent_id": "scriptwriter",
+      "tool_name": "competitor_intel",
+      "provider": "local",
+      "model_or_version": "",
+      "started_at": "2026-12-25T07:19:58+00:00",
+      "completed_at": "2026-12-25T07:19:58+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "",
+      "output_hash": null,
+      "artifact_type": "data",
+      "validation_result": "unverified",
+      "retry_number": 0,
+      "provenance": {
+        "args_keys": [
+          "limit",
+          "topic"
+        ]
+      },
+      "run_id": "live-proof-p2-20261224",
+      "integrity_sig": ""
+    }
+  ]
+}

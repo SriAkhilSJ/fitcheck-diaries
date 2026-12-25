@@ -1,0 +1,221 @@
+{
+  "topic": "affordable everyday Indian men's college winter layering outfits (private budget constraint: generally below INR 1499; public Reel/caption must stay price-free)",
+  "out_dir": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\boss-agent\\runs\\live-proof-p2-20261224",
+  "total_stages": 8,
+  "completed_stages": 8,
+  "failed_stages": [],
+  "live_model_stages": 8,
+  "critique_verdict": "REVISE",
+  "complete": true,
+  "turns": [
+    {
+      "agent_id": "competitor_scout",
+      "role": "Competitor Scout",
+      "stage": "research_synthesis",
+      "status": "OK",
+      "is_live_model": true,
+      "provider": "copilot",
+      "model": "copilot-default",
+      "latency_s": 201.0,
+      "inputs_from_agents": [],
+      "intel_patterns_retrieved": [
+        "C4",
+        "E7",
+        "C2",
+        "C5",
+        "E1",
+        "A2"
+      ],
+      "output": "## Adapt for an original FitCheck Diaries Reel\n\n1. **[VERIFIED]** Captions had no explicit prices in 18/18 Reels; one used vague “kam price” wording (`data/reel_metadata.json`; views UNKNOWN). **[INTERPRETATION]** Keep the Reel and caption price-free, while using the below-INR-1499 constraint only for private selection. **[HYPOTHESIS]** Test whether a clear college-winter outfit formula is useful without a price hook. (n=18/18; lane: mixed; source: supplied C4)\n\n2. **[VERIFIED]** Keyword CTAs repeat across caption, speech and end card in three cited Reels: `Dgznha8R9YS`, `DhP7zZNRBG_`, `DhSLaBjxbuf`. **[INTERPRETATION]** Reuse the *multi-surface consistency*, not their wording or delivery promises. **[HYPOTHESIS]** Try the approved non-delivery CTA, “Follow and comment — LAYER,” consistently on-screen and in the caption. (n=3 cited Reels; lane: conversion; source: supplied C5)\n\n3. **[VERIFIED]** A recurring presenter/outfit rotation appears in several cited Reels, including `DhAdvzwxxL3` and `Dgznha8R9YS`; the supplied list is incomplete. **[INTERPRETATION]** A repeatable, faceless visual setup could make outfit changes easy to compare. **[HYPOTHESIS]** Show three original layering combinations in consistent hanger or chin-down shots, with the same framing. (n=5 named Reels plus an incomplete listing; lane: reach; source: supplied A2)\n\n4. **[VERIFIED]** The supplied E1 examples report comment/like ratios for keyword-CTA Reels, including 28.3% for `Dgznha8R9YS` and 14.8% for `DhP7zZNRBG_`; the list is incomplete. **[INTERPRETATION]** These ratios are not reach, views, or proof of conversion. **[HYPOTHESIS]** Treat a comment CTA as a testable engagement format, not a result to promise. (n=2 cited examples; lane: conversion; source: supplied E1)\n\n## Reject\n\n5. **[VERIFIED]** Competitor CTAs include “link DM mein” and visible Flipkart URLs; views, DM delivery, and sales remain UNKNOWN. **[INTERPRETATION]** Do not copy delivery promises or imply a link is available. **[HYPOTHESIS]** Keep this test to one variable—the CTA—and use only the approved non-delivery wording. (n=1 supplied E7 summary; lane: conversion; source: supplied E7)\n\n6. **[VERIFIED]** All 18 cited Reels use exactly five hashtags. **[INTERPRETATION]** That count alone does not establish a useful hashtag strategy. **[HYPOTHESIS]** Don’t copy the fixed count as a performance rule; focus this experiment on the outfit format. (n=18/18; lane: mixed; source: supplied C2)\n\n## Limits\n\n**[UNKNOWN]** Reel pacing/runtime, opening-frame details, specific outfit combinations, audience pain points, posting cadence, carousel pricing, and current product prices are not established by the supplied summary. Views, reach, saves, retention, DM delivery, and sales are UNKNOWN. E1 and A2 evidence lists are incomplete; ratios are comment-to-like ratios, not reach measures. The proposed format and CTA are hypotheses for testing, not proven outcomes.",
+      "validation_errors": [],
+      "error": "",
+      "timestamp": "2026-12-25T07:16:21+00:00"
+    },
+    {
+      "agent_id": "experiment_designer",
+      "role": "Experiment Designer",
+      "stage": "hypothesis_and_challenge",
+      "status": "OK",
+      "is_live_model": true,
+      "provider": "opencode",
+      "model": "opencode:default",
+      "latency_s": 40.06,
+      "inputs_from_agents": [
+        "competitor_scout"
+      ],
+      "intel_patterns_retrieved": [
+        "E7",
+        "E1",
+        "B2",
+        "B5",
+        "B6",
+        "E2"
+      ],
+      "output": "## Challenge to Competitor Scout synthesis — confounders & weak assumptions\n\n1. **E1 comment/like ratios are self-fulfilling** — the CTA *instructs* viewers to comment the keyword, so a high ratio measures instruction-following, not organic interest or conversion. n=2 cited, list incomplete, views UNKNOWN → no true engagement rate. Cannot label \"high engagement.\"\n\n2. **B2 numeral-led titles confounded with topic/structure** — list reels may win because structured content is inherently more shareable, not because of the numeral. Counts inconsistent (3/4/5/7/10); no control for audio, thumbnail, first-frame visual, or posting slot. Seasonal timing (B5) overlaps, so numeral effect is not isolated.\n\n3. **B5 seasonal timing is not a testable single variable** — New Year content peaks by nature; \"post ahead of event\" bundles topic + timing + audience mood. No control arm posted off-season with same content.\n\n4. **B6 repost lift confounded by timing/algorithm** — Dec 12 repost (2,784 likes) vs Dec 10 original (1,589) differs in slot, algorithm state, and accumulated audience; \"same concept with variants\" means multiple variables changed, so the lift is not attributable to reposting.\n\n5. **A2 faceless adaptation is an unverified leap** — \"recurring presenter/outfit rotation\" almost certainly shows a visible person; FitCheck is faceless (no face on camera). Claiming a \"repeatable faceless visual setup\" achieves parity is [HYPOTHESIS], not [VERIFIED]. Direct replication is impossible.\n\n6. **C4 price-free is association, not a tested strategy** — 18/18 no explicit prices, but \"kam price\" vague wording still communicates price indirectly. Absence of prices may be a platform/ASCI/category norm, not a performance choice. No price-hook vs no-price-hook comparison exists.\n\n7. **C5 multi-surface CTA has small n and ambiguous active ingredient** — only 3 cited Reels; consistency across surfaces may not be the driver (the keyword itself, topic, or account size could be). Views UNKNOWN.\n\n8. **All performance claims lack a denominator** — views/reach/saves/shares/follows/clicks/sales are UNKNOWN. Comment/like ratio is the only derived metric and it's confounded (see #1). Any \"win\" is association only; no causality.\n\n9. **Incomplete data** — A2 and E1 lists explicitly incomplete; cannot generalize to \"dominates\" or \"recurring.\"\n\n10. **Monetization unverified** — \"link DM mein\" + Flipkart URLs visible, but DM delivery and sales are UNKNOWN; competitor funnel may not convert. Copying the surface without the verified outcome is unsafe.\n\n---\n\n## Test card — FC-LAYER-HOOK-01\n\n| Field | Value |\n|---|---|\n| **id** | FC-LAYER-HOOK-01 |\n| **hypothesis** | For faceless, price-free Reels on affordable college winter layering, a numeral-led first-frame hook (\"5 layered looks\") increases 72h median likes vs a descriptive hook (\"college winter layering\"), holding format/CTA/posting window constant. [HYPOTHESIS] |\n| **single variable** | On-screen first-frame text hook style — Control (A): descriptive hook (\"college winter layering\"); Test (B): numeral-led hook (\"5 layered looks\"). Only this text differs. |\n| **fixed controls** | Same 3 outfits (each <INR 1499 private; price-free public), same faceless framing (hanger or chin-down, identical camera distance/background), same audio track, same CTA \"Follow and comment — LAYER\" on-screen ≥1/3 runtime + caption first line, same caption structure (price-free; ASCI disclosure if any tracked link/brand material), same duration 30–45s, same posting window (e.g. Mon/Wed/Fri 19:00 IST), same editor. |\n| **primary metric** | 72h median likes (views/reach INACCESSIBLE; no views claim). |\n| **baseline** | FitCheck own baseline not supplied → UNKNOWN / to-be-established from first 3 control Reels. Competitor reference (not FitCheck baseline): wearing.diaries Reels like counts 1,589 / 2,784 for reposted New Year concept [VERIFIED competitor, n=2] — do not use as FitCheck baseline. |\n| **sample size / duration** | n=3 per arm = 6 Reels; paired alternation (A,B,A,B,A,B) over max 14 days; same-age snapshot 72h ±1h. |\n| **stop rule** | Stop after 6 Reels or 14 days (whichever first); stop immediately on compliance/safety/abuse/opt-out signal; max spend INR 0 (no boost). If a confounder changes (posting slot, audio, framing), pause and log deviation. |\n| **start/end date** | UNKNOWN / not scheduled — to be set by orchestrator in content calendar (no invented dates). |\n| **decision rule** | If test arm (numeral hook) wins ≥2/3 matched pairs AND 72h median likes lift ≥ +15% vs control, with guardrail (comment/like ratio) not worse than −20% → Keep numeral hook. Otherwise Kill / inconclusive. Thresholds are unvalidated heuristics, not benchmarks. Label outcome supported-directional / not supported / inconclusive. No \"viral\"/\"significant\" claims. |\n| **spend cap** | INR 0. |\n| **escalation** | Needs boosted posts/budget or conflicts with another test same week → escalate to Orchestrator/owner. |\n\n**Confounder logging required:** posting slot, audio track, first-frame visual, outfit, and any deviation from pre-registration recorded per Reel. If confounders change, downgrade the call to inconclusive. Views/reach/saves/shares/follows/clicks/orders remain INACCESSIBLE throughout; no DM/link delivery promise (non-delivery CTA only).",
+      "validation_errors": [],
+      "error": "",
+      "timestamp": "2026-12-25T07:17:01+00:00"
+    },
+    {
+      "agent_id": "hook_writer",
+      "role": "Hook Writer",
+      "stage": "hooks",
+      "status": "OK",
+      "is_live_model": true,
+      "provider": "copilot",
+      "model": "copilot-default",
+      "latency_s": 22.64,
+      "inputs_from_agents": [
+        "competitor_scout",
+        "experiment_designer"
+      ],
+      "intel_patterns_retrieved": [
+        "C4",
+        "E7",
+        "C2",
+        "C5",
+        "E1",
+        "B2"
+      ],
+      "output": "| # | Hook text (≤12 words) | Spoken line | First-frame text | Why it fits the pillar | Score /10 | Risk flag |\n|---|---|---|---|---|---:|---|\n| 1 | College winter ke liye 3 easy layering combos—daily fit, sorted. | College winter ke liye 3 easy layering combos—daily fit, sorted. | 3 COLLEGE LAYERING COMBOS | **F2 (number + payoff):** clear everyday college-winter styling promise. | 9 | None |\n| 2 | College layering simple kaise rakhein? Try these 3 outfit ideas. | College layering simple kaise rakhein? Try these 3 outfit ideas. | SIMPLE COLLEGE LAYERING | **F8 (curiosity question):** opens with a relatable styling question. | 8 | None |\n| 3 | Thandi college mornings? 3 simple winter layering outfit ideas. | Thandi college mornings? 3 simple winter layering outfit ideas. | 3 WINTER OUTFIT IDEAS | **F7 (occasion rescue):** ties layering to the college routine. | 8 | None |\n\n**Recommended pick: #1** — specific, easy to say, and the Reel can deliver the three outfit combinations right away.",
+      "validation_errors": [],
+      "error": "",
+      "timestamp": "2026-12-25T07:17:24+00:00"
+    },
+    {
+      "agent_id": "outfit_planner",
+      "role": "Outfit Planner",
+      "stage": "outfit_plan",
+      "status": "OK",
+      "is_live_model": true,
+      "provider": "copilot",
+      "model": "copilot-default",
+      "latency_s": 26.28,
+      "inputs_from_agents": [
+        "competitor_scout",
+        "hook_writer"
+      ],
+      "intel_patterns_retrieved": [
+        "C4",
+        "C2",
+        "C5",
+        "A2",
+        "A6",
+        "B2"
+      ],
+      "output": "| Name | Occasion | Top | Bottom | Outerwear | Shoes | Accessories | Why it works | Faceless photo idea | Grade needed |\n|---|---|---|---|---|---|---|---|---|---|\n| 🤍 Clean Campus Look | Everyday classes | White crew-neck tee | Mid-wash straight jeans, ankle hem | Olive overshirt, worn open | White sneakers | Simple watch | White and olive add contrast; the open layer keeps the outfit easy to adjust indoors. Straight jeans balance the overshirt’s relaxed cut. | Flat-lay | Reuse-first candidate; confirm these are owned. Ownership and budget fit: UNKNOWN. |\n| 🩶 Grey Day Look | Cool morning commute | Charcoal sweatshirt | Black straight trousers | Deep-grey casual jacket | Dark sneakers | Beanie | Tonal dark colours make a clean vertical line; a jacket over the sweatshirt adds a practical layer without a busy colour break. | Hanger | Garment and size availability: UNKNOWN. |\n| 💙 Blue Hour Look | Campus-to-café | Pale-blue button-down | Dark straight jeans | Grey hoodie, worn open | Neutral sneakers | Canvas backpack | The blue shirt brightens the outfit against darker bottoms. Keeping the shirt hem near the hip and showing the collar gives the hoodie layer a neat outline. | Chin-down crop | Garment and size availability: UNKNOWN. |\n| 🤎 Warm Neutral Look | Casual college day | Black crew-neck tee | Beige straight chinos | Mid-blue denim jacket | Black sneakers | Simple belt | Black and beige create clear contrast; the denim jacket adds structure. A straight trouser cut keeps the proportions balanced with the jacket. | Flat-lay | Garment and size availability: UNKNOWN. |\n| 🫒 Easy Utility Look | Outdoor campus errands | Cream sweatshirt | Olive straight-leg cargos | Navy lightweight jacket | Grey sneakers | Plain cap | Cream lifts the olive-and-navy palette. Keep cargo details streamlined and the jacket at hip length for an uncluttered layered silhouette. | Hanger | Garment and size availability: UNKNOWN. |\n\n**Limitation:** No owned-wardrobe list or verified product brief was provided, so ownership, budget fit, and common-size availability remain UNKNOWN.",
+      "validation_errors": [],
+      "error": "",
+      "timestamp": "2026-12-25T07:17:50+00:00"
+    },
+    {
+      "agent_id": "scriptwriter",
+      "role": "Scriptwriter",
+      "stage": "script",
+      "status": "OK",
+      "is_live_model": true,
+      "provider": "copilot",
+      "model": "copilot-default",
+      "latency_s": 28.5,
+      "inputs_from_agents": [
+        "hook_writer",
+        "outfit_plan"
+      ],
+      "intel_patterns_retrieved": [
+        "C4",
+        "C2",
+        "C5",
+        "B2",
+        "B5",
+        "B6"
+      ],
+      "output": "| Time | Beat | Spoken line | On-screen text (≤8 words) | B-roll / shot note | Fact check tag |\n|---|---|---|---|---|---|\n| 0:00–0:04 | Hook | College winter ke liye 5 easy layering combos—daily fit, sorted. | 5 COLLEGE LAYERING COMBOS | Flat-lay; text in upper safe zone | [VERIFIED: outfit plan] |\n| 0:04–0:12 | Clean Campus | Clean Campus: white crew-neck tee, mid-wash straight jeans, olive overshirt open, white sneakers, simple watch. Indoor jao toh overshirt adjust karna easy. | Clean Campus · Olive overshirt open | Flat-lay outfit build | [VERIFIED: outfit plan; availability UNKNOWN] |\n| 0:12–0:19 | Grey Day | Grey Day: charcoal sweatshirt, black straight trousers, deep-grey casual jacket, dark sneakers, beanie. Tonal shades se vertical line clean rakho. | Grey Day · Tonal layers | Hanger; show layers top to bottom | [VERIFIED: outfit plan; availability UNKNOWN] |\n| 0:19–0:27 | Blue Hour | Blue Hour: pale-blue button-down, dark straight jeans, grey hoodie open, neutral sneakers, canvas backpack. Shirt hem hip ke paas rakho, collar visible. | Blue Hour · Collar visible | Chin-down crop; no face in frame | [VERIFIED: outfit plan; availability UNKNOWN] |\n| 0:27–0:35 | Warm Neutral | Warm Neutral: black crew-neck tee, beige straight chinos, mid-blue denim jacket, black sneakers, simple belt. Clear contrast rakho; straight cut balances jacket. | Warm Neutral · Clear contrast | Flat-lay outfit build | [VERIFIED: outfit plan; availability UNKNOWN] |\n| 0:35–0:42 | Easy Utility | Easy Utility: cream sweatshirt, olive straight-leg cargos, navy lightweight jacket, grey sneakers, plain cap. Cargo details streamlined rakho, jacket hip-length. | Easy Utility · Streamlined cargos | Hanger; show full outfit pieces | [VERIFIED: outfit plan; availability UNKNOWN] |\n| 0:42–0:45 | CTA | Follow and comment — LAYER. | Follow and comment — LAYER | Text card, centered above bottom safe zone | [VERIFIED: requested CTA] |\n\n**Spoken length:** 121 words, approximately 44 seconds at 165 WPM.",
+      "validation_errors": [],
+      "error": "",
+      "timestamp": "2026-12-25T07:18:18+00:00"
+    },
+    {
+      "agent_id": "storyboarder",
+      "role": "Storyboarder",
+      "stage": "storyboard",
+      "status": "OK",
+      "is_live_model": true,
+      "provider": "copilot",
+      "model": "copilot-default",
+      "latency_s": 41.58,
+      "inputs_from_agents": [
+        "script",
+        "outfit_plan"
+      ],
+      "intel_patterns_retrieved": [
+        "A2",
+        "A6",
+        "B2",
+        "B5",
+        "B6",
+        "D2"
+      ],
+      "output": "| shot # | time | header_tag | caption_line | shot type | visual description / action | text overlay | audio/music cue | location/prop | duration |\n|---|---|---|---|---|---|---|---|---|---:|\n| 1 | 0:00–0:04 | 5 Campus Layers | Easy winter layers for college. | AI concept visual | **[AI CONCEPT] Asset MISSING:** featureless, faceless male model on cream background, holding a plain “?” card beside a generic layered outfit. Cut at 0:01.5 to outfit detail, then 0:02.8 back to the full visual. No text baked into image. | Hook, upper-middle: “5 COLLEGE LAYERING COMBOS”. Persistent label, upper-left safe area: “AI concept visuals”. | VO: “College winter ke liye 5 easy layering combos—daily fit, sorted.” Start with no lyrics; light instrumental underneath. | Cream background; plain card is a generation prop, not verified wardrobe. | 4s |\n| 2 | 0:04–0:12 | Clean Campus | Open layer, easy indoor adjustment. | AI concept visual | **[AI CONCEPT] Asset MISSING:** same faceless model and background. 0:04–0:06 show a generic outfit build; 0:06–0:09 single full-body pose; 0:09–0:12 alternate pose adjusting the open olive overshirt. This gives 4+ cuts by 0:12. | Upper-middle: “Clean Campus” / “Olive overshirt open”. Persistent label, upper-left safe area: “AI concept visuals”. | VO: “Clean Campus: white crew-neck tee, mid-wash straight jeans, olive overshirt open, white sneakers, simple watch. Indoor jao toh overshirt adjust karna easy.” | Cream background; planned outfit pieces, availability UNKNOWN. | 8s |\n| 3 | 0:12–0:19 | Grey Day | Tonal layers keep it clean. | AI concept visual | **[AI CONCEPT] Asset MISSING:** same faceless model. Build generic layers top-to-bottom, then single full-body pose, then alternate pose showing the jacket over the sweatshirt. | Upper-middle: “Grey Day” / “Tonal layers”. Persistent label, upper-left safe area: “AI concept visuals”. | VO: “Grey Day: charcoal sweatshirt, black straight trousers, deep-grey casual jacket, dark sneakers, beanie. Tonal shades se vertical line clean rakho.” | Cream background; planned outfit pieces, availability UNKNOWN. | 7s |\n| 4 | 0:19–0:27 | Blue Hour | Keep the collar visible. | AI concept visual | **[AI CONCEPT] Asset MISSING:** same faceless model, cropped neck-down for the hero view. Show the pale-blue collar under an open grey hoodie; alternate pose keeps the shirt hem near the hip. | Upper-middle: “Blue Hour” / “Collar visible”. Persistent label, upper-left safe area: “AI concept visuals”. | VO: “Blue Hour: pale-blue button-down, dark straight jeans, grey hoodie open, neutral sneakers, canvas backpack. Shirt hem hip ke paas rakho, collar visible.” | Cream background; planned outfit pieces, availability UNKNOWN. | 8s |\n| 5 | 0:27–0:35 | Warm Neutral | Clear contrast, straight cut. | AI concept visual | **[AI CONCEPT] Asset MISSING:** same faceless model. Show the outfit build, single full-body pose, then alternate pose turning slightly to show the denim jacket and straight-cut trousers. | Upper-middle: “Warm Neutral” / “Clear contrast”. Persistent label, upper-left safe area: “AI concept visuals”. | VO: “Warm Neutral: black crew-neck tee, beige straight chinos, mid-blue denim jacket, black sneakers, simple belt. Clear contrast rakho; straight cut balances jacket.” | Cream background; planned outfit pieces, availability UNKNOWN. | 8s |\n| 6 | 0:35–0:42 | Easy Utility | Streamlined cargos, hip-length jacket. | AI concept visual | **[AI CONCEPT] Asset MISSING:** same faceless model. Build outfit top-to-bottom, then single full-body pose followed by an alternate pose that shows the cargo silhouette and jacket length. | Upper-middle: “Easy Utility” / “Streamlined cargos”. Persistent label, upper-left safe area: “AI concept visuals”. | VO: “Easy Utility: cream sweatshirt, olive straight-leg cargos, navy lightweight jacket, grey sneakers, plain cap. Cargo details streamlined rakho, jacket hip-length.” | Cream background; planned outfit pieces, availability UNKNOWN. | 7s |\n| 7 | 0:42–0:45 | Follow Along | AI concept visuals—not a real try-on. | Text-screen | Cream end card; no character needed. Keep typography and CTA added in edit, not baked into an image. | Upper-middle: “Follow and comment — LAYER”. Persistent label, upper-left safe area: “AI concept visuals”. | VO: “Follow and comment — LAYER.” Instrumental resolves. | Cream card; edit-added text. | 3s |\n\n**Shoot order:** Prepare the cream-background concept assets in script order, then assemble the end card; keep all text as edit overlays and the “AI concept visuals” label visible for the full 45 seconds. Caption first line: “AI concept visuals — not a real photo/try-on.” AI assets are planned, not generated; outfit availability is UNKNOWN.",
+      "validation_errors": [],
+      "error": "",
+      "timestamp": "2026-12-25T07:19:00+00:00"
+    },
+    {
+      "agent_id": "caption_seo",
+      "role": "Caption / SEO",
+      "stage": "caption",
+      "status": "OK",
+      "is_live_model": true,
+      "provider": "copilot",
+      "model": "copilot-default",
+      "latency_s": 15.99,
+      "inputs_from_agents": [
+        "script",
+        "outfit_plan"
+      ],
+      "intel_patterns_retrieved": [
+        "C4",
+        "E7",
+        "C2",
+        "C5",
+        "E1",
+        "B2"
+      ],
+      "output": "AI concept visuals — not real photos or try-ons; actual garments may differ.  \nCollege winter ke liye 5 easy layering combos—daily fit, sorted.\n\n1. 🤍 Clean Campus Look — White crew-neck tee, mid-wash straight jeans, open olive overshirt, white sneakers; simple watch.\n2. 🩶 Grey Day Look — Charcoal sweatshirt, black straight trousers, deep-grey casual jacket, dark sneakers; beanie.\n3. 💙 Blue Hour Look — Pale-blue button-down, dark straight jeans, open grey hoodie, neutral sneakers; canvas backpack.\n4. 🤎 Warm Neutral Look — Black crew-neck tee, beige straight chinos, mid-blue denim jacket, black sneakers; simple belt.\n5. 🫒 Easy Utility Look — Cream sweatshirt, olive straight-leg cargos, navy lightweight jacket, grey sneakers; plain cap.\n\nKeywords: college winter outfits for men, men's layering combos, campus winter style, casual college outfits, olive overshirt outfit, tonal winter layers, hoodie and shirt layering, denim jacket outfit, cargo pants styling\n\nCTA: Follow and comment — LAYER\n\n#MensFashionIndia #CollegeStyle #MensWinterStyle #LayeringOutfits #CasualMenswear\n\nAI concept visuals — not real photos or try-ons; actual garments may differ.\n\nAlt text: Five AI concept outfit visuals show college winter layers in white and olive, charcoal and grey, pale blue and grey, black and beige, and cream, olive, and navy, arranged as flat-lays, on hangers, or in a chin-down crop.",
+      "validation_errors": [],
+      "error": "",
+      "timestamp": "2026-12-25T07:19:16+00:00"
+    },
+    {
+      "agent_id": "analyst",
+      "role": "Analyst",
+      "stage": "critique",
+      "status": "OK",
+      "is_live_model": true,
+      "provider": "copilot",
+      "model": "copilot-default",
+      "latency_s": 21.42,
+      "inputs_from_agents": [
+        "competitor_scout",
+        "experiment_designer",
+        "hook_writer",
+        "outfit_plan",
+        "script",
+        "storyboard",
+        "caption"
+      ],
+      "intel_patterns_retrieved": [
+        "C4",
+        "E7",
+        "C2",
+        "C5",
+        "E1",
+        "B2"
+      ],
+      "output": "**REVISE**\n\n- The storyboard is cut off at shot 4, so the complete visual sequence and AI-label duration can’t be checked.\n- Script tags outfit details **[VERIFIED: outfit plan]**, but the outfits are proposals—not verified wardrobe or product facts. Mark them as concepts and keep availability **UNKNOWN**.\n- Visual descriptions conflict: the script calls for flat-lays, hangers, and a chin-down crop, while the storyboard specifies AI model visuals; the caption’s alt text describes both. Align the shot plan and alt text with the visuals actually used.\n- The five-combo hook matches the five outfits, but differs from the hook writer’s recommended three-combo version. Confirm the final version is intentional before production.\n\nPrice-free copy and the non-delivery CTA are consistent. The supplied research is used as structural inspiration; no unsupported performance or sales claim is made.",
+      "validation_errors": [],
+      "error": "",
+      "timestamp": "2026-12-25T07:19:37+00:00"
+    }
+  ]
+}
