@@ -184,6 +184,7 @@ def evaluate_stage(
     owner_approved_external_actions: bool = False,
     character_manifest: Mapping[str, Any] | None = None,
     extra_validators: list[Callable[[], list[str]]] | None = None,
+    env: dict[str, str] | None = None,
 ) -> StageResult:
     root = Path(root)
     tool_evidence = dict(tool_evidence or {})
@@ -207,7 +208,7 @@ def evaluate_stage(
     if contract.required_owner_requirements and not (required_outputs or contract.required_tools or contract.requires_independent_qa):
         errors.append("owner requirements require backing artifacts/tools/QA; requirements alone are insufficient")
     errors.extend(validate_context_has_requirements(context, contract.required_owner_requirements))
-    errors.extend(validate_tool_evidence(contract, tool_evidence, root=root, env=None))
+    errors.extend(validate_tool_evidence(contract, tool_evidence, root=root, env=env))
     errors.extend(validate_stage_artifacts(contract, root))
 
     # text-level claim checks

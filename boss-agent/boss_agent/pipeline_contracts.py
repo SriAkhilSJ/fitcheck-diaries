@@ -149,6 +149,7 @@ def run_stage_contract(
     owner_approved_external_actions: bool = False,
     character_manifest: dict | None = None,
     extra_validators: list | None = None,
+    env: dict | None = None,
 ) -> dict:
     """Evaluate one stage against its contract. Returns a machine-readable result dict."""
     from .task_contracts import evaluate_stage
@@ -163,6 +164,7 @@ def run_stage_contract(
         owner_approved_external_actions=owner_approved_external_actions,
         character_manifest=character_manifest,
         extra_validators=extra_validators,
+        env=env,
     )
     return {
         "stage_id": result.stage_id,

@@ -152,6 +152,7 @@ def _build_stage_results(root: Path, stages: list[str]) -> dict:
             context=real_context,
             independent_qa=qa,
             character_manifest=char_manifest,
+            env={"FITCHECK_RUN_DIR": str(root)},
         )
         if sid == "F_voiceover":
             from .owner_requirements import validate_voiceover_claim
