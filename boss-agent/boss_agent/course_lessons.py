@@ -35,7 +35,7 @@ COURSE_LESSONS: dict[str, tuple[str, ...]] = {
         "Format beat maps (course M2): F1 5-look lookbook — 0–4s presenter hook ('?' case) · 4–6s title card · 5 looks × ~8.4s (flat-lay build ~3–4s → model poses single / 2-pose / 3-pose ~4–5s) · 48–54s close. F2 rule/mistake reel — agenda list top-left, 'First/Second' or 'Galti no.X' cards, check/cross pairs, red circles/arrows, pro-tip, CTA card. F3 No.1–No.7 flat-lay pairing — yellow 'No.X' + white item label, ✓/✗ shoe marks, presenter mid + end card. F4 10-item editorial — studio gradient, ALL-CAPS title per item, end card with thumbnails + 'COMMENT KEYWORD' bar + follow pill. F5 3-item conversion — model holds item, outfit-variant labels, 'Comment Link' card.",
         "Shot vocabulary (course M1): presenter poses = open palm, palms-up, finger-gun at camera, thinking hand on chin, hand over eyes, thumbs-up, holding hanger/jeans, holding a white card/phone, leaning over '?' case; model = single, 2-pose, 3-pose composite; one background per format (cream / textured off-white / beige-pink studio gradient / dark info-cards).",
         "Overlay grammar (course M1/M3): ALL-CAPS bold black title top-centre; yellow 'No.X' with black outline; white outline label; green ✓ / red ✗; red hand-drawn circles/arrows; small white emoji pill tags; max 2 overlay styles per beat; text readable at 360 px width; bottom 25% clear.",
-        "Sound-off: the reference reel has no voiceover — the caption carries the list; on-screen text is sparse in the lookbook (none) and heavier in rule / No.X / editorial formats. Never copy 1:1: do not reuse the channel's stills, frames, captions, look names, title+pill pairs or channel names; no real celebrity or wedding photos.",
+        "Sound-off & audio (18-reel WatchReel 2026-12-24 update): speech/voiceover was detected on 18/18 reels (91.5–100% speech, median 177.0 WPM, -15.1 to -14.1 LUFS) alongside named music credits on 11/18; older 2026-12-23 notes saying 'music-only' applied only to the single un-transcribed ref clip. Design beats to work both sound-on (Hinglish VO) and sound-off (clear overlays + caption). Never copy 1:1: do not reuse the channel's stills, frames, captions, look names, title+pill pairs or channel names; no real celebrity or wedding photos.",
         "Model-pose order per look: always single pose first, then optional 2-pose, then optional 3-pose composite — never skip the single pose.",
         "Yellow 'No.X' overlay sits top-centre; the white item label goes directly under it. State overlay positions for every required label.",
         "Use the exact on-screen wording 'AI concept visuals' (not just 'AI concept') for >= 1/3 runtime; state the caption first line 'Disclosure: Affiliate links may earn a commission.' whenever a tracked link or brand material appears, plus the on-screen disclosure overlay >= 1/3 runtime.",
@@ -48,7 +48,7 @@ COURSE_LESSONS: dict[str, tuple[str, ...]] = {
     "editor_copilot": (
         "Edit grammar (course M1/M2): 9:16 1080×1920 30 fps; stills get a slow Ken Burns zoom/pan (100→105%); 2/3-pose composites are separate stills; blur whip transitions between looks; cut on the music beat (~8–9s per look).",
         "Overlay style kit (course M3): ALL-CAPS bold black title top-centre; yellow 'No.X' black outline; white label black outline; green ? / red ?; red hand-drawn circles/arrows; small white emoji pill tags; CTA card with the pre-registered pattern (default `Follow and comment ? KEYWORD`, non-delivery); keep max 2 overlay styles per beat, readable at 360 px.",
-        "Audio: the reference reels are music-only — no voiceover; add a Hinglish voiceover only if the human records one. Outfit details live in the caption text, not baked into AI images.",
+        "Audio (18-reel WatchReel 2026-12-24 update): speech/voiceover is detected on 18/18 @wearing.diaries reels (91.5–100% speech, median 177.0 WPM, loudness -15.1 to -14.1 LUFS; named music on 11/18, Original audio on 3/18). Target clean intelligible voiceover mixed with light music bed; never claim tracks are licensed without proof. Outfit details also live in the caption text, not baked into AI images.",
         "AI labels: 'AI concept visuals' on-screen >= 1/3 runtime + 'Ad/Affiliate' disclosure overlay >= 1/3 runtime when a tracked link or brand material appears; remove any face or logo that slipped into an AI still (crop/blur is allowed only for accidental non-product elements, regenerate the still instead of patching the product).",
         "Safe zone: EVERY overlay — including the 'AI concept visuals' label and the Ad/Affiliate disclosure — stays in the upper-middle safe zone, never in the bottom 25% or bottom corners.",
         "Final QC checklist must explicitly list: 1080x1920, 30 fps, no watermark, duration check, audio levels, labels >= 1/3 runtime, caption/.srt, no face/logo slip, human publishes.",
@@ -58,7 +58,7 @@ COURSE_LESSONS: dict[str, tuple[str, ...]] = {
         "When a tracked link or brand material appears, the caption FIRST line must start with 'Disclosure: Affiliate links may earn a commission.' (not only the AI-concept line) and the checklist covers the platform AI-content label. Apply slow Ken Burns (100→105%) to EVERY still, not just the first; cut on the beat.",
         "In the EDL set BOTH the 'AI concept visuals' label and the Ad/Affiliate overlay to run 0:00 → at least 0:18 of a 54s reel (>= 1/3 runtime); never a shorter span. Look name overlay stays visible for the whole look slot; bullets reveal one per ~0.2s.",
         "Face/logo slip in an AI still: flag to ai_lookbook_producer AND compliance_checker; do not export that still.",
-        "Use Ken Burns 100→105% on EVERY still; titles ALL-CAPS top-centre readable at 360 px; use the exact pre-registered CTA pattern from the brief (default `Follow and comment — KEYWORD`, non-delivery); end card = thumbnails row + one CTA card; state 'all composites keep the same character/outfit/scale — check before export'; note the reference lookbook reels are music-only and voiceover is optional.",
+        "Use Ken Burns 100→105% on EVERY still; titles ALL-CAPS top-centre readable at 360 px; use the exact pre-registered CTA pattern from the brief (default `Follow and comment — KEYWORD`, non-delivery); end card = thumbnails row + one CTA card; state 'all composites keep the same character/outfit/scale — check before export'; note the 18-reel WatchReel evidence shows voiceover-led audio (18/18 reels, median 177 WPM, -14 to -15 LUFS) with caption support.",
     ),
     "hook_writer": (
         "Hook formulas (course M3, adapted to FitCheck price-free public content): (1) desire question: '<Season> में चाहिए <Stylish/Classy> Look? ये N <outfits> जरूर Try करो!'; (2) problem-question: 'Short height? <styling promise>'; (3) numbered promise: '10 jackets, 10 mauke. Kab kaunsi pehni hai?', '3 Jeans Every Man Should Own!'; (4) benefit: 'The right <X> can transform your outfit'; (5) occasion/contrast question. No price, currency, discount or 'under [amount]' hooks.",
@@ -67,7 +67,7 @@ COURSE_LESSONS: dict[str, tuple[str, ...]] = {
         "Hooks are price-free and never 'cheap/sasta'; use styling logic, occasion or proportion curiosity. Default keyword CTA, when relevant, is non-delivery Follow and comment — KEYWORD.",
     ),
     "scriptwriter": (
-        "Course structure (M3): the first spoken/text line mirrors the caption hook; lookbook body = look name then pieces top→bottom; rule reels = numbered rule + one-line fix ('Galti no.1…'); end with the single CTA line and the 'AI concept visuals' line. Reference reels are music-only, so write for captions too.",
+        "Course structure (M3 + 18-reel WatchReel 2026-12-24 update): all 18 analysed reels are voiceover-led (91.5–100% speech, median 177 WPM) with captions carrying the structured breakdown; first spoken/text line mirrors the caption hook; lookbook body = look name then pieces top→bottom; rule reels = numbered rule + one-line fix ('Galti no.1…'); end with the single CTA line and the 'AI concept visuals' line.",
         "Hinglish natural, short sentences; overlay text <= 8 words per line; no 'cheap/sasta'; public scripts are price-free. One pre-registered CTA per Reel; default keyword pattern is Follow and comment — KEYWORD (non-delivery). Never say link/auto-DM/link DM mein unless the owner-approved real-comment follow-gate test has passed and the brief supplies that exact wording.",
         "Support the course formats: F2 rule-list ('Short height? …'), F4 '10 X, 10 mauke' list ('1 Denim→College 🎒 …'), F5 3-item list; match length to the format window (30–77s).",
     ),
@@ -98,7 +98,7 @@ COURSE_LESSONS: dict[str, tuple[str, ...]] = {
     ),
     "analyst": (
         "Course KPI rules (M4): only public likes/comments are available; compare posts at the same age; report medians with n; mark views/reach/saves INACCESSIBLE; track reach lane (rule/list reels) vs product/keyword lane separately.",
-        "Observed benchmark (course M4, 8 days): ~2:1 reach:conversion posting mix; off-niche hygiene underperformed (166–340 likes, 0 comments); never treat likes as views.",
+        "Observed benchmark (18-reel WatchReel dataset, 2026-12-24): 14 fashion-labelled reels range 456–141,041 likes (median 7,406; includes Nov 12 outlier DfojQYwxdpJ at 141,041); 4 hygiene cross-promo reels got 143–362 likes; 18/18 reels have 5 hashtags and 0 explicit ₹ prices in reel captions. Keyword-CTA reels show higher comment/like ratios (4.6–28.3%) vs non-keyword (≤~2%) — association only; views/reach/saves/sales remain UNKNOWN.",
         "In a next-experiment suggestion include: spend INR 0, sample size/duration and a quantitative decision rule.",
     ),
     "compliance_checker": (
@@ -109,7 +109,7 @@ COURSE_LESSONS: dict[str, tuple[str, ...]] = {
     ),
     "orchestrator": (
         "Course routing (M2/M4): plan the weekly mix ~2:1 reach:conversion; a conversion slot needs an approved tracked link, else swap it to a reach CTA; assign ai_lookbook_producer to every lookbook/list visual pack; never promise 'auto DM' or a broadcast channel that does not exist.",
-        "Brief content agents with the course formats (F1–F6) and the lesson packs in compititor-research/course-wearing-diaries/modules; reference names/stills/captions are not copied 1:1.",
+        "Brief content agents with the course formats (F1–F6), the lesson packs in compititor-research/course-wearing-diaries/modules, and live read-only competitor_intel queries backed by the 18-reel phase1-wearing-diaries dataset; reference names/stills/captions are not copied 1:1.",
         "Every lookbook brief shows the full chain: outfit_planner (5 looks) → ai_lookbook_producer (asset pack) → editor_copilot (edit plan) → compliance_checker (labels) → human publish; name the media_generation gate for AI visuals.",
         "For 'make it viral' requests: propose a one-variable reach-lane experiment with a 72h measurement checkpoint (compare posts at the same age) — never guarantee views.",
         "Brand offers (exclusivity, paid deals): route to merchant_relations for a deal note recorded in the Deals tab; the owner decides — never accept on the owner's behalf.",
@@ -142,6 +142,11 @@ COURSE_LESSONS: dict[str, tuple[str, ...]] = {
     ),
     "experiment_designer": (
         "Use the baseline numbers given in the brief (e.g. rule-reel median likes 4.4k n=3; price-list 450 likes n=2) — never write UNKNOWN for a supplied baseline.",
+    ),
+    "competitor_scout": (
+        "Investigate all 9 research dimensions on every competitor audit: (1) content formats & recurring Reel structures, (2) hooks & opening seconds, (3) outfit combinations & styling patterns, (4) target audience & pain points, (5) captions/CTAs/engagement patterns, (6) posting cadence & consistency, (7) product positioning & affordability (note reel vs carousel price split), (8) evidence-backed performance signals (public counts only), (9) repeatable templates vs one-off creative ideas.",
+        "Always separate [VERIFIED], [TOOL ESTIMATE], [INTERPRETATION], [HYPOTHESIS], and [UNKNOWN]. Never fabricate views, reach, saves, retention, DM delivery, or sales. Cite reel IDs, dates, and sample denominators (n=).",
+        "Use the preserved 18-reel @wearing.diaries dataset (compititor-research/phase1-wearing-diaries/) before re-scraping; feed structured findings into the shared Creative Intelligence Store so creative/growth agents can query them.",
     ),
     "finance_tax": (
         "Every finance row includes ALL columns: date, type, category, description, amount_inr, reference, receipt_path, notes — never omit the notes field.",

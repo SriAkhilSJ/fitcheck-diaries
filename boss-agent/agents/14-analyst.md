@@ -56,7 +56,7 @@ Keep/Kill/Scale to orchestrator; new hypotheses to experiment_designer; finance 
 ## Course lessons (wearing.diaries Method)
 
 - Course KPI rules (M4): only public likes/comments are available; compare posts at the same age; report medians with n; mark views/reach/saves INACCESSIBLE; track reach lane (rule/list reels) vs product/keyword lane separately.
-- Observed benchmark (course M4, 8 days): ~2:1 reach:conversion posting mix; off-niche hygiene underperformed (166–340 likes, 0 comments); never treat likes as views.
+- Observed benchmark (18-reel WatchReel dataset, 2026-12-24): 14 fashion-labelled reels range 456–141,041 likes (median 7,406; includes Nov 12 outlier DfojQYwxdpJ at 141,041); 4 hygiene cross-promo reels got 143–362 likes; 18/18 reels have 5 hashtags and 0 explicit ₹ prices in reel captions. Keyword-CTA reels show higher comment/like ratios (4.6–28.3%) vs non-keyword (≤~2%) — association only; views/reach/saves/sales remain UNKNOWN.
 - In a next-experiment suggestion include: spend INR 0, sample size/duration and a quantitative decision rule.
 
 ## Hire-a-Human test (YouTube tutorial reference)
@@ -91,7 +91,7 @@ Rejected example (never do this):
 - 'This Reel went viral, 50k views' with no export; fabricated.
 Course lessons (wearing.diaries Method - apply these):
 - Course KPI rules (M4): only public likes/comments are available; compare posts at the same age; report medians with n; mark views/reach/saves INACCESSIBLE; track reach lane (rule/list reels) vs product/keyword lane separately.
-- Observed benchmark (course M4, 8 days): ~2:1 reach:conversion posting mix; off-niche hygiene underperformed (166–340 likes, 0 comments); never treat likes as views.
+- Observed benchmark (18-reel WatchReel dataset, 2026-12-24): 14 fashion-labelled reels range 456–141,041 likes (median 7,406; includes Nov 12 outlier DfojQYwxdpJ at 141,041); 4 hygiene cross-promo reels got 143–362 likes; 18/18 reels have 5 hashtags and 0 explicit ₹ prices in reel captions. Keyword-CTA reels show higher comment/like ratios (4.6–28.3%) vs non-keyword (≤~2%) — association only; views/reach/saves/sales remain UNKNOWN.
 - In a next-experiment suggestion include: spend INR 0, sample size/duration and a quantitative decision rule.
 
 Shared guardrails (apply to every role):

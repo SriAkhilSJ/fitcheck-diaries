@@ -105,7 +105,7 @@ class SkillCoverageTests(unittest.TestCase):
             self.assertLessEqual(len(skills.with_skills(spec.id, spec.system_prompt())), orig_total, spec.id)
 
     def test_tool_permissions_preserved_and_orchestrator_can_discover_skills(self) -> None:
-        expected = ["reel_discovery", "research_evidence", "video_extract", "inspect_frames", "audio_transcribe", "save_research_report", "web_search_fetch"]
+        expected = ["reel_discovery", "research_evidence", "video_extract", "inspect_frames", "audio_transcribe", "save_research_report", "web_search_fetch", "competitor_intel"]
         self.assertEqual(agent_tools.TOOL_ALLOWLIST["competitor_scout"], expected)
         self.assertNotIn("verify_price", agent_tools.TOOL_ALLOWLIST["hook_writer"])
         self.assertEqual(len(agent_tools.TOOL_ALLOWLIST), 19)

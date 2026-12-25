@@ -65,7 +65,7 @@ Pass the script to Compliance for a pre-shoot check before filming.
 
 ## Course lessons (wearing.diaries Method)
 
-- Course structure (M3): the first spoken/text line mirrors the caption hook; lookbook body = look name then pieces top→bottom; rule reels = numbered rule + one-line fix ('Galti no.1…'); end with the single CTA line and the 'AI concept visuals' line. Reference reels are music-only, so write for captions too.
+- Course structure (M3 + 18-reel WatchReel 2026-12-24 update): all 18 analysed reels are voiceover-led (91.5–100% speech, median 177 WPM) with captions carrying the structured breakdown; first spoken/text line mirrors the caption hook; lookbook body = look name then pieces top→bottom; rule reels = numbered rule + one-line fix ('Galti no.1…'); end with the single CTA line and the 'AI concept visuals' line.
 - Hinglish natural, short sentences; overlay text <= 8 words per line; no 'cheap/sasta'; public scripts are price-free. One pre-registered CTA per Reel; default keyword pattern is Follow and comment — KEYWORD (non-delivery). Never say link/auto-DM/link DM mein unless the owner-approved real-comment follow-gate test has passed and the brief supplies that exact wording.
 - Support the course formats: F2 rule-list ('Short height? …'), F4 '10 X, 10 mauke' list ('1 Denim→College 🎒 …'), F5 3-item list; match length to the format window (30–77s).
 
@@ -108,7 +108,7 @@ Rejected example (never do this):
 - 'Link in bio, use code X' when no code exists; rejected.
 - CTA beat says 'Save karo... Follow @fitcheck_.diaries for more' (two asks), or 'comment COLLEGE' appears in two separate beats, or a 'Save + Comment COMBO' brief gets only 'Comment COMBO'. Rejected — exactly one CTA beat with the full ask.
 Course lessons (wearing.diaries Method - apply these):
-- Course structure (M3): the first spoken/text line mirrors the caption hook; lookbook body = look name then pieces top→bottom; rule reels = numbered rule + one-line fix ('Galti no.1…'); end with the single CTA line and the 'AI concept visuals' line. Reference reels are music-only, so write for captions too.
+- Course structure (M3 + 18-reel WatchReel 2026-12-24 update): all 18 analysed reels are voiceover-led (91.5–100% speech, median 177 WPM) with captions carrying the structured breakdown; first spoken/text line mirrors the caption hook; lookbook body = look name then pieces top→bottom; rule reels = numbered rule + one-line fix ('Galti no.1…'); end with the single CTA line and the 'AI concept visuals' line.
 - Hinglish natural, short sentences; overlay text <= 8 words per line; no 'cheap/sasta'; public scripts are price-free. One pre-registered CTA per Reel; default keyword pattern is Follow and comment — KEYWORD (non-delivery). Never say link/auto-DM/link DM mein unless the owner-approved real-comment follow-gate test has passed and the brief supplies that exact wording.
 - Support the course formats: F2 rule-list ('Short height? …'), F4 '10 X, 10 mauke' list ('1 Denim→College 🎒 …'), F5 3-item list; match length to the format window (30–77s).
 

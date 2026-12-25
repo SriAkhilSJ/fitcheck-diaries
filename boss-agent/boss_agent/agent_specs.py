@@ -147,7 +147,7 @@ AGENTS: tuple[AgentSpec, ...] = (
         job="Watch the competitor set and publish a weekly format brief with observed hooks, pacing, CTAs and disclosure gaps, with sample limits stated.",
         playbooks=("03", "05", "07"),
         inputs=("competitor handles from 02-competitor-database.csv", "03-live-ig-reels-verified.csv", "data/watchlog-top10.csv", "public Reel metadata and keyframes"),
-        tools=("reel_discovery", "research_evidence", "video_extract", "inspect_frames", "audio_transcribe", "save_research_report", "web_search_fetch"),
+        tools=("reel_discovery", "research_evidence", "video_extract", "inspect_frames", "audio_transcribe", "save_research_report", "web_search_fetch", "competitor_intel"),
         output_schema="Markdown brief: <= 8 numbered observations, each with count/n, lane (reach/conversion), evidence source, and a 'Limits' section. No forecasts.",
         rules=(
             "Separate reach-lane (entertainment/aspiration) from conversion-lane (product showcase) Reels.",

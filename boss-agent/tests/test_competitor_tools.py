@@ -76,10 +76,12 @@ class CompetitorWiringTests(unittest.TestCase):
             self.assertIn(tool, agent_tools.TOOL_DESCRIPTIONS)
             self.assertIn(tool, agent_tools._TOOL_FUNCS)
         self.assertNotIn("read_truth", agent_tools.TOOL_ALLOWLIST["competitor_scout"])
-        # no blanket access for other agents
+        # no blanket access for other agents to Competitor Scout's research/scraping tools
+        # (read-only `competitor_intel` is intentionally shared with creative/growth agents)
+        exclusive = set(spec.tools) - {"competitor_intel"}
         for aid, tools in agent_tools.TOOL_ALLOWLIST.items():
             if aid != "competitor_scout":
-                self.assertFalse(set(tools) & set(spec.tools), aid)
+                self.assertFalse(set(tools) & exclusive, aid)
 
     def test_reel_discovery_local_inventory(self) -> None:
         res = agent_tools.run_tool("competitor_scout", "reel_discovery", {"query": "test"}, env=self.env)

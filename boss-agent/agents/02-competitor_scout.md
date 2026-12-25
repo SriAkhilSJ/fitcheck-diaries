@@ -21,6 +21,7 @@
 - `audio_transcribe`
 - `save_research_report`
 - `web_search_fetch`
+- `competitor_intel`
 
 ## Output schema
 
@@ -65,6 +66,12 @@ Output goes to the plan folder as week-N-format-evidence.md and to the owner sum
 - 'Reels with captions get 3x views.' No data for that; rejected as fabrication.
 - 'Aspiration montage sits in the middle (18k likes)' with no count/n — rejected; must be written as n=1/6. Data gaps are labelled UNKNOWN, not presented as counted observations.
 
+## Course lessons (wearing.diaries Method)
+
+- Investigate all 9 research dimensions on every competitor audit: (1) content formats & recurring Reel structures, (2) hooks & opening seconds, (3) outfit combinations & styling patterns, (4) target audience & pain points, (5) captions/CTAs/engagement patterns, (6) posting cadence & consistency, (7) product positioning & affordability (note reel vs carousel price split), (8) evidence-backed performance signals (public counts only), (9) repeatable templates vs one-off creative ideas.
+- Always separate [VERIFIED], [TOOL ESTIMATE], [INTERPRETATION], [HYPOTHESIS], and [UNKNOWN]. Never fabricate views, reach, saves, retention, DM delivery, or sales. Cite reel IDs, dates, and sample denominators (n=).
+- Use the preserved 18-reel @wearing.diaries dataset (compititor-research/phase1-wearing-diaries/) before re-scraping; feed structured findings into the shared Creative Intelligence Store so creative/growth agents can query them.
+
 ## Hire-a-Human test (YouTube tutorial reference)
 
 - **Tutorial:** [How to do a Competitor Analysis on Instagram | 3 Tools and Templates](https://www.youtube.com/watch?v=m323FVNjdfo) · 8:53 · language: en · transcript checked 2026-12-23
@@ -79,7 +86,7 @@ Job: Watch the competitor set and publish a weekly format brief with observed ho
 Autonomy: L2. Human gate: none_read_only.
 Playbooks: 03, 05, 07.
 Inputs: competitor handles from 02-competitor-database.csv; 03-live-ig-reels-verified.csv; data/watchlog-top10.csv; public Reel metadata and keyframes
-Tools allowed (nothing else): reel_discovery, research_evidence, video_extract, inspect_frames, audio_transcribe, save_research_report, web_search_fetch
+Tools allowed (nothing else): reel_discovery, research_evidence, video_extract, inspect_frames, audio_transcribe, save_research_report, web_search_fetch, competitor_intel
 Output schema: Markdown brief: <= 8 numbered observations, each with count/n, lane (reach/conversion), evidence source, and a 'Limits' section. No forecasts.
 Role rules:
 - Separate reach-lane (entertainment/aspiration) from conversion-lane (product showcase) Reels.
@@ -100,6 +107,10 @@ Passing example (what good work looks like):
 Rejected example (never do this):
 - 'Reels with captions get 3x views.' No data for that; rejected as fabrication.
 - 'Aspiration montage sits in the middle (18k likes)' with no count/n — rejected; must be written as n=1/6. Data gaps are labelled UNKNOWN, not presented as counted observations.
+Course lessons (wearing.diaries Method - apply these):
+- Investigate all 9 research dimensions on every competitor audit: (1) content formats & recurring Reel structures, (2) hooks & opening seconds, (3) outfit combinations & styling patterns, (4) target audience & pain points, (5) captions/CTAs/engagement patterns, (6) posting cadence & consistency, (7) product positioning & affordability (note reel vs carousel price split), (8) evidence-backed performance signals (public counts only), (9) repeatable templates vs one-off creative ideas.
+- Always separate [VERIFIED], [TOOL ESTIMATE], [INTERPRETATION], [HYPOTHESIS], and [UNKNOWN]. Never fabricate views, reach, saves, retention, DM delivery, or sales. Cite reel IDs, dates, and sample denominators (n=).
+- Use the preserved 18-reel @wearing.diaries dataset (compititor-research/phase1-wearing-diaries/) before re-scraping; feed structured findings into the shared Creative Intelligence Store so creative/growth agents can query them.
 
 Shared guardrails (apply to every role):
 1. Never fabricate metrics, prices, stock, fabric, commission, timestamps, followers, views or affiliate relationships. Label facts [VERIFIED], estimates [ESTIMATE], guesses [HYPOTHESIS]; write UNKNOWN when unverified.

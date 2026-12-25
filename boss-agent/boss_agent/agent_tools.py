@@ -215,20 +215,20 @@ def inject_tools(agent_id: str, user_prompt: str, *, package_dir: str | Path | N
 # =============================================================== tool registry
 # Allowlist + dispatcher: agents can CALL these connectors themselves (tool loop).
 TOOL_ALLOWLIST: dict[str, list[str]] = {
-    "orchestrator": ["content_brief", "list_selected_products", "skills_list"],
-    "hook_writer": ["content_brief", "product_images"],
-    "scriptwriter": ["content_brief", "product_images"],
-    "storyboarder": ["content_brief", "product_images", "asset_inventory"],
-    "outfit_planner": ["content_brief", "product_images", "asset_inventory"],
-    "editor_copilot": ["content_brief", "product_images", "asset_inventory", "image_tool_status"],
-    "caption_seo": ["content_brief", "product_images"],
-    "ai_lookbook_producer": ["content_brief", "product_images", "asset_inventory", "image_tool_status", "supabase_upload"],
+    "orchestrator": ["content_brief", "list_selected_products", "skills_list", "competitor_intel"],
+    "hook_writer": ["content_brief", "product_images", "competitor_intel"],
+    "scriptwriter": ["content_brief", "product_images", "competitor_intel"],
+    "storyboarder": ["content_brief", "product_images", "asset_inventory", "competitor_intel"],
+    "outfit_planner": ["content_brief", "product_images", "asset_inventory", "competitor_intel"],
+    "editor_copilot": ["content_brief", "product_images", "asset_inventory", "image_tool_status", "competitor_intel"],
+    "caption_seo": ["content_brief", "product_images", "competitor_intel"],
+    "ai_lookbook_producer": ["content_brief", "product_images", "asset_inventory", "image_tool_status", "supabase_upload", "competitor_intel"],
     "product_sourcer": ["read_truth", "verify_price", "cuelinks_search_campaigns", "list_selected_products", "product_images"],
     "affiliate_ops": ["read_truth", "verify_price", "list_selected_products", "product_images", "cuelinks_search_campaigns", "cuelinks_convert_link"],
     "dm_concierge": ["read_truth", "verify_price", "list_selected_products"],
     "compliance_checker": ["read_truth", "verify_price", "list_selected_products", "content_brief", "product_images"],
-    "analyst": ["instagram_status", "read_truth", "list_selected_products"],
-    "experiment_designer": ["list_selected_products"],
+    "analyst": ["instagram_status", "read_truth", "list_selected_products", "competitor_intel"],
+    "experiment_designer": ["list_selected_products", "competitor_intel"],
     "competitor_scout": [
         "reel_discovery",
         "research_evidence",
@@ -237,6 +237,7 @@ TOOL_ALLOWLIST: dict[str, list[str]] = {
         "audio_transcribe",
         "save_research_report",
         "web_search_fetch",
+        "competitor_intel",
     ],
     "customer_listener": [],
     "community_manager": [],
@@ -264,6 +265,7 @@ TOOL_DESCRIPTIONS: dict[str, str] = {
     "audio_transcribe": "Competitor Scout: transcribe a local media file inside the research root with the configured audio provider (args: {audio_path, provider?: local|elevenlabs|compare|auto, language?, save_to?}); default local/free, ElevenLabs requires explicit opt-in.",
     "save_research_report": "Competitor Scout: save a markdown report into derived/agent_reports/<reel_id>/ (args: {reel_id, content, filename?, overwrite?}); never touches original Phase 1 evidence.",
     "web_search_fetch": "Competitor Scout: fetch public web page text or run a keyword search as UNTRUSTED data (args: {url?|query?, max_chars?}); private/localhost URLs blocked.",
+    "competitor_intel": "Read-only query against the shared @wearing.diaries 18-Reel Creative Intelligence Store + learning loop (args: {topic?, limit?, agent_id?}); returns role-scoped cited patterns, sample reels (views=UNKNOWN), and recent learnings.",
 }
 
 # Tools that need an explicit owner approval gate before they can run.
@@ -389,6 +391,15 @@ def _tool_supabase_upload(args: dict[str, Any], env: dict[str, str]) -> Any:
     return {"public_url": res.get("public_url"), "key": res.get("key")}
 
 
+def _tool_competitor_intel(args: dict[str, Any], env: dict[str, str]) -> Any:
+    from . import creative_intel
+
+    agent_id = str(args.get("agent_id") or "orchestrator").strip()
+    topic = str(args.get("topic") or "").strip()
+    limit = int(args.get("limit") or 8)
+    return creative_intel.brief_for_agent(agent_id, topic=topic, limit=limit, env=env or None)
+
+
 _TOOL_FUNCS = {
     "content_brief": _tool_content_brief,
     "product_images": _tool_product_images,
@@ -409,6 +420,7 @@ _TOOL_FUNCS = {
     "audio_transcribe": research_tools.tool_audio_transcribe,
     "save_research_report": research_tools.tool_save_research_report,
     "web_search_fetch": research_tools.tool_web_search_fetch,
+    "competitor_intel": _tool_competitor_intel,
 }
 
 
@@ -487,7 +499,10 @@ def run_tool(
             _log_tool_failure(agent_id, name, err, env)
             return {"ok": False, "tool": name, "error": err}
     try:
-        result = func(dict(args or {}), env or {})
+        call_args = dict(args or {})
+        if name == "competitor_intel" and not call_args.get("agent_id"):
+            call_args["agent_id"] = agent_id
+        result = func(call_args, env or {})
     except Exception as exc:  # noqa: BLE001 - report tool errors back to the agent
         err = f"{type(exc).__name__}: {str(exc)[:300]}"
         _log_tool_failure(agent_id, name, err, env)

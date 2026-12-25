@@ -5,10 +5,12 @@ on:
     branches:
       - main
       - feat/shark-mode-phase1-repair
+      - feat/phase2-creative-intel
   pull_request:
     branches:
       - main
       - feat/shark-mode-phase1-repair
+      - feat/phase2-creative-intel
 
 jobs:
   tests:
