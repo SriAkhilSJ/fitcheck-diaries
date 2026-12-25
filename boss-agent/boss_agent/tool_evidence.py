@@ -93,7 +93,10 @@ def record_execution(
     provenance: dict[str, Any] | None = None,
     env: Mapping[str, str] | None = None,
 ) -> ToolExecutionEvidence:
-    """Record one tool execution in the ledger. Returns the evidence record."""
+    """Record one tool execution in the ledger. Returns the evidence record.
+
+    Raises OSError if the ledger cannot be written (fail-closed).
+    """
     started = started_at or _utc_now()
     completed = _utc_now()
     evidence = ToolExecutionEvidence(
@@ -118,22 +121,19 @@ def record_execution(
     )
     path = ledger_path(env)
     if path is not None:
-        try:
-            path.parent.mkdir(parents=True, exist_ok=True)
-            existing: list[dict[str, Any]] = []
-            if path.is_file():
-                try:
-                    loaded = json.loads(path.read_text(encoding="utf-8"))
-                    if isinstance(loaded, list):
-                        existing = loaded
-                    elif isinstance(loaded, dict) and isinstance(loaded.get("records"), list):
-                        existing = loaded["records"]
-                except (OSError, json.JSONDecodeError):
-                    existing = []
-            existing.append(evidence.to_dict())
-            path.write_text(json.dumps({"records": existing}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        except OSError:
-            pass
+        path.parent.mkdir(parents=True, exist_ok=True)
+        existing: list[dict[str, Any]] = []
+        if path.is_file():
+            try:
+                loaded = json.loads(path.read_text(encoding="utf-8"))
+                if isinstance(loaded, list):
+                    existing = loaded
+                elif isinstance(loaded, dict) and isinstance(loaded.get("records"), list):
+                    existing = loaded["records"]
+            except (OSError, json.JSONDecodeError):
+                existing = []
+        existing.append(evidence.to_dict())
+        path.write_text(json.dumps({"records": existing}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return evidence
 
 
@@ -201,6 +201,7 @@ def verify_evidence(evidence: Mapping[str, Any]) -> list[str]:
         if not evidence.get("error"):
             errors.append("failure status has no error detail")
     return errors
+
 
 def verify_ledger(env: Mapping[str, str] | None = None) -> dict[str, Any]:
     records = load_ledger(env)
