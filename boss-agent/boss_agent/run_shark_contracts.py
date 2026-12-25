@@ -142,6 +142,7 @@ def _build_stage_results(root: Path, stages: list[str]) -> dict:
                     producing_agent_id="orchestrator",
                     trusted_reviewers=trusted_reviewers,
                     ledger_records=ledger,
+                    env=run_env,
                 )
                 if qa_errors:
                     qa = {**structured_qa, "status": "FAIL", "detail": "; ".join(qa_errors)}

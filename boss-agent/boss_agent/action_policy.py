@@ -18,15 +18,109 @@ import hashlib
 import hmac
 import json
 import os
+import tempfile
 import threading
+import time
 import uuid
+from contextlib import contextmanager
 from dataclasses import asdict, dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Any, Mapping
+from typing import Any, Iterator, Mapping
 
 ROOT = Path(__file__).resolve().parents[1]
 _STORE_LOCK = threading.Lock()
+
+
+@contextmanager
+def _cross_process_lock(store: Path, timeout_s: float = 10.0) -> Iterator[None]:
+    """Serialize approval-store access across threads and OS processes."""
+    store.parent.mkdir(parents=True, exist_ok=True)
+    lock_path = store.with_name(store.name + ".lock")
+    with _STORE_LOCK:
+        fh = open(lock_path, "a+b")
+        locked = False
+        try:
+            deadline = time.monotonic() + timeout_s
+            while True:
+                try:
+                    if os.name == "nt":
+                        import msvcrt
+
+                        fh.seek(0)
+                        msvcrt.locking(fh.fileno(), msvcrt.LK_NBLCK, 1)
+                    else:
+                        import fcntl
+
+                        fcntl.flock(fh.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    locked = True
+                    break
+                except OSError as exc:
+                    if time.monotonic() >= deadline:
+                        raise ExternalActionDenied(
+                            f"timed out acquiring approval store lock: {lock_path}: {exc}"
+                        ) from exc
+                    time.sleep(0.01)
+            yield
+        finally:
+            if locked:
+                try:
+                    if os.name == "nt":
+                        import msvcrt
+
+                        fh.seek(0)
+                        msvcrt.locking(fh.fileno(), msvcrt.LK_UNLCK, 1)
+                    else:
+                        import fcntl
+
+                        fcntl.flock(fh.fileno(), fcntl.LOCK_UN)
+                except OSError:
+                    pass
+            fh.close()
+
+
+def _atomic_write_json(store: Path, payload: Mapping[str, Any]) -> None:
+    """Write JSON atomically using a unique sibling tempfile + fsync + os.replace."""
+    store.parent.mkdir(parents=True, exist_ok=True)
+    data = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+    tmp_path: str | None = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w",
+            encoding="utf-8",
+            dir=store.parent,
+            prefix=f".{store.name}.",
+            suffix=".tmp",
+            delete=False,
+        ) as tf:
+            tmp_path = tf.name
+            tf.write(data)
+            tf.flush()
+            os.fsync(tf.fileno())
+        os.replace(tmp_path, store)
+        tmp_path = None
+    finally:
+        if tmp_path is not None:
+            try:
+                os.unlink(tmp_path)
+            except OSError:
+                pass
+
+
+def load_approval_token_file(path: str | Path | None) -> dict[str, Any] | None:
+    """Load an owner approval token JSON file for CLI enforcement."""
+    if not path:
+        return None
+    p = Path(path)
+    if not p.is_file():
+        raise ExternalActionDenied(f"approval token file not found: {p}")
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ExternalActionDenied(f"approval token file invalid JSON: {p}: {exc}") from exc
+    if not isinstance(data, dict):
+        raise ExternalActionDenied(f"approval token file must contain a JSON object: {p}")
+    return data
 
 EXTERNAL_ACTIONS: frozenset[str] = frozenset({
     "publish",
@@ -190,8 +284,7 @@ def issue_owner_approval(
         store = approval_store_path(env)
         if store is None:
             raise ExternalActionDenied("no approval store configured to persist token")
-        with _STORE_LOCK:
-            store.parent.mkdir(parents=True, exist_ok=True)
+        with _cross_process_lock(store):
             records: list[dict[str, Any]] = []
             if store.is_file():
                 try:
@@ -202,12 +295,7 @@ def issue_owner_approval(
                     raise ExternalActionDenied("approval store has invalid schema")
                 records = loaded["approvals"]
             records.append(tok.to_dict())
-            tmp = store.with_suffix(".json.tmp")
-            tmp.write_text(
-                json.dumps({"approvals": records}, ensure_ascii=False, indent=2) + "\n",
-                encoding="utf-8",
-            )
-            os.replace(tmp, store)
+            _atomic_write_json(store, {"approvals": records})
     return tok
 
 
@@ -224,8 +312,7 @@ def revoke_owner_approval(
     store = approval_store_path(env)
     if store is None:
         raise ExternalActionDenied("no approval store configured for revocation")
-    with _STORE_LOCK:
-        store.parent.mkdir(parents=True, exist_ok=True)
+    with _cross_process_lock(store):
         records: list[dict[str, Any]] = []
         if store.is_file():
             try:
@@ -250,19 +337,14 @@ def revoke_owner_approval(
                 "revoked_at": now_iso,
                 "revoked_reason": reason,
             })
-        tmp = store.with_suffix(".json.tmp")
-        tmp.write_text(
-            json.dumps({"approvals": records}, ensure_ascii=False, indent=2) + "\n",
-            encoding="utf-8",
-        )
-        os.replace(tmp, store)
+        _atomic_write_json(store, {"approvals": records})
 
 
 def _load_revoked_ids(env: Mapping[str, str] | None = None) -> set[str]:
     store = approval_store_path(env)
     if store is None or not store.is_file():
         return set()
-    with _STORE_LOCK:
+    with _cross_process_lock(store):
         try:
             loaded = json.loads(store.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError) as exc:

@@ -183,6 +183,7 @@ class TaskContractTests(unittest.TestCase):
             (root / "final_reel.mp4").write_bytes(b"\x00\x00\x00\x1cftypisom" + b"\x00" * 100)
             from boss_agent.tool_evidence import record_execution
             ev = record_execution(stage_id="final", task_id="vo", agent_id="scriptwriter", tool_name="generate_voiceover", provider="local", status="success", success=True, output_path=str(root / "voiceover.mp3"), artifact_type="audio", validation_result="ok", env={"FITCHECK_RUN_DIR": str(root)})
+            qa_ev = record_execution(stage_id="final", task_id="qa", agent_id="independent_auditor", tool_name="qa_review", provider="local", status="success", success=True, output_path=str(root / "script.md"), artifact_type="data", validation_result="verified", env={"FITCHECK_RUN_DIR": str(root)})
             contract = StageContract(
                 id="final",
                 title="Final",
@@ -210,10 +211,10 @@ class TaskContractTests(unittest.TestCase):
                     "reel": _h(root / "final_reel.mp4"),
                 },
                 "findings": [],
-                "evidence_ref": f"exec:{ev.execution_id}",
+                "evidence_ref": f"exec:{qa_ev.execution_id}",
                 "validation_method": "automated_contract_check",
                 "criteria": [{"name": "all_artifacts_valid", "result": "PASS", "evidence": "hashes verified"}],
-                "execution_record": ev.execution_id,
+                "execution_record": qa_ev.execution_id,
                 "timestamp": "2026-12-24T00:00:00+00:00",
             }
             res = evaluate_stage(

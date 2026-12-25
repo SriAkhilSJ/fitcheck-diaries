@@ -237,8 +237,10 @@ class CuelinksClient:
         return text[:300]
 
 
-if __name__ == "__main__":  # pragma: no cover - manual smoke helper
+def main(argv: list[str] | None = None, *, env: dict[str, str] | None = None) -> int:  # pragma: no cover - CLI helper
     import argparse
+
+    from .action_policy import ExternalActionDenied, load_approval_token_file, require_external_action
 
     parser = argparse.ArgumentParser(description="Cuelinks client smoke test")
     parser.add_argument("--ping", action="store_true")
@@ -246,8 +248,22 @@ if __name__ == "__main__":  # pragma: no cover - manual smoke helper
     parser.add_argument("--social-only", action="store_true")
     parser.add_argument("--convert", default="")
     parser.add_argument("--subid", default="")
-    args = parser.parse_args()
-    client = CuelinksClient.from_env()
+    parser.add_argument("--approval-token", default="", help="path to owner-signed approval token JSON (required for --convert)")
+    args = parser.parse_args(argv)
+    if args.convert:
+        try:
+            tok = load_approval_token_file(args.approval_token or None)
+            require_external_action(
+                "link_activate",
+                args.convert,
+                agent_id="cli:cuelinks",
+                approval_token=tok,
+                env=env,
+            )
+        except ExternalActionDenied as exc:
+            print(f"cuelinks FAILED: {exc}")
+            return 1
+    client = CuelinksClient.from_env(env)
     if args.ping:
         p = client.ping()
         pub = p.get("publisher") or {}
@@ -261,3 +277,8 @@ if __name__ == "__main__":  # pragma: no cover - manual smoke helper
     if args.convert:
         data = client.convert_link(args.convert, subid=args.subid)
         print("affiliated:", data.get("affiliated"), "| campaign:", (data.get("campaign") or {}).get("name"), "| tracking_url_present:", bool(data.get("tracking_url")))
+    return 0
+
+
+if __name__ == "__main__":  # pragma: no cover - manual smoke helper
+    raise SystemExit(main())

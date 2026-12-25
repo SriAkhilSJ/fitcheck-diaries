@@ -183,14 +183,21 @@ def generate_from_package(
     gen = generator or generate_one
     results: list[dict[str, Any]] = []
     storage = None
+    pkg_sha256 = ""
     if upload:
+        import hashlib
         from .action_policy import ExternalActionDenied, require_external_action
         from .supabase_storage import SupabaseStorage
 
         try:
+            pkg_sha256 = hashlib.sha256(pkg_path.read_bytes()).hexdigest()
+        except OSError as exc:
+            raise ImageGenError(f"cannot hash package for upload approval: {exc}") from exc
+        upload_target = f"{pkg_path.name}:{pkg_sha256}"
+        try:
             require_external_action(
                 "media_upload",
-                pkg_path.name,
+                upload_target,
                 agent_id="image_gen",
                 approval_token=approval_token,
                 env=values,
@@ -220,6 +227,11 @@ def generate_from_package(
             "bytes": Path(path).stat().st_size,
         }
         if storage is not None:
+            current_sha = hashlib.sha256(pkg_path.read_bytes()).hexdigest()
+            if current_sha != pkg_sha256:
+                raise ImageGenError(
+                    f"package modified after approval (expected {pkg_sha256}, got {current_sha}); upload aborted"
+                )
             run_stamp = pkg_path.parent.name
             remote = f"fitcheck/lookbook/{run_stamp}-look-{number:02d}{Path(path).suffix.lower() or '.png'}"
             uploaded = storage.upload(Path(path), remote)

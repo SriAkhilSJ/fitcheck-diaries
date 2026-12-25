@@ -288,6 +288,7 @@ def validate_structured_qa_result(
     ledger_records: list[Mapping[str, Any]] | None = None,
     trusted_reviewers: Iterable[str] | None = None,
     mandatory_criteria: Iterable[str] | None = None,
+    env: Mapping[str, str] | None = None,
 ) -> list[str]:
     """Validate a structured QA result dict with provenance and correlation (RB-7)."""
     errors: list[str] = []
@@ -336,12 +337,16 @@ def validate_structured_qa_result(
                 rec = matched[0]
                 if rec.get("success") is not True:
                     errors.append(f"QA execution_record did not succeed in ledger: {exec_rec_id}")
+                if reviewer_str and str(rec.get("agent_id") or "") != reviewer_str:
+                    errors.append(
+                        f"QA reviewer identity mismatch: qa.reviewer={reviewer_str!r} ledger.agent_id={rec.get('agent_id')!r}"
+                    )
                 if expected_run_id and str(rec.get("run_id") or "") != expected_run_id:
                     errors.append(f"QA execution_record run_id mismatch: ledger={rec.get('run_id')!r} expected={expected_run_id!r}")
                 if expected_stage_id and str(rec.get("stage_id") or "") != expected_stage_id:
                     errors.append(f"QA execution_record stage_id mismatch: ledger={rec.get('stage_id')!r} expected={expected_stage_id!r}")
                 from .tool_evidence import verify_evidence
-                for ve in verify_evidence(rec):
+                for ve in verify_evidence(rec, env=env):
                     errors.append(f"QA execution_record failed verification: {ve}")
         if expected_run_id:
             qa_run_id = str(qa.get("run_id") or "").strip()

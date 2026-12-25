@@ -337,6 +337,173 @@ class RB2ContractCompletionTests(unittest.TestCase):
             self.assertFalse(check_external_action("publish", "reel.mp4:hash1", approval_token=tok, env=env)["allowed"])
 
 
+class FinalClosureFindingTests(unittest.TestCase):
+    def test_finding_a_standalone_supabase_cli_requires_approval(self) -> None:
+        from boss_agent import supabase_storage
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            img = root / "look.png"
+            img.write_bytes(b"\x89PNG\r\n\x1a\n" + b"\x00" * 64)
+            env = {"FITCHECK_RUN_DIR": str(root), "FITCHECK_OWNER_APPROVAL_SECRET": "owner-secret-cli"}
+            with mock.patch("boss_agent.supabase_storage.SupabaseStorage.from_env", side_effect=AssertionError("must not call")):
+                rc = supabase_storage.main(["--upload", str(img)], env=env)
+            self.assertEqual(rc, 1)
+
+            # Valid hash-bound token succeeds
+            digest = _sha256(img)
+            tok = issue_owner_approval("media_upload", f"{img.name}:{digest}", env=env)
+            tok_file = root / "tok.json"
+            tok_file.write_text(json.dumps(tok.to_dict()), encoding="utf-8")
+            fake_storage = mock.Mock()
+            fake_storage.upload.return_value = {"public_url": "https://cdn/look.png", "key": "k"}
+            with mock.patch("boss_agent.supabase_storage.SupabaseStorage.from_env", return_value=fake_storage):
+                rc_ok = supabase_storage.main(["--upload", str(img), "--approval-token", str(tok_file)], env=env)
+            self.assertEqual(rc_ok, 0)
+            fake_storage.upload.assert_called_once()
+
+    def test_finding_a_standalone_cuelinks_cli_requires_approval(self) -> None:
+        from boss_agent import cuelinks
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            url = "https://www.beyoung.in/product-1"
+            env = {"FITCHECK_RUN_DIR": str(root), "FITCHECK_OWNER_APPROVAL_SECRET": "owner-secret-cli"}
+            with mock.patch("boss_agent.cuelinks.CuelinksClient.from_env", side_effect=AssertionError("must not call")):
+                rc = cuelinks.main(["--convert", url], env=env)
+            self.assertEqual(rc, 1)
+
+            tok = issue_owner_approval("link_activate", url, env=env)
+            tok_file = root / "tok.json"
+            tok_file.write_text(json.dumps(tok.to_dict()), encoding="utf-8")
+            fake_client = mock.Mock()
+            fake_client.convert_link.return_value = {"affiliated": True, "campaign": {"name": "Beyoung"}, "tracking_url": "https://t/1"}
+            with mock.patch("boss_agent.cuelinks.CuelinksClient.from_env", return_value=fake_client):
+                rc_ok = cuelinks.main(["--convert", url, "--approval-token", str(tok_file)], env=env)
+            self.assertEqual(rc_ok, 0)
+            fake_client.convert_link.assert_called_once()
+
+    def test_finding_b_reviewer_identity_must_match_ledger_agent_id_and_hmac(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            audit = root / "evaluation" / "audit.md"
+            audit.parent.mkdir(parents=True, exist_ok=True)
+            audit.write_text("# Audit\n" + "ok " * 20, encoding="utf-8")
+            env = {"FITCHECK_RUN_DIR": str(root), "FITCHECK_RUN_ID": "run-b", "FITCHECK_LEDGER_SECRET": "ledger-secret-b"}
+            # Record created by scriptwriter, NOT owner
+            rec = record_execution(
+                stage_id="G_audit",
+                agent_id="scriptwriter",
+                tool_name="qa_review",
+                output_path=str(audit),
+                artifact_type="data",
+                validation_result="verified",
+                env=env,
+            )
+            contract = StageContract(
+                id="G_audit",
+                title="Audit",
+                outputs=(ArtifactSpec("audit", "evaluation/audit.md", kind="markdown", min_bytes=10),),
+                requires_independent_qa=True,
+            )
+            qa = {
+                "status": "PASS",
+                "reviewer": "owner",
+                "run_id": "run-b",
+                "stage_id": "G_audit",
+                "artifact_hashes": {"audit": _sha256(audit)},
+                "findings": [],
+                "evidence_ref": f"exec:{rec.execution_id}",
+                "validation_method": "inspection",
+                "criteria": [{"name": "c1", "result": "PASS", "evidence": "ok"}],
+                "execution_record": rec.execution_id,
+                "timestamp": "2026-12-24T00:00:00+00:00",
+            }
+            res = evaluate_stage(
+                contract,
+                root=root,
+                independent_qa=qa,
+                producing_agent_id="orchestrator",
+                trusted_reviewers={"owner", "independent_auditor"},
+                env=env,
+            )
+            self.assertEqual(res.status, FAILED)
+            self.assertTrue(any("reviewer identity mismatch" in e.lower() for e in res.validation_errors))
+
+            # Tampered record (wrong HMAC) rejected even when agent_id matches
+            rec_ok = record_execution(
+                stage_id="G_audit",
+                agent_id="independent_auditor",
+                tool_name="qa_review",
+                output_path=str(audit),
+                artifact_type="data",
+                validation_result="verified",
+                env=env,
+            )
+            qa_tampered = {**qa, "reviewer": "independent_auditor", "execution_record": rec_ok.execution_id}
+            # Corrupt HMAC in env dict only (not os.environ) to prove env propagation
+            bad_env = {**env, "FITCHECK_LEDGER_SECRET": "wrong-secret"}
+            res_hmac = evaluate_stage(
+                contract,
+                root=root,
+                independent_qa=qa_tampered,
+                producing_agent_id="orchestrator",
+                trusted_reviewers={"independent_auditor"},
+                env=bad_env,
+            )
+            self.assertEqual(res_hmac.status, FAILED)
+            self.assertTrue(any("integrity_sig" in e.lower() for e in res_hmac.validation_errors))
+
+    def test_finding_c_image_gen_rejects_modified_or_same_name_package(self) -> None:
+        from boss_agent import image_gen
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            pkg = root / "package.json"
+            pkg.write_text(json.dumps({"looks": [{"name": "L1", "ai_image_prompt": "original prompt"}]}), encoding="utf-8")
+            env = {"FITCHECK_RUN_DIR": str(root), "FITCHECK_OWNER_APPROVAL_SECRET": "owner-secret-c"}
+            orig_hash = _sha256(pkg)
+            tok = issue_owner_approval("media_upload", f"{pkg.name}:{orig_hash}", env=env)
+            # Modify package after approval
+            pkg.write_text(json.dumps({"looks": [{"name": "L1", "ai_image_prompt": "tampered prompt"}]}), encoding="utf-8")
+            with mock.patch("boss_agent.supabase_storage.SupabaseStorage.from_env", side_effect=AssertionError("must not upload")):
+                with self.assertRaises(image_gen.ImageGenError):
+                    image_gen.generate_from_package(pkg, upload=True, approval_token=tok, env=env)
+
+    def test_finding_d_cross_process_concurrent_issue_and_revoke(self) -> None:
+        import os
+        import subprocess
+        import sys
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            env_map = {
+                **os.environ,
+                "FITCHECK_RUN_DIR": str(root),
+                "FITCHECK_OWNER_APPROVAL_SECRET": "owner-secret-mp",
+                "PYTHONPATH": str(Path(__file__).resolve().parents[1]),
+            }
+            seed_tok = issue_owner_approval("publish", "reel.mp4:seed", env=env_map, persist=True)
+            worker_code = (
+                "import sys; from boss_agent.action_policy import issue_owner_approval, revoke_owner_approval; "
+                "i = int(sys.argv[1]); tid = sys.argv[2]; "
+                "t = issue_owner_approval('media_upload', f'p_{i}.png', persist=True); "
+                "revoke_owner_approval(tid if i == 0 else t.token_id) if i % 2 == 0 else None"
+            )
+            procs = [
+                subprocess.Popen([sys.executable, "-c", worker_code, str(i), seed_tok.token_id], env=env_map)
+                for i in range(6)
+            ]
+            for p in procs:
+                self.assertEqual(p.wait(timeout=20), 0)
+            store_data = json.loads((root / "owner_approvals.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(store_data["approvals"]), 7)
+            # Revoked seed token must remain revoked across all processes
+            decision = check_external_action("publish", "reel.mp4:seed", approval_token=seed_tok, env=env_map)
+            self.assertFalse(decision["allowed"])
+            self.assertTrue(any("revoked" in e.lower() for e in decision["errors"]))
+
+
 class RB5ActionPolicyTests(unittest.TestCase):
     def setUp(self) -> None:
         self.tmp = tempfile.TemporaryDirectory()

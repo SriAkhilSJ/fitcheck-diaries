@@ -308,7 +308,7 @@ def evaluate_stage(
     if contract.required_owner_requirements:
         result.status = OWNER_REQUIREMENTS_SATISFIED
     if contract.requires_independent_qa:
-        from .tool_evidence import current_run_id, ledger_path, load_ledger
+        from .tool_evidence import LedgerError, current_run_id, ledger_path, load_ledger
 
         qa_status = str(qa.get("status") or "").upper()
         if qa_status not in {"PASS", "PASSED", "COMPLETE"}:
@@ -320,7 +320,16 @@ def evaluate_stage(
         run_id = current_run_id(env or {})
         lp = ledger_path(env or {})
         # Fail closed: if no ledger is configured, pass [] so execution_record lookup rejects unverified claims
-        ledger_records = load_ledger(env or {}) if lp is not None else []
+        if lp is None:
+            ledger_records = []
+        else:
+            try:
+                ledger_records = load_ledger(env or {}, strict=True)
+            except LedgerError as exc:
+                result.status = FAILED
+                result.validation_errors.append(f"QA tool evidence ledger unavailable/corrupted: {exc}")
+                result.detail = f"QA tool evidence ledger unavailable/corrupted: {exc}"
+                return result
         qa_errors = validate_structured_qa_result(
             qa,
             expected_run_id=run_id or None,
@@ -330,6 +339,7 @@ def evaluate_stage(
             ledger_records=ledger_records,
             trusted_reviewers=trusted_reviewers,
             mandatory_criteria=mandatory_criteria,
+            env=env,
         )
         if qa_errors:
             result.status = FAILED

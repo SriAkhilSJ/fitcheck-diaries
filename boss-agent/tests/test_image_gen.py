@@ -163,10 +163,12 @@ class PackageTests(unittest.TestCase):
                 path.write_bytes(b"img" * 400)
                 return path
 
+            import hashlib
             from boss_agent.action_policy import issue_owner_approval
 
             env = {"FITCHECK_OWNER_APPROVAL_SECRET": "test-owner-secret"}
-            tok = issue_owner_approval("media_upload", pkg.name, env=env)
+            pkg_hash = hashlib.sha256(pkg.read_bytes()).hexdigest()
+            tok = issue_owner_approval("media_upload", f"{pkg.name}:{pkg_hash}", env=env)
             with mock.patch("boss_agent.supabase_storage.SupabaseStorage.from_env", return_value=fake_storage):
                 results = generate_from_package(
                     pkg, only="1", env=env, generator=fake_gen, upload=True, approval_token=tok

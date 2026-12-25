@@ -114,20 +114,37 @@ def _utf8_stdio() -> None:
             pass
 
 
-def main(argv: list[str] | None = None) -> int:
+def main(argv: list[str] | None = None, *, env: dict[str, str] | None = None) -> int:
     import argparse
+    import hashlib
     import json
+
+    from .action_policy import ExternalActionDenied, load_approval_token_file, require_external_action
 
     _utf8_stdio()
     parser = argparse.ArgumentParser(description="Upload media to Supabase public bucket for Instagram")
     parser.add_argument("--upload", required=True, help="local file (.jpg/.png/.mp4)")
     parser.add_argument("--name", default="", help="optional object name/path inside the bucket")
+    parser.add_argument("--approval-token", default="", help="path to owner-signed approval token JSON")
     args = parser.parse_args(argv)
     try:
-        storage = SupabaseStorage.from_env()
-        res = storage.upload(args.upload, args.name or None)
+        local_path = Path(args.upload)
+        if not local_path.is_file():
+            raise StorageError(f"file not found: {local_path}")
+        digest = hashlib.sha256(local_path.read_bytes()).hexdigest()
+        target = f"{local_path.name}:{digest}"
+        tok = load_approval_token_file(args.approval_token or None)
+        require_external_action(
+            "media_upload",
+            target,
+            agent_id="cli:supabase_storage",
+            approval_token=tok,
+            env=env,
+        )
+        storage = SupabaseStorage.from_env(env)
+        res = storage.upload(local_path, args.name or None)
         print(json.dumps(res, ensure_ascii=False))
-    except StorageError as exc:
+    except (StorageError, ExternalActionDenied) as exc:
         print(f"storage FAILED: {exc}")
         return 1
     return 0
