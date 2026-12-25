@@ -294,17 +294,46 @@ def validate_structured_qa_result(qa: Any) -> list[str]:
         except (TypeError, ValueError):
             errors.append(f"QA score is not numeric: {qa['score']!r}")
     if status == "PASS":
-        if not qa.get("findings"):
-            # Allow PASS with empty findings, but require at least a score or reviewer
-            if "score" not in qa and "reviewer" not in qa:
-                errors.append("QA PASS requires score or reviewer field")
+        if not qa.get("reviewer"):
+            errors.append("QA PASS requires reviewer field (reviewer provenance)")
+        if not isinstance(qa.get("findings"), list):
+            errors.append("QA PASS requires findings list (may be empty only with evidence)")
+        if not qa.get("evidence_ref"):
+            errors.append("QA PASS requires evidence_ref (artifact hash or execution record)")
+        if not qa.get("validation_method"):
+            errors.append("QA PASS requires validation_method")
+        if not qa.get("criteria"):
+            errors.append("QA PASS requires criteria list (non-empty)")
+        if not qa.get("execution_record"):
+            errors.append("QA PASS requires execution_record correlation")
     if status in {"FAIL", "BLOCKED"}:
         if not qa.get("findings"):
             errors.append(f"QA {status} requires findings list")
+        if not qa.get("reviewer"):
+            errors.append(f"QA {status} requires reviewer field")
     # Findings must be a list of strings if present
     findings = qa.get("findings")
     if findings is not None and not isinstance(findings, list):
         errors.append("QA findings must be a list")
+    criteria = qa.get("criteria")
+    if criteria is not None:
+        if not isinstance(criteria, list) or not criteria:
+            errors.append("QA criteria must be a non-empty list")
+        else:
+            for i, c in enumerate(criteria):
+                if not isinstance(c, dict):
+                    errors.append(f"QA criteria[{i}] must be an object")
+                    continue
+                if not c.get("name"):
+                    errors.append(f"QA criteria[{i}] missing name")
+                if "result" not in c:
+                    errors.append(f"QA criteria[{i}] missing result")
+                if not c.get("evidence"):
+                    errors.append(f"QA criteria[{i}] missing evidence")
+    if status == "PASS" and isinstance(criteria, list) and criteria:
+        failed_criteria = [c for c in criteria if isinstance(c, dict) and str(c.get("result", "")).upper() not in ("PASS", "PASSED", "OK", "TRUE")]
+        if failed_criteria:
+            errors.append("QA PASS but some criteria did not pass")
     # Reviewer must be a string if present
     reviewer = qa.get("reviewer")
     if reviewer is not None and not isinstance(reviewer, str):

@@ -167,9 +167,10 @@ def validate_tool_evidence(contract: StageContract, tool_evidence: Mapping[str, 
                     for rec in ledger_matches:
                         for e in verify_evidence(rec):
                             errors.append(f"ledger verification failed for {tool}: {e}")
-        except Exception:
-            pass
-    return errors
+        except Exception as exc:
+            # Ledger module error: record but don't crash
+            if ev.get("ok") is True:
+                errors.append(f"tool evidence ledger error for {tool}: {type(exc).__name__}: {str(exc)[:100]}")
     return errors
 
 
