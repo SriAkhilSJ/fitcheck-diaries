@@ -150,6 +150,9 @@ def run_stage_contract(
     character_manifest: dict | None = None,
     extra_validators: list | None = None,
     env: dict | None = None,
+    producing_agent_id: str | None = None,
+    trusted_reviewers: list[str] | tuple[str, ...] | set[str] | None = None,
+    mandatory_criteria: list[str] | tuple[str, ...] | None = None,
 ) -> dict:
     """Evaluate one stage against its contract. Returns a machine-readable result dict."""
     from .task_contracts import evaluate_stage
@@ -165,6 +168,9 @@ def run_stage_contract(
         character_manifest=character_manifest,
         extra_validators=extra_validators,
         env=env,
+        producing_agent_id=producing_agent_id,
+        trusted_reviewers=trusted_reviewers,
+        mandatory_criteria=mandatory_criteria,
     )
     return {
         "stage_id": result.stage_id,

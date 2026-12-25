@@ -91,14 +91,23 @@ class RegistryTests(unittest.TestCase):
         self.assertTrue(fake.search_campaigns.call_args.kwargs["social_only"])
 
     def test_cuelinks_convert_tool(self) -> None:
+        from boss_agent.action_policy import issue_owner_approval
+
         fake = mock.MagicMock()
         fake.convert_link.return_value = {
             "tracking_url": "https://cuelinks.example/x",
             "affiliated": True,
             "campaign": {"name": "Beyoung"},
         }
+        url = "https://www.beyoung.in/x"
+        # Ungated call must be denied
+        denied = agent_tools.run_tool("affiliate_ops", "cuelinks_convert_link", {"url": url, "subid": "r01_ig"})
+        self.assertFalse(denied["ok"])
+        self.assertIn("link_activate", denied["error"])
+        env = {"FITCHECK_OWNER_APPROVAL_SECRET": "test-owner-secret"}
+        tok = issue_owner_approval("link_activate", url, env=env)
         with mock.patch("boss_agent.cuelinks.CuelinksClient.from_env", return_value=fake):
-            res = agent_tools.run_tool("affiliate_ops", "cuelinks_convert_link", {"url": "https://www.beyoung.in/x", "subid": "r01_ig"})
+            res = agent_tools.run_tool("affiliate_ops", "cuelinks_convert_link", {"url": url, "subid": "r01_ig"}, approval_token=tok, env=env)
         self.assertTrue(res["ok"])
         self.assertEqual(res["result"]["tracking_url"], "https://cuelinks.example/x")
         self.assertTrue(res["result"]["affiliated"])

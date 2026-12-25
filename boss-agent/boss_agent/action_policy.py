@@ -18,6 +18,7 @@ import hashlib
 import hmac
 import json
 import os
+import threading
 import uuid
 from dataclasses import asdict, dataclass
 from datetime import datetime, timedelta, timezone
@@ -25,6 +26,7 @@ from pathlib import Path
 from typing import Any, Mapping
 
 ROOT = Path(__file__).resolve().parents[1]
+_STORE_LOCK = threading.Lock()
 
 EXTERNAL_ACTIONS: frozenset[str] = frozenset({
     "publish",
@@ -188,31 +190,83 @@ def issue_owner_approval(
         store = approval_store_path(env)
         if store is None:
             raise ExternalActionDenied("no approval store configured to persist token")
+        with _STORE_LOCK:
+            store.parent.mkdir(parents=True, exist_ok=True)
+            records: list[dict[str, Any]] = []
+            if store.is_file():
+                try:
+                    loaded = json.loads(store.read_text(encoding="utf-8"))
+                except (OSError, json.JSONDecodeError) as exc:
+                    raise ExternalActionDenied(f"approval store corrupted: {exc}") from exc
+                if not isinstance(loaded, dict) or not isinstance(loaded.get("approvals"), list):
+                    raise ExternalActionDenied("approval store has invalid schema")
+                records = loaded["approvals"]
+            records.append(tok.to_dict())
+            tmp = store.with_suffix(".json.tmp")
+            tmp.write_text(
+                json.dumps({"approvals": records}, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+            os.replace(tmp, store)
+    return tok
+
+
+def revoke_owner_approval(
+    token_id: str,
+    *,
+    env: Mapping[str, str] | None = None,
+    reason: str = "revoked by owner",
+) -> None:
+    """Atomically revoke an approval token in the authoritative approval store."""
+    tid = str(token_id or "").strip()
+    if not tid:
+        raise ValueError("token_id must be non-empty")
+    store = approval_store_path(env)
+    if store is None:
+        raise ExternalActionDenied("no approval store configured for revocation")
+    with _STORE_LOCK:
         store.parent.mkdir(parents=True, exist_ok=True)
         records: list[dict[str, Any]] = []
         if store.is_file():
             try:
                 loaded = json.loads(store.read_text(encoding="utf-8"))
-                if isinstance(loaded, dict) and isinstance(loaded.get("approvals"), list):
-                    records = loaded["approvals"]
             except (OSError, json.JSONDecodeError) as exc:
                 raise ExternalActionDenied(f"approval store corrupted: {exc}") from exc
-        records.append(tok.to_dict())
-        store.write_text(
+            if not isinstance(loaded, dict) or not isinstance(loaded.get("approvals"), list):
+                raise ExternalActionDenied("approval store has invalid schema")
+            records = loaded["approvals"]
+        found = False
+        now_iso = _utc_now().isoformat(timespec="seconds")
+        for row in records:
+            if isinstance(row, dict) and str(row.get("token_id") or "") == tid:
+                row["revoked"] = True
+                row["revoked_at"] = now_iso
+                row["revoked_reason"] = reason
+                found = True
+        if not found:
+            records.append({
+                "token_id": tid,
+                "revoked": True,
+                "revoked_at": now_iso,
+                "revoked_reason": reason,
+            })
+        tmp = store.with_suffix(".json.tmp")
+        tmp.write_text(
             json.dumps({"approvals": records}, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
-    return tok
+        os.replace(tmp, store)
 
 
 def _load_revoked_ids(env: Mapping[str, str] | None = None) -> set[str]:
     store = approval_store_path(env)
     if store is None or not store.is_file():
         return set()
-    try:
-        loaded = json.loads(store.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
-        raise ExternalActionDenied(f"approval store corrupted or unreadable (fail closed): {exc}") from exc
+    with _STORE_LOCK:
+        try:
+            loaded = json.loads(store.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise ExternalActionDenied(f"approval store corrupted or unreadable (fail closed): {exc}") from exc
     if not isinstance(loaded, dict) or not isinstance(loaded.get("approvals"), list):
         raise ExternalActionDenied("approval store has invalid schema (fail closed)")
     revoked: set[str] = set()

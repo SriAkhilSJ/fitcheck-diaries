@@ -126,6 +126,12 @@ def _build_stage_results(root: Path, stages: list[str]) -> dict:
             else:
                 tool_ev[tool] = {"executed": False, "ok": False, "error": "no verified ledger entry"}
         qa = {}
+        trusted_raw = os.environ.get("FITCHECK_TRUSTED_REVIEWERS", "")
+        trusted_reviewers = (
+            {r.strip() for r in trusted_raw.split(",") if r.strip()}
+            if trusted_raw.strip()
+            else {"independent_auditor", "compliance_checker", "owner"}
+        )
         if contract.requires_independent_qa:
             if structured_qa is not None:
                 from .owner_requirements import validate_structured_qa_result
@@ -133,6 +139,8 @@ def _build_stage_results(root: Path, stages: list[str]) -> dict:
                     structured_qa,
                     expected_run_id=root.name,
                     expected_stage_id=sid,
+                    producing_agent_id="orchestrator",
+                    trusted_reviewers=trusted_reviewers,
                     ledger_records=ledger,
                 )
                 if qa_errors:
@@ -158,6 +166,8 @@ def _build_stage_results(root: Path, stages: list[str]) -> dict:
             independent_qa=qa,
             character_manifest=char_manifest,
             env={"FITCHECK_RUN_DIR": str(root)},
+            producing_agent_id="orchestrator",
+            trusted_reviewers=trusted_reviewers,
         )
         if sid == "F_voiceover":
             from .owner_requirements import validate_voiceover_claim

@@ -163,8 +163,14 @@ class PackageTests(unittest.TestCase):
                 path.write_bytes(b"img" * 400)
                 return path
 
+            from boss_agent.action_policy import issue_owner_approval
+
+            env = {"FITCHECK_OWNER_APPROVAL_SECRET": "test-owner-secret"}
+            tok = issue_owner_approval("media_upload", pkg.name, env=env)
             with mock.patch("boss_agent.supabase_storage.SupabaseStorage.from_env", return_value=fake_storage):
-                results = generate_from_package(pkg, only="1", env={}, generator=fake_gen, upload=True)
+                results = generate_from_package(
+                    pkg, only="1", env=env, generator=fake_gen, upload=True, approval_token=tok
+                )
         self.assertEqual(results[0]["public_url"], "https://cdn.example.com/x/look-01.png")
         fake_storage.upload.assert_called_once()
         self.assertTrue(str(fake_storage.upload.call_args[0][1]).endswith("-look-01.png"))

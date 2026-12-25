@@ -270,6 +270,7 @@ TOOL_DESCRIPTIONS: dict[str, str] = {
 TOOL_GATES: dict[str, str] = {
     "supabase_upload": "media_generation",
     "instagram_publish": "external_publish",  # not exposed to any agent — publish stays human/owner-gated
+    "cuelinks_convert_link": "link_activate",
 }
 
 

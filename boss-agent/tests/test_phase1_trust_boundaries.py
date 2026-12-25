@@ -288,6 +288,54 @@ class RB2ContractCompletionTests(unittest.TestCase):
             with self.assertRaises(publisher.PublishError):
                 publisher.publish_release(rel, dry_run=False, root=root, env=env, approval_token=tok)
 
+    def test_image_gen_upload_blocked_without_approval_token(self) -> None:
+        from boss_agent import image_gen
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            pkg = root / "package.json"
+            pkg.write_text(json.dumps({"looks": [{"name": "L1", "ai_image_prompt": "test prompt"}]}), encoding="utf-8")
+            env = {"FITCHECK_RUN_DIR": str(root), "FITCHECK_OWNER_APPROVAL_SECRET": "owner-secret-xyz"}
+            with mock.patch("boss_agent.supabase_storage.SupabaseStorage.from_env", side_effect=AssertionError("must not upload")):
+                with self.assertRaises(image_gen.ImageGenError):
+                    image_gen.generate_from_package(pkg, upload=True, env=env)
+
+    def test_revocation_and_concurrent_store_updates(self) -> None:
+        import threading
+        from boss_agent.action_policy import revoke_owner_approval
+
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            env = {"FITCHECK_RUN_DIR": str(root), "FITCHECK_OWNER_APPROVAL_SECRET": "owner-secret-xyz"}
+            tok = issue_owner_approval("publish", "reel.mp4:hash1", env=env, persist=True)
+            self.assertTrue(check_external_action("publish", "reel.mp4:hash1", approval_token=tok, env=env)["allowed"])
+            revoke_owner_approval(tok.token_id, env=env, reason="compromised")
+            denied = check_external_action("publish", "reel.mp4:hash1", approval_token=tok, env=env)
+            self.assertFalse(denied["allowed"])
+            self.assertTrue(any("revoked" in e.lower() for e in denied["errors"]))
+
+            # Concurrent issue + revoke should keep JSON valid and preserve revocation
+            errors: list[Exception] = []
+
+            def _worker(i: int) -> None:
+                try:
+                    t = issue_owner_approval("media_upload", f"img_{i}.png", env=env, persist=True)
+                    if i % 2 == 0:
+                        revoke_owner_approval(t.token_id, env=env)
+                except Exception as exc:  # noqa: BLE001
+                    errors.append(exc)
+
+            threads = [threading.Thread(target=_worker, args=(i,)) for i in range(10)]
+            for th in threads:
+                th.start()
+            for th in threads:
+                th.join()
+            self.assertEqual(errors, [])
+            store_data = json.loads((root / "owner_approvals.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(store_data["approvals"]), 11)
+            # Original revoked token must remain revoked
+            self.assertFalse(check_external_action("publish", "reel.mp4:hash1", approval_token=tok, env=env)["allowed"])
+
 
 class RB5ActionPolicyTests(unittest.TestCase):
     def setUp(self) -> None:

@@ -164,6 +164,7 @@ def generate_from_package(
     timeout: int = DEFAULT_TIMEOUT_S,
     force: bool = False,
     upload: bool = False,
+    approval_token: Any = None,
     env: dict[str, str] | None = None,
     generator: Any = None,
 ) -> list[dict[str, Any]]:
@@ -183,8 +184,19 @@ def generate_from_package(
     results: list[dict[str, Any]] = []
     storage = None
     if upload:
+        from .action_policy import ExternalActionDenied, require_external_action
         from .supabase_storage import SupabaseStorage
 
+        try:
+            require_external_action(
+                "media_upload",
+                pkg_path.name,
+                agent_id="image_gen",
+                approval_token=approval_token,
+                env=values,
+            )
+        except ExternalActionDenied as exc:
+            raise ImageGenError(f"upload blocked by owner approval policy: {exc}") from exc
         storage = SupabaseStorage.from_env(values)
     for number in indices:
         look = looks[number - 1]
