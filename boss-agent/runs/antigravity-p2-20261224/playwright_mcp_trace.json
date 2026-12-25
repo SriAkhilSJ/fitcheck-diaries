@@ -1,0 +1,39 @@
+{
+  "tool": "playwright_mcp",
+  "runtime": "antigravity_native",
+  "captured_at": "2026-12-25T07:31:52.734Z",
+  "url": "https://www.instagram.com/wearing.diaries/",
+  "page_title": "< ThreadToTrend > (@wearing.diaries) • Instagram photos and videos",
+  "access_mode": "public_logged_out_no_bypass",
+  "login_wall_encountered": true,
+  "meta_description": "99K Followers, 0 Following, 151 Posts - < ThreadToTrend > (@wearing.diaries) on Instagram: \"• A visual archive of modern dressing.👔\\n• Style • Craft • Detail\\n• Wear, with intention.🕶️✨\"",
+  "observed_growth_vs_2026_12_24": {
+    "previous_followers": 98801,
+    "current_followers_display": "99.1K",
+    "previous_posts": 149,
+    "current_posts": 151,
+    "new_posts_observed": [
+      "/wearing.diaries/p/DhVIn1PkbnF/",
+      "/wearing.diaries/reel/DhUyWVsxcxU/"
+    ]
+  },
+  "visible_post_links_logged_out": [
+    "/wearing.diaries/p/DhVIn1PkbnF/",
+    "/wearing.diaries/reel/DhUyWVsxcxU/",
+    "/wearing.diaries/reel/DhUCCkDhMT7/",
+    "/wearing.diaries/reel/DhSLaBjxbuf/",
+    "/wearing.diaries/reel/DhRdPAnT896/",
+    "/wearing.diaries/reel/DhP7zZNRBG_/",
+    "/wearing.diaries/p/DhNXL82EdwB/",
+    "/wearing.diaries/reel/DhMQYbuToBI/",
+    "/wearing.diaries/reel/DhKzBhMxjKv/",
+    "/wearing.diaries/reel/DhJneY2TFzr/",
+    "/wearing.diaries/reel/DhILyMnxm7e/",
+    "/wearing.diaries/p/DhH8kp7ESYf/"
+  ],
+  "unknowns_and_blocked_data": [
+    "Views, reach, saves, shares, retention, DM delivery, affiliate sales: UNKNOWN (not publicly visible logged-out)",
+    "Posts beyond the 12 visible grid links: behind Instagram login dialog (no bypass attempted)",
+    "Video contents of newly spotted /reel/DhUyWVsxcxU/: not watched in browser session"
+  ]
+}

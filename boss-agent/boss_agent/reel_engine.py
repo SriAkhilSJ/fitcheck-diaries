@@ -330,7 +330,8 @@ def render_reel(
             [
                 ffmpeg, "-y", "-loop", "1", "-i", str(frame_src),
                 "-vf", vf, "-frames:v", str(n_frames),
-                "-c:v", "libx264", "-preset", "veryfast",
+                "-c:v", "libx264", "-preset", "veryfast", "-threads", "1",
+                "-x264-params", "rc-lookahead=10",
                 "-pix_fmt", "yuv420p", "-r", str(fps), "-an", str(clip),
             ],
             capture_output=True, text=True, timeout=180, check=False,

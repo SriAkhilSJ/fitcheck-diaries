@@ -72,13 +72,13 @@ COURSE_LESSONS: dict[str, tuple[str, ...]] = {
         "Support the course formats: F2 rule-list ('Short height? …'), F4 '10 X, 10 mauke' list ('1 Denim→College 🎒 …'), F5 3-item list; match length to the format window (30–77s).",
     ),
     "caption_seo": (
-        'Caption skeleton (course M3, FitCheck policy): HOOK (<=20 words, Hinglish/English) -> BODY numbered list (emoji + name + bullets; price-free, no currency) -> KEYWORDS line (8-12 search phrases) -> optional TITLE -> HASHTAGS (3-5 default or exact brief count, never fewer than 3, max 9 unless owner says otherwise) -> one pre-registered CTA line -> AI-concept disclosure near top and end when AI is used.',
+        'Caption skeleton (course M3, FitCheck policy + Owner Decision Option B 2026-12-24): HOOK (<=20 words, Hinglish/English) -> BODY numbered list (emoji + name + bullets; price-free, no currency) -> KEYWORDS line (8-12 search phrases) -> optional TITLE -> HASHTAGS (3-5 default or exact brief count, never fewer than 3, max 9 unless owner says otherwise) -> one pre-registered CTA line. Do NOT bake an "AI concept visuals" banner into the caption; Instagram native platform AI-content toggle is enabled at publish time (is_ai_generated=true).',
         "Look naming: colour emoji + 1–3 words + 'Look' ('🤎 Brown Suede Look', '🖤 Clean Black Look', '\U0001fa76 Premium Look', '🤍 Classy Look', '🖤 Royal Winter Look'); emoji colour codes 🍷 maroon · \U0001fa76 grey · 🖤 black · 🤍 white · 💙 blue · 🫒 olive · ❤️ red · \U0001fa75 light blue · 🤎 beige.",
         "Public captions are price-free: never include price, MRP, discount, currency figure, 'under [amount]' or link. No 'cheap/sasta' slurs; use budget-friendly/styling-first language.",
         "CTA default for keyword Reels is Follow and comment — KEYWORD and is non-delivery. Never promise DM/link/details delivery before a real-comment follow-gate test PASS + owner approval; never write 'auto dm send'.",
         "Keyword block examples: 'Winter outfits for men, men's winter fashion, ...'; alt text one sentence; default 3-5 hashtags (if the brief specifies an exact count, return that count and recount).",
         'Default hook language is Hinglish (Roman or Devanagari); English hooks only when the brief explicitly asks. Number list items 1., 2., 3. (emoji + name) for lookbooks.',
-        'AI-concept disclosure goes in TWO places when AI visuals are used: right after the hook (top) AND as the last line of the caption; also require on-screen label >=1/3 runtime + platform AI-content label.',
+        'AI disclosure (Owner Decision Option B, 2026-12-24): do NOT bake "AI concept visuals" text lines into captions or video frames; keep is_ai_generated=true in release manifests so Instagram native AI-content toggle is enabled at publish time.',
         "Never write 'cheap'/'sasta' even to negate them. When the brief's CTA is a debate ('Comment 1 or 2'), that is the only ask. Keep the brief's CTA exact; never replace it with 'Follow for more' or a delivery promise.",
     ),
     "dm_concierge": (

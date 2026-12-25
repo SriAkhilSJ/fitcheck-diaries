@@ -99,7 +99,9 @@ STUDIO_PIPELINE: tuple[tuple[str, str, tuple[str, ...], str], ...] = (
         ("hook_writer", "outfit_plan"),
         (
             "Write ONE tight Hinglish voiceover script (100-130 words, ~40-48s at ~165 WPM) "
-            "mirroring the winning hook and all 5 outfits/rules from outfit_planner. "
+            "mirroring the exact number of outfits/rules from outfit_planner (NO count mismatch with the hook). "
+            "Tag proposed outfits as [CONCEPT] with availability UNKNOWN — NEVER [VERIFIED]. "
+            "Keep visual shot notes aligned with one consistent visual style (faceless AI studio lookbook per OR-008). "
             "End with one non-delivery CTA: 'Follow and comment — LAYER'. Price-free."
         ),
     ),
@@ -108,9 +110,11 @@ STUDIO_PIPELINE: tuple[tuple[str, str, tuple[str, ...], str], ...] = (
         "storyboarder",
         ("script", "outfit_plan"),
         (
-            "Create a 6-beat vertical 9:16 storyboard matching every section of the script below "
-            "(Hook + 5 rules/looks + CTA end card). For each beat give: header_tag (<=4 words), "
-            "caption_line (<=10 words), visual description (faceless AI character per OR-008, no baked-in AI text banner)."
+            "Create a complete 6-beat vertical 9:16 storyboard matching EVERY section of the script below "
+            "(Hook + all 5 rules/looks + CTA end card — never stop early). "
+            "Use the exact same visual style described in the script (faceless AI character per OR-008, "
+            "NO baked-in AI text banner per Option B). For each beat give: header_tag (<=4 words), "
+            "caption_line (<=10 words), and visual description."
         ),
     ),
     (
@@ -118,9 +122,10 @@ STUDIO_PIPELINE: tuple[tuple[str, str, tuple[str, ...], str], ...] = (
         "caption_seo",
         ("script", "outfit_plan"),
         (
-            "Write the final price-free Hinglish Instagram caption matching the script and 5 outfits below: "
-            "Hook line, numbered list, keyword block, exactly 5 hashtags, and single CTA 'Follow and comment — LAYER'. "
-            "No baked-in AI banner text (platform AI toggle is enabled at publish time per owner decision B)."
+            "Write the final price-free Hinglish Instagram caption matching the script and ALL outfits below: "
+            "Hook line (matching outfit count), numbered list, keyword block, exactly 5 hashtags, and single CTA "
+            "'Follow and comment — LAYER'. Do NOT bake an 'AI concept visuals' banner into the caption "
+            "(Owner Decision Option B: platform AI toggle is enabled at publish time via is_ai_generated=true)."
         ),
     ),
     (
@@ -183,7 +188,7 @@ def _run_one_turn(
         )
     for up in upstream_agents:
         if up in prior_outputs and prior_outputs[up]:
-            blocks.append(f"## UPSTREAM OUTPUT FROM `{up}`\n{prior_outputs[up][:2200]}")
+            blocks.append(f"## UPSTREAM OUTPUT FROM `{up}`\n{prior_outputs[up][:12000]}")
 
     user_prompt = "\n\n".join(blocks)
     messages = [
@@ -241,8 +246,9 @@ def run_intelligence_studio(
     brain_factory: Callable[[str, Mapping[str, str]], Any] | None = None,
     stages: tuple[tuple[str, str, tuple[str, ...], str], ...] | None = None,
     max_tokens: int = 1200,
+    max_revisions: int = 1,
 ) -> dict[str, Any]:
-    """Execute the chained multi-agent reasoning workflow and persist full provenance."""
+    """Execute the chained multi-agent reasoning workflow with bounded revision."""
     out_root = Path(out_dir)
     out_root.mkdir(parents=True, exist_ok=True)
     run_env = dict(env or {})
@@ -255,7 +261,6 @@ def run_intelligence_studio(
     stage_outputs: dict[str, str] = {}
 
     for stage_name, agent_id, upstream, template in pipeline:
-        # Resolve upstream references by stage_name OR agent_id
         mapped_upstream = {
             u: (stage_outputs.get(u) or prior_outputs.get(u) or "")
             for u in upstream
@@ -284,22 +289,84 @@ def run_intelligence_studio(
                 encoding="utf-8",
             )
 
-    failed = [t.stage for t in turns if t.status == "PROVIDER_ERROR"]
-    critique_text = stage_outputs.get("critique", "")
-    critique_verdict = (
-        "REVISE"
-        if "REVISE" in critique_text.upper()
-        else ("PASS" if "PASS" in critique_text.upper() else "UNKNOWN")
-    )
+    def _parse_verdict(text: str) -> str:
+        up = (text or "").upper()
+        if "REVISE" in up:
+            return "REVISE"
+        if "PASS" in up:
+            return "PASS"
+        return "UNKNOWN"
 
+    initial_verdict = _parse_verdict(stage_outputs.get("critique", ""))
+    critique_verdict = initial_verdict
+    revision_count = 0
+
+    # Bounded revision cycle: at most `max_revisions` (default 1) when analyst returns REVISE
+    while (
+        critique_verdict == "REVISE"
+        and revision_count < max(0, max_revisions)
+        and stage_outputs.get("critique")
+    ):
+        revision_count += 1
+        rev_turn = _run_one_turn(
+            stage=f"revision_{revision_count}",
+            agent_id="scriptwriter",
+            topic=topic,
+            upstream_agents=("critique", "script", "storyboard", "caption"),
+            task_template=(
+                "Revise the script, storyboard alignment, and caption notes to resolve EVERY defect "
+                "listed in the analyst's REVISE critique below. Tag proposed outfits as [CONCEPT] "
+                "(availability UNKNOWN), match hook count to outfit count, complete all 6 beats, and "
+                "keep captions free of baked-in AI banners (Option B)."
+            ),
+            prior_outputs={
+                "critique": stage_outputs.get("critique", ""),
+                "script": stage_outputs.get("script", ""),
+                "storyboard": stage_outputs.get("storyboard", ""),
+                "caption": stage_outputs.get("caption", ""),
+            },
+            env=run_env,
+            brain_factory=brain_factory,
+            max_tokens=max_tokens,
+        )
+        turns.append(rev_turn)
+        if not rev_turn.output:
+            break
+        stage_outputs[f"revision_{revision_count}"] = rev_turn.output
+        recrit_turn = _run_one_turn(
+            stage=f"critique_r{revision_count}",
+            agent_id="analyst",
+            topic=topic,
+            upstream_agents=(f"revision_{revision_count}", "critique"),
+            task_template=(
+                "Re-evaluate the revised package below against your previous critique defects. "
+                "Return PASS only if all defects are genuinely resolved; otherwise return REVISE."
+            ),
+            prior_outputs={
+                f"revision_{revision_count}": rev_turn.output,
+                "critique": stage_outputs.get("critique", ""),
+            },
+            env=run_env,
+            brain_factory=brain_factory,
+            max_tokens=max_tokens,
+        )
+        turns.append(recrit_turn)
+        if recrit_turn.output:
+            stage_outputs["critique"] = recrit_turn.output
+            critique_verdict = _parse_verdict(recrit_turn.output)
+
+    failed = [t.stage for t in turns if t.status == "PROVIDER_ERROR"]
     summary = {
         "topic": topic,
         "out_dir": str(out_root),
         "total_stages": len(pipeline),
-        "completed_stages": len(turns) - len(failed),
+        "completed_stages": sum(1 for t in turns if t.status != "PROVIDER_ERROR"),
         "failed_stages": failed,
         "live_model_stages": sum(1 for t in turns if t.is_live_model and t.status != "PROVIDER_ERROR"),
+        "initial_critique_verdict": initial_verdict,
         "critique_verdict": critique_verdict,
+        "revision_count": revision_count,
+        "max_revisions": max(0, max_revisions),
         "complete": not failed,
         "turns": [asdict(t) for t in turns],
     }
