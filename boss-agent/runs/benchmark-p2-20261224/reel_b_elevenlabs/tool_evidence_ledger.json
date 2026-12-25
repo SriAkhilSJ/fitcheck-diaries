@@ -56,6 +56,41 @@
       },
       "run_id": "reel_b_elevenlabs",
       "integrity_sig": ""
+    },
+    {
+      "execution_id": "d46bf85d-b6c0-43b6-a19b-62e72bd6bc0b",
+      "stage_id": "render_reel",
+      "task_id": "final_reel",
+      "agent_id": "editor_copilot",
+      "tool_name": "render_reel",
+      "provider": "ffmpeg",
+      "model_or_version": "",
+      "started_at": "2026-12-25T06:51:28+00:00",
+      "completed_at": "2026-12-25T06:51:28+00:00",
+      "status": "success",
+      "success": true,
+      "error": "",
+      "output_path": "C:\\Users\\Administrator\\Downloads\\Affiliate-Marketting\\boss-agent\\runs\\benchmark-p2-20261224\\reel_b_elevenlabs\\final_reel.mp4",
+      "output_hash": "c4ad729a75288daab88e281e9d64ee46e9fcc20593c3f386c9cf6e9c7b902b56",
+      "artifact_type": "video",
+      "validation_result": "verified",
+      "retry_number": 0,
+      "provenance": {
+        "width": 1080,
+        "height": 1920,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "duration_s": 57.6,
+        "bytes": 6739087,
+        "ai_label_policy": "platform_toggle_only",
+        "target_lufs": -14.5,
+        "synced_to_vo": true,
+        "burned_captions": true,
+        "vo_duration_s": 57.539
+      },
+      "run_id": "reel_b_elevenlabs",
+      "integrity_sig": ""
     }
   ]
 }
