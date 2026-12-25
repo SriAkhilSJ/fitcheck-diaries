@@ -1,0 +1,52 @@
+{
+  "schema": "fitcheck_chatgpt_prompt_pack_v1",
+  "concept_id": "CON-P2-ESSENTIALS-3",
+  "mode": "OWNER_ASSISTED",
+  "character_policy": "OR-008: strictly faceless blank featureless face (@wearing.diaries style)",
+  "ai_label_policy": "Option B: platform AI toggle at publish time (no baked-in banner)",
+  "created_at": "2026-12-25T07:48:30+00:00",
+  "scene_count": 4,
+  "instructions": "Generate each scene in ChatGPT Images using the exact prompt below, save each image as <expected_filename> in the run's chatgpt_images/ folder, then run chatgpt_asset_ingest.py to validate dimensions/SHA-256 and build the provenance manifest before rendering.",
+  "scenes": [
+    {
+      "scene_id": "scene_01_hook",
+      "header_tag": "3 EVERYDAY FITS",
+      "caption_line": "3 wardrobe basics se roz clean look — sorted!",
+      "outfit_description": "relaxed white button-down shirt tucked into black pleated trousers, minimal silver watch, clean white sneakers",
+      "aspect_ratio": "9:16 (1080x1920)",
+      "source_mode": "OWNER_ASSISTED (ChatGPT Images — no automated API)",
+      "expected_filename": "scene_01_hook.png",
+      "prompt": "Full-body AI concept Indian male model, mid-20s, mid/average build, neat wavy black hair, completely smooth blank featureless face (NO eyes, NO nose, NO mouth, smooth matte skin mannequin head). Outfit: relaxed white button-down shirt tucked into black pleated trousers, minimal silver watch, clean white sneakers. Pose & framing: standing center-frame, both palms open welcomingly toward camera. 9:16 vertical 1080x1920 editorial studio photograph, flat warm cream seamless background (#F5EFE1), soft even diffused studio light, subtle natural floor shadow, photoreal fabric texture, generous empty space at top center for rule title. NEGATIVE: no text, no letters, no logos, no brand marks, no watermark, no price tag, no eyes/nose/mouth, no celebrity likeness, no cropped head, no cropped shoes, no deformed fingers."
+    },
+    {
+      "scene_id": "scene_02_black_jeans",
+      "header_tag": "FIT 1: BLACK JEANS",
+      "caption_line": "Regular-fit black jeans: clean taper, easy pairing.",
+      "outfit_description": "black regular-fit cotton-lycra jeans, crisp plain white crew-neck t-shirt, clean minimalist white leather sneakers",
+      "aspect_ratio": "9:16 (1080x1920)",
+      "source_mode": "OWNER_ASSISTED (ChatGPT Images — no automated API)",
+      "expected_filename": "scene_02_black_jeans.png",
+      "prompt": "Full-body AI concept Indian male model, mid-20s, mid/average build, neat wavy black hair, completely smooth blank featureless face (NO eyes, NO nose, NO mouth, smooth matte skin mannequin head). Outfit: black regular-fit cotton-lycra jeans, crisp plain white crew-neck t-shirt, clean minimalist white leather sneakers. Pose & framing: relaxed three-quarter standing pose, one hand in pocket, full silhouette visible. 9:16 vertical 1080x1920 editorial studio photograph, flat warm cream seamless background (#F5EFE1), soft even diffused studio light, subtle natural floor shadow, photoreal fabric texture, generous empty space at top center for rule title. NEGATIVE: no text, no letters, no logos, no brand marks, no watermark, no price tag, no eyes/nose/mouth, no celebrity likeness, no cropped head, no cropped shoes, no deformed fingers."
+    },
+    {
+      "scene_id": "scene_03_white_polo",
+      "header_tag": "FIT 2: WHITE POLO",
+      "caption_line": "Classic white polo: smart collar for college & cafe.",
+      "outfit_description": "crisp white poly-pique classic polo t-shirt, straight-fit dark charcoal cotton trousers, minimal white sneakers, simple watch",
+      "aspect_ratio": "9:16 (1080x1920)",
+      "source_mode": "OWNER_ASSISTED (ChatGPT Images — no automated API)",
+      "expected_filename": "scene_03_white_polo.png",
+      "prompt": "Full-body AI concept Indian male model, mid-20s, mid/average build, neat wavy black hair, completely smooth blank featureless face (NO eyes, NO nose, NO mouth, smooth matte skin mannequin head). Outfit: crisp white poly-pique classic polo t-shirt, straight-fit dark charcoal cotton trousers, minimal white sneakers, simple watch. Pose & framing: calm upright editorial stance facing camera, arms relaxed at sides. 9:16 vertical 1080x1920 editorial studio photograph, flat warm cream seamless background (#F5EFE1), soft even diffused studio light, subtle natural floor shadow, photoreal fabric texture, generous empty space at top center for rule title. NEGATIVE: no text, no letters, no logos, no brand marks, no watermark, no price tag, no eyes/nose/mouth, no celebrity likeness, no cropped head, no cropped shoes, no deformed fingers."
+    },
+    {
+      "scene_id": "scene_04_white_tee_cta",
+      "header_tag": "FIT 3 + CTA",
+      "caption_line": "Pure cotton white tee layer. Follow & comment FIT!",
+      "outfit_description": "soft pure cotton white round-neck t-shirt layered under an open muted olive overshirt, dark straight-fit indigo jeans, clean white sneakers",
+      "aspect_ratio": "9:16 (1080x1920)",
+      "source_mode": "OWNER_ASSISTED (ChatGPT Images — no automated API)",
+      "expected_filename": "scene_04_white_tee_cta.png",
+      "prompt": "Full-body AI concept Indian male model, mid-20s, mid/average build, neat wavy black hair, completely smooth blank featureless face (NO eyes, NO nose, NO mouth, smooth matte skin mannequin head). Outfit: soft pure cotton white round-neck t-shirt layered under an open muted olive overshirt, dark straight-fit indigo jeans, clean white sneakers. Pose & framing: confident relaxed standing pose, subtle open-hand gesture toward camera. 9:16 vertical 1080x1920 editorial studio photograph, flat warm cream seamless background (#F5EFE1), soft even diffused studio light, subtle natural floor shadow, photoreal fabric texture, generous empty space at top center for rule title. NEGATIVE: no text, no letters, no logos, no brand marks, no watermark, no price tag, no eyes/nose/mouth, no celebrity likeness, no cropped head, no cropped shoes, no deformed fingers."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "audience": "Indian men 18-35, budget everyday style",
+  "price_policy": "PUBLIC CONTENT MUST BE PRICE-FREE (no INR/Rs/MRP/discount/links)",
+  "items": [
+    {
+      "product_id": "levis_white_tee",
+      "category": "tshirt",
+      "fabric_facts": "white, soft pure cotton, round neck T-shirt",
+      "return_policy": "UNKNOWN",
+      "availability": "UNKNOWN (do not promise in-stock)",
+      "claim_label": "CONCEPT_INSPIRED_BY_CATALOG"
+    },
+    {
+      "product_id": "beyoung_black_jeans",
+      "category": "jeans",
+      "fabric_facts": "black regular-fit jeans, cotton lycra twill, 7-day returns",
+      "return_policy": "7-day returns",
+      "availability": "UNKNOWN (do not promise in-stock)",
+      "claim_label": "CONCEPT_INSPIRED_BY_CATALOG"
+    },
+    {
+      "product_id": "beyoung_white_polo",
+      "category": "polo",
+      "fabric_facts": "white polo T-shirt, poly pique, 7-day returns",
+      "return_policy": "7-day returns",
+      "availability": "UNKNOWN (do not promise in-stock)",
+      "claim_label": "CONCEPT_INSPIRED_BY_CATALOG"
+    }
+  ]
+}

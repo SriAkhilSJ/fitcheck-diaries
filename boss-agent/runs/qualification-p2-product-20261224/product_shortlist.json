@@ -1,0 +1,130 @@
+{
+  "budget_cap_inr_private": 1499,
+  "selection_method": "multi_factor (affordability 25, affiliate_readiness 30, quality_evidence 20, versatility 15, confidence 10)",
+  "ranked_candidates": [
+    {
+      "product_id": "beyoung_black_jeans",
+      "name": "Beyoung Black Regular Fit Mens Jeans",
+      "category": "jeans",
+      "price_inr_private": 998,
+      "affiliate_platform": "Cuelinks",
+      "affiliated": true,
+      "social_allowed": true,
+      "commission_rate": "UNKNOWN",
+      "availability": "UNKNOWN",
+      "score_breakdown": {
+        "affordability_25": 25,
+        "affiliate_readiness_30": 30,
+        "quality_evidence_20": 17,
+        "versatility_15": 15,
+        "evidence_confidence_10": 10
+      },
+      "total_score_100": 97,
+      "reasons": [
+        "under private budget cap (INR 998 <= 1499)",
+        "affiliated=true verified",
+        "social_media_publishers_allowed=true",
+        "return policy documented (7-day returns)"
+      ],
+      "risks_and_unknowns": [
+        "stock/size availability and commission rate UNKNOWN until live network check"
+      ],
+      "rank": 1
+    },
+    {
+      "product_id": "beyoung_white_polo",
+      "name": "Beyoung Classic White Polo T-Shirt",
+      "category": "polo",
+      "price_inr_private": 599,
+      "affiliate_platform": "Cuelinks",
+      "affiliated": null,
+      "social_allowed": true,
+      "commission_rate": "UNKNOWN",
+      "availability": "UNKNOWN",
+      "score_breakdown": {
+        "affordability_25": 25,
+        "affiliate_readiness_30": 18,
+        "quality_evidence_20": 17,
+        "versatility_15": 13,
+        "evidence_confidence_10": 10
+      },
+      "total_score_100": 83,
+      "reasons": [
+        "under private budget cap (INR 599 <= 1499)",
+        "social_media_publishers_allowed=true",
+        "return policy documented (7-day returns)"
+      ],
+      "risks_and_unknowns": [
+        "affiliate link status unverified (needs affiliated=true check)",
+        "stock/size availability and commission rate UNKNOWN until live network check"
+      ],
+      "rank": 2
+    },
+    {
+      "product_id": "levis_white_tee",
+      "name": "Levi's Men Soft Pure Cotton Round Neck T-Shirt (white)",
+      "category": "tshirt",
+      "price_inr_private": 421,
+      "affiliate_platform": "Earnly (manual only)",
+      "affiliated": null,
+      "social_allowed": null,
+      "commission_rate": "UNKNOWN",
+      "availability": "UNKNOWN",
+      "score_breakdown": {
+        "affordability_25": 25,
+        "affiliate_readiness_30": 8,
+        "quality_evidence_20": 10,
+        "versatility_15": 15,
+        "evidence_confidence_10": 10
+      },
+      "total_score_100": 68,
+      "reasons": [
+        "under private budget cap (INR 421 <= 1499)"
+      ],
+      "risks_and_unknowns": [
+        "affiliate link status unverified (needs affiliated=true check)",
+        "stock/size availability and commission rate UNKNOWN until live network check"
+      ],
+      "rank": 3
+    },
+    {
+      "product_id": "spectator_white_tee",
+      "name": "SPECTATOR Men Solid Round Neck Cotton Blend White T-Shirt",
+      "category": "tshirt",
+      "price_inr_private": 100,
+      "affiliate_platform": "Earnly (manual only)",
+      "affiliated": null,
+      "social_allowed": null,
+      "commission_rate": "UNKNOWN",
+      "availability": "UNKNOWN",
+      "score_breakdown": {
+        "affordability_25": 25,
+        "affiliate_readiness_30": 8,
+        "quality_evidence_20": 9,
+        "versatility_15": 15,
+        "evidence_confidence_10": 10
+      },
+      "total_score_100": 67,
+      "reasons": [
+        "under private budget cap (INR 100 <= 1499)",
+        "rating 3.8/5 flagged mixed"
+      ],
+      "risks_and_unknowns": [
+        "mixed rating 3.8/5 — must disclose honestly",
+        "affiliate link status unverified (needs affiliated=true check)",
+        "manual link creation only (no automation, no paid ads)",
+        "stock/size availability and commission rate UNKNOWN until live network check"
+      ],
+      "rank": 4
+    }
+  ],
+  "selected_ids": [
+    "beyoung_black_jeans",
+    "beyoung_white_polo",
+    "levis_white_tee"
+  ],
+  "excluded_ids": [
+    "spectator_white_tee"
+  ],
+  "exclusion_reason": "mixed 3.8/5 rating + Earnly manual-only link; kept out of primary Reel shortlist until owner reviews"
+}
